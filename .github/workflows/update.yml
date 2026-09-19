@@ -1,0 +1,58 @@
+name: Update timetable and publish
+
+on:
+  schedule:
+    - cron: "17 */2 * * *"     # every 2 hours (UTC), at :17 past
+  workflow_dispatch:           # "Run workflow" button for manual refreshes
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: timetable
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Scrape all schools and rebuild data
+        env:
+          TZ: Europe/London
+          DAYS: "14"
+        run: python build_table.py
+      - name: Commit refreshed data (if anything changed)
+        run: |
+          git config user.name "timetable-bot"
+          git config user.email "timetable-bot@users.noreply.github.com"
+          git add data/classes.json data/classes.csv data/venues.json data/bsport_coaches.json data/bsport_meta.json site/classes.json
+          git diff --cached --quiet || git commit -m "Refresh timetable data $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git push
+      - name: Prepare site folder for Pages
+        run: |
+          mkdir -p _site
+          cp -r site/. _site/
+          rm -f _site/options.html _site/sample.json
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: scrape
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

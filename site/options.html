@@ -1,0 +1,214 @@
+<title>Timetable Layout Options</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:light;
+  --bg:#F6F6F3; --surface:#FFFFFF; --ink:#161616; --muted:#6E6E68; --line:#E2E2DC; --line-strong:#C9C9C2;
+  --accent:#D8215C; --chip:#EDEDE8; --chip-on:#161616; --chip-on-ink:#FFFFFF; --book:#161616; --book-ink:#FFFFFF;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif; --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --serif:"Fraunces",Georgia,serif; --mono:"IBM Plex Mono",Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.4;margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit} button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding-inline:16px}
+.intro{padding-block:18px 8px}
+.intro h1{font-family:var(--display);font-weight:700;font-size:26px;margin:0 0 4px;text-transform:uppercase}
+.intro p{margin:0;color:var(--muted);font-size:14px;max-width:70ch}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);display:flex;gap:6px;flex-wrap:wrap;padding-block:12px;border-bottom:1px solid var(--line)}
+.tab{border:1px solid var(--line-strong);border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:500;background:var(--surface)}
+.tab[aria-selected="true"]{background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
+.note{font-size:13px;color:var(--muted);padding-block:12px 4px;max-width:80ch}
+.note b{color:var(--ink);font-weight:600}
+.opt{padding-block:8px 40px}
+.opt[hidden]{display:none}
+.dayhead{display:flex;align-items:baseline;gap:12px;padding-block:10px 8px}
+.dayhead h2{font-family:var(--display);font-weight:600;font-size:22px;margin:0;text-transform:uppercase}
+.dayhead .sub{font-size:13px;color:var(--muted)}
+/* shared bits */
+.school{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;padding:2px 9px 2px 3px;border-radius:6px;border:1px solid var(--line);background:var(--surface)}
+.logo{height:22px;width:auto;min-width:22px;max-width:64px;padding:2px 3px;border-radius:4px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.dot.rail{background:#fff;border:2px solid #8a8a8a}
+.st{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;color:var(--muted)}
+.st .lines{display:inline-flex;gap:2px}
+.ig{display:inline-flex;vertical-align:-3px;margin-left:2px;color:var(--accent)}
+.ig svg{width:14px;height:14px}
+.book{background:var(--book);color:var(--book-ink);border-radius:6px;padding:9px 18px;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-block;white-space:nowrap}
+.pill{font-size:11.5px;padding:2px 8px;border-radius:999px;background:var(--chip)}
+
+/* ---- A: current list ---- */
+.A .row{display:grid;grid-template-columns:76px 1fr auto;gap:8px 14px;padding-block:14px;border-bottom:1px solid var(--line);align-items:start}
+.A .t{font-family:var(--display);font-weight:600;font-size:22px;line-height:1;font-variant-numeric:tabular-nums}
+.A .t small{display:block;font-family:var(--body);font-weight:400;font-size:12px;color:var(--muted);margin-top:5px}
+.A .name{font-weight:600;font-size:16px;line-height:1.25}
+.A .name span{font-weight:400;font-size:13.5px;color:var(--muted)}
+.A .who{font-size:13.5px;color:var(--muted);margin-top:3px}
+.A .who b{color:var(--ink);font-weight:500}
+.A .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center}
+.A .side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;min-width:110px}
+.A .price{font-family:var(--display);font-weight:600;font-size:18px;text-align:right;line-height:1.1}
+.A .price small{display:block;font-family:var(--body);font-weight:400;font-size:11px;color:var(--muted)}
+
+/* ---- B: cards ---- */
+.B .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.B .card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 14px 12px;display:flex;flex-direction:column;gap:8px;border-top:4px solid var(--sc,#888);box-shadow:0 1px 2px rgba(20,20,20,.05)}
+.B .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.B .t{font-family:var(--display);font-weight:700;font-size:26px;line-height:1;font-variant-numeric:tabular-nums}
+.B .t small{font-family:var(--body);font-weight:400;font-size:12px;color:var(--muted);margin-left:6px}
+.B .name{font-weight:600;font-size:16px;line-height:1.25}
+.B .sub{font-size:13px;color:var(--muted)}
+.B .sub b{color:var(--ink);font-weight:500}
+.B .foot{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:6px;border-top:1px dashed var(--line)}
+.B .price{font-family:var(--display);font-weight:600;font-size:17px}
+.B .price small{font-family:var(--body);font-weight:400;font-size:11px;color:var(--muted);display:block}
+
+/* ---- C: compact agenda ---- */
+.C .tbl{border-top:1px solid var(--line)}
+.C .r{display:grid;grid-template-columns:56px 1.6fr 1.1fr 130px 1fr 70px auto;gap:12px;align-items:center;padding-block:9px;border-bottom:1px solid var(--line);font-size:13.5px}
+.C .t{font-family:var(--mono);font-weight:500;font-size:14px}
+.C .name{font-weight:600}
+.C .name span{color:var(--muted);font-weight:400;font-size:12.5px}
+.C .who b{font-weight:500}
+.C .price{font-family:var(--display);font-weight:600;font-size:16px;text-align:right}
+.C .book{padding:7px 12px;font-size:11px}
+.C .school{font-size:11.5px;padding:1px 8px 1px 2px}
+.C .logo{height:20px}
+@media (max-width:760px){
+  .C .r{grid-template-columns:52px 1fr auto;grid-template-areas:"t name price" "t who book" "t school school";row-gap:4px}
+  .C .t{grid-area:t}.C .name{grid-area:name}.C .who{grid-area:who}.C .school{grid-area:school;justify-self:start}.C .price{grid-area:price}.C .book{grid-area:book;justify-self:end}.C .stn{display:none}
+}
+
+/* ---- D: hour timeline ---- */
+.D .hour{display:grid;grid-template-columns:64px 1fr;gap:14px;padding-block:14px;border-top:1px solid var(--line)}
+.D .hl{font-family:var(--display);font-weight:700;font-size:26px;line-height:1;color:var(--ink);position:sticky;top:70px}
+.D .hl small{display:block;font-family:var(--body);font-size:11px;color:var(--muted);font-weight:400;margin-top:4px;letter-spacing:.06em;text-transform:uppercase}
+.D .items{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.D .item{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:5px;border-left:4px solid var(--sc,#888)}
+.D .item .m{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.D .item .name{font-weight:600;font-size:15px;line-height:1.25}
+.D .item .name span{font-weight:400;color:var(--muted);font-size:12.5px}
+.D .item .who{font-size:12.5px;color:var(--muted)}
+.D .item .who b{color:var(--ink);font-weight:500}
+.D .item .ft{display:flex;justify-content:space-between;align-items:center;margin-top:2px}
+.D .item .price{font-family:var(--display);font-weight:600;font-size:15px}
+.D .book{padding:7px 12px;font-size:11px}
+
+/* ---- E: editorial ---- */
+.E{--ink:#1A1714;--muted:#7A736B;--line:#E6E1DA;--surface:#FFFDF9}
+.E .row{display:grid;grid-template-columns:96px 1fr auto;gap:10px 18px;padding-block:18px;border-bottom:1px solid var(--line);align-items:start}
+.E .t{font-family:var(--serif);font-weight:700;font-size:30px;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.E .t small{display:block;font-family:var(--body);font-weight:400;font-size:12px;color:var(--muted);margin-top:6px}
+.E .name{font-family:var(--serif);font-weight:500;font-size:22px;line-height:1.15;letter-spacing:-.01em}
+.E .meta{font-size:13px;color:var(--muted);margin-top:6px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}
+.E .meta b{color:var(--ink);font-weight:500}
+.E .meta .sep{opacity:.5}
+.E .schoolline{margin-top:8px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.E .side{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.E .price{font-family:var(--serif);font-weight:700;font-size:20px}
+.E .price small{display:block;font-family:var(--body);font-weight:400;font-size:11px;color:var(--muted)}
+.E .book{border-radius:999px;background:var(--ink)}
+@media (max-width:640px){
+  .A .row,.E .row{grid-template-columns:64px 1fr}
+  .A .side,.E .side{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;padding-left:78px}
+  .E .side{padding-left:0}
+  .D .hour{grid-template-columns:48px 1fr}
+  .D .hl{font-size:20px}
+}
+</style>
+
+<div class="wrap">
+  <div class="intro">
+    <h1>Timetable layout options</h1>
+    <p>Same real classes, one weekday evening, rendered five ways. Switch between them and see which reads best. The filters and day strip would sit above any of these unchanged.</p>
+  </div>
+  <div class="tabs" role="tablist">
+    <button class="tab" role="tab" data-o="A" aria-selected="true">A · Current list</button>
+    <button class="tab" role="tab" data-o="B" aria-selected="false">B · Cards</button>
+    <button class="tab" role="tab" data-o="C" aria-selected="false">C · Compact agenda</button>
+    <button class="tab" role="tab" data-o="D" aria-selected="false">D · Hour timeline</button>
+    <button class="tab" role="tab" data-o="E" aria-selected="false">E · Editorial</button>
+  </div>
+  <div class="note" id="note"></div>
+  <div class="dayhead"><h2 id="dayname"></h2><div class="sub" id="daysub"></div></div>
+  <div class="opt A" id="oA"></div>
+  <div class="opt B" id="oB" hidden></div>
+  <div class="opt C" id="oC" hidden></div>
+  <div class="opt D" id="oD" hidden></div>
+  <div class="opt E" id="oE" hidden></div>
+</div>
+
+<script>
+(function(){
+const SCHOOL_COLOR={"Pineapple Dance Studios":"#C8A300","Danceworks":"#0F6E56","The Manor LDN":"#2C6FD6","MVMT (The Manor LDN)":"#A047D6","Base Dance Studios":"#D65A1F","XY Studio":"#D8215C","Studio 808":"#5A5A5A","K-pop in London":"#E0489A","DGC Dance":"#1F8FA8","Lumix (LUM3X)":"#7A3E9D"};
+const SCHOOL_LOGO={"Pineapple Dance Studios":"logos/pineapple.png","Danceworks":"logos/danceworks.png","The Manor LDN":"logos/manor.svg","MVMT (The Manor LDN)":"logos/mvmt.svg","Base Dance Studios":"logos/base.png","XY Studio":"logos/xystudio.png","Studio 808":"logos/studio808.png","K-pop in London":"logos/kpopinlondon.png","DGC Dance":"logos/dgc.png","Lumix (LUM3X)":"logos/lumix.png"};
+const SHORT={"Pineapple Dance Studios":"Pineapple","Danceworks":"Danceworks","The Manor LDN":"The Manor","MVMT (The Manor LDN)":"MVMT","Base Dance Studios":"Base","XY Studio":"XY Studio","Studio 808":"Studio 808","K-pop in London":"K-pop in London","DGC Dance":"DGC","Lumix (LUM3X)":"Lumix"};
+const LINE_COLOR={"Bakerloo":"#B36305","Central":"#E32017","Circle":"#FFD300","District":"#00782A","Hammersmith & City":"#F3A9BB","Jubilee":"#A0A5A9","Metropolitan":"#9B0056","Northern":"#000000","Piccadilly":"#003688","Victoria":"#0098D4","Waterloo & City":"#95CDBA","Elizabeth line":"#6950A1","DLR":"#00A4A7","Overground":"#EE7C0E","Tram":"#84B817"};
+const NOTES={
+ A:"<b>Current list.</b> Time on the left, one class per row, school badge with logo under the class. Scans fast top to bottom; best when there are many classes.",
+ B:"<b>Cards.</b> Closest to The Manor's look. Each class is a tile with the school colour along the top and a big time. Feels lively and works well on phones, but shows fewer classes per screen.",
+ C:"<b>Compact agenda.</b> One line per class, like a departures board. Shows the most classes at once. Good for power users, less friendly for first-time visitors.",
+ D:"<b>Hour timeline.</b> Classes grouped under the hour they start, with the hour as a sticky marker. Makes 'what can I do at 7pm' immediate and shows how schools overlap.",
+ E:"<b>Editorial.</b> Serif type, more air, warmer paper tone. Reads like a listings magazine. Slower to scan but more distinctive as a brand."
+};
+const IG=`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>`;
+const esc=s=>String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pcKey=pc=>(pc||"").replace(/\s+/g,"").toUpperCase();
+let VENUES={};
+function station(pc){ const v=VENUES[pcKey(pc)]; if(!v||!v.stations||!v.stations.length) return ""; const s=v.stations[0]; const lines=(s.lines||[]).filter(l=>LINE_COLOR[l]); const dots=lines.length?lines.map(l=>`<span class="dot" title="${esc(l)}" style="background:${LINE_COLOR[l]}"></span>`).join(""):`<span class="dot rail"></span>`; return `<span class="st"><span class="lines">${dots}</span>${esc(s.name)}</span>`; }
+function badge(r){ return `<span class="school"><img class="logo" src="${SCHOOL_LOGO[r.school]}" alt="">${esc(r.school)}</span>`; }
+function sub(r){ const norm=x=>(x||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim(); const sd=r.style_raw&&!norm(r.class_name).includes(norm(r.style_raw)); return [r.level_raw, sd?r.style_raw:""].filter(Boolean).map(esc).join(" – "); }
+function teacher(r){ return r.teacher?`<b>${esc(r.teacher)}</b>${r.teacher_instagram?` <a class="ig" href="${esc(r.teacher_instagram)}" target="_blank" rel="noopener" aria-label="Instagram">${IG}</a>`:""}`:""; }
+function price(r){ const m=(r.price||"").match(/^(£[\d.]+)(.*)$/); if(m) return `${esc(m[1])}${m[2].trim()?`<small>${esc(m[2].trim())}</small>`:""}`; const c=(r.price||"").match(/^(\d+ \w+ credits?)\s*(\(.*\))?/i); if(c) return `${esc(c[1])}<small>${esc(c[2]||"")}</small>`; return esc(r.price||""); }
+const book=r=>`<a class="book" href="${esc(r.booking_url)}" target="_blank" rel="noopener">Book</a>`;
+
+function renderA(rows){ return rows.map(r=>`<article class="row">
+  <div class="t">${esc(r.start_time)}<small>${r.duration_min} min</small></div>
+  <div><div class="name">${esc(r.class_name)} <span>– ${sub(r)}</span></div>
+    <div class="who">${teacher(r)} · ${esc(r.venue)}</div><div style="margin-top:3px">${station(r.postcode)}</div>
+    <div class="tags">${badge(r)}</div></div>
+  <div class="side"><div class="price">${price(r)}</div>${book(r)}</div></article>`).join(""); }
+
+function renderB(rows){ return `<div class="grid">`+rows.map(r=>`<article class="card" style="--sc:${SCHOOL_COLOR[r.school]}">
+  <div class="top"><div class="t">${esc(r.start_time)}<small>${r.duration_min} min</small></div>${badge(r)}</div>
+  <div class="name">${esc(r.class_name)}</div><div class="sub">${sub(r)}</div>
+  <div class="sub">${teacher(r)}</div><div class="sub">${esc(r.venue)} · ${station(r.postcode)}</div>
+  <div class="foot"><div class="price">${price(r)}</div>${book(r)}</div></article>`).join("")+`</div>`; }
+
+function renderC(rows){ return `<div class="tbl">`+rows.map(r=>`<div class="r">
+  <div class="t">${esc(r.start_time)}</div>
+  <div class="name">${esc(r.class_name)} <span>– ${sub(r)}</span></div>
+  <div class="who">${teacher(r)}</div>
+  ${badge(r)}
+  <div class="stn">${station(r.postcode)}</div>
+  <div class="price">${price(r).replace(/<small>.*<\/small>/,"")}</div>${book(r)}</div>`).join("")+`</div>`; }
+
+function renderD(rows){ const groups=new Map(); for(const r of rows){ const h=r.start_time.slice(0,2)+":00"; if(!groups.has(h)) groups.set(h,[]); groups.get(h).push(r); }
+  return [...groups.entries()].map(([h,list])=>`<section class="hour"><div class="hl">${h}<small>${list.length} class${list.length===1?"":"es"}</small></div><div class="items">`+list.map(r=>`<article class="item" style="--sc:${SCHOOL_COLOR[r.school]}">
+    <div class="m">${esc(r.start_time)}–${esc(r.end_time)} · ${esc(SHORT[r.school])}</div>
+    <div class="name">${esc(r.class_name)} <span>– ${sub(r)}</span></div>
+    <div class="who">${teacher(r)} · ${station(r.postcode)}</div>
+    <div class="ft"><div class="price">${price(r).replace(/<small>.*<\/small>/,"")}</div>${book(r)}</div></article>`).join("")+`</div></section>`).join(""); }
+
+function renderE(rows){ return rows.map(r=>`<article class="row">
+  <div class="t">${esc(r.start_time)}<small>${r.duration_min} min · ends ${esc(r.end_time)}</small></div>
+  <div><div class="name">${esc(r.class_name)}</div>
+    <div class="meta">${sub(r)?`<span>${sub(r)}</span><span class="sep">·</span>`:""}${teacher(r)}<span class="sep">·</span><span>${esc(r.venue)}</span><span class="sep">·</span>${station(r.postcode)}</div>
+    <div class="schoolline">${badge(r)}</div></div>
+  <div class="side"><div class="price">${price(r)}</div>${book(r)}</div></article>`).join(""); }
+
+async function boot(){
+  const d=await (await fetch("sample.json",{cache:"no-store"})).json(); VENUES=d.venues||{};
+  const dt=new Date(d.day+"T12:00:00"); const DOW=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  document.getElementById("dayname").textContent=DOW[dt.getDay()]+", "+dt.getDate()+" "+dt.toLocaleString("en-GB",{month:"short"});
+  document.getElementById("daysub").textContent=d.classes.length+" classes, evening sample";
+  document.getElementById("oA").innerHTML=renderA(d.classes); document.getElementById("oB").innerHTML=renderB(d.classes);
+  document.getElementById("oC").innerHTML=renderC(d.classes); document.getElementById("oD").innerHTML=renderD(d.classes); document.getElementById("oE").innerHTML=renderE(d.classes);
+  const show=o=>{ for(const k of "ABCDE"){ document.getElementById("o"+k).hidden=k!==o; } document.querySelectorAll(".tab").forEach(t=>t.setAttribute("aria-selected",String(t.dataset.o===o))); document.getElementById("note").innerHTML=NOTES[o]; try{localStorage.setItem("ldt.opt",o)}catch(e){} };
+  document.querySelectorAll(".tab").forEach(t=>t.addEventListener("click",()=>show(t.dataset.o)));
+  let start="A"; try{ start=localStorage.getItem("ldt.opt")||"A"; }catch(e){}
+  show(start);
+}
+boot();
+})();
+</script>

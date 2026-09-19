@@ -1,0 +1,572 @@
+{
+ "WC2H9JA": {
+  "list": [
+   {
+    "name": "Covent Garden",
+    "lines": [
+     "Piccadilly"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 40
+   },
+   {
+    "name": "Leicester Square",
+    "lines": [
+     "Northern",
+     "Piccadilly"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 297
+   },
+   {
+    "name": "Tottenham Court Road",
+    "lines": [
+     "Elizabeth line",
+     "Central",
+     "Northern"
+    ],
+    "modes": [
+     "elizabeth-line",
+     "tube"
+    ],
+    "distance_m": 481
+   },
+   {
+    "name": "Charing Cross",
+    "lines": [
+     "National Rail",
+     "Bakerloo",
+     "Northern"
+    ],
+    "modes": [
+     "national-rail",
+     "tube"
+    ],
+    "distance_m": 553
+   }
+  ],
+  "lat": 51.513274,
+  "lon": -0.125037
+ },
+ "W1K6TN": {
+  "list": [
+   {
+    "name": "Bond Street",
+    "lines": [
+     "Elizabeth line",
+     "Central",
+     "Jubilee"
+    ],
+    "modes": [
+     "elizabeth-line",
+     "tube"
+    ],
+    "distance_m": 188
+   },
+   {
+    "name": "Marble Arch",
+    "lines": [
+     "Central"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 483
+   }
+  ],
+  "lat": 51.513486,
+  "lon": -0.152541
+ },
+ "N43JP": {
+  "list": [
+   {
+    "name": "Finsbury Park",
+    "lines": [
+     "Piccadilly",
+     "Victoria",
+     "Thameslink",
+     "National Rail"
+    ],
+    "modes": [
+     "tube",
+     "national-rail"
+    ],
+    "distance_m": 124
+   },
+   {
+    "name": "Arsenal",
+    "lines": [
+     "Piccadilly"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 707
+   }
+  ],
+  "lat": 51.565668,
+  "lon": -0.10841
+ },
+ "SE115EJ": {
+  "list": [
+   {
+    "name": "Vauxhall",
+    "lines": [
+     "National Rail",
+     "Victoria"
+    ],
+    "modes": [
+     "national-rail",
+     "tube"
+    ],
+    "distance_m": 339
+   },
+   {
+    "name": "Pimlico",
+    "lines": [
+     "Victoria"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 884
+   }
+  ],
+  "lat": 51.4894919,
+  "lon": -0.1218932
+ },
+ "WC1V6HZ": {
+  "list": [
+   {
+    "name": "Chancery Lane",
+    "lines": [
+     "Central"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 129
+   },
+   {
+    "name": "Holborn",
+    "lines": [
+     "Central",
+     "Piccadilly"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 541
+   },
+   {
+    "name": "Farringdon",
+    "lines": [
+     "Thameslink",
+     "National Rail",
+     "Elizabeth line",
+     "Circle",
+     "Hammersmith & City",
+     "Metropolitan"
+    ],
+    "modes": [
+     "national-rail",
+     "elizabeth-line",
+     "tube"
+    ],
+    "distance_m": 555
+   }
+  ],
+  "lat": 51.519032,
+  "lon": -0.113442
+ },
+ "N19PW": {
+  "list": [
+   {
+    "name": "Angel",
+    "lines": [
+     "Northern"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 292
+   },
+   {
+    "name": "King's Cross",
+    "lines": [
+     "Thameslink",
+     "National Rail"
+    ],
+    "modes": [
+     "national-rail"
+    ],
+    "distance_m": 903
+   }
+  ],
+  "lat": 51.53255,
+  "lon": -0.110735
+ },
+ "SE16TJ": {
+  "list": [
+   {
+    "name": "Elephant & Castle",
+    "lines": [
+     "Thameslink",
+     "National Rail",
+     "Bakerloo",
+     "Northern"
+    ],
+    "modes": [
+     "national-rail",
+     "tube"
+    ],
+    "distance_m": 188
+   },
+   {
+    "name": "Borough",
+    "lines": [
+     "Northern"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 821
+   }
+  ],
+  "lat": 51.494338,
+  "lon": -0.096699
+ },
+ "SE16FG": {
+  "list": [
+   {
+    "name": "Elephant & Castle",
+    "lines": [
+     "Bakerloo",
+     "Northern",
+     "Thameslink",
+     "National Rail"
+    ],
+    "modes": [
+     "tube",
+     "national-rail"
+    ],
+    "distance_m": 173
+   },
+   {
+    "name": "Kennington",
+    "lines": [
+     "Northern"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 622
+   }
+  ],
+  "lat": 51.493762,
+  "lon": -0.101665
+ },
+ "W1U5BA": {
+  "list": [
+   {
+    "name": "Baker Street",
+    "lines": [
+     "Bakerloo",
+     "Circle",
+     "Hammersmith & City",
+     "Jubilee",
+     "Metropolitan"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 368
+   },
+   {
+    "name": "Regent's Park",
+    "lines": [
+     "Bakerloo"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 412
+   },
+   {
+    "name": "Great Portland Street",
+    "lines": [
+     "Circle",
+     "Hammersmith & City",
+     "Metropolitan"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 573
+   }
+  ],
+  "lat": 51.522211,
+  "lon": -0.152145
+ },
+ "W1H5YZ": {
+  "list": [
+   {
+    "name": "Marble Arch",
+    "lines": [
+     "Central"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 450
+   },
+   {
+    "name": "Edgware Road (Circle Line)",
+    "lines": [
+     "Circle",
+     "District",
+     "Hammersmith & City"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 514
+   },
+   {
+    "name": "Marylebone",
+    "lines": [
+     "Bakerloo",
+     "National Rail"
+    ],
+    "modes": [
+     "tube",
+     "national-rail"
+    ],
+    "distance_m": 598
+   }
+  ],
+  "lat": 51.517151,
+  "lon": -0.162612
+ },
+ "SE10UE": {
+  "list": [
+   {
+    "name": "Southwark",
+    "lines": [
+     "Jubilee"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 301
+   },
+   {
+    "name": "Waterloo East",
+    "lines": [
+     "National Rail"
+    ],
+    "modes": [
+     "national-rail"
+    ],
+    "distance_m": 547
+   }
+  ],
+  "lat": 51.504572,
+  "lon": -0.101763
+ },
+ "EC1V3AA": {
+  "list": [
+   {
+    "name": "Old Street",
+    "lines": [
+     "National Rail",
+     "Northern"
+    ],
+    "modes": [
+     "national-rail",
+     "tube"
+    ],
+    "distance_m": 378
+   },
+   {
+    "name": "Barbican",
+    "lines": [
+     "Circle",
+     "Hammersmith & City",
+     "Metropolitan"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 694
+   }
+  ],
+  "lat": 51.526578,
+  "lon": -0.094576
+ },
+ "EC4V4HN": {
+  "list": [
+   {
+    "name": "Mansion House",
+    "lines": [
+     "Circle",
+     "District"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 185
+   },
+   {
+    "name": "Cannon Street",
+    "lines": [
+     "Circle",
+     "District",
+     "National Rail"
+    ],
+    "modes": [
+     "tube",
+     "national-rail"
+    ],
+    "distance_m": 389
+   },
+   {
+    "name": "St. Paul's",
+    "lines": [
+     "Central"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 451
+   },
+   {
+    "name": "Blackfriars",
+    "lines": [
+     "Thameslink",
+     "National Rail",
+     "Circle",
+     "District"
+    ],
+    "modes": [
+     "national-rail",
+     "tube"
+    ],
+    "distance_m": 515
+   }
+  ],
+  "lat": 51.511721,
+  "lon": -0.09671
+ },
+ "SE10EA": {
+  "list": [
+   {
+    "name": "Borough",
+    "lines": [
+     "Northern"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 438
+   },
+   {
+    "name": "Southwark",
+    "lines": [
+     "Jubilee"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 460
+   }
+  ],
+  "lat": 51.503233,
+  "lon": -0.099585
+ },
+ "N1C4AG": {
+  "list": [
+   {
+    "name": "St Pancras International",
+    "lines": [
+     "National Rail",
+     "Thameslink"
+    ],
+    "modes": [
+     "national-rail"
+    ],
+    "distance_m": 114
+   },
+   {
+    "name": "King's Cross",
+    "lines": [
+     "Thameslink",
+     "National Rail"
+    ],
+    "modes": [
+     "national-rail"
+    ],
+    "distance_m": 275
+   },
+   {
+    "name": "King's Cross St. Pancras",
+    "lines": [
+     "Circle",
+     "Hammersmith & City",
+     "Metropolitan",
+     "Northern",
+     "Piccadilly",
+     "Victoria"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 288
+   }
+  ],
+  "lat": 51.533481,
+  "lon": -0.125043
+ },
+ "WC2A3LY": {
+  "list": [
+   {
+    "name": "Holborn",
+    "lines": [
+     "Central",
+     "Piccadilly"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 422
+   },
+   {
+    "name": "Temple",
+    "lines": [
+     "Circle",
+     "District"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 460
+   },
+   {
+    "name": "Chancery Lane",
+    "lines": [
+     "Central"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 473
+   }
+  ],
+  "lat": 51.515095,
+  "lon": -0.116891
+ }
+}

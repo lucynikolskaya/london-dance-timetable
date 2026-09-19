@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+# working files, not needed by the site
+*.xlsx
+London dance timetable.csv
+levels_raw_to_group.csv
+styles_raw_to_group.csv
+styles_suggested_groups.csv
+teachers_missing_instagram.csv
+teachers without Instagram.csv
+data/travel_log.txt

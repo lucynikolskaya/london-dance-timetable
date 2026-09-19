@@ -1,0 +1,85 @@
+"""Run every scraper and write data/classes.csv + data/classes.json + London dance timetable.xlsx"""
+import sys, os, re, json, csv, datetime, traceback
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from scrapers import common, mindbody, lemonbar, bsport, bookwhen, grouping
+
+DAYS = int(os.environ.get("DAYS", 14))
+
+def run():
+    all_rows, report = [], []
+    jobs = [
+        ("Pineapple", lambda: mindbody.scrape("Pineapple Dance Studios", "4a14005545cf", "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+            "Pineapple Dance Studios", "7 Langley Street, Covent Garden, London", "WC2H 9JA",
+            "https://www.pineapple.uk.com/pages/studio-classes-timetable", mindbody.pineapple_parser, allowed_locations=["Studio"])),
+        ("Danceworks", lambda: mindbody.scrape("Danceworks", "2314186103cf", "https://www.danceworks.com/london/classes/timetable/",
+            "Danceworks", "16 Balderton Street, Mayfair, London", "W1K 6TN",
+            "https://www.danceworks.com/london/classes/timetable/", mindbody.danceworks_parser)),
+        ("The Manor / MVMT", lambda: lemonbar.scrape(DAYS)),
+        ("Base", lambda: bsport.scrape(DAYS)),
+        ("Bookwhen schools", lambda: bookwhen.scrape(DAYS)),
+    ]
+    # if a school's site is down at scrape time, keep its rows from the previous successful run
+    previous = json.load(open("data/classes.json"))["classes"] if os.path.exists("data/classes.json") else []
+    SCHOOL_KEYS = {"Pineapple": ["Pineapple Dance Studios"], "Danceworks": ["Danceworks"], "The Manor / MVMT": ["The Manor LDN", "MVMT (The Manor LDN)"],
+                   "Base": ["Base Dance Studios"], "Bookwhen schools": ["XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "Lumix (LUM3X)"]}
+    for name, fn in jobs:
+        try:
+            rows = fn(); all_rows += rows; report.append(f"{name}: {len(rows)} classes")
+        except Exception as e:
+            kept = [common.ClassRow(**{k: v for k, v in d.items() if k in common.ClassRow.__dataclass_fields__ and k != "extra"}) for d in previous if d["school"] in SCHOOL_KEYS[name]]
+            all_rows += kept; report.append(f"{name}: FAILED ({e}); kept {len(kept)} rows from previous run"); traceback.print_exc()
+    today = datetime.date.today().isoformat(); horizon = (datetime.date.today() + datetime.timedelta(DAYS)).isoformat()
+    all_rows = [r for r in all_rows if today <= r.date <= horizon]
+    # manual teacher overrides (e.g. read from a school's Instagram schedule image)
+    ov_path = "data/teacher_overrides.csv"
+    if os.path.exists(ov_path):
+        for ov in csv.DictReader(open(ov_path)):
+            for r in all_rows:
+                if r.school == ov["school"] and r.date == ov["date"] and ov["class_name_contains"].lower() in r.class_name.lower() and not r.teacher:
+                    r.teacher = ov["teacher"]; r.extra["teacher_source"] = ov["source"]
+    # teacher Instagram lookup (found by hand/web search; matched on name, optionally restricted to a school)
+    ig_path = "data/teacher_instagram.csv"
+    if os.path.exists(ig_path):
+        lookup = {}
+        for row in csv.DictReader(open(ig_path)):
+            lookup[(row["teacher"].strip().lower(), (row.get("school") or "").strip())] = row["instagram_url"].strip()
+        def norm(n): return re.sub(r"\s*\(.*?\)|\s+(cover|substitute)$", "", n, flags=re.I).strip().lower()
+        for r in all_rows:
+            if r.teacher_instagram or not r.teacher: continue
+            n = norm(r.teacher)
+            r.teacher_instagram = lookup.get((n, r.school)) or lookup.get((n, "")) or next((v for (k, sch), v in lookup.items() if k == n), "")
+    grouping.apply(all_rows)
+    # unified school order used whenever classes share a date and start time
+    SCHOOL_ORDER = ["Pineapple Dance Studios", "Danceworks", "The Manor LDN", "MVMT (The Manor LDN)", "Base Dance Studios",
+                    "XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "Lumix (LUM3X)"]
+    rank = {s: i for i, s in enumerate(SCHOOL_ORDER)}
+    all_rows.sort(key=lambda r: (r.date, r.start_time, rank.get(r.school, 99), r.class_name))
+    os.makedirs("data", exist_ok=True)
+    dicts = [r.as_dict() for r in all_rows]
+    for d, r in zip(dicts, all_rows):
+        d["cancelled"] = bool(r.extra.get("cancelled"))
+        for k in ("level_group", "style_group", "audience", "level_review", "style_review"): d[k] = r.extra.get(k, "")
+    review = [d for d in dicts if d["level_review"] or d["style_review"]]
+    print(f"needs review: {len(review)} rows with labels not in the locked mappings")
+    with open("data/classes.csv", "w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(dicts[0].keys())); w.writeheader(); w.writerows(dicts)
+    json.dump({"generated_at": datetime.datetime.now().isoformat(timespec="seconds"), "classes": dicts}, open("data/classes.json", "w"), ensure_ascii=False, indent=0)
+    print("\n".join(report)); print("total", len(all_rows))
+    write_site_data(dicts)
+    return dicts
+
+
+def write_site_data(dicts):
+    """Slim JSON for the website (site/classes.json) with venue coordinates and stations."""
+    import re as _re
+    v = json.load(open(common.VENUE_CACHE)) if os.path.exists(common.VENUE_CACHE) else {}
+    keep = ["school","class_name","style_group","style_raw","level_group","level_raw","audience","date","start_time","end_time","duration_min",
+            "teacher","teacher_instagram","venue","address","postcode","price","price_note","drop_in_or_course","booking_url","description","cancelled"]
+    rows = [{k: r.get(k, "") for k in keep} for r in dicts if r.get("style_group") != "Not dance"]   # singing etc. stays out of the dance timetable
+    venues = {_re.sub(r"\s+","",k).upper(): {"lat": x.get("lat"), "lon": x.get("lon"), "stations": x.get("list", [])} for k, x in v.items()}
+    os.makedirs("site", exist_ok=True)
+    json.dump({"generated_at": datetime.datetime.now().isoformat(timespec="seconds"), "classes": rows, "venues": venues},
+              open("site/classes.json", "w"), ensure_ascii=False, separators=(",", ":"))
+
+if __name__ == "__main__":
+    run()
