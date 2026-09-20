@@ -11,7 +11,7 @@
   --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif; --body:"Archivo","Helvetica Neue",Arial,sans-serif;
 }
 *{box-sizing:border-box}
-html,body{overflow-x:hidden;max-width:100%}
+html,body{overflow-x:clip;max-width:100%}   /* clip, not hidden: hidden would break position:sticky on the header */
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.4;margin:0;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
@@ -19,7 +19,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .wrap{max-width:1100px;margin:0 auto;padding-inline:16px}
 
 /* header + day strip */
-.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 6px 16px -12px rgba(20,20,20,.25)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 6px 16px -12px rgba(20,20,20,.25);transition:transform .25s ease}
+.top.tucked{transform:translateY(calc(-100% - env(safe-area-inset-top,0px) - 2px))}
+@media (prefers-reduced-motion:reduce){.top{transition:none}}
 .brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-block:14px 6px}
 .brand h1{font-family:var(--display);font-weight:700;font-size:28px;letter-spacing:.01em;margin:0;text-transform:uppercase}
 .brand h1 span{color:var(--accent)}
@@ -187,7 +189,6 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
     <button class="chip" id="chip-venue" aria-expanded="false" data-facet="stations">Location <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip" id="chip-travel" aria-expanded="false" data-facet="travel">Travel time <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip clear" id="chip-clear" hidden>Clear all</button>
-    <button class="chip clear" id="chip-hl" hidden>Clear picks</button>
     <label class="tog"><input type="checkbox" id="kids"> Include kids &amp; teens classes</label>
   </div>
   <div class="panel" id="panel" hidden></div>
@@ -313,7 +314,7 @@ function renderChips(){
   }
   const tc=$("#chip-travel"); tc.classList.toggle("on",!!travel.times); tc.setAttribute("aria-expanded",String(openFacet==="travel"));
   tc.querySelector(".n").textContent=travel.times?("\u2264"+travel.minutes+" min"):"";
-  const any=FACETS.some(f=>sel[f].size)||travel.times; $("#chip-clear").hidden=!any; $("#chip-hl").hidden=!hl.size;
+  const any=FACETS.some(f=>sel[f].size)||travel.times||hl.size; $("#chip-clear").hidden=!any;
 }
 function renderPanel(){
   const p=$("#panel");
@@ -449,15 +450,29 @@ function renderList(){
   list.appendChild(frag);
   if(hl.size){ const first=list.querySelector(".row.hl"); if(first){ const top=$(".top").offsetHeight+8; requestAnimationFrame(()=>{ const y=first.getBoundingClientRect().top+window.scrollY-top; window.scrollTo({top:Math.max(0,y),behavior:"smooth"}); }); } }
 }
-function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; save("ldt.sel",{}); renderAll(); }
+function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear(); save("ldt.sel",{}); renderAll(); }
 function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList(); }
 
 // ---- wiring ----
-document.querySelectorAll(".chip[data-facet]").forEach(ch=>ch.addEventListener("click",()=>{ const f=ch.dataset.facet; openFacet=openFacet===f?null:f; renderChips(); renderPanel(); }));
+document.querySelectorAll(".chip[data-facet]").forEach(ch=>ch.addEventListener("click",()=>{ const f=ch.dataset.facet; openFacet=openFacet===f?null:f; $(".top").classList.remove("tucked"); renderChips(); renderPanel(); }));
 $("#chip-clear").addEventListener("click",clearAll);
-$("#chip-hl").addEventListener("click",()=>{ hl.clear(); renderAll(); });
 $("#kids").addEventListener("change",e=>{showKids=e.target.checked;save("ldt.kids",showKids);renderAll();});
 document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&openFacet){openFacet=null;renderChips();renderPanel();} });
+
+// Header: stays put while you read, tucks away ~2s after you scroll down, returns the moment you scroll up.
+(function(){
+  const top=$(".top"); let last=window.scrollY, timer=null;
+  const show=()=>{ clearTimeout(timer); timer=null; top.classList.remove("tucked"); };
+  const tuckSoon=()=>{ if(timer||top.classList.contains("tucked")) return; timer=setTimeout(()=>{ timer=null; if(window.scrollY>top.offsetHeight&&!openFacet) top.classList.add("tucked"); },2000); };
+  window.addEventListener("scroll",()=>{
+    const y=window.scrollY;
+    if(y<=top.offsetHeight){ show(); }                    // at the top of the page it always stays
+    else if(y<last-4){ show(); }                          // scrolling up brings it straight back
+    else if(y>last+4){ tuckSoon(); }                      // scrolling down starts the two-second countdown
+    last=y;
+  },{passive:true});
+  document.addEventListener("pointerdown",e=>{ if(e.target.closest(".top")) show(); });
+})();
 // click or tap anywhere outside the filter panel (and its chip) closes it
 document.addEventListener("pointerdown",e=>{
   if(!openFacet) return;
