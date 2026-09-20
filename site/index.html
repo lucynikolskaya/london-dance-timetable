@@ -111,8 +111,15 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .tt{font-size:12px;color:var(--muted)}
 .tt b{color:var(--ink)}
 .empty{padding-block:40px;text-align:center;color:var(--muted)}
-.foot{padding-block:24px 32px;font-size:12px;color:var(--muted);line-height:1.6}
+.foot{padding-block:28px 40px;font-size:12px;color:var(--muted);line-height:1.6}
 .foot a{color:var(--muted)}
+.about{border-top:1px solid var(--line);padding-top:20px;max-width:62ch}
+.about h2{font-family:var(--display);font-weight:700;font-size:20px;text-transform:uppercase;letter-spacing:.03em;color:var(--ink);margin:0 0 10px}
+.about p{font-size:14px;line-height:1.55;color:var(--ink);margin:0 0 10px}
+.about b{font-weight:600}
+.about .reach{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-top:14px}
+.about .reach a{color:var(--accent);font-weight:600;white-space:nowrap}
+.foot .small{margin-top:20px;max-width:78ch}
 @media (max-width:640px){
   .row{grid-template-columns:64px 1fr}
   .t{font-size:20px}
@@ -492,9 +499,17 @@ async function boot(){
   showKids=load("ldt.kids",false); $("#kids").checked=showKids;
   const st=load("ldt.travel",null); if(st){travel.postcode=st.postcode||"";travel.minutes=st.minutes||40; if(st.postcode){ try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(st.postcode)]; if(row) travel.times=row; }catch(e){} }}
   selectedDate=load("ldt.date",null);
-  const gen=new Date(DATA.generated_at); const schools=new Set(DATA.classes.map(r=>r.school)).size;
+  const gen=new Date(DATA.generated_at);
+  const schools=new Set(DATA.classes.map(r=>r.school.replace("MVMT (The Manor LDN)","The Manor LDN"))).size;   // MVMT is The Manor's beginner brand, not a separate school
   $("#meta").textContent=`${DATA.classes.length} classes \u00b7 ${schools} schools \u00b7 updated ${gen.toLocaleDateString("en-GB",{day:"numeric",month:"short"})} ${gen.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}`;
-  $("#foot").innerHTML=`Schedules are collected automatically from each school's own booking page and refreshed daily. Prices and times can change, so the Book button always takes you to the school. Nearest stations and line colours from Transport for London. Journey times are estimates from TfL's journey planner, measured from the centre of your postcode district at 6:30pm on a weekday.`;
+  $("#foot").innerHTML=`
+    <section class="about">
+      <h2>About this project</h2>
+      <p>A non-commercial project, made because working out where to dance tonight meant opening nine different websites. It gathers the timetables of ${schools} London dance schools in one place and refreshes them automatically.</p>
+      <p>Nothing is sold here and no commission is taken. <b>Book</b> always goes straight to the school's own booking page, at the school's own price.</p>
+      <p class="reach"><b>A school or a teacher?</b> If you would like anything corrected, or your classes or Instagram link removed, just email and it will be done. <a href="mailto:hello@everyclasslondon.com?subject=London%20Dance%20Timetable">hello@everyclasslondon.com</a></p>
+    </section>
+    <p class="small">Timetables come from each school's own booking page and are refreshed through the day; prices and times can still change, so the school's page is always the last word. Nearest stations and line colours from Transport for London. Journey times are estimates from TfL's journey planner, measured from the centre of your postcode district at 6:30pm on a weekday.</p>`;
   renderAll();
   assistantBoot();
 }
