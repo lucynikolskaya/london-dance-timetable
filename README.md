@@ -7,8 +7,13 @@ Base, XY Studio, Studio 808, K-pop in London, DGC and Lumix.
 - `scrapers/` — one module per booking platform (Mindbody, Lemonbar, bsport, Bookwhen). Standard library only.
 - `build_table.py` — runs every scraper, applies the level/style groupings and teacher Instagram lookup,
   writes `data/classes.json` and the slim `site/classes.json` the website reads.
-- `site/` — the website: `index.html` plus `classes.json`, `travel.json` (journey times by postcode district) and `logos/`.
-- `.github/workflows/update.yml` — GitHub Actions: re-scrapes every 2 hours and publishes `site/` to GitHub Pages.
+- `site/` — the website: `index.html` (the timetable), `groups.html` (the cover-group board),
+  plus `classes.json`, `travel.json` (journey times by postcode district) and `logos/`.
+- `worker/index.js` — the Cloudflare Worker. It serves `site/` as static assets and answers `/api/*`.
+- `wrangler.jsonc` — the Worker's config: the assets directory and the D1 binding.
+- `schema.sql` — the D1 tables behind the cover-group board.
+- `.github/workflows/update.yml` — GitHub Actions: re-scrapes every 2 hours and commits the data.
+  Cloudflare rebuilds the Worker on each commit, so the repository stays private.
 
 ## Editable data (hand-maintained)
 - `data/level_groups.csv` and `data/style_groups.csv` — how each school's wording maps to the filter groups.
@@ -21,3 +26,21 @@ python3 build_table.py          # rebuild data
 python3 -m http.server 8765 -d site   # then open http://localhost:8765
 ```
 `compute_travel.py` rebuilds `site/travel.json` (slow; only needed when venues change).
+
+## Cover-group board
+`site/groups.html` lets anyone post a song they want to learn and film, and anyone else join.
+Contact happens on Instagram, so no accounts and no email addresses are stored.
+
+| Route | Method | Does |
+|---|---|---|
+| `/api/projects` | GET | the open projects, with their members |
+| `/api/projects` | POST | create one |
+| `/api/projects/:id` | POST | `{action: join / leave / close / reopen}` |
+| `/api/projects/:id` | DELETE | the poster, or the site owner |
+
+The poster keeps a token in their own browser, which is what lets them remove their project.
+Set the `ADMIN_KEY` variable on the Worker to get a Remove button on every project:
+visit `/groups?admin=THEKEY` once and the key is stored and wiped from the address bar.
+
+If the D1 binding is ever missing, the endpoints answer 503 with `code: "no_db"` and the page
+says the board is being set up, rather than breaking.
