@@ -90,6 +90,8 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .pill.kids{background:#FFE7A8;color:#5C4300}
 .pill.course{background:#E3ECFF;color:#1E3F8C}
 .side{display:flex;flex-direction:column;align-items:flex-end;gap:8px;min-width:110px}
+.price.nope{font-family:var(--body);font-weight:500;font-size:13px;color:var(--muted)}
+.price.nope small{font-weight:400}
 .price{font-family:var(--display);font-weight:600;font-size:18px;font-variant-numeric:tabular-nums;text-align:right;line-height:1.1}
 .price small{display:block;font-family:var(--body);font-weight:400;font-size:11px;color:var(--muted)}
 .book{background:var(--book);color:var(--book-ink);border-radius:6px;padding:10px 20px;font-weight:700;font-size:12.5px;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;display:inline-block}
@@ -113,6 +115,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
   .row{grid-template-columns:64px 1fr}
   .t{font-size:20px}
   .side{grid-column:1/-1;flex-direction:row;justify-content:space-between;align-items:center;min-width:0;padding-left:78px}
+  .side .book{margin-left:auto}
   .price{text-align:left}
   .detail{grid-column:1/-1}
   .brand .meta{display:none}
@@ -378,7 +381,7 @@ async function applyTravel(){
 
 // ---- render list ----
 function priceHTML(r){
-  if(!r.price) return "";
+  if(!r.price) return `<div class="price nope">See school<small>price not listed</small></div>`;
   const m=r.price.match(/^(£[\d.]+(?:\u2013\d+)?)(.*)$/);
   if(m) return `<div class="price">${esc(m[1])}${m[2].trim()?`<small>${esc(m[2].trim())}</small>`:""}</div>`;
   const c=r.price.match(/^(\d+ \w+ credits?)\s*(\(.*\))?/i);
