@@ -1,5 +1,5 @@
 """Run every scraper and write data/classes.csv + data/classes.json + London dance timetable.xlsx"""
-import sys, os, re, json, csv, datetime, traceback
+import sys, os, re, json, csv, collections, datetime, traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scrapers import common, mindbody, lemonbar, bsport, bookwhen, grouping
 
@@ -48,6 +48,44 @@ def run():
             if r.teacher_instagram or not r.teacher: continue
             n = norm(r.teacher)
             r.teacher_instagram = lookup.get((n, r.school)) or lookup.get((n, "")) or next((v for (k, sch), v in lookup.items() if k == n), "")
+    # One teacher, one spelling. Schools write the same person differently ("Zoe"/"Zoë",
+    # "Sammi Lee Jayne"/"Sammi Lee-Jayne"), which split them into separate filter entries.
+    import unicodedata
+    def fold(n):
+        n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
+        return re.sub(r"[^a-z0-9]+", " ", n).strip()
+    variants = collections.defaultdict(collections.Counter)
+    for r in all_rows:
+        if r.teacher: variants[fold(r.teacher)][r.teacher] += 1
+    canonical = {}
+    for key, spellings in variants.items():
+        if len(spellings) > 1:
+            # prefer the spelling that keeps its accents, then the most common one
+            best = sorted(spellings.items(), key=lambda kv: (-sum(1 for c in kv[0] if ord(c) > 127), -kv[1], kv[0]))[0][0]
+        else:
+            best = next(iter(spellings))
+        for sp in spellings: canonical[sp] = best
+    merged = sum(1 for k, v in canonical.items() if k != v)
+    for r in all_rows:
+        if r.teacher: r.teacher = canonical.get(r.teacher, r.teacher)
+    if merged: report.append(f"teacher spellings merged: {merged}")
+
+    # a class taught by two people should be findable under either name.
+    # A company whose name simply contains "&" ("Heels & Feels") must not be torn in half,
+    # so only split when every part is a plausible person: two words, or a name seen on its own elsewhere.
+    solo = {t for t in (r.teacher for r in all_rows) if t and not re.search(r"\s*(?:/|&| and | x )\s*", t)}
+    def splits(name):
+        parts = [p.strip() for p in re.split(r"\s*(?:/|&| and | x )\s*", name) if p.strip()]
+        if len(parts) < 2: return None
+        ok = all(len(p.split()) >= 2 or p in solo for p in parts)
+        return [canonical.get(p, p) for p in parts] if ok else None
+    split_count = 0
+    for r in all_rows:
+        parts = splits(r.teacher) if r.teacher else None
+        if parts: split_count += 1
+        r.extra["teachers"] = list(dict.fromkeys(parts)) if parts else ([r.teacher] if r.teacher else [])
+    if split_count: report.append(f"joint classes listed under each teacher: {split_count}")
+
     grouping.apply(all_rows)
     # unified school order used whenever classes share a date and start time
     SCHOOL_ORDER = ["Pineapple Dance Studios", "Danceworks", "The Manor LDN", "MVMT (The Manor LDN)", "Base Dance Studios",
@@ -59,6 +97,7 @@ def run():
     for d, r in zip(dicts, all_rows):
         d["cancelled"] = bool(r.extra.get("cancelled"))
         for k in ("level_group", "style_group", "audience", "level_review", "style_review"): d[k] = r.extra.get(k, "")
+        d["teachers"] = r.extra.get("teachers", [r.teacher] if r.teacher else [])
     review = [d for d in dicts if d["level_review"] or d["style_review"]]
     print(f"needs review: {len(review)} rows with labels not in the locked mappings")
     with open("data/classes.csv", "w", newline="") as f:
@@ -74,7 +113,7 @@ def write_site_data(dicts):
     import re as _re
     v = json.load(open(common.VENUE_CACHE)) if os.path.exists(common.VENUE_CACHE) else {}
     keep = ["school","class_name","style_group","style_raw","level_group","level_raw","audience","date","start_time","end_time","duration_min",
-            "teacher","teacher_instagram","venue","address","postcode","price","price_note","drop_in_or_course","booking_url","description","cancelled"]
+            "teacher","teachers","teacher_instagram","venue","address","postcode","price","price_note","drop_in_or_course","booking_url","description","cancelled"]
     rows = [{k: r.get(k, "") for k in keep} for r in dicts if r.get("style_group") != "Not dance"]   # singing etc. stays out of the dance timetable
     venues = {_re.sub(r"\s+","",k).upper(): {"lat": x.get("lat"), "lon": x.get("lon"), "stations": x.get("list", [])} for k, x in v.items()}
     os.makedirs("site", exist_ok=True)

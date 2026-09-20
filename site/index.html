@@ -54,6 +54,9 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .opt .n{opacity:.6;font-variant-numeric:tabular-nums;font-size:11.5px}
 .panel .selected{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
 .panel .search{width:100%;border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:14px;background:var(--bg);color:var(--ink);margin-bottom:8px}
+.whenrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;align-items:center;font-size:13px;color:var(--muted)}
+.whenrow[hidden]{display:none}
+.whenrow select{border:1px solid var(--line);border-radius:8px;padding:7px 9px;font:inherit;font-size:14px;background:var(--bg);color:var(--ink);margin-left:4px}
 .travel{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center}
 .travel input,.travel select{border:1px solid var(--line);border-radius:8px;padding:8px 10px;font:inherit;font-size:14px;background:var(--bg);color:var(--ink)}
 .travel button{background:var(--book);color:var(--book-ink);border-radius:8px;padding:9px 14px;font-weight:600;font-size:13px}
@@ -65,7 +68,18 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .dayhead{display:flex;align-items:baseline;gap:12px;padding-block:14px 8px}
 .dayhead h2{font-family:var(--display);font-weight:600;font-size:22px;margin:0;text-transform:uppercase;letter-spacing:.02em}
 .dayhead .sub{font-size:13px;color:var(--muted)}
+.horizon{display:flex;gap:10px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--line-strong);border-radius:8px;padding:10px 12px;margin-bottom:12px;font-size:13px;color:var(--muted);line-height:1.45}
+.horizon[hidden]{display:none}
+.horizon b{color:var(--ink);font-weight:600}
+.horizon svg{width:15px;height:15px;flex:0 0 auto;margin-top:1px;color:var(--line-strong)}
+.lnk{color:var(--ink);text-decoration:underline;font-size:inherit}
+.lnk:hover{color:var(--accent)}
+.hzlist{display:block;margin-top:6px;font-size:12.5px}
+.hzlist i{font-style:normal;opacity:.75}
 .list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.pastbar{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding-block:11px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted);text-align:left}
+.pastbar .act{font-weight:600;color:var(--ink);text-decoration:underline;white-space:nowrap}
+.pastbar:hover .act{color:var(--accent)}
 .row{display:grid;grid-template-columns:76px 1fr auto;gap:8px 14px;padding-block:14px;border-bottom:1px solid var(--line);align-items:start}
 .row.cancelled{opacity:.55}
 .row.hl{box-shadow:inset 4px 0 0 var(--accent);background:linear-gradient(90deg,rgba(216,33,92,.06),transparent 40%);padding-left:10px}
@@ -208,12 +222,14 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
   <div class="filters" id="filters">
     <button class="chip" id="chip-style" aria-expanded="false" data-facet="style_group">Style <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip" id="chip-level" aria-expanded="false" data-facet="level_group">Level <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    <button class="chip" id="chip-when" aria-expanded="false" data-facet="when">Start time <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip" id="chip-type" aria-expanded="false" data-facet="drop_in_or_course">Type <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip" id="chip-school" aria-expanded="false" data-facet="school">School <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
-    <button class="chip" id="chip-teacher" aria-expanded="false" data-facet="teacher">Teacher <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+    <button class="chip" id="chip-teacher" aria-expanded="false" data-facet="teachers">Teacher <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip" id="chip-venue" aria-expanded="false" data-facet="stations">Location <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip" id="chip-travel" aria-expanded="false" data-facet="travel">Travel time <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
     <button class="chip clear" id="chip-clear" hidden>Clear all</button>
+    <button class="chip clear" id="chip-link">Copy link</button>
     <label class="tog"><input type="checkbox" id="kids"> Include kids &amp; teens classes</label>
   </div>
   <div class="panel" id="panel" hidden></div>
@@ -223,6 +239,7 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 <div class="wrap">
 
   <div class="dayhead"><h2 id="dayname"></h2><div class="sub" id="daysub"></div></div>
+  <div class="horizon" id="horizon" hidden></div>
   <div class="list" id="list"></div>
   <div class="foot" id="foot"></div>
 </div>
@@ -252,23 +269,29 @@ const SCHOOL_LOGO={"Pineapple Dance Studios":"logos/pineapple.png","Danceworks":
 const SCHOOL_SHORT={"Pineapple Dance Studios":"Pineapple","Danceworks":"Danceworks","The Manor LDN":"The Manor","MVMT (The Manor LDN)":"MVMT","Base Dance Studios":"Base","XY Studio":"XY Studio","Studio 808":"Studio 808","K-pop in London":"K-pop in London","DGC Dance":"DGC","Lumix (LUM3X)":"Lumix"};
 const LINE_COLOR={"Bakerloo":"#B36305","Central":"#E32017","Circle":"#FFD300","District":"#00782A","Hammersmith & City":"#F3A9BB","Jubilee":"#A0A5A9","Metropolitan":"#9B0056","Northern":"#000000","Piccadilly":"#003688","Victoria":"#0098D4","Waterloo & City":"#95CDBA","Elizabeth line":"#6950A1","DLR":"#00A4A7","Overground":"#EE7C0E","Tram":"#84B817","Thameslink":"#E9438D","National Rail":"#A0A0A0"};
 const LEVEL_ORDER=["Beginner","Beg/Int","Intermediate","Int/Adv","Advanced","Adv/Pro","Pro","All Level"];
-const FACETS=["style_group","level_group","drop_in_or_course","school","teacher","stations"];
-const FACET_LABEL={style_group:"Style",level_group:"Level",drop_in_or_course:"Type",school:"School",teacher:"Teacher",stations:"Location"};
-const MULTI=new Set(["stations"]);   // facets where a class carries several values
+const FACETS=["style_group","level_group","drop_in_or_course","school","teachers","stations"];
+const FACET_LABEL={style_group:"Style",level_group:"Level",drop_in_or_course:"Type",school:"School",teachers:"Teacher",stations:"Location"};
+const MULTI=new Set(["stations","teachers"]);   // facets where a class carries several values
 const TYPE_ORDER=["Drop-in","Course / workshop","Event / pop-up"];
 
 let DATA=null, VENUES={}, selectedDate=null, openFacet=null;
-let sel={style_group:new Set(),level_group:new Set(),drop_in_or_course:new Set(),school:new Set(),teacher:new Set(),stations:new Set()};
+let sel={style_group:new Set(),level_group:new Set(),drop_in_or_course:new Set(),school:new Set(),teachers:new Set(),stations:new Set()};
 let travel={postcode:"",minutes:40,times:null,status:""}; // times: {POSTCODE: minutes|null}
 let hl=new Set();   // class ids the assistant pointed at
+let showPast=false; // whether today's already-finished classes are expanded
+let when={mode:"any",from:"17:00",to:"21:00"};   // start-time window: any | after | before | between
+const HORIZON={};   // school -> last date it has published, so a thin day can be explained
 let showKids=false;
 
 function load(key,def){try{const v=localStorage.getItem(key);return v?JSON.parse(v):def}catch(e){return def}}
 function save(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch(e){}}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function pcKey(pc){return (pc||"").replace(/\s+/g,"").toUpperCase()}
+function fold(s){return (s||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function venueBase(v){return (v||"").split(" – ")[0].split(" - ")[0].trim()}
 function fmtDate(iso){const d=new Date(iso+"T12:00:00");return d}
+const DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+function fmtDay(iso){const d=fmtDate(iso);return DOWL[d.getDay()]+" "+d.getDate()+" "+MON[d.getMonth()].slice(0,3);}
 const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], MON=["January","February","March","April","May","June","July","August","September","October","November","December"];
 // "Today" and "now" are London time whatever the viewer's device is set to: the classes are in London.
 function londonParts(){const p=Object.fromEntries(new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/London",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));return p;}
@@ -287,7 +310,21 @@ function passes(r, skipFacet){
   for(const f of FACETS){ if(f===skipFacet) continue; if(!sel[f].size) continue;
     if(MULTI.has(f)){ if(!(r[f]||[]).some(v=>sel[f].has(v))) return false; } else if(!sel[f].has(r[f])) return false; }
   if(skipFacet!=="travel" && !passesTravel(r)) return false;
+  if(skipFacet!=="when" && !passesWhen(r)) return false;
   return true;
+}
+function passesWhen(r){
+  const t=r.start_time||"";
+  if(when.mode==="after")   return t>=when.from;
+  if(when.mode==="before")  return t<=when.to;
+  if(when.mode==="between") return t>=when.from && t<=when.to;
+  return true;
+}
+function whenLabel(){
+  if(when.mode==="after")   return `After ${when.from}`;
+  if(when.mode==="before")  return `Before ${when.to}`;
+  if(when.mode==="between") return `${when.from}\u2013${when.to}`;
+  return "";
 }
 function rowsFor(date){ return DATA.classes.filter(r=>r.date===date && passes(r)); }
 
@@ -337,14 +374,32 @@ function renderChips(){
     chip.querySelector(".n").textContent=sel[f].size?sel[f].size:"";
     chip.setAttribute("aria-expanded",String(openFacet===f));
   }
+  const wc=$("#chip-when"); wc.classList.toggle("on",when.mode!=="any"); wc.setAttribute("aria-expanded",String(openFacet==="when"));
+  wc.querySelector(".n").textContent=whenLabel();
   const tc=$("#chip-travel"); tc.classList.toggle("on",!!travel.times); tc.setAttribute("aria-expanded",String(openFacet==="travel"));
   tc.querySelector(".n").textContent=travel.times?("\u2264"+travel.minutes+" min"):"";
-  const any=FACETS.some(f=>sel[f].size)||travel.times||hl.size; $("#chip-clear").hidden=!any;
+  const any=FACETS.some(f=>sel[f].size)||travel.times||hl.size||when.mode!=="any"; $("#chip-clear").hidden=!any;
 }
 function renderPanel(){
   const p=$("#panel");
   if(!openFacet){p.hidden=true;p.innerHTML="";return;}
   p.hidden=false;
+  if(openFacet==="when"){
+    const times=[]; for(let h=6;h<=23;h++) for(const m of ["00","30"]) times.push(String(h).padStart(2,"0")+":"+m);
+    const optsFor=v=>times.map(t=>`<option value="${t}" ${t===v?"selected":""}>${t}</option>`).join("");
+    p.innerHTML=`<div class="opts" id="whenmodes">${[["any","Any time"],["after","Starts after"],["before","Starts before"],["between","Between"]]
+        .map(([m,lbl])=>`<button class="opt${when.mode===m?" on":""}" data-m="${m}">${lbl}</button>`).join("")}</div>
+      <div class="whenrow" ${when.mode==="any"?"hidden":""}>
+        ${when.mode!=="before"?`<label>From <select id="wfrom">${optsFor(when.from)}</select></label>`:""}
+        ${when.mode!=="after"?`<label>${when.mode==="between"?"to":"Before"} <select id="wto">${optsFor(when.to)}</select></label>`:""}
+      </div>
+      <div class="tt" style="margin-top:8px">Times are when the class starts, London time.</div>`;
+    p.querySelectorAll("#whenmodes .opt").forEach(b=>b.addEventListener("click",()=>{ when.mode=b.dataset.m; save("ldt.when",when); renderAll(); renderPanel(); }));
+    const wf=$("#wfrom"), wt=$("#wto");
+    if(wf) wf.addEventListener("change",()=>{ when.from=wf.value; if(when.mode==="between"&&when.to<when.from) when.to=when.from; save("ldt.when",when); renderAll(); renderPanel(); });
+    if(wt) wt.addEventListener("change",()=>{ when.to=wt.value; if(when.mode==="between"&&when.from>when.to) when.from=when.to; save("ldt.when",when); renderAll(); renderPanel(); });
+    return;
+  }
   if(openFacet==="travel"){
     p.innerHTML=`<div class="travel">
       <input id="pc" placeholder="Your postcode, e.g. E8 3RH" value="${esc(travel.postcode)}" autocomplete="postal-code" aria-label="Your postcode">
@@ -363,14 +418,14 @@ function renderPanel(){
     html+=`<div class="selected"><span class="tt">Selected:</span>`+[...sel[openFacet]].map(k=>`<button class="opt on unsel" data-k="${esc(k)}">${esc(openFacet==="school"?(SCHOOL_SHORT[k]||k):k)} <span aria-hidden="true">\u2715</span></button>`).join("")+`<button class="chip clear" id="clear-facet">Clear ${FACET_LABEL[openFacet].toLowerCase()} filter</button></div>`;
   }
   if(openFacet==="level_group") html+=`<div class="scalehint"><span>Easiest</span><span class="ramp">${LEVEL_ORDER.filter(l=>l!=="All Level").map(l=>`<i class="lvlchip" data-lvl="${esc(l)}" style="background:var(--lvfg)"></i>`).join("")}</span><span>Hardest \u00b7 All Level is open to everyone</span></div>`;
-  if(openFacet==="teacher"||openFacet==="stations") html+=`<input class="search" id="fs" placeholder="Search ${FACET_LABEL[openFacet].toLowerCase()}\u2026" aria-label="Search">`;
+  if(openFacet==="teachers"||openFacet==="stations") html+=`<input class="search" id="fs" placeholder="Search ${FACET_LABEL[openFacet].toLowerCase()}\u2026" aria-label="Search">`;
   html+=`<div class="opts" id="opts"></div><div class="tt" style="margin-top:8px">Counts are classes over the next two weeks, all days.</div>`;
   p.innerHTML=html;
   const box=$("#opts");
   const draw=(q="")=>{
     box.innerHTML="";
     for(const {k,n} of opts){
-      if(q && !k.toLowerCase().includes(q.toLowerCase())) continue;
+      if(q && !fold(k).includes(fold(q))) continue;   // "Zoe" finds "Zoë"
       const b=document.createElement("button"); b.className="opt"+(sel[openFacet].has(k)?" on":"");
       const label=openFacet==="school"?(SCHOOL_SHORT[k]||k):k;
       let lead="";
@@ -440,15 +495,45 @@ function renderList(){
   const rows=rowsFor(selectedDate);
   const dt=fmtDate(selectedDate), today=todayISO(), now=nowHM();
   $("#dayname").textContent=(selectedDate===today?"Today \u00b7 ":"")+DOW[dt.getDay()]+", "+dt.getDate()+" "+MON[dt.getMonth()].slice(0,3);
-  const ttNote=travel.times?` \u00b7 within ${travel.minutes} min of ${esc(travel.postcode.toUpperCase())}`:"";
+  const ttNote=(when.mode!=="any"?` \u00b7 ${whenLabel().toLowerCase()}`:"")+(travel.times?` \u00b7 within ${travel.minutes} min of ${esc(travel.postcode.toUpperCase())}`:"");
   $("#daysub").innerHTML=`${rows.length} class${rows.length===1?"":"es"}${ttNote}`;
+  // a day past a school's horizon is missing data, not a quiet day: say which schools and until when
+  const notYet=[...new Set(Object.entries(HORIZON).filter(([k,d])=>d<selectedDate).map(([k])=>k))].sort();
+  const hz=$("#horizon");
+  if(notYet.length){
+    notYet.sort((a,b)=>HORIZON[a].localeCompare(HORIZON[b]));       // the school furthest behind first
+    const shown=notYet.slice(0,2).map(esc).map(n=>`<b>${n}</b>`);
+    const rest=notYet.length-shown.length;
+    const names=shown.join(", ")+(rest?` and ${rest} other${rest===1?"":"s"}`:"");
+    const verb=(notYet.length===1)?"has":"have";
+    hz.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v6M12 16.5v.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>${names} ${verb} not published this far ahead, so nothing of theirs shows on this day yet. <button class="lnk" id="hz-more">Which schools?</button></span>`;
+    hz.hidden=false;
+    $("#hz-more").addEventListener("click",ev=>{
+      ev.currentTarget.outerHTML=`<span class="hzlist">${notYet.map(k=>`${esc(k)} <i>to ${esc(fmtDay(HORIZON[k]))}</i>`).join(" \u00b7 ")}</span>`;
+    });
+  } else hz.hidden=true;
   const list=$("#list"); list.innerHTML="";
-  if(!rows.length){ list.innerHTML=`<div class="empty">No classes match these filters on this day.<br><button class="chip clear" id="empty-clear">Clear filters</button></div>`; $("#empty-clear").addEventListener("click",clearAll); return; }
+  if(!rows.length){
+    const anyThatDay=DATA.classes.some(r=>r.date===selectedDate);
+    const filtered=FACETS.some(f=>sel[f].size)||travel.times;
+    list.innerHTML=anyThatDay||filtered
+      ? `<div class="empty">No classes match these filters on this day.<br><button class="chip clear" id="empty-clear">Clear filters</button></div>`
+      : `<div class="empty">No school has published a timetable for this day yet.<br><span class="tt">Schedules usually appear one to three weeks ahead, depending on the school.</span></div>`;
+    const ec=$("#empty-clear"); if(ec) ec.addEventListener("click",clearAll); return; }
   const rank=s=>{const i=SCHOOL_ORDER.indexOf(s);return i<0?99:i};
   rows.sort((a,b)=>a.start_time.localeCompare(b.start_time)||rank(a.school)-rank(b.school)||a.class_name.localeCompare(b.class_name));
+  const isPast=r=>selectedDate===today && r.end_time && r.end_time<now;
+  const done=rows.filter(isPast), ahead=rows.filter(r=>!isPast(r));
+  if(done.length){                                     // today starts at the next class; the finished ones fold away
+    const bar=document.createElement("button"); bar.className="pastbar"; bar.setAttribute("aria-expanded",String(showPast));
+    bar.innerHTML=`<span>${done.length} class${done.length===1?"":"es"} already finished today</span><span class="act">${showPast?"Hide":"Show"}</span>`;
+    bar.addEventListener("click",()=>{ showPast=!showPast; save("ldt.past",showPast); renderList(); });
+    list.appendChild(bar);
+  }
   const frag=document.createDocumentFragment();
-  for(const r of rows){
-    const past=selectedDate===today && r.end_time && r.end_time<now;
+  for(const r of (showPast?rows:ahead)){
+    const past=isPast(r);
     const el=document.createElement("article"); el.className="row"+(r.cancelled?" cancelled":"")+(hl.has(r._id)?" hl":""); if(past) el.style.opacity=".6";
     const norm=x=>(x||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
     const styleDiffers=r.style_raw && !norm(r.class_name).includes(norm(r.style_raw));   // "Ballet – Beg – Ballet" repeats nothing useful
@@ -483,16 +568,49 @@ function renderList(){
     frag.appendChild(el);
   }
   list.appendChild(frag);
+  if(!showPast && !ahead.length && done.length) list.insertAdjacentHTML("beforeend",`<div class="empty">Every class today has already finished.<br><button class="chip clear" id="show-past">Show today\u2019s classes anyway</button></div>`);
+  const sp=$("#show-past"); if(sp) sp.addEventListener("click",()=>{ showPast=true; save("ldt.past",true); renderList(); });
   if(hl.size){ const first=list.querySelector(".row.hl"); if(first){ const top=$(".top").offsetHeight+8; requestAnimationFrame(()=>{ const y=first.getBoundingClientRect().top+window.scrollY-top; window.scrollTo({top:Math.max(0,y),behavior:"smooth"}); }); } }
 }
-function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear();
+
+// ---- the page's state lives in the address bar, so any view can be sent as a link ----
+const URLKEY={style_group:"style",level_group:"level",drop_in_or_course:"type",school:"school",teachers:"teacher",stations:"near"};
+function writeURL(){
+  const q=new URLSearchParams();
+  if(selectedDate) q.set("d",selectedDate);
+  for(const f of FACETS) if(sel[f].size) q.set(URLKEY[f],[...sel[f]].join("~"));
+  if(travel.times&&travel.postcode) q.set("from",travel.postcode.toUpperCase().replace(/\s+/g,"")), q.set("mins",travel.minutes);
+  if(when.mode!=="any"){ q.set("when",when.mode); if(when.mode!=="before") q.set("wf",when.from); if(when.mode!=="after") q.set("wt",when.to); }
+  if(showKids) q.set("kids","1");
+  const url=location.pathname+(q.toString()?"?"+q:"");
+  try{ history.replaceState(null,"",url); }catch(e){}      // a framed preview may refuse; the page still works
+}
+function readURL(){
+  let q; try{ q=new URLSearchParams(location.search); }catch(e){ return false; }
+  if(![...q.keys()].length) return false;
+  const d=q.get("d"); if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)) selectedDate=d;
+  for(const f of FACETS){ const v=q.get(URLKEY[f]); if(v) sel[f]=new Set(v.split("~").filter(Boolean)); }
+  const wm=q.get("when"); if(["after","before","between"].includes(wm)){ when.mode=wm; when.from=q.get("wf")||when.from; when.to=q.get("wt")||when.to; }
+  if(q.get("kids")==="1") showKids=true;
+  const from=q.get("from");
+  if(from){ travel.postcode=from; travel.minutes=parseInt(q.get("mins"),10)||40; travel.fromURL=true; }
+  return true;
+}
+async function copyLink(btn){
+  writeURL();
+  try{ await navigator.clipboard.writeText(location.href); }
+  catch(e){ const t=document.createElement("textarea"); t.value=location.href; document.body.appendChild(t); t.select(); try{document.execCommand("copy")}catch(_){} t.remove(); }
+  const was=btn.textContent; btn.textContent="Link copied"; setTimeout(()=>{btn.textContent=was;},1600);
+}
+function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear(); when={mode:"any",from:"17:00",to:"21:00"}; save("ldt.when",when);
   save("ldt.sel",{}); save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});   // remember the postcode, but leave the filter off
   renderAll(); }
-function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList(); }
+function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList(); writeURL(); }
 
 // ---- wiring ----
 document.querySelectorAll(".chip[data-facet]").forEach(ch=>ch.addEventListener("click",()=>{ const f=ch.dataset.facet; openFacet=openFacet===f?null:f; $(".top").classList.remove("tucked"); renderChips(); renderPanel(); }));
 $("#chip-clear").addEventListener("click",clearAll);
+$("#chip-link").addEventListener("click",e=>copyLink(e.currentTarget));
 $("#kids").addEventListener("change",e=>{showKids=e.target.checked;save("ldt.kids",showKids);renderAll();});
 document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&openFacet){openFacet=null;renderChips();renderPanel();} });
 
@@ -522,15 +640,23 @@ async function boot(){
     const r=await fetch("classes.json",{cache:"no-store"}); DATA=await r.json(); VENUES=DATA.venues||{};
   }catch(e){ $("#meta").textContent="Could not load the timetable data."; $("#list").innerHTML=`<div class="empty">The class data file could not be loaded. Try reloading the page.</div>`; return; }
   DATA.classes=DATA.classes.filter(r=>r.style_group!=="Not dance");
+  for(const r of DATA.classes){ const k=(SCHOOL_SHORT[r.school]||r.school).replace(/^MVMT$/,"The Manor"); if(!HORIZON[k]||r.date>HORIZON[k]) HORIZON[k]=r.date; }
   DATA.classes.forEach((r,i)=>{ r._id=i; });
   for(const r of DATA.classes){ r.venue_base=venueBase(r.venue); r.stations=((VENUES[pcKey(r.postcode)]||{}).stations||[]).map(x=>x.name); }
   const savedSel=load("ldt.sel",{}); for(const f of FACETS){ if(savedSel[f]) sel[f]=new Set(savedSel[f]); }
   const known=new Set(DATA.classes.flatMap(r=>r.stations)); sel.stations=new Set([...sel.stations].filter(k=>known.has(k)));
   showKids=load("ldt.kids",false); $("#kids").checked=showKids;
+  showPast=load("ldt.past",false);
+  when=Object.assign(when,load("ldt.when",{}));
   const st=load("ldt.travel",null);
   if(st){ travel.postcode=st.postcode||""; travel.minutes=st.minutes||40;
     if(st.postcode && st.active!==false){ try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(st.postcode)]; if(row) travel.times=row; }catch(e){} } }
   selectedDate=load("ldt.date",null);
+  const fromURL=readURL();                                  // a shared link overrides this browser's own memory
+  if(fromURL && travel.fromURL){
+    try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(travel.postcode)]; if(row) travel.times=row; }catch(e){}
+  }
+  $("#kids").checked=showKids;
   const gen=new Date(DATA.generated_at);
   const schools=new Set(DATA.classes.map(r=>r.school.replace("MVMT (The Manor LDN)","The Manor LDN"))).size;   // MVMT is The Manor's beginner brand, not a separate school
   $("#meta").textContent=`${DATA.classes.length} classes \u00b7 ${schools} schools \u00b7 updated ${gen.toLocaleDateString("en-GB",{day:"numeric",month:"short"})} ${gen.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}`;
@@ -574,8 +700,6 @@ function assistantBoot(){
   input.addEventListener("input",()=>{ input.style.height="auto"; input.style.height=Math.min(120,input.scrollHeight)+"px"; });
   send.addEventListener("click",()=>{ if(busy){ ctl?.abort(); } else ask(); });
 
-  const DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
-  const fmtDay=iso=>{const d=fmtDate(iso);return DOWL[d.getDay()]+" "+d.getDate()+" "+MON[d.getMonth()].slice(0,3);};
   const compact=r=>({id:r._id,...(travel.times?{within_travel_limit:passesTravel(r)}:{}),day:fmtDay(r.date),date:r.date,start:r.start_time,mins:r.duration_min,name:r.class_name,style:r.style_raw,style_group:r.style_group,level:r.level_raw,level_group:r.level_group,teacher:r.teacher,school:SCHOOL_SHORT[r.school]||r.school,venue:r.venue_base,station:(VENUES[pcKey(r.postcode)]?.stations?.[0]?.name)||"",price:r.price,kids:r.audience==="Kids/Teens"});
   const today=todayISO();
   const uniq=a=>[...new Set(a.filter(Boolean))];
@@ -611,7 +735,7 @@ function assistantBoot(){
     const pick=(facet,vals,map)=>{ if(!vals) return; (Array.isArray(vals)?vals:[vals]).forEach(v=>{ const k=map?map(v):v; if(k) sel[facet].add(k); }); };
     pick("style_group",q.style_groups); pick("level_group",q.level_groups);
     pick("school",q.schools,v=>SCHOOL_ORDER.find(k=>k.toLowerCase().includes(String(v).toLowerCase())||(SCHOOL_SHORT[k]||"").toLowerCase()===String(v).toLowerCase()));
-    pick("teacher",q.teachers,v=>uniq(DATA.classes.map(r=>r.teacher)).find(t=>t.toLowerCase().includes(String(v).toLowerCase())));
+    pick("teachers",q.teachers,v=>uniq(DATA.classes.flatMap(r=>r.teachers||[])).find(t=>t.toLowerCase().includes(String(v).toLowerCase())));
     pick("stations",q.stations,v=>uniq(DATA.classes.flatMap(r=>r.stations)).find(t=>t.toLowerCase().includes(String(v).toLowerCase())));
     if(q.date){ const d=uniq(DATA.classes.map(r=>r.date)).find(x=>x===q.date||fmtDay(x).toLowerCase().includes(String(q.date).toLowerCase())); if(d) selectedDate=d; }
     else if(hl.size){ const first=[...hl].map(i=>DATA.classes[i]).filter(r=>r.date>=today).sort((a,b)=>a.date.localeCompare(b.date)||a.start_time.localeCompare(b.start_time))[0]; if(first) selectedDate=first.date; }

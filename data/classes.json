@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-20T21:23:57",
+"generated_at": "2026-09-20T21:37:04",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -27,7 +27,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -55,7 +58,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -83,7 +89,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Polly Darley"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -111,7 +120,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Monami Miwa"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -139,7 +151,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Balli Logan"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -167,7 +182,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Connor Hughes"
+]
 },
 {
 "school": "Danceworks",
@@ -195,7 +213,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie Benbelaid (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -223,7 +244,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Denzil Bailey"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -251,7 +275,11 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danny Becker",
+"Blythe Jandoo"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -279,7 +307,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stacey Monahan"
+]
 },
 {
 "school": "Danceworks",
@@ -307,7 +338,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Richard Bermange"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -335,7 +369,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Diana Conti"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -363,7 +400,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anna Du Boisson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -391,7 +431,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christie Lee Manning (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -419,7 +462,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Arianna Elsworth (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -447,7 +493,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amber Rose"
+]
 },
 {
 "school": "Danceworks",
@@ -475,7 +524,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -503,7 +555,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amber Doyle"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -514,7 +569,7 @@
 "start_time": "13:30",
 "end_time": "14:30",
 "duration_min": 60,
-"teacher": "Zoe Slatter",
+"teacher": "Zoë Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 5",
 "address": "7 Langley Street, Covent Garden, London",
@@ -531,7 +586,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zoë Slatter"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -559,7 +617,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stacey Monahan"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -587,7 +648,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -615,7 +679,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dennis Anin Badu"
+]
 },
 {
 "school": "Danceworks",
@@ -643,7 +710,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dmitri Gruzdev"
+]
 },
 {
 "school": "The Manor LDN",
@@ -671,7 +741,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jared Hageman"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -682,7 +755,7 @@
 "start_time": "14:45",
 "end_time": "16:00",
 "duration_min": 75,
-"teacher": "Zoe Slatter",
+"teacher": "Zoë Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
@@ -699,7 +772,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zoë Slatter"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -727,7 +803,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ian Knowles"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -755,7 +834,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -783,7 +865,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joe Kelland"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -811,7 +896,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Phoebe Lindenbach"
+]
 },
 {
 "school": "Danceworks",
@@ -839,7 +927,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dmitri Gruzdev"
+]
 },
 {
 "school": "The Manor LDN",
@@ -867,7 +958,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Orla Barker"
+]
 },
 {
 "school": "The Manor LDN",
@@ -895,7 +989,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Neal Piron"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -923,7 +1020,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Randall Watson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -951,7 +1051,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -979,7 +1082,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Vi Hiroki"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1007,7 +1113,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kat Elward"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1035,7 +1144,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tallulah Stephens (cover)"
+]
 },
 {
 "school": "The Manor LDN",
@@ -1063,7 +1175,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fabio Fiorillo"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1091,7 +1206,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chloe May Jackson"
+]
 },
 {
 "school": "Danceworks",
@@ -1119,7 +1237,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adela Ramirez"
+]
 },
 {
 "school": "The Manor LDN",
@@ -1147,7 +1268,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amie Mills"
+]
 },
 {
 "school": "The Manor LDN",
@@ -1175,7 +1299,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lada Kasynets"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -1203,7 +1330,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ysé Beal"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1231,7 +1361,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alex Turner"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1259,7 +1392,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Wallis Pipe"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1287,7 +1423,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fleur Murray"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1315,7 +1454,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lucy Turner"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1343,7 +1485,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Karen Estabrook"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1371,7 +1516,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie McIntosh"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1399,7 +1547,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Danceworks",
@@ -1427,7 +1578,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dominic Simpson"
+]
 },
 {
 "school": "Danceworks",
@@ -1455,7 +1609,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melissa Lauriello (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -1483,7 +1640,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Thomas Langdale"
+]
 },
 {
 "school": "Danceworks",
@@ -1511,7 +1671,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jayla James"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -1539,7 +1702,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Petrelle Dias"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -1567,7 +1733,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jonathan Reid"
+]
 },
 {
 "school": "XY Studio",
@@ -1595,7 +1764,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tia"
+]
 },
 {
 "school": "Studio 808",
@@ -1623,7 +1795,8 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "Lumix (LUM3X)",
@@ -1651,7 +1824,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Karina"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1679,7 +1855,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jenny Stones"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1707,7 +1886,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"John Graham"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1735,7 +1917,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chloe May Jackson"
+]
 },
 {
 "school": "Danceworks",
@@ -1763,7 +1948,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Danceworks",
@@ -1791,7 +1979,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nafisah Baba"
+]
 },
 {
 "school": "The Manor LDN",
@@ -1819,7 +2010,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Phoebe Lindenbach"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -1847,7 +2041,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danielle Murdock"
+]
 },
 {
 "school": "K-pop in London",
@@ -1875,7 +2072,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maria"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1903,7 +2103,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carrie Taylor Johnson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1931,7 +2134,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Oliver Lea"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1959,7 +2165,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Wallis Pipe"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1987,7 +2196,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie McIntosh"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2015,7 +2227,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Danceworks",
@@ -2043,7 +2258,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Absolute Bollywood"
+]
 },
 {
 "school": "Danceworks",
@@ -2071,7 +2289,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sarah Jane"
+]
 },
 {
 "school": "Danceworks",
@@ -2099,7 +2320,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nelson Batista"
+]
 },
 {
 "school": "The Manor LDN",
@@ -2127,7 +2351,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alex Chambers"
+]
 },
 {
 "school": "The Manor LDN",
@@ -2155,7 +2382,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sisco Gomez"
+]
 },
 {
 "school": "The Manor LDN",
@@ -2183,7 +2413,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carlota Alonso"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -2211,7 +2444,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anastasiia Artiushok"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -2239,7 +2475,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jeremy Lee"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -2267,7 +2506,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nicola Mac"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -2295,7 +2537,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Arben Giga"
+]
 },
 {
 "school": "XY Studio",
@@ -2323,7 +2568,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Aisyah"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2351,7 +2599,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"John Graham"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2379,7 +2630,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"The Country Roses"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2407,7 +2661,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Pablo Rodriguez"
+]
 },
 {
 "school": "DGC Dance",
@@ -2435,7 +2692,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2463,7 +2723,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Megan Lea"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2491,7 +2754,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dennis Anin Badu"
+]
 },
 {
 "school": "Danceworks",
@@ -2519,7 +2785,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Inga George"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -2547,7 +2816,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danielle Murdock"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -2575,7 +2847,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shelaine Prince"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2586,7 +2861,7 @@
 "start_time": "20:00",
 "end_time": "21:30",
 "duration_min": 90,
-"teacher": "Dhyey Kotak",
+"teacher": "Dhyey kotak",
 "teacher_instagram": "https://www.instagram.com/dhyey_kotak/",
 "venue": "Pineapple Dance Studios – Studio 10",
 "address": "7 Langley Street, Covent Garden, London",
@@ -2603,7 +2878,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dhyey kotak"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2614,7 +2892,7 @@
 "start_time": "20:00",
 "end_time": "21:00",
 "duration_min": 60,
-"teacher": "Sammi Lee-Jayne",
+"teacher": "Sammi Lee Jayne",
 "teacher_instagram": "https://www.instagram.com/sammileejayne/",
 "venue": "Pineapple Dance Studios – Studio 1",
 "address": "7 Langley Street, Covent Garden, London",
@@ -2631,7 +2909,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sammi Lee Jayne"
+]
 },
 {
 "school": "Danceworks",
@@ -2659,7 +2940,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chiara Nicoli (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -2687,7 +2971,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amauche Ezeonu"
+]
 },
 {
 "school": "Danceworks",
@@ -2715,7 +3002,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jana Bednarova"
+]
 },
 {
 "school": "Danceworks",
@@ -2743,7 +3033,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dominic Simpson"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -2771,7 +3064,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beccy Boom"
+]
 },
 {
 "school": "K-pop in London",
@@ -2799,7 +3095,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chaerin"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2827,7 +3126,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2855,7 +3157,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"The Country Roses"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2883,7 +3188,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Suki Rabbit"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2911,7 +3219,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Leilah Isaac"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2939,7 +3250,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eleni Koutis"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2967,7 +3281,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nic Matei"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2995,7 +3312,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carolyn Rupp"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3023,7 +3343,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Karteer Mugler"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3051,7 +3374,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anni Raibekaze"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3079,7 +3405,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Randall Watson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3107,7 +3436,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danni Cash"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3135,7 +3467,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Elisa Bei"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3163,7 +3498,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lola Beckers"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -3191,7 +3529,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Gaia Frucco"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -3219,7 +3560,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Ford"
+]
 },
 {
 "school": "XY Studio",
@@ -3247,7 +3591,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jocelyn"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3275,7 +3622,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Samantha Amelia"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3303,7 +3653,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Mike Denman"
+]
 },
 {
 "school": "Danceworks",
@@ -3331,7 +3684,10 @@
 "style_group": "Ballet",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Julie Alltree"
+]
 },
 {
 "school": "Danceworks",
@@ -3359,7 +3715,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Edd Mitton"
+]
 },
 {
 "school": "Danceworks",
@@ -3387,7 +3746,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alice Crawford"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3415,7 +3777,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Denzil Bailey"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3443,7 +3808,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Denman"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3471,7 +3839,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Pearce Barron"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3499,7 +3870,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Laura Hills"
+]
 },
 {
 "school": "Danceworks",
@@ -3527,7 +3901,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tiffany Hedman"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3555,7 +3932,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anna Du Boisson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3583,7 +3963,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carolyn Rupp"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3611,7 +3994,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Pedro Donoso"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3639,7 +4025,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Diezel Morar"
+]
 },
 {
 "school": "Danceworks",
@@ -3667,7 +4056,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Giovanna Lamboglia"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3695,7 +4087,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carrie Taylor Johnson (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3723,7 +4118,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alex Wright"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3751,7 +4149,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Radford"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3779,7 +4180,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Clemence Aimee"
+]
 },
 {
 "school": "Danceworks",
@@ -3807,7 +4211,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai"
+]
 },
 {
 "school": "The Manor LDN",
@@ -3835,7 +4242,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Drew Shuttleworth"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3863,7 +4273,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Josephine Holling"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3891,7 +4304,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Elaine Simpson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3919,7 +4335,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Gabbie Love"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3947,7 +4366,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tallulah Stephens (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -3975,7 +4397,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Juan Rodriguez"
+]
 },
 {
 "school": "The Manor LDN",
@@ -4003,7 +4428,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Diezel Morar"
+]
 },
 {
 "school": "The Manor LDN",
@@ -4031,7 +4459,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jared Hageman"
+]
 },
 {
 "school": "The Manor LDN",
@@ -4059,7 +4490,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sammi Lee Jayne"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4087,7 +4521,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ella Gilling"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4115,7 +4552,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jacqui Jameson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4143,7 +4583,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Claire Street (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4171,7 +4614,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Luci Hong"
+]
 },
 {
 "school": "Danceworks",
@@ -4199,7 +4645,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christina Mittelmaier"
+]
 },
 {
 "school": "The Manor LDN",
@@ -4227,7 +4676,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Wallis Pipe"
+]
 },
 {
 "school": "The Manor LDN",
@@ -4255,7 +4707,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hannah Arbury"
+]
 },
 {
 "school": "The Manor LDN",
@@ -4283,7 +4738,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jenny Stones"
+]
 },
 {
 "school": "The Manor LDN",
@@ -4311,7 +4769,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Scott"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -4339,7 +4800,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jamie Mason"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -4367,7 +4831,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kezi Moustakim"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -4395,7 +4862,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Elaine Simpson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4423,7 +4893,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fleur Murray"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4451,7 +4924,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ella Gilling"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4479,7 +4955,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ani Khets"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4507,7 +4986,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Phil Comley"
+]
 },
 {
 "school": "Danceworks",
@@ -4535,7 +5017,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chani Bell"
+]
 },
 {
 "school": "Danceworks",
@@ -4563,7 +5048,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"BMDGDY Teacher"
+]
 },
 {
 "school": "Danceworks",
@@ -4591,7 +5079,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tatiana Ferreira (cover)"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -4619,7 +5110,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Butler"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -4647,7 +5141,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marky J"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -4675,7 +5172,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Indigo Wong"
+]
 },
 {
 "school": "XY Studio",
@@ -4703,7 +5203,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Siyu"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4731,7 +5234,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie Ferrero"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4759,7 +5265,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Claire Street"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4787,7 +5296,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarja de Silva"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4815,7 +5327,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4843,7 +5358,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Vi Hiroki"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4871,7 +5389,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sassy Lil-J"
+]
 },
 {
 "school": "Danceworks",
@@ -4899,7 +5420,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jas Aulakh"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -4927,7 +5451,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "DGC Dance",
@@ -4955,7 +5482,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ines"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -4983,7 +5513,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fleur Murray"
+]
 },
 {
 "school": "Danceworks",
@@ -5011,7 +5544,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Edgars Menikis"
+]
 },
 {
 "school": "Danceworks",
@@ -5039,7 +5575,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"BMDGDY Teacher"
+]
 },
 {
 "school": "Danceworks",
@@ -5067,7 +5606,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stuart Thomas"
+]
 },
 {
 "school": "Danceworks",
@@ -5095,7 +5637,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Suyoung Park"
+]
 },
 {
 "school": "The Manor LDN",
@@ -5123,7 +5668,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jamie Mason"
+]
 },
 {
 "school": "The Manor LDN",
@@ -5151,7 +5699,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joshua Pilmore"
+]
 },
 {
 "school": "The Manor LDN",
@@ -5179,7 +5730,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lowri Jackson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -5207,7 +5761,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Weronika Wiktoria"
+]
 },
 {
 "school": "The Manor LDN",
@@ -5235,7 +5792,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alja Ursic Arko"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -5263,7 +5823,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dhyey kotak"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -5291,7 +5854,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Olya Temna"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -5319,7 +5885,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anastasia Vlasova"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -5347,7 +5916,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalia Delmastro"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -5375,7 +5947,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shawn Aimey"
+]
 },
 {
 "school": "XY Studio",
@@ -5403,7 +5978,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Siyu"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5431,7 +6009,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nileeka Bose"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5459,7 +6040,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kwan Chan"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5487,7 +6071,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Wallis Pipe"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5515,7 +6102,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marina Angemi"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5543,7 +6133,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sisco Gomez"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5571,7 +6164,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ella Gilling"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5599,7 +6195,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tiger Heslop"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5627,7 +6226,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Denman"
+]
 },
 {
 "school": "Danceworks",
@@ -5655,7 +6257,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chani Bell"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -5683,7 +6288,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarek Khwiss"
+]
 },
 {
 "school": "Lumix (LUM3X)",
@@ -5711,7 +6319,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophia"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5739,7 +6350,11 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sheila Sangster",
+"Ellie Stephenson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5767,7 +6382,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Danceworks",
@@ -5795,7 +6413,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Richard Bermange"
+]
 },
 {
 "school": "Danceworks",
@@ -5823,7 +6444,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chiara Nicoli (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5851,7 +6475,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amisha Kumra (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5879,7 +6506,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie Ferrero"
+]
 },
 {
 "school": "K-pop in London",
@@ -5907,7 +6537,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Min"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5935,7 +6568,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maxy Razor"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5963,7 +6599,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kieran Lai"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -5991,7 +6630,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Mia Wu"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6019,7 +6661,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Vi Hiroki"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6047,7 +6692,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jack Palmer"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6075,7 +6723,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marina Angemi"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6103,7 +6754,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zoë Slatter"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6131,7 +6785,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joshua Pilmore"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6159,7 +6816,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fletcher Dobinson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6187,7 +6847,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Guest Faculty"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -6215,7 +6878,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -6243,7 +6909,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"HomeBros ."
+]
 },
 {
 "school": "Base Dance Studios",
@@ -6271,7 +6940,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Tremlett"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -6299,7 +6971,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Diva Miyake-Mugler"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6327,7 +7002,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Rowan Hicks"
+]
 },
 {
 "school": "Danceworks",
@@ -6355,7 +7033,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dmitri Gruzdev"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6383,7 +7064,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alice Williamson (cover)"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6411,7 +7095,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lucy Jane Adcock"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6439,7 +7126,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beaux Harris"
+]
 },
 {
 "school": "Danceworks",
@@ -6467,7 +7157,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tiffany Hedman"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6495,7 +7188,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anna Du Boisson"
+]
 },
 {
 "school": "Danceworks",
@@ -6523,7 +7219,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christina Mittelmaier"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6551,7 +7250,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ellie Beck-Martin (cover)"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6579,7 +7281,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fletcher Dobinson"
+]
 },
 {
 "school": "Danceworks",
@@ -6607,7 +7312,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christina Mittelmaier"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6635,7 +7343,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6663,7 +7374,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Vincent Merouze"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6691,7 +7405,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jemima Gillespie"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6719,7 +7436,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alex Turner"
+]
 },
 {
 "school": "Danceworks",
@@ -6747,7 +7467,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Inga George"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6775,7 +7498,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ian Knowles"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6803,7 +7529,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carolyn Rupp"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6831,7 +7560,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Radford"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6859,7 +7591,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Megan Lea"
+]
 },
 {
 "school": "Danceworks",
@@ -6887,7 +7622,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yvonne Rossi"
+]
 },
 {
 "school": "Danceworks",
@@ -6915,7 +7653,10 @@
 "style_group": "Ballet",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Julie Alltree"
+]
 },
 {
 "school": "The Manor LDN",
@@ -6943,7 +7684,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jack Goldsmith"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -6971,7 +7715,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Annenicole Manole"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -6999,7 +7746,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7027,7 +7777,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alisha Thompson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7055,7 +7808,11 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Neal Piron",
+"Shaun Niles"
+]
 },
 {
 "school": "Danceworks",
@@ -7083,7 +7840,10 @@
 "style_group": "Ballet",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Julie Alltree"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7111,7 +7871,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Moririn ."
+]
 },
 {
 "school": "Danceworks",
@@ -7139,7 +7902,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jana Bednarova"
+]
 },
 {
 "school": "The Manor LDN",
@@ -7167,7 +7933,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jordan Melchor"
+]
 },
 {
 "school": "The Manor LDN",
@@ -7195,7 +7964,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Manon Servage"
+]
 },
 {
 "school": "The Manor LDN",
@@ -7223,7 +7995,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anders Nielsen"
+]
 },
 {
 "school": "The Manor LDN",
@@ -7251,7 +8026,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Bennyworth"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -7279,7 +8057,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Annenicole Manole"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -7307,7 +8088,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Georgia Cameron"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7335,7 +8119,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Janine Somcio"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7363,7 +8150,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maria Yacoob"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7391,7 +8181,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"John Graham"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7419,7 +8212,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christina Andrea"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7447,7 +8243,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Radford"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7475,7 +8274,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jonathan Reid"
+]
 },
 {
 "school": "Danceworks",
@@ -7503,7 +8305,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tatiana Ferreira (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -7531,7 +8336,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ezzy Nzewi"
+]
 },
 {
 "school": "Danceworks",
@@ -7559,7 +8367,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Philip Comley"
+]
 },
 {
 "school": "Danceworks",
@@ -7587,7 +8398,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jenny Stones"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -7615,7 +8429,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -7643,7 +8460,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kane Foley"
+]
 },
 {
 "school": "XY Studio",
@@ -7671,7 +8491,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sabina"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7699,7 +8522,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7727,7 +8553,11 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Neal Piron",
+"Shaun Niles"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7755,7 +8585,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marky J"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7783,7 +8616,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Liani Devito"
+]
 },
 {
 "school": "Danceworks",
@@ -7811,7 +8647,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Olga Sabadoch"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -7839,7 +8678,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Garry Lee"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7867,7 +8709,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Twist"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7895,7 +8740,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"John Graham"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7923,7 +8771,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Mr. Ben"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -7951,7 +8802,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie McIntosh"
+]
 },
 {
 "school": "Danceworks",
@@ -7979,7 +8833,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sarah Jane"
+]
 },
 {
 "school": "Danceworks",
@@ -8007,7 +8864,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jenny Stones"
+]
 },
 {
 "school": "Danceworks",
@@ -8018,7 +8878,7 @@
 "start_time": "19:00",
 "end_time": "20:00",
 "duration_min": 60,
-"teacher": "Yse Beal",
+"teacher": "Ysé Beal",
 "teacher_instagram": "https://www.instagram.com/ysebeal/",
 "venue": "Danceworks – Studio 8",
 "address": "16 Balderton Street, Mayfair, London",
@@ -8035,7 +8895,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ysé Beal"
+]
 },
 {
 "school": "Danceworks",
@@ -8063,7 +8926,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Siyu Lu"
+]
 },
 {
 "school": "Danceworks",
@@ -8091,7 +8957,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chiara Nicoli (cover)"
+]
 },
 {
 "school": "The Manor LDN",
@@ -8119,7 +8988,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ljay Halliday"
+]
 },
 {
 "school": "The Manor LDN",
@@ -8147,7 +9019,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Grace Stevens"
+]
 },
 {
 "school": "The Manor LDN",
@@ -8175,7 +9050,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "The Manor LDN",
@@ -8203,7 +9081,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lukas McFarlane"
+]
 },
 {
 "school": "The Manor LDN",
@@ -8231,7 +9112,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zaniah Fae"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -8259,7 +9143,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Atul Bajaj"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -8287,7 +9174,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yuichiro Okamoto"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -8315,7 +9205,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -8343,7 +9236,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Luci Hong"
+]
 },
 {
 "school": "XY Studio",
@@ -8371,7 +9267,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Minmin"
+]
 },
 {
 "school": "Studio 808",
@@ -8399,7 +9298,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nick"
+]
 },
 {
 "school": "K-pop in London",
@@ -8427,7 +9329,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Min"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8455,7 +9360,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anthony King"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8483,7 +9391,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marko Stamenkovic"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8511,7 +9422,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Phoebe Sirett Harrison (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8539,7 +9453,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Bima Padilla"
+]
 },
 {
 "school": "DGC Dance",
@@ -8567,7 +9484,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8595,7 +9515,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ella Gilling (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8623,7 +9546,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hannah Frost"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -8651,7 +9577,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Demss Dakotaa"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8679,7 +9608,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8707,7 +9639,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Twist"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8735,7 +9670,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie McIntosh"
+]
 },
 {
 "school": "Danceworks",
@@ -8763,7 +9701,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jas Aulakh"
+]
 },
 {
 "school": "Danceworks",
@@ -8791,7 +9732,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Vaneza Salgado"
+]
 },
 {
 "school": "Danceworks",
@@ -8819,7 +9763,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Siyu Lu"
+]
 },
 {
 "school": "Danceworks",
@@ -8847,7 +9794,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chiara Gala"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -8875,7 +9825,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8903,7 +9856,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Julia Boguslavets"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8931,7 +9887,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Vi Hiroki"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8959,7 +9918,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sabina Kim"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8987,7 +9949,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jonathan Reid"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9015,7 +9980,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Radford"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9043,7 +10011,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marina Angemi"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9071,7 +10042,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shona Wilson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9099,7 +10073,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eleni Koutis"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9127,7 +10104,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sattva Ninja"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -9155,7 +10135,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -9183,7 +10166,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Garry Lee"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -9211,7 +10197,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jordan James Douglas"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -9239,7 +10228,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Klaudia Karwan"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9267,7 +10259,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Samantha Amelia"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9295,7 +10290,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Julian Nichols"
+]
 },
 {
 "school": "Danceworks",
@@ -9323,7 +10321,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dmitri Gruzdev"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9351,7 +10352,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christina Mittelmaier"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9379,7 +10383,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jacqui Jameson"
+]
 },
 {
 "school": "Danceworks",
@@ -9407,7 +10414,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Inga George"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9435,7 +10445,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anna Du Boisson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9463,7 +10476,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Bennyworth"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9491,7 +10507,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Laura Hills"
+]
 },
 {
 "school": "Danceworks",
@@ -9519,7 +10538,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Juan Rodriguez"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9547,7 +10569,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9575,7 +10600,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ella Gilling"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9603,7 +10631,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kat Elward"
+]
 },
 {
 "school": "Danceworks",
@@ -9631,7 +10662,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adela Ramirez"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9659,7 +10693,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alfie Kennedy"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9687,7 +10724,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carrie Taylor Johnson (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9715,7 +10755,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Polly Towers (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9743,7 +10786,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Rolfe Klement"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9771,7 +10817,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Katharine Pearson"
+]
 },
 {
 "school": "Danceworks",
@@ -9799,7 +10848,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Denzil Bailey"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9827,7 +10879,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Morrie Harris"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9855,7 +10910,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sam Bateson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9883,7 +10941,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ella Gilling"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -9911,7 +10972,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Polly Towers"
+]
 },
 {
 "school": "Danceworks",
@@ -9939,7 +11003,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adela Ramirez"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9967,7 +11034,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anders Nielsen"
+]
 },
 {
 "school": "The Manor LDN",
@@ -9995,7 +11065,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Olivia"
+]
 },
 {
 "school": "The Manor LDN",
@@ -10023,7 +11096,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Samara Tong"
+]
 },
 {
 "school": "The Manor LDN",
@@ -10051,7 +11127,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lyndsey Britten"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -10079,7 +11158,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sisco Gomez"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10107,7 +11189,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hannah Frost"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10135,7 +11220,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maxy Razor"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10163,7 +11251,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tempest Rose"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10191,7 +11282,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melody McAvoy"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10219,7 +11313,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fleur Murray"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10247,7 +11344,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eddie Slattery"
+]
 },
 {
 "school": "Danceworks",
@@ -10275,7 +11375,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Absolute Bollywood"
+]
 },
 {
 "school": "Danceworks",
@@ -10303,7 +11406,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Thomas Langdale"
+]
 },
 {
 "school": "Danceworks",
@@ -10331,7 +11437,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ezzy Nzewi"
+]
 },
 {
 "school": "Danceworks",
@@ -10359,7 +11468,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dominic Simpson"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -10387,7 +11499,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Gaia Frucco"
+]
 },
 {
 "school": "XY Studio",
@@ -10415,7 +11530,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chloe"
+]
 },
 {
 "school": "Lumix (LUM3X)",
@@ -10443,7 +11561,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophia"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10471,7 +11592,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ani Khets"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10499,7 +11623,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Charlie Downs"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10527,7 +11654,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Madeleine Waters"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10555,7 +11685,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adele Joel"
+]
 },
 {
 "school": "Danceworks",
@@ -10583,7 +11716,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Philip McDermott"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -10611,7 +11747,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "K-pop in London",
@@ -10639,7 +11778,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Mila"
+]
 },
 {
 "school": "DGC Dance",
@@ -10667,7 +11809,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hyobin"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10695,7 +11840,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anthony King"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -10723,7 +11871,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jorge & Elena"
+]
 },
 {
 "school": "Danceworks",
@@ -10751,7 +11902,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Verona Patterson"
+]
 },
 {
 "school": "Danceworks",
@@ -10779,7 +11933,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stuart Thomas"
+]
 },
 {
 "school": "Danceworks",
@@ -10807,7 +11964,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maika Jimenez Blanco"
+]
 },
 {
 "school": "Danceworks",
@@ -10835,7 +11995,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yanitsa Dimitrova (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -10863,7 +12026,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nelson Batista"
+]
 },
 {
 "school": "The Manor LDN",
@@ -10891,7 +12057,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dan Park"
+]
 },
 {
 "school": "The Manor LDN",
@@ -10919,7 +12088,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Rowan Chambers"
+]
 },
 {
 "school": "The Manor LDN",
@@ -10947,7 +12119,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eryn Bates"
+]
 },
 {
 "school": "The Manor LDN",
@@ -10975,7 +12150,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Weronika Wiktoria"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -11003,7 +12181,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hana Desiree"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -11031,7 +12212,11 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"John Graham",
+"Marko Stamenkovic"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -11059,7 +12244,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Wallis Pipe"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -11087,7 +12275,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Louis Lewinson"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -11115,7 +12306,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Klaudia Karwan"
+]
 },
 {
 "school": "XY Studio",
@@ -11143,7 +12337,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Andi Vega"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11171,7 +12368,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Aaron/Team BollyCo"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11199,7 +12399,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tiger Heslop"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11227,7 +12430,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eddie Slattery"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11255,7 +12461,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marina Angemi"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11283,7 +12492,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christina Mittelmaier"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11311,7 +12523,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie Ferrero"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -11339,7 +12554,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -11367,7 +12585,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danielle Murdock"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11395,7 +12616,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Denman"
+]
 },
 {
 "school": "Danceworks",
@@ -11423,7 +12647,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shelaine Prince"
+]
 },
 {
 "school": "Danceworks",
@@ -11451,7 +12678,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nelson Batista"
+]
 },
 {
 "school": "K-pop in London",
@@ -11479,7 +12709,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Min"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11507,7 +12740,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Brooke (Fiya House)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11535,7 +12771,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Xavier Pellin"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11563,7 +12802,10 @@
 "style_group": "Not dance",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anto Buckley"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11591,7 +12833,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maxy Razor"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11619,7 +12864,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marina Angemi"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11647,7 +12895,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"London Waacking Movement"
+]
 },
 {
 "school": "Danceworks",
@@ -11675,7 +12926,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yanitsa Dimitrova (cover)"
+]
 },
 {
 "school": "The Manor LDN",
@@ -11703,7 +12957,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beth Horstead"
+]
 },
 {
 "school": "The Manor LDN",
@@ -11731,7 +12988,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Guest Faculty"
+]
 },
 {
 "school": "The Manor LDN",
@@ -11759,7 +13019,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Samuel Mena Garcia"
+]
 },
 {
 "school": "The Manor LDN",
@@ -11787,7 +13050,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eryn Bates"
+]
 },
 {
 "school": "The Manor LDN",
@@ -11815,7 +13081,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alizé"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -11843,7 +13112,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jayla James"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -11871,7 +13143,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalia Delmastro"
+]
 },
 {
 "school": "XY Studio",
@@ -11899,7 +13174,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Bebe"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11927,7 +13205,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ruth Mair Howard-Jones"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11955,7 +13236,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amy Ireland"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -11983,7 +13267,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaye Elster"
+]
 },
 {
 "school": "Danceworks",
@@ -12011,7 +13298,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dmitri Gruzdev"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12039,7 +13329,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Josephine Holling"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12067,7 +13360,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Balli Logan"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12095,7 +13391,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Peter Butler"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12123,7 +13422,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Danceworks",
@@ -12151,7 +13453,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alice Crawford"
+]
 },
 {
 "school": "The Manor LDN",
@@ -12179,7 +13484,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Courtney Sutherland"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12207,7 +13515,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anna Du Boisson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12235,7 +13546,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amy Ireland"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12263,7 +13577,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Oliver Lea"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12291,7 +13608,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fleur Murray"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12319,7 +13639,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Arianna Elsworth (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -12347,7 +13670,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Giovanna Lamboglia"
+]
 },
 {
 "school": "The Manor LDN",
@@ -12375,7 +13701,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarik Frimpong"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12403,7 +13732,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12431,7 +13763,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12459,7 +13794,11 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ani Khets",
+"Yuki Price"
+]
 },
 {
 "school": "Danceworks",
@@ -12487,7 +13826,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Denzil Bailey"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12515,7 +13857,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ian Knowles"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12543,7 +13888,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Charlotte Sigrist"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12571,7 +13919,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Xavier Pellin"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12599,7 +13950,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Polly Towers"
+]
 },
 {
 "school": "Danceworks",
@@ -12627,7 +13981,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Benjamin Ella"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -12655,7 +14012,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jeremy Lee"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12683,7 +14043,10 @@
 "style_group": "Contemporary",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Arianna Elsworth (cover)"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12711,7 +14074,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stuart Winter"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12739,7 +14105,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Calvin Francis"
+]
 },
 {
 "school": "The Manor LDN",
@@ -12767,7 +14136,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Enej Jurečič"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12795,7 +14167,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jahna Lucero"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12823,7 +14198,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chloe May Jackson"
+]
 },
 {
 "school": "Danceworks",
@@ -12851,7 +14229,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Inga George"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -12879,7 +14260,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anders Nielsen"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -12907,7 +14291,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alex Codd"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12918,7 +14305,7 @@
 "start_time": "18:00",
 "end_time": "19:00",
 "duration_min": 60,
-"teacher": "Zoe Slatter",
+"teacher": "Zoë Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 12",
 "address": "7 Langley Street, Covent Garden, London",
@@ -12935,7 +14322,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zoë Slatter"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12963,7 +14353,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ani Khets"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -12991,7 +14384,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarja de Silva"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13019,7 +14415,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Phil Comley"
+]
 },
 {
 "school": "Danceworks",
@@ -13047,7 +14446,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maisie Hall"
+]
 },
 {
 "school": "Danceworks",
@@ -13075,7 +14477,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nathaniel SB Jones"
+]
 },
 {
 "school": "Danceworks",
@@ -13103,7 +14508,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Matt Walker"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -13131,7 +14539,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarek Khwiss"
+]
 },
 {
 "school": "XY Studio",
@@ -13159,7 +14570,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Olivia"
+]
 },
 {
 "school": "Studio 808",
@@ -13187,7 +14601,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nick"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13215,7 +14632,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hannah Frost"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13243,7 +14663,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"We Are Synthetics"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13271,7 +14694,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Liani Devito"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13299,7 +14725,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Twist"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13327,7 +14756,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ruth Mair Howard-Jones"
+]
 },
 {
 "school": "Danceworks",
@@ -13355,7 +14787,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alice Crawford"
+]
 },
 {
 "school": "Danceworks",
@@ -13383,7 +14818,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ellen Munro"
+]
 },
 {
 "school": "The Manor LDN",
@@ -13411,7 +14849,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yuliia Palaida"
+]
 },
 {
 "school": "K-pop in London",
@@ -13439,7 +14880,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Mac"
+]
 },
 {
 "school": "DGC Dance",
@@ -13467,7 +14911,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hyobin"
+]
 },
 {
 "school": "DGC Dance",
@@ -13495,7 +14942,10 @@
 "style_group": "K-Pop",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"HaYeon"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13523,7 +14973,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Phoebe Lindenbach"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13551,7 +15004,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tyler Avery"
+]
 },
 {
 "school": "Danceworks",
@@ -13579,7 +15035,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Inga George"
+]
 },
 {
 "school": "Danceworks",
@@ -13607,7 +15066,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stuart Thomas"
+]
 },
 {
 "school": "Danceworks",
@@ -13635,7 +15097,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Matt Walker"
+]
 },
 {
 "school": "Danceworks",
@@ -13663,7 +15128,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shelaine Prince (cover)"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -13691,7 +15159,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Gadget Louboutin"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -13719,7 +15190,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarek Khwiss"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -13747,7 +15221,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Isaac Clark"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -13775,7 +15252,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ysé Beal"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13803,7 +15283,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fluid Flow"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13831,7 +15314,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jahna Lucero"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13859,7 +15345,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tiger Heslop"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13887,7 +15376,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarja de Silva"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -13915,7 +15407,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Twist"
+]
 },
 {
 "school": "Danceworks",
@@ -13943,7 +15438,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Suleman Mirza"
+]
 },
 {
 "school": "Danceworks",
@@ -13971,7 +15469,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alejandro Villalobos"
+]
 },
 {
 "school": "XY Studio",
@@ -13999,7 +15500,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Aisyah"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14027,7 +15531,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joshua Arkey"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14055,7 +15562,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tink McClay"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14083,7 +15593,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marina Angemi"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14111,7 +15624,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Moririn ."
+]
 },
 {
 "school": "Danceworks",
@@ -14139,7 +15655,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Inga George"
+]
 },
 {
 "school": "Studio 808",
@@ -14167,7 +15686,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yan"
+]
 },
 {
 "school": "K-pop in London",
@@ -14195,7 +15717,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Maria"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14223,7 +15748,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Ruth Mair Howard-Jones"
+]
 },
 {
 "school": "Danceworks",
@@ -14251,7 +15779,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zac Clark"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14279,7 +15810,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Kim Mendez"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14307,7 +15841,10 @@
 "style_group": "Ballet",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Ruth Mair Howard-Jones"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14335,7 +15872,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chloe May Jackson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14363,7 +15903,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Karen Estabrook"
+]
 },
 {
 "school": "Danceworks",
@@ -14391,7 +15934,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -14419,7 +15965,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Takkies Dinwiddy"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14447,7 +15996,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Gio Bordone (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -14475,7 +16027,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dmitri Gruzdev"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14503,7 +16058,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amber Doyle"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14531,7 +16089,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Maria Yacoob"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14559,7 +16120,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Karen Estabrook"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14587,7 +16151,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Derek Hartley"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14615,7 +16182,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chloe May Jackson"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -14643,7 +16213,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Butler"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14671,7 +16244,10 @@
 "style_group": "Ballet",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Ruth Mair Howard-Jones"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14699,7 +16275,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Gio Bordone (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -14727,7 +16306,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai"
+]
 },
 {
 "school": "Danceworks",
@@ -14755,7 +16337,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nadine Muncey (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -14783,7 +16368,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Sarah Jane"
+]
 },
 {
 "school": "The Manor LDN",
@@ -14811,7 +16399,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Madeleine Waters"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -14839,7 +16430,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Heels & Feels (Faculty)"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -14867,7 +16461,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yung Yan Yin"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14895,7 +16492,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marky J"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14923,7 +16523,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Derek Hartley"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -14951,7 +16554,10 @@
 "style_group": "K-Pop",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Hsing Ya"
+]
 },
 {
 "school": "Danceworks",
@@ -14979,7 +16585,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Luke Abnett"
+]
 },
 {
 "school": "Danceworks",
@@ -15007,7 +16616,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jenny Stones"
+]
 },
 {
 "school": "Danceworks",
@@ -15035,7 +16647,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dominic Simpson"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -15063,7 +16678,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15091,7 +16709,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15119,7 +16740,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joshua Barwick"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15147,7 +16771,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jimmy Williams"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15175,7 +16802,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Karen Estabrook"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15203,7 +16833,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"We Are Synthetics"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15231,7 +16864,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao Yao"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15259,7 +16895,10 @@
 "style_group": "K-Pop",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Hsing Ya"
+]
 },
 {
 "school": "Danceworks",
@@ -15287,7 +16926,11 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Chiara Nicoli",
+"Edgars Menikis"
+]
 },
 {
 "school": "Danceworks",
@@ -15315,7 +16958,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eliska Bouzkova"
+]
 },
 {
 "school": "Danceworks",
@@ -15343,7 +16989,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sarah Jane"
+]
 },
 {
 "school": "Danceworks",
@@ -15371,7 +17020,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Nadine Muncey (cover)"
+]
 },
 {
 "school": "Danceworks",
@@ -15399,7 +17051,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "new level label",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Raymond Chai"
+]
 },
 {
 "school": "The Manor LDN",
@@ -15427,7 +17082,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "The Manor LDN",
@@ -15455,7 +17113,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Varvara Perri"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -15483,7 +17144,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -15511,7 +17175,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Calvin Fernandes"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -15539,7 +17206,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Unapologetic"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15567,7 +17237,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15595,7 +17268,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Laura Harrison"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15623,7 +17299,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carrie Taylor Johnson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15651,7 +17330,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Janine Somcio"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15679,7 +17361,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marko Stamenkovic"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -15707,7 +17392,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Jonathan Reid"
+]
 },
 {
 "school": "Danceworks",
@@ -15735,7 +17423,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kim Hyobin"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -15763,7 +17454,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beccy Boom"
+]
 },
 {
 "school": "XY Studio",
@@ -15791,7 +17485,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tia"
+]
 },
 {
 "school": "K-pop in London",
@@ -15819,7 +17516,10 @@
 "style_group": "K-Pop",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Min"
+]
 },
 {
 "school": "Danceworks",
@@ -15847,7 +17547,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adel Balint"
+]
 },
 {
 "school": "Danceworks",
@@ -15875,7 +17578,11 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Melissa Lauriello",
+"Annie Blomfield"
+]
 },
 {
 "school": "Danceworks",
@@ -15903,7 +17610,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Noel Rodriguez"
+]
 },
 {
 "school": "Danceworks",
@@ -15931,7 +17641,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Chiara Nicoli"
+]
 },
 {
 "school": "The Manor LDN",
@@ -15959,7 +17672,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anastasia Frame Up"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -15987,7 +17703,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alejandro Villalobos"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16015,7 +17734,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"YaoYao & Luci"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16043,7 +17765,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"John Graham"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16071,7 +17796,10 @@
 "style_group": "Tap",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Beet"
+]
 },
 {
 "school": "Danceworks",
@@ -16099,7 +17827,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zac Clark"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -16127,7 +17858,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "Studio 808",
@@ -16155,7 +17889,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Moh"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16183,7 +17920,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Phoebe Lindenbach"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16211,7 +17951,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Pudney"
+]
 },
 {
 "school": "Danceworks",
@@ -16239,7 +17982,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Stefan Puxon"
+]
 },
 {
 "school": "XY Studio",
@@ -16267,7 +18013,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melvin"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16295,7 +18044,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sassy Lil-J"
+]
 },
 {
 "school": "Danceworks",
@@ -16323,7 +18075,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nefeli Fotiadi"
+]
 },
 {
 "school": "Danceworks",
@@ -16351,7 +18106,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zina Mamedova"
+]
 },
 {
 "school": "The Manor LDN",
@@ -16379,7 +18137,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ezzy Nzewi"
+]
 },
 {
 "school": "K-pop in London",
@@ -16407,7 +18168,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Mac"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16435,7 +18199,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Ponciano Almeida"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16463,7 +18230,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yuliia Palaida"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16491,7 +18261,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Aleta Thompson"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16519,7 +18292,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Franziska Rosenzweig"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16547,7 +18323,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Luci Hong"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16575,7 +18354,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Madeleine Waters"
+]
 },
 {
 "school": "XY Studio",
@@ -16603,7 +18385,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joong"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16631,7 +18416,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dmitri Gruzdev"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16659,7 +18447,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stephanie Arthur"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16687,7 +18478,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ruth Murray"
+]
 },
 {
 "school": "Danceworks",
@@ -16715,7 +18509,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eliska Bouzkova"
+]
 },
 {
 "school": "Danceworks",
@@ -16743,7 +18540,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Richard Bermange"
+]
 },
 {
 "school": "The Manor LDN",
@@ -16771,7 +18571,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jana Bednarova"
+]
 },
 {
 "school": "The Manor LDN",
@@ -16799,7 +18602,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Caroline Rambor"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16827,7 +18633,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Stefan Puxon"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16855,7 +18664,10 @@
 "style_group": "Ballet",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophie Elizabeth"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16883,7 +18695,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Divya Nebel"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -16911,7 +18726,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Luci Hong"
+]
 },
 {
 "school": "K-pop in London",
@@ -16939,7 +18757,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Mila"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -16967,7 +18788,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chani Bell"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -16995,7 +18819,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chani Bell"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17023,7 +18850,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17051,7 +18881,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Twist"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -17079,7 +18912,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Chani Bell"
+]
 },
 {
 "school": "DGC Dance",
@@ -17107,7 +18943,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -17135,7 +18974,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kamilla Halid"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17163,7 +19005,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -17191,7 +19036,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kamilla Halid"
+]
 },
 {
 "school": "XY Studio",
@@ -17219,7 +19067,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melvin"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17247,7 +19098,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao Yao"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17275,7 +19129,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Elisa Bei"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17303,7 +19160,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Guest Faculty"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17331,7 +19191,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Li Li Hodge"
+]
 },
 {
 "school": "DGC Dance",
@@ -17359,7 +19222,8 @@
 "style_group": "K-Pop",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "XY Studio",
@@ -17387,7 +19251,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Bebe"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17415,7 +19282,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Samantha Elmer"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17443,7 +19313,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Margarida Peneda"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17471,7 +19344,11 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zoë Slatter",
+"Martina Fornaro"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17499,7 +19376,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ellie-Georgia Carder"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17527,7 +19407,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Funk Music Beginner Battle"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17555,7 +19438,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Funk Music Beginner Battle"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17583,7 +19469,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao Yao"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17611,7 +19500,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kate Orrells"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17639,7 +19531,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Naz Pourzal"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17667,7 +19562,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Monami Miwa"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17695,7 +19593,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Guest Faculty"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17723,7 +19624,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jared Hageman"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17751,7 +19655,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Orla Barker"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17779,7 +19686,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Neal Piron"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17807,7 +19717,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Randall Watson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17835,7 +19748,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sam Parry"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17863,7 +19779,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amie Mills"
+]
 },
 {
 "school": "The Manor LDN",
@@ -17891,7 +19810,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lada Kasynets"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -17919,7 +19841,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ysé Beal"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17947,7 +19872,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Petrelle Dias"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -17975,7 +19903,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jonathan Reid"
+]
 },
 {
 "school": "XY Studio",
@@ -18003,7 +19934,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tia"
+]
 },
 {
 "school": "Studio 808",
@@ -18031,7 +19965,8 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "The Manor LDN",
@@ -18059,7 +19994,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Josh Denyer"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -18087,7 +20025,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danielle Murdock"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18115,7 +20056,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alex Chambers"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18143,7 +20087,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sisco Gomez"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18171,7 +20118,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alja Ursic Arko"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -18199,7 +20149,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anastasiia Artiushok"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -18227,7 +20180,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jeremy Lee"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -18255,7 +20211,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nicola Mac"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -18283,7 +20242,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Doug Da Silva"
+]
 },
 {
 "school": "XY Studio",
@@ -18311,7 +20273,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Aisyah"
+]
 },
 {
 "school": "DGC Dance",
@@ -18339,7 +20304,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -18367,7 +20335,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danielle Murdock"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -18395,7 +20366,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shelaine Prince"
+]
 },
 {
 "school": "Lumix (LUM3X)",
@@ -18423,7 +20397,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Karina"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -18451,7 +20428,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beccy Boom"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18479,7 +20459,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kieron Simms"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18507,7 +20490,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Randall Watson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18535,7 +20521,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danni Cash"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18563,7 +20552,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Elisa Bei"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18591,7 +20583,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yanis Marshall"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -18619,7 +20614,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Ford"
+]
 },
 {
 "school": "XY Studio",
@@ -18647,7 +20645,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jocelyn"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18675,7 +20676,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Laura Hills"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18703,7 +20707,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Steph Martis"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18731,7 +20738,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Drew Shuttleworth"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18759,7 +20769,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Diezel Morar"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18787,7 +20800,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jared Hageman"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18815,7 +20831,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Wallis Pipe"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18843,7 +20862,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hannah Arbury"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18871,7 +20893,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jenny Stones"
+]
 },
 {
 "school": "The Manor LDN",
@@ -18899,7 +20924,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Adam Scott"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -18927,7 +20955,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jamie Mason"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -18955,7 +20986,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kezi Moustakim"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -18983,7 +21017,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Elaine Simpson"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -19011,7 +21048,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Butler"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19039,7 +21079,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Marky J"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19067,7 +21110,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Indigo Wong"
+]
 },
 {
 "school": "XY Studio",
@@ -19095,7 +21141,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Siyu"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -19123,7 +21172,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "DGC Dance",
@@ -19151,7 +21203,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ines"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19179,7 +21234,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jamie Mason"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19207,7 +21265,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joshua Pilmore"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19235,7 +21296,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lowri Jackson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19263,7 +21327,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Weronika Wiktoria"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19291,7 +21358,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alja Ursic Arko"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19319,7 +21389,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dhyey kotak"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19347,7 +21420,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Olya Temna"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19375,7 +21451,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anastasia Vlasova"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19403,7 +21482,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalia Delmastro"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19431,7 +21513,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shawn Aimey"
+]
 },
 {
 "school": "XY Studio",
@@ -19459,7 +21544,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Siyu"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -19487,7 +21575,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarek Khwiss"
+]
 },
 {
 "school": "Lumix (LUM3X)",
@@ -19515,7 +21606,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophia"
+]
 },
 {
 "school": "K-pop in London",
@@ -19543,7 +21637,8 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "The Manor LDN",
@@ -19571,7 +21666,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Brina Brecelj"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19599,7 +21697,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Joshua Pilmore"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -19627,7 +21728,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19655,7 +21759,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"HomeBros ."
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19683,7 +21790,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Tremlett"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19711,7 +21821,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Diva Miyake-Mugler"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19739,7 +21852,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lucy Jane Adcock"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19767,7 +21883,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Fletcher Dobinson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19795,7 +21914,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jemima Gillespie"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19823,7 +21945,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Carolyn Rupp"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19851,7 +21976,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jack Goldsmith"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19879,7 +22007,10 @@
 "style_group": "Musical Theatre",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lydia Holt"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -19907,7 +22038,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Annenicole Manole"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19935,7 +22069,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jordan Melchor"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19963,7 +22100,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Manon Servage"
+]
 },
 {
 "school": "The Manor LDN",
@@ -19991,7 +22131,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Bennyworth"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20019,7 +22162,10 @@
 "style_group": "Fitness & Conditioning",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Annenicole Manole"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20047,7 +22193,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Georgia Cameron"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20075,7 +22224,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20103,7 +22255,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kane Foley"
+]
 },
 {
 "school": "XY Studio",
@@ -20131,7 +22286,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sabina"
+]
 },
 {
 "school": "Lumix (LUM3X)",
@@ -20159,7 +22317,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sophia"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -20187,7 +22348,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Garry Lee"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20215,7 +22379,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ljay Halliday"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20243,7 +22410,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alexandra Vladimirov"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20271,7 +22441,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20299,7 +22472,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Lukas McFarlane"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20327,7 +22503,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Zaniah Fae"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20355,7 +22534,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Atul Bajaj"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20383,7 +22565,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yuichiro Okamoto"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20411,7 +22596,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20439,7 +22627,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Luci Hong"
+]
 },
 {
 "school": "XY Studio",
@@ -20467,7 +22658,8 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "Studio 808",
@@ -20495,7 +22687,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Nick"
+]
 },
 {
 "school": "DGC Dance",
@@ -20523,7 +22718,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy"
+]
 },
 {
 "school": "DGC Dance",
@@ -20551,7 +22749,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Rosa"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -20579,7 +22780,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Demss Dakotaa"
+]
 },
 {
 "school": "Lumix (LUM3X)",
@@ -20607,7 +22811,8 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "Base Dance Studios",
@@ -20635,7 +22840,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yao"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20663,7 +22871,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Shona Wilson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20691,7 +22902,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eleni Koutis"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20719,7 +22933,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sattva Ninja"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -20747,7 +22964,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -20775,7 +22995,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Garry Lee"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -20803,7 +23026,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jordan James Douglas"
+]
 },
 {
 "school": "XY Studio",
@@ -20831,7 +23057,8 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "The Manor LDN",
@@ -20859,7 +23086,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Bennyworth"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20887,7 +23117,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alfie Kennedy"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20915,7 +23148,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Morrie Harris"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20943,7 +23179,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sam Bateson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20971,7 +23210,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "The Manor LDN",
@@ -20999,7 +23241,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Christina Andrea"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21027,7 +23272,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Poppy Olivia"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21055,7 +23303,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Samara Tong"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21083,7 +23334,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Sisco Gomez"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21111,7 +23365,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Gaia Frucco"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -21139,7 +23396,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "DGC Dance",
@@ -21167,7 +23427,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Rosa"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21195,7 +23458,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Dan Park"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21223,7 +23489,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Rowan Chambers"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21251,7 +23520,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eryn Bates"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21279,7 +23551,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Weronika Wiktoria"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21307,7 +23582,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hana Desiree"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21335,7 +23613,11 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"John Graham",
+"Marko Stamenkovic"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21363,7 +23645,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Wallis Pipe"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21391,7 +23676,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Louis Lewinson"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21419,7 +23707,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Klaudia Karwan"
+]
 },
 {
 "school": "DGC Dance",
@@ -21447,7 +23738,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hyobin"
+]
 },
 {
 "school": "Lumix (LUM3X)",
@@ -21475,7 +23769,8 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -21503,7 +23798,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -21531,7 +23829,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Danielle Murdock"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21559,7 +23860,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Brina & Weronika"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21587,7 +23891,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Eryn Bates"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21615,7 +23922,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alizé"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21643,7 +23953,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jayla James"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21671,7 +23984,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalia Delmastro"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21699,7 +24015,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Natalie Bennyworth"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21727,7 +24046,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarik Frimpong"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21755,7 +24077,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Amie Mills"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21783,7 +24108,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -21811,7 +24139,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alex Codd"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -21839,7 +24170,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarek Khwiss"
+]
 },
 {
 "school": "The Manor LDN",
@@ -21867,7 +24201,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yuliia Palaida"
+]
 },
 {
 "school": "DGC Dance",
@@ -21895,7 +24232,10 @@
 "style_group": "K-Pop",
 "audience": "Kids/Teens",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Hyobin"
+]
 },
 {
 "school": "DGC Dance",
@@ -21923,7 +24263,10 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"HaYeon"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -21951,7 +24294,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Gadget Louboutin"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -21979,7 +24325,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Tarek Khwiss"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22007,7 +24356,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Isaac Clark"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22035,7 +24387,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ysé Beal"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22063,7 +24418,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Kieron Simms"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22091,7 +24449,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Selina Chrysostomou"
+]
 },
 {
 "school": "Studio 808",
@@ -22119,7 +24480,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yan"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22147,7 +24511,10 @@
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Takkies Dinwiddy"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -22175,7 +24542,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"George Butler"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22203,7 +24573,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Madeleine Waters"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22231,7 +24604,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Heels & Feels (Faculty)"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22259,7 +24635,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Yung Yan Yin"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -22287,7 +24666,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22315,7 +24697,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -22343,7 +24728,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Melly Cardell"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22371,7 +24759,10 @@
 "style_group": "Bollywood & World",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Calvin Fernandes"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22399,7 +24790,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Unapologetic"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -22427,7 +24821,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beccy Boom"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22455,7 +24852,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Anastasia Frame Up"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22483,7 +24883,10 @@
 "style_group": "Latin & Ballroom",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Alejandro Villalobos"
+]
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -22511,7 +24914,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Beyoncé Sunley"
+]
 },
 {
 "school": "Studio 808",
@@ -22539,7 +24945,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Moh"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22567,7 +24976,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ezzy Nzewi"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22595,7 +25007,10 @@
 "style_group": "Jazz",
 "audience": "",
 "level_review": "",
-"style_review": "new style label"
+"style_review": "new style label",
+"teachers": [
+"Rachel-Raye"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22623,7 +25038,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Angelique Parvez"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22651,7 +25069,10 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jana Bednarova"
+]
 },
 {
 "school": "The Manor LDN",
@@ -22679,7 +25100,10 @@
 "style_group": "Heels",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Caroline Rambor"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22707,7 +25131,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22735,7 +25162,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Jaron Johnson"
+]
 },
 {
 "school": "DGC Dance",
@@ -22763,7 +25193,8 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": []
 },
 {
 "school": "Base Dance Studios",
@@ -22791,7 +25222,10 @@
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Ellie-Georgia Carder"
+]
 },
 {
 "school": "Base Dance Studios",
@@ -22819,7 +25253,10 @@
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
 "level_review": "",
-"style_review": ""
+"style_review": "",
+"teachers": [
+"Monami Miwa"
+]
 }
 ]
 }
