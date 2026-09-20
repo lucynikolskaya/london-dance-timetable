@@ -1,0 +1,213 @@
+{
+  "note": "Hand-collected, unlike the class timetable. Every price below was read from the venue's own hire page or its listing on 20 September 2026. Prices change; the venue's page is the last word. 'from' means the cheapest room at its cheapest hour.",
+  "checked": "2026-09-20",
+  "studios": [
+    {
+      "name": "Dance Rooms Dalston",
+      "area": "Dalston",
+      "address": "51 Ridley Road, Unit 17, London E8",
+      "rooms": [
+        {"name": "Dance Room 1", "capacity": 10},
+        {"name": "Dance Room 2", "capacity": 10},
+        {"name": "Dance Room 3", "capacity": 20}
+      ],
+      "price_from": 13, "price_to": 19, "unit": "hour", "vat": "included",
+      "hours": "07:00–23:00 daily",
+      "notes": "One hour minimum. Mirrors, laminate floor, sound system.",
+      "url": "https://www.tagvenue.com/venues/london/54598/dance-rooms-dalston"
+    },
+    {
+      "name": "Dance Rooms Bermondsey",
+      "area": "Bermondsey",
+      "address": "19 Page's Walk, London SE1 4SB",
+      "rooms": [{"name": "Dance Room 23", "capacity": 20, "size": "36 m²"}],
+      "price_from": 12, "price_to": 20, "unit": "hour", "vat": "included",
+      "hours": "07:00–23:00 daily",
+      "notes": "Exposed brick, mirrors, air conditioning, speakers.",
+      "url": "https://www.tagvenue.com/venues/london/39119/dance-rooms-bermondsey"
+    },
+    {
+      "name": "Hone Movement Studios",
+      "area": "Tower Hamlets",
+      "address": "Tower Hamlets, London",
+      "rooms": [{"name": "Studio 28", "capacity": 20}],
+      "price_from": 17, "unit": "hour", "vat": "included",
+      "notes": "Doubles as a photo studio.",
+      "url": "https://www.tagvenue.com/venues/london/4271/hone-dance-studio"
+    },
+    {
+      "name": "artsHouse",
+      "area": "Camden Town",
+      "address": "Camden Town, London",
+      "rooms": [{"name": "Solo Studio", "capacity": 12}, {"name": "Office Studio", "capacity": 12}],
+      "price_from": 19, "unit": "hour", "vat": "included",
+      "url": "https://www.tagvenue.com/hire/dance-studios/london"
+    },
+    {
+      "name": "Steps Studios — Angel",
+      "area": "Angel",
+      "address": "259 Goswell Road, London EC1V 7JD",
+      "rooms": [
+        {"name": "Studio 1", "capacity": 15}, {"name": "Studio 2", "capacity": 80},
+        {"name": "Studio 4", "capacity": 35}, {"name": "Studio 6", "capacity": 35},
+        {"name": "Lecture Room", "capacity": 20}, {"name": "Singing Room", "capacity": 3}
+      ],
+      "price_from": 20, "price_to": 50, "unit": "hour", "vat": "included",
+      "hours": "09:00–21:00 daily",
+      "notes": "Book up to two hours before. Door code by email, lights and speakers come on by themselves.",
+      "url": "https://www.stepsstudiosuk.com/"
+    },
+    {
+      "name": "Steps Studios — Shoreditch",
+      "area": "Shoreditch",
+      "address": "90 Hanbury Street, London E1 5JL",
+      "rooms": [{"name": "The Brick", "capacity": 30, "size": "7.5 × 7 m"}],
+      "price_from": 20, "price_to": 40, "unit": "hour", "vat": "included",
+      "hours": "09:00–22:00",
+      "notes": "Weekends are at the top of the range.",
+      "url": "https://www.stepsstudiosuk.com/"
+    },
+    {
+      "name": "Monier Works",
+      "area": "Bow",
+      "address": "Bow, London",
+      "rooms": [{"name": "Studio", "capacity": 20}],
+      "price_from": 26, "unit": "hour", "vat": "included",
+      "notes": "Part of Create Destroy Studios.",
+      "url": "https://www.tagvenue.com/hire/dance-studios/london"
+    },
+    {
+      "name": "Islington Studios",
+      "area": "Archway",
+      "address": "Archway, London",
+      "rooms": [{"name": "Studio", "capacity": 40}],
+      "price_from": 27, "unit": "hour", "vat": "included",
+      "notes": "Part of Create Destroy Studios.",
+      "url": "https://www.tagvenue.com/hire/dance-studios/london"
+    },
+    {
+      "name": "Sugar House Island",
+      "area": "Stratford",
+      "address": "Sugar House Island, Newham, London",
+      "rooms": [{"name": "The Sugar House", "capacity": 60}],
+      "price_from": 28, "unit": "hour", "vat": "included",
+      "notes": "Part of Create Destroy Studios.",
+      "url": "https://www.tagvenue.com/hire/dance-studios/london"
+    },
+    {
+      "name": "Studio Movement",
+      "area": "Moorgate",
+      "address": "Moorgate, City of London",
+      "rooms": [{"name": "Studio", "capacity": 20}],
+      "price_from": 35, "unit": "hour", "vat": "included",
+      "url": "https://www.tagvenue.com/hire/dance-studios/london"
+    },
+    {
+      "name": "Platform Studios East",
+      "area": "Hackney",
+      "address": "Hackney, London",
+      "rooms": [{"name": "LG1 — MAXX Studios", "capacity": 80}],
+      "price_from": 42, "unit": "hour", "vat": "included",
+      "notes": "Part of Create Destroy Studios.",
+      "url": "https://www.tagvenue.com/hire/dance-studios/london"
+    },
+    {
+      "name": "Danceworks",
+      "area": "Mayfair",
+      "address": "16 Balderton Street, Mayfair, London W1K 6TN",
+      "in_timetable": true,
+      "rooms": [
+        {"name": "Studio 7", "capacity": 4, "size": "15 m²"},
+        {"name": "Studio 4", "capacity": 15, "size": "47 m²"},
+        {"name": "Studio 5", "capacity": 20, "size": "55 m²"},
+        {"name": "Studio 8", "capacity": 20, "size": "54 m²"},
+        {"name": "Studio 3", "capacity": 25, "size": "65 m²"},
+        {"name": "Studio 6", "capacity": 30, "size": "76 m²"},
+        {"name": "Studio 9", "capacity": 35, "size": "87 m²"},
+        {"name": "Studio 1", "capacity": 40, "size": "113 m²"},
+        {"name": "Studio 2", "capacity": 40, "size": "118 m²"}
+      ],
+      "price_from": 21, "price_to": 56, "unit": "hour", "vat": "excluded",
+      "hours": "Weekdays 09:00–22:00, weekends 09:00–20:00",
+      "notes": "Book on the day and the standby rate is £26–£36. Two small rooms at £22.",
+      "url": "https://www.danceworks.com/studio-hire/"
+    },
+    {
+      "name": "The Manor LDN",
+      "area": "Finsbury Park",
+      "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, London N4 3JP",
+      "in_timetable": true,
+      "rooms": [{"name": "Eight studios", "capacity": 115, "size": "12–180 m²"}],
+      "price_from": 22.92, "price_to": 179.17, "unit": "hour", "vat": "excluded",
+      "notes": "10% off four hours or more, another 5% for a full day. Smallest private room takes two people, the largest studio 115.",
+      "url": "https://www.themanorldn.com/manorspace"
+    },
+    {
+      "name": "Pineapple Dance Studios",
+      "area": "Covent Garden",
+      "address": "7 Langley Street, Covent Garden, London WC2H 9JA",
+      "in_timetable": true,
+      "rooms": [
+        {"name": "Studio 8", "size": "4 × 4 m"}, {"name": "Studio 6", "size": "6 × 8 m"},
+        {"name": "Studio 5", "size": "7 × 8 m"}, {"name": "Studio 10", "size": "10 × 6 m"},
+        {"name": "Studio 2", "size": "11 × 6 m"}, {"name": "Studio 9", "size": "10 × 10 m"},
+        {"name": "Studio 12", "size": "10 × 10 m"}, {"name": "Studio 1", "size": "10 × 12 m"},
+        {"name": "Studio 7", "size": "18 × 9 m"}, {"name": "Studio 11", "size": "18 × 9 m"},
+        {"name": "Studio 79", "size": "18 × 9 m"}
+      ],
+      "price_from": 32, "price_to": 75, "unit": "hour", "vat": "excluded",
+      "notes": "Eleven studios over five floors. Sprung floors, piano, mirrors, barres, coloured lighting.",
+      "url": "https://www.pineapple.uk.com/pages/studio-hire"
+    },
+    {
+      "name": "Base Dance Studios",
+      "area": "Vauxhall",
+      "address": "4 Tinworth Street, Vauxhall, London SE11 5EJ",
+      "in_timetable": true,
+      "rooms": [
+        {"name": "Astaire", "size": "10 × 7 m"}, {"name": "James Brown", "size": "10 × 7 m"},
+        {"name": "Britney", "size": "10 × 8.5 m"}, {"name": "Arch 92", "size": "6.2 × 17.3 m"},
+        {"name": "Timberlake", "size": "13.5 × 7 m"}, {"name": "Jackson", "size": "19.5 × 7.5 m"}
+      ],
+      "price_from": 45, "price_to": 62.5, "unit": "hour", "vat": "excluded",
+      "notes": "Harlequin sprung floors. Walk in on the day and it is cheaper.",
+      "url": "https://www.basedancestudios.com/studio-hire"
+    },
+    {
+      "name": "Dance Attic",
+      "area": "Fulham",
+      "address": "Old Fulham Baths, 368 North End Road, London SW6 1LY",
+      "rooms": [
+        {"name": "Music Rooms 1 and 2", "capacity": 5, "size": "3.1 × 3.1 m"},
+        {"name": "Small Studio", "capacity": 15, "size": "7.6 × 8.2 m"},
+        {"name": "Front Studio", "capacity": 20, "size": "9.1 × 9.1 m"},
+        {"name": "Norman's Studio", "capacity": 20, "size": "9.1 × 10.7 m"},
+        {"name": "Sunken Studio", "capacity": 25, "size": "11.9 × 9.1 m"},
+        {"name": "Studio 1", "capacity": 25, "size": "10.4 × 11.2 m"},
+        {"name": "Big Studio", "capacity": 50, "size": "18.2 × 12.2 m"}
+      ],
+      "price_on_request": true,
+      "hours": "Weekdays 09:00–22:00, weekends 09:00–18:00",
+      "notes": "Thirteen rooms in all. Studios are booked by email, small practice rooms by phone.",
+      "url": "https://www.danceattic.com/studios"
+    },
+    {
+      "name": "The Place",
+      "area": "Euston",
+      "address": "16 Flaxman Terrace, London WC1H 9AT",
+      "rooms": [{"name": "Eleven rehearsal studios"}, {"name": "Four meeting rooms"}, {"name": "Theatre", "capacity": 288}],
+      "price_on_request": true,
+      "notes": "Natural light and sprung floors. Rates quoted on request.",
+      "url": "https://theplace.org.uk/hire"
+    },
+    {
+      "name": "Studio 68",
+      "area": "Southwark",
+      "address": "68 Ewer Street, London SE1 0NR",
+      "rooms": [{"name": "Main space", "capacity": 300, "size": "3,500 sq ft"}],
+      "price_from": 1400, "unit": "day", "vat": "included",
+      "notes": "Eight hour minimum. An events and filming space rather than an hourly rehearsal room.",
+      "url": "https://studio68london.net/"
+    }
+  ]
+}

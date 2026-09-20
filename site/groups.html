@@ -37,8 +37,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 @media (max-width:560px){
   .topbar .wrap{min-height:0;padding-block:4px}
   .wordmark{font-size:19px;padding-block:9px}
-  .tabs{gap:16px;width:100%;border-top:1px solid #2A2A22}
-  .tabs a{font-size:12.5px;padding-block:9px}
+  /* three tabs do not fit a phone's width, so the row scrolls sideways */
+  .tabs{gap:18px;width:100%;border-top:1px solid #2A2A22;overflow-x:auto;scrollbar-width:none;
+    margin-inline:-16px;padding-inline:16px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
 }
 .hero{--shift:2%;position:relative;background:var(--bar);color:var(--bar-ink);overflow:hidden;isolation:isolate}
 .hero img{position:absolute;top:0;bottom:0;left:var(--shift);width:100%;height:100%;object-fit:cover;object-position:50% 46%;z-index:-2}
@@ -125,6 +128,7 @@ textarea{resize:vertical;min-height:70px}
   <nav class="tabs">
     <a href="./">All classes timetable</a>
     <a href="./groups.html" aria-current="page">Find your dance group</a>
+    <a href="./studios.html">Studios for rent</a>
   </nav>
 </div></header>
 

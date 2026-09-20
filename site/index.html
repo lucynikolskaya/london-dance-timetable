@@ -38,8 +38,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 @media (max-width:560px){
   .topbar .wrap{min-height:0;padding-block:4px}
   .wordmark{font-size:19px;padding-block:9px}
-  .tabs{gap:16px;width:100%;border-top:1px solid #2A2A22}
-  .tabs a{font-size:12.5px;padding-block:9px}
+  /* three tabs do not fit a phone's width, so the row scrolls sideways */
+  .tabs{gap:18px;width:100%;border-top:1px solid #2A2A22;overflow-x:auto;scrollbar-width:none;
+    margin-inline:-16px;padding-inline:16px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
 }
 
 /* ---- hero: dark band, headline, photo ---- */
@@ -271,6 +274,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
   <nav class="tabs">
     <a href="./" aria-current="page">All classes timetable</a>
     <a href="./groups.html">Find your dance group</a>
+    <a href="./studios.html">Studios for rent</a>
   </nav>
 </div></header>
 
