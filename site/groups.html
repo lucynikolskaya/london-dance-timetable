@@ -146,7 +146,15 @@ textarea{resize:vertical;min-height:70px}
 <script>
 const $ = (s) => document.querySelector(s);
 const cards = $("#cards");
-const ADMIN = new URLSearchParams(location.search).get("admin") || "";
+/* ?admin=KEY is remembered once and wiped from the address bar, so the key
+   does not sit in browser history or leak through a referrer header. */
+const ADMIN = (() => {
+  const q = new URLSearchParams(location.search).get("admin");
+  try {
+    if (q) { localStorage.setItem("ldt.adminkey", q); history.replaceState(null, "", location.pathname); return q; }
+    return localStorage.getItem("ldt.adminkey") || "";
+  } catch { return q || ""; }
+})();
 
 /* The tokens that let someone manage the project they posted live only in their browser. */
 function tokens() {
