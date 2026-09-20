@@ -1,16 +1,16 @@
-name: Update timetable and publish
+name: Update timetable
+
+# Scrapes every school and commits the refreshed data.
+# Cloudflare Pages watches this repository and republishes the site on each commit,
+# so the private repo never has to be made public.
 
 on:
   schedule:
     - cron: "17 */2 * * *"     # every 2 hours (UTC), at :17 past
-  workflow_dispatch:           # "Run workflow" button for manual refreshes
-  push:
-    branches: [main]
+  workflow_dispatch:           # "Run workflow" button for a manual refresh
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: timetable
@@ -25,34 +25,31 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Scrape all schools and rebuild data
         env:
           TZ: Europe/London
           DAYS: "14"
         run: python build_table.py
+
+      - name: Sanity check before publishing
+        run: |
+          python - <<'PY'
+          import json, sys
+          d = json.load(open("site/classes.json"))
+          n = len(d["classes"])
+          schools = {c["school"] for c in d["classes"]}
+          print(f"{n} classes across {len(schools)} schools")
+          if n < 200:
+              sys.exit(f"Refusing to publish: only {n} classes, something is broken")
+          if len(schools) < 6:
+              sys.exit(f"Refusing to publish: only {len(schools)} schools reported in")
+          PY
+
       - name: Commit refreshed data (if anything changed)
         run: |
           git config user.name "timetable-bot"
           git config user.email "timetable-bot@users.noreply.github.com"
-          git add data/classes.json data/classes.csv data/venues.json data/bsport_coaches.json data/bsport_meta.json site/classes.json
-          git diff --cached --quiet || git commit -m "Refresh timetable data $(date -u +'%Y-%m-%d %H:%M UTC')"
+          git add data site/classes.json
+          git diff --cached --quiet || git commit -m "Refresh timetable $(TZ=Europe/London date +'%Y-%m-%d %H:%M %Z')"
           git push
-      - name: Prepare site folder for Pages
-        run: |
-          mkdir -p _site
-          cp -r site/. _site/
-          rm -f _site/options.html _site/sample.json
-          touch _site/.nojekyll
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-
-  deploy:
-    needs: scrape
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
