@@ -14,7 +14,7 @@ RULES = [
     (r"contemporary|lyrical|graham|horton|cunningham|floorwork|experimental|moveslikewaters", "Contemporary"),
     (r"\bjazz\b(?!\s*funk)|jazz styles|jazz technique|jazz fusion|jazz pop", "Jazz"),
     (r"jazz\s*funk|jazzfunk", "Jazz Funk / Commercial"),
-    (r"bolly|bhangra|semi.?classical|south asian", "Bollywood & World"),
+    (r"bolly|bhangra|semi.?classical|south asian|capoeira|belly ?dance", "Bollywood & World"),
     (r"vogu|waack|popping|poppin|locking|breaking|krump|waving|shuffl|house\b|frame up|old ?way|new way|street|battle|80s/90s", "Hip-Hop / Street Styles"),
     (r"michael jackson|\bmj\b", "Jazz Funk / Commercial"),
     (r"afro|amapiano|dancehall|azonto|twerk", "Afro, Dancehall & Twerk"),
@@ -44,8 +44,13 @@ def _first_hit(text):
         if re.search(pat, text.lower()): return grp
     return ""
 
+GENERIC = {"Jazz Funk / Commercial"}   # what the catch-all choreography/pop-up rule lands on
 def style_by_rules(category, name):
-    return _first_hit(name) or _first_hit(category) or "Other"
+    name_hit, cat_hit = _first_hit(name), _first_hit(category)
+    # a name like "POP-UP" or "Workshop" carries no style, so the school's own category wins
+    if name_hit in GENERIC and cat_hit and cat_hit != name_hit and not re.search(r"commercial|jazz ?funk|choreo", name, re.I):
+        return cat_hit
+    return name_hit or cat_hit or "Other"
 
 def audience(category, name):
     return "Kids/Teens" if KIDS.search(name) or KIDS.search(category) else ""
@@ -78,4 +83,8 @@ def apply(rows):
         else:
             r.extra["style_group"] = style_by_rules(r.style_raw, nn or r.style_raw); r.extra["style_review"] = "new style label"
         r.extra["audience"] = audience(r.style_raw, r.class_name)
+        # K-Pop: schools rarely grade these classes, and an ungraded one is open to everybody.
+        # Treat every K-Pop class as All Level unless the school itself said beginner/rookie.
+        if r.extra["style_group"] == "K-Pop" and not re.search(r"beg|rookie|absolute|foundation|intro", r.level_raw or "", re.I):
+            r.extra["level_group"] = "All Level"
     return rows

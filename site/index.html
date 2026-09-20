@@ -88,6 +88,24 @@ button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid 
 .opt .logo{height:20px;min-width:20px;max-width:56px}
 .opt .lines{display:inline-flex;gap:2px;margin-right:2px}
 .opt.on .dot.rail{border-color:var(--chip-on-ink)}
+
+/* Level colours: a cool ramp from easiest to hardest, deliberately away from the raspberry accent
+   so difficulty never reads as "selected". All Level is neutral: it sits outside the scale. */
+.lvlchip{display:inline-block;font-weight:600;font-size:11.5px;line-height:1.35;padding:2px 8px;border-radius:999px;
+  white-space:normal;vertical-align:1px;margin-left:6px;background:var(--lvbg,#EAEAE4);color:var(--lvfg,#5A5A55)}
+.lvlchip[data-lvl="Beginner"]    {--lvfg:#16723F;--lvbg:#DFF1E6}
+.lvlchip[data-lvl="Beg/Int"]     {--lvfg:#0E7268;--lvbg:#DCF0ED}
+.lvlchip[data-lvl="Intermediate"]{--lvfg:#15619F;--lvbg:#DCEAF7}
+.lvlchip[data-lvl="Int/Adv"]     {--lvfg:#3A4FA8;--lvbg:#E1E6F7}
+.lvlchip[data-lvl="Advanced"]    {--lvfg:#6435A6;--lvbg:#E9E1F7}
+.lvlchip[data-lvl="Adv/Pro"]     {--lvfg:#892B92;--lvbg:#F4E1F6}
+.lvlchip[data-lvl="Pro"]         {--lvfg:#3E2145;--lvbg:#E7E0EB}
+.lvlchip[data-lvl="All Level"]   {--lvfg:#5A5A55;--lvbg:#EAEAE4}
+.lvldot{width:10px;height:10px;border-radius:50%;display:inline-block;background:var(--lvfg,#8a8a85);flex:0 0 auto}
+.opt.on .lvldot{outline:1.5px solid var(--chip-on-ink);outline-offset:1px}
+.scalehint{display:flex;align-items:center;gap:8px;font-size:11.5px;color:var(--muted);margin-bottom:10px}
+.scalehint .ramp{display:inline-flex;gap:3px}
+.scalehint .ramp i{width:14px;height:6px;border-radius:2px;display:inline-block}
 .pill{font-size:11.5px;padding:3px 8px;border-radius:999px;background:var(--chip);color:var(--ink)}
 .pill.kids{background:#FFE7A8;color:#5C4300}
 .pill.course{background:#E3ECFF;color:#1E3F8C}
@@ -336,7 +354,7 @@ function renderPanel(){
     </div>`;
     $("#go").addEventListener("click",applyTravel);
     $("#pc").addEventListener("keydown",e=>{if(e.key==="Enter")applyTravel()});
-    if(travel.times){ const b=document.createElement("button"); b.className="opt"; b.textContent="Remove travel filter"; b.style.marginTop="8px"; b.addEventListener("click",()=>{travel.times=null;save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes});renderAll();}); p.appendChild(b); }
+    if(travel.times){ const b=document.createElement("button"); b.className="opt"; b.textContent="Remove travel filter"; b.style.marginTop="8px"; b.addEventListener("click",()=>{travel.times=null;save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});renderAll();}); p.appendChild(b); }
     return;
   }
   const opts=facetOptions(openFacet);
@@ -344,6 +362,7 @@ function renderPanel(){
   if(sel[openFacet].size){
     html+=`<div class="selected"><span class="tt">Selected:</span>`+[...sel[openFacet]].map(k=>`<button class="opt on unsel" data-k="${esc(k)}">${esc(openFacet==="school"?(SCHOOL_SHORT[k]||k):k)} <span aria-hidden="true">\u2715</span></button>`).join("")+`<button class="chip clear" id="clear-facet">Clear ${FACET_LABEL[openFacet].toLowerCase()} filter</button></div>`;
   }
+  if(openFacet==="level_group") html+=`<div class="scalehint"><span>Easiest</span><span class="ramp">${LEVEL_ORDER.filter(l=>l!=="All Level").map(l=>`<i class="lvlchip" data-lvl="${esc(l)}" style="background:var(--lvfg)"></i>`).join("")}</span><span>Hardest \u00b7 All Level is open to everyone</span></div>`;
   if(openFacet==="teacher"||openFacet==="stations") html+=`<input class="search" id="fs" placeholder="Search ${FACET_LABEL[openFacet].toLowerCase()}\u2026" aria-label="Search">`;
   html+=`<div class="opts" id="opts"></div><div class="tt" style="margin-top:8px">Counts are classes over the next two weeks, all days.</div>`;
   p.innerHTML=html;
@@ -357,6 +376,7 @@ function renderPanel(){
       let lead="";
       if(openFacet==="school") lead=SCHOOL_LOGO[k]?`<img class="logo" src="${SCHOOL_LOGO[k]}" alt="">`:`<span class="dot" style="background:${SCHOOL_COLOR[k]||"#888"}"></span>`;
       if(openFacet==="stations") lead=`<span class="lines">${stationDots(k)}</span>`;
+      if(openFacet==="level_group") lead=`<span class="lvldot lvlchip" data-lvl="${esc(k)}"></span>`;
       b.innerHTML=`${lead}${esc(label)} <span class="n">${n}</span>`;
       b.addEventListener("click",()=>{ if(sel[openFacet].has(k)) sel[openFacet].delete(k); else sel[openFacet].add(k); save("ldt.sel",Object.fromEntries(FACETS.map(f=>[f,[...sel[f]]]))); renderAll(); });
       box.appendChild(b);
@@ -377,13 +397,19 @@ async function applyTravel(){
   const oc=outcodeOf(travel.postcode);
   const hint=$("#thint");
   if(!oc){ travel.status="Enter a postcode first, e.g. E8 3RH or just E8."; renderPanel(); return; }
+  const hadFilter=!!travel.times;
   if(!TRAVEL){ try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); }catch(e){ travel.status="Travel times are not available right now."; renderPanel(); return; } }
   const row=TRAVEL[oc];
-  if(!row){ travel.status=`No travel times for the ${oc} district yet. Try a neighbouring postcode.`; renderPanel(); return; }
+  if(!row){                                              // never leave the old postcode quietly filtering the list
+    travel.times=null; save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});
+    travel.status=/^[A-Z]{1,2}[0-9][A-Z0-9]?$/.test(oc)
+      ? `No travel times for ${oc} yet, so the travel filter is off${hadFilter?" (the earlier one has been removed)":""}. Try a neighbouring district.`
+      : `"${travel.postcode}" is not a London postcode. Enter one like E8 3RH, or just E8.`;
+    renderAll(); renderPanel(); return; }
   travel.times=row;
   const total=Object.keys(row).length, reach=Object.values(row).filter(t=>t!=null&&t<=travel.minutes).length;
   travel.status=`${reach} of ${total} venues are within ${travel.minutes} min of ${oc} by public transport (times are from the centre of the ${oc} district).`;
-  save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes});
+  save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:true});
   renderAll();
 }
 
@@ -426,14 +452,16 @@ function renderList(){
     const el=document.createElement("article"); el.className="row"+(r.cancelled?" cancelled":"")+(hl.has(r._id)?" hl":""); if(past) el.style.opacity=".6";
     const norm=x=>(x||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
     const styleDiffers=r.style_raw && !norm(r.class_name).includes(norm(r.style_raw));   // "Ballet – Beg – Ballet" repeats nothing useful
-    const sub=[r.level_raw, styleDiffers?r.style_raw:""].filter(Boolean).map(esc).join(" \u2013 ");
+    const lvlText=r.level_raw||r.level_group;
+    const lvlChip=lvlText?`<span class="lvlchip" data-lvl="${esc(r.level_group)}" title="${esc(r.level_group)}">${esc(lvlText)}</span>`:"";
+    const styleBit=styleDiffers?` <span class="lvl">\u2013 ${esc(r.style_raw)}</span>`:"";
     const IG=`<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg>`;
     const handle=r.teacher_instagram?r.teacher_instagram.replace(/\/$/,"").split("/").pop():"";
     const who=[r.teacher?`<b>${esc(r.teacher)}</b>${handle?` <a class="ig" href="${esc(r.teacher_instagram)}" target="_blank" rel="noopener" title="@${esc(handle)} on Instagram" aria-label="${esc(r.teacher)} on Instagram">${IG}</a>`:""}`:"", esc(r.venue)].filter(Boolean).join(" \u00b7 ");
     el.innerHTML=`
       <div class="t">${esc(r.start_time)}<small>${r.duration_min?r.duration_min+" min":""}</small></div>
       <div class="main">
-        <div class="name">${esc(r.class_name)}${r.cancelled?` <span class="lvl" style="color:var(--accent)">Cancelled</span>`:""}${sub?` <span class="lvl">\u2013 ${sub}</span>`:""}</div>
+        <div class="name">${esc(r.class_name)}${r.cancelled?` <span class="lvl" style="color:var(--accent)">Cancelled</span>`:""}${lvlChip}${styleBit}</div>
         <div class="who">${who}</div>
         ${stationsHTML(r.postcode)}
         <div class="tags"><span class="school" style="--sc:${SCHOOL_COLOR[r.school]||"#666"}">${SCHOOL_LOGO[r.school]?`<img class="logo" src="${SCHOOL_LOGO[r.school]}" alt="" loading="lazy">`:""}${esc(r.school)}</span>${r.audience==="Kids/Teens"?`<span class="pill kids">Kids / teens</span>`:""}${r.drop_in_or_course&&r.drop_in_or_course!=="Drop-in"?`<span class="pill course">${esc(r.drop_in_or_course)}</span>`:""}</div>
@@ -457,7 +485,9 @@ function renderList(){
   list.appendChild(frag);
   if(hl.size){ const first=list.querySelector(".row.hl"); if(first){ const top=$(".top").offsetHeight+8; requestAnimationFrame(()=>{ const y=first.getBoundingClientRect().top+window.scrollY-top; window.scrollTo({top:Math.max(0,y),behavior:"smooth"}); }); } }
 }
-function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear(); save("ldt.sel",{}); renderAll(); }
+function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear();
+  save("ldt.sel",{}); save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});   // remember the postcode, but leave the filter off
+  renderAll(); }
 function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList(); }
 
 // ---- wiring ----
@@ -497,7 +527,9 @@ async function boot(){
   const savedSel=load("ldt.sel",{}); for(const f of FACETS){ if(savedSel[f]) sel[f]=new Set(savedSel[f]); }
   const known=new Set(DATA.classes.flatMap(r=>r.stations)); sel.stations=new Set([...sel.stations].filter(k=>known.has(k)));
   showKids=load("ldt.kids",false); $("#kids").checked=showKids;
-  const st=load("ldt.travel",null); if(st){travel.postcode=st.postcode||"";travel.minutes=st.minutes||40; if(st.postcode){ try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(st.postcode)]; if(row) travel.times=row; }catch(e){} }}
+  const st=load("ldt.travel",null);
+  if(st){ travel.postcode=st.postcode||""; travel.minutes=st.minutes||40;
+    if(st.postcode && st.active!==false){ try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(st.postcode)]; if(row) travel.times=row; }catch(e){} } }
   selectedDate=load("ldt.date",null);
   const gen=new Date(DATA.generated_at);
   const schools=new Set(DATA.classes.map(r=>r.school.replace("MVMT (The Manor LDN)","The Manor LDN"))).size;   // MVMT is The Manor's beginner brand, not a separate school
