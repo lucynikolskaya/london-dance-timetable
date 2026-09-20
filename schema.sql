@@ -3,11 +3,12 @@
 
 CREATE TABLE IF NOT EXISTS projects (
   id           TEXT PRIMARY KEY,
-  song         TEXT NOT NULL,           -- "DRIP"
-  artist       TEXT NOT NULL,           -- "BABYMONSTER"
-  area         TEXT NOT NULL,           -- "Vauxhall / Base"
+  kind         TEXT NOT NULL DEFAULT 'cover',  -- cover | group
+  song         TEXT NOT NULL,           -- "DRIP", or the group's name
+  artist       TEXT NOT NULL,           -- "BABYMONSTER"; empty for a group
+  area         TEXT NOT NULL,           -- "Vauxhall / Base"; may be empty for a group
   level        TEXT NOT NULL,           -- Beginner | Beg/Int | Intermediate | Any
-  target_size  INTEGER NOT NULL,        -- how many dancers the cover needs
+  target_size  INTEGER NOT NULL,        -- how many dancers it needs; 0 means no fixed number
   timing       TEXT,                    -- free text: "filming in October"
   notes        TEXT,
   organiser    TEXT NOT NULL,           -- instagram handle, without the @
@@ -28,3 +29,6 @@ CREATE TABLE IF NOT EXISTS members (
 
 CREATE INDEX IF NOT EXISTS idx_projects_status ON projects(status, created_at DESC);
 CREATE INDEX IF NOT EXISTS idx_members_project ON members(project_id);
+
+-- Applied to the live database on 2026-09-20, after the board already existed:
+--   ALTER TABLE projects ADD COLUMN kind TEXT NOT NULL DEFAULT 'cover';

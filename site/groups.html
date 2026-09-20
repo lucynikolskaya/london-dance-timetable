@@ -26,7 +26,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .wrap{max-width:1260px;margin:0 auto;padding-inline:20px}
 @media (max-width:560px){.wrap{padding-inline:16px}}
 
-.topbar{background:var(--bar);color:var(--bar-ink);padding-top:env(safe-area-inset-top,0px)}
+.topbar{position:sticky;top:0;z-index:30;background:var(--bar);color:var(--bar-ink);padding-top:env(safe-area-inset-top,0px)}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
 .wordmark{font-family:var(--display);font-size:23px;letter-spacing:.015em;text-transform:uppercase;text-decoration:none;line-height:1;display:inline-flex;align-items:center;gap:7px;padding-block:12px}
 .wordmark i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:inline-block;font-style:normal}
@@ -64,6 +64,12 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .form{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;margin-bottom:22px}
 .form[hidden]{display:none}
 .form h3{font-family:var(--display);font-size:22px;text-transform:uppercase;letter-spacing:.02em;margin:0 0 14px}
+.kinds{display:flex;gap:6px;background:var(--chip);border-radius:10px;padding:4px;margin-bottom:16px;max-width:430px}
+.kinds button{flex:1;border-radius:7px;padding:9px 12px;font-size:13.5px;font-weight:600;color:var(--muted);text-align:center;line-height:1.25}
+.kinds button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(20,20,16,.14)}
+.kinds button:hover{color:var(--ink)}
+label[hidden]{display:none}
+.card .kindtag{font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:600;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 @media (max-width:620px){.grid{grid-template-columns:1fr}}
 label{display:flex;flex-direction:column;gap:5px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
@@ -81,7 +87,15 @@ textarea{resize:vertical;min-height:70px}
 /* project cards */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:14px;padding-bottom:40px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:11px}
-.card.done{opacity:.6}
+.card.done,.card.shut{background:#EDEAE0;border-color:var(--line);color:var(--muted)}
+.card.shut .song{color:var(--muted)}
+.card.shut .tag{background:#E2DED2;color:var(--muted)}
+.card.shut .tag.teacher{background:#E2DED2;color:var(--muted);font-weight:500}
+.card.shut .who a{color:var(--muted);border-bottom-color:var(--line)}
+.card.shut .meter .track i{background:var(--muted)}
+.stamp{align-self:flex-start;font-family:var(--cond);font-weight:700;font-size:11.5px;letter-spacing:.11em;
+  text-transform:uppercase;border:1.5px solid var(--muted);color:var(--muted);border-radius:5px;padding:3px 8px;line-height:1.3}
+.card.done .stamp{border-color:var(--ink);color:var(--ink)}
 .card .song{font-family:var(--display);font-size:26px;line-height:1.08;text-transform:uppercase;letter-spacing:.01em}
 .card .artist{font-size:12.5px;color:var(--muted);letter-spacing:.07em;text-transform:uppercase;font-weight:600;margin-top:3px}
 .tags{display:flex;flex-wrap:wrap;gap:6px}
@@ -129,22 +143,26 @@ textarea{resize:vertical;min-height:70px}
   </div>
 
   <form class="form" id="form" hidden>
-    <h3>New project</h3>
+    <h3 id="formTitle">New project</h3>
+    <div class="kinds" id="kindPicker" role="group" aria-label="What are you posting?">
+      <button type="button" data-kind="cover" aria-pressed="true">Song cover</button>
+      <button type="button" data-kind="group" aria-pressed="false">Other dance group</button>
+    </div>
     <div class="grid">
-      <label>Artist<input id="f-artist" required maxlength="120" placeholder="BABYMONSTER"></label>
-      <label>Song<input id="f-song" required maxlength="120" placeholder="DRIP"></label>
-      <label>Where you want to rehearse<input id="f-area" required maxlength="120" placeholder="Vauxhall, or anywhere zone 1–2">
-        <span class="hint">An area, a studio, or just "central".</span></label>
+      <label data-only="cover">Artist<input id="f-artist" required maxlength="120" placeholder="BABYMONSTER"></label>
+      <label><span id="songLabel">Song</span><input id="f-song" required maxlength="120" placeholder="DRIP"></label>
+      <label data-only="cover">Where you want to rehearse<input id="f-area" required maxlength="120" placeholder="Vauxhall, or anywhere zone 1–2">
+        <span class="hint">An area, a studio, or just "central". CSM is a popular one.</span></label>
       <label>Level
         <select id="f-level">
           <option>Any level</option><option>Beginner</option><option>Beg/Int</option><option>Intermediate</option>
         </select>
       </label>
-      <label>Dancers needed<input id="f-size" type="number" min="2" max="30" value="7" required>
+      <label data-only="cover">Dancers needed<input id="f-size" type="number" min="2" max="30" value="7" required>
         <span class="hint">Counting you.</span></label>
-      <label>When<input id="f-timing" maxlength="80" placeholder="filming in October">
+      <label data-only="cover">When<input id="f-timing" maxlength="80" placeholder="filming in October">
         <span class="hint">Optional.</span></label>
-      <label class="wide">Anything else<textarea id="f-notes" maxlength="400" placeholder="Beginners welcome, we want to rehearse on Sunday afternoons."></textarea></label>
+      <label class="wide"><span id="notesLabel">Anything else</span><textarea id="f-notes" maxlength="400" placeholder="Beginners welcome, we want to rehearse on Sunday afternoons."></textarea></label>
       <label class="wide">Your Instagram<input id="f-organiser" required maxlength="30" placeholder="yourhandle">
         <span class="hint">Shown on the card so people can reach you. Do not put anything here you would not post publicly.</span></label>
       <label class="wide check"><input type="checkbox" id="f-teacher"> We would also like to find a teacher</label>
@@ -200,30 +218,36 @@ async function api(url, opts = {}) {
 
 function card(p) {
   const mine = !!tokens()[p.id] || !!ADMIN;
-  const n = p.members.length, full = n >= p.target_size;
-  const pct = Math.min(100, Math.round((n / p.target_size) * 100));
+  const isCover = p.kind !== "group";
+  const n = p.members.length;
+  const capped = p.target_size > 0;
+  const full = capped && n >= p.target_size;
+  const pct = capped ? Math.min(100, Math.round((n / p.target_size) * 100)) : 0;
   const tags = [p.area, p.level, p.timing].filter(Boolean)
     .map((t) => `<span class="tag">${esc(t)}</span>`).join("");
 
-  return `<article class="card${p.status === "done" ? " done" : ""}" data-id="${p.id}">
+  const shut = full || p.status !== "open";
+  const stamp = p.status === "done" ? "Closed by organiser" : full ? "Full \u00b7 submissions closed" : "";
+  return `<article class="card${shut ? " shut" : ""}${p.status === "done" ? " done" : ""}" data-id="${p.id}">
+    ${stamp ? `<div class="stamp">${stamp}</div>` : ""}
     <div>
       <div class="song">${esc(p.song)}</div>
-      <div class="artist">${esc(p.artist)}</div>
+      <div class="${isCover ? "artist" : "kindtag"}">${isCover ? esc(p.artist) : "Dance group"}</div>
     </div>
     <div class="tags">${tags}${p.needs_teacher
       ? `<span class="tag teacher">looking for a teacher${p.budget ? " · " + esc(p.budget) : ""}</span>` : ""}</div>
     ${p.notes ? `<p class="notes">${esc(p.notes)}</p>` : ""}
     <div class="meter">
-      <div class="track"><i style="width:${pct}%"></i></div>
-      <span>${n} of ${p.target_size}</span>
+      ${capped ? `<div class="track"><i style="width:${pct}%"></i></div><span>${n} of ${p.target_size}</span>`
+               : `<span>${n} ${n === 1 ? "person" : "people"} so far</span>`}
     </div>
     <div class="who">Organiser <a href="https://instagram.com/${esc(p.organiser)}" target="_blank" rel="noopener">@${esc(p.organiser)}</a>${
       n > 1 ? "<br>Joined " + p.members.filter((m) => m.handle !== p.organiser)
         .map((m) => `<a href="https://instagram.com/${esc(m.handle)}" target="_blank" rel="noopener">@${esc(m.handle)}</a>`)
         .join(", ") : ""}</div>
     <div class="foot">
-      ${full || p.status !== "open"
-        ? `<button class="btn ghost" disabled>${p.status === "done" ? "Closed" : "Group is full"}</button>`
+      ${shut
+        ? `<button class="btn ghost" disabled>${p.status === "done" ? "Closed" : "Full"}</button>`
         : `<button class="btn join">Join</button>`}
       ${mine ? `<button class="remove">Remove</button>` : ""}
       <form class="joinbox" hidden>
@@ -258,6 +282,31 @@ $("#newBtn").onclick = () => {
   if (!f.hidden) $("#f-artist").focus();
 };
 $("#cancelBtn").onclick = () => { $("#form").hidden = true; $("#newBtn").textContent = "Post a project"; };
+
+/* Two shapes of post behind one form. A hidden field must lose its "required"
+   flag, or the browser refuses to submit and cannot show you why. */
+let kind = "cover";
+function setKind(k) {
+  kind = k;
+  for (const b of document.querySelectorAll("#kindPicker button"))
+    b.setAttribute("aria-pressed", String(b.dataset.kind === k));
+  for (const el of document.querySelectorAll("#form label[data-only]")) {
+    const show = el.dataset.only === k;
+    el.hidden = !show;
+    for (const f of el.querySelectorAll("input,select,textarea")) f.disabled = !show;
+  }
+  const cover = k === "cover";
+  $("#formTitle").textContent = cover ? "New project" : "New group";
+  $("#songLabel").textContent = cover ? "Song" : "Name of the group";
+  $("#f-song").placeholder = cover ? "DRIP" : "Sunday heels crew";
+  $("#notesLabel").textContent = cover ? "Anything else" : "What you want to do";
+  $("#f-notes").required = !cover;
+  $("#f-notes").placeholder = cover
+    ? "Beginners welcome, we want to rehearse on Sunday afternoons."
+    : "A small group meeting most Sundays to work on heels choreography together. Somewhere in zone 1–2.";
+}
+for (const b of document.querySelectorAll("#kindPicker button"))
+  b.onclick = () => setKind(b.dataset.kind);
 $("#f-teacher").onchange = (e) => { $("#budgetWrap").hidden = !e.target.checked; };
 
 $("#form").onsubmit = async (e) => {
@@ -269,16 +318,20 @@ $("#form").onsubmit = async (e) => {
     const { id, owner_token } = await api("/api/projects", {
       method: "POST",
       body: JSON.stringify({
-        artist: $("#f-artist").value, song: $("#f-song").value, area: $("#f-area").value,
-        level: $("#f-level").value, target_size: Number($("#f-size").value),
-        timing: $("#f-timing").value, notes: $("#f-notes").value,
+        kind,
+        song: $("#f-song").value, level: $("#f-level").value, notes: $("#f-notes").value,
         organiser: $("#f-organiser").value, needs_teacher: $("#f-teacher").checked,
         budget: $("#f-budget").value, website: $("#f-website").value,
+        ...(kind === "cover" ? {
+          artist: $("#f-artist").value, area: $("#f-area").value,
+          target_size: Number($("#f-size").value), timing: $("#f-timing").value,
+        } : {}),
       }),
     });
     if (owner_token) remember(id, owner_token);
     $("#form").reset();
     $("#budgetWrap").hidden = true;
+    setKind("cover");
     $("#form").hidden = true;
     $("#newBtn").textContent = "Post a project";
     await load();

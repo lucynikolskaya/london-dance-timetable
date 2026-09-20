@@ -25,6 +25,7 @@ const newToken = () => crypto.randomUUID().replace(/-/g, "");
 const nowISO = () => new Date().toISOString();
 
 const LEVELS = ["Beginner", "Beg/Int", "Intermediate", "Any level"];
+const KINDS = ["cover", "group"];
 
 const memberCount = async (env, id) => {
   const r = await env.DB.prepare("SELECT COUNT(*) AS n FROM members WHERE project_id = ?").bind(id).first();
@@ -37,7 +38,7 @@ const mayManage = (request, env, project, token) =>
 
 async function listProjects(env) {
   const { results: projects } = await env.DB.prepare(
-    `SELECT id, song, artist, area, level, target_size, timing, notes,
+    `SELECT id, kind, song, artist, area, level, target_size, timing, notes,
             organiser, needs_teacher, budget, created_at, status
        FROM projects WHERE status IN ('open','full') ORDER BY created_at DESC LIMIT 200`
   ).all();
@@ -71,28 +72,39 @@ async function createProject(request, env) {
   const organiser = cleanHandle(body.organiser);
   if (!organiser) return bad("That does not look like an Instagram handle.");
 
-  const song = cleanText(body.song, 120);
-  const artist = cleanText(body.artist, 120);
-  if (!song || !artist) return bad("Please give the artist and the song.");
-
-  const area = cleanText(body.area, 120);
-  if (!area) return bad("Please say roughly where you want to rehearse.");
-
+  const kind = KINDS.includes(body.kind) ? body.kind : "cover";
   const level = LEVELS.includes(body.level) ? body.level : "Any level";
+  const notes = cleanText(body.notes, 400);
 
-  const size = Number(body.target_size);
-  if (!Number.isInteger(size) || size < 2 || size > 30)
-    return bad("A cover group is between 2 and 30 dancers.");
+  // "song" carries the headline: the track for a cover, the group's name otherwise.
+  const song = cleanText(body.song, 120);
+  let artist = "", area = "", size = 0;
+
+  if (kind === "cover") {
+    artist = cleanText(body.artist, 120);
+    if (!song || !artist) return bad("Please give the artist and the song.");
+
+    area = cleanText(body.area, 120);
+    if (!area) return bad("Please say roughly where you want to rehearse.");
+
+    size = Number(body.target_size);
+    if (!Number.isInteger(size) || size < 2 || size > 30)
+      return bad("A cover group is between 2 and 30 dancers.");
+  } else {
+    if (!song) return bad("Please give the group a name.");
+    if (!notes) return bad("Please say what the group is for.");
+    area = cleanText(body.area, 120);          // size stays 0: a standing group never fills up
+  }
 
   const id = newId(), token = newToken();
 
   await env.DB.prepare(
-    `INSERT INTO projects (id, song, artist, area, level, target_size, timing, notes,
+    `INSERT INTO projects (id, kind, song, artist, area, level, target_size, timing, notes,
                            organiser, needs_teacher, budget, created_at, status, owner_token)
-     VALUES (?,?,?,?,?,?,?,?,?,?,?,?, 'open', ?)`
+     VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?, 'open', ?)`
   ).bind(
-    id, song, artist, area, level, size,
-    cleanText(body.timing, 80), cleanText(body.notes, 400),
+    id, kind, song, artist, area, level, size,
+    cleanText(body.timing, 80), notes,
     organiser, body.needs_teacher ? 1 : 0, cleanText(body.budget, 80),
     nowISO(), token
   ).run();
@@ -125,7 +137,7 @@ async function actOnProject(request, env, id) {
     ).bind(id, handle).first();
     if (existing) return bad("You are already on this one.", 409);
 
-    if (await memberCount(env, id) >= project.target_size)
+    if (project.target_size > 0 && (await memberCount(env, id)) >= project.target_size)
       return bad("This group is already full.", 409);
 
     await env.DB.prepare(
@@ -133,10 +145,10 @@ async function actOnProject(request, env, id) {
     ).bind(id, handle, cleanText(body.note, 200), nowISO()).run();
 
     const n = await memberCount(env, id);
-    if (n >= project.target_size)
-      await env.DB.prepare("UPDATE projects SET status='full' WHERE id=?").bind(id).run();
+    const full = project.target_size > 0 && n >= project.target_size;
+    if (full) await env.DB.prepare("UPDATE projects SET status='full' WHERE id=?").bind(id).run();
 
-    return json({ ok: true, count: n, full: n >= project.target_size });
+    return json({ ok: true, count: n, full });
   }
 
   if (action === "leave") {
@@ -151,7 +163,7 @@ async function actOnProject(request, env, id) {
 
     // Somebody left a full group, so it is open again.
     const n = await memberCount(env, id);
-    if (project.status === "full" && n < project.target_size)
+    if (project.status === "full" && project.target_size > 0 && n < project.target_size)
       await env.DB.prepare("UPDATE projects SET status='open' WHERE id=?").bind(id).run();
 
     return json({ ok: true, count: n });
