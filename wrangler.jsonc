@@ -1,0 +1,23 @@
+{
+  // The site is a Worker serving site/ as static assets, plus the cover-group API.
+  "name": "london-dance-timetable",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-09-18",
+
+  // Static assets win for any path that is a real file in site/; everything
+  // else (that is, /api/*) reaches the Worker above.
+  "assets": {
+    "directory": "./site",
+    "binding": "ASSETS"
+  },
+
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "dance-groups",
+      "database_id": "0b95c424-0ba8-4f6f-b4a9-62b2d1e8c17f"
+    }
+  ],
+
+  "observability": { "enabled": true }
+}
