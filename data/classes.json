@@ -1,223 +1,6 @@
 {
-"generated_at": "2026-09-21T11:26:06",
+"generated_at": "2026-09-21T13:29:44",
 "classes": [
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Professional",
-"date": "2026-09-21",
-"start_time": "11:30",
-"end_time": "13:00",
-"duration_min": 90,
-"teacher": "Richard Bermange",
-"teacher_instagram": "https://www.instagram.com/richardbermange/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Mon.+Sep+21%2C+2026+11%3A30+am&item%5Bmbo_id%5D=80550&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Richard+Bermange+-+PRO+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes, 48 hours for masterclasses. For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Following the traditional structure of a classical ballet technique class, Richard incorporates a focus on breath, playful transference of weight, an exaggerated use of line as well as a holistic and individual ex",
-"cancelled": false,
-"level_group": "Pro",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Richard Bermange"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Pointe & Ballet",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-09-21",
-"start_time": "11:45",
-"end_time": "13:15",
-"duration_min": 90,
-"teacher": "Diana Conti",
-"teacher_instagram": "https://www.instagram.com/dianaconti.dance/",
-"venue": "Pineapple Dance Studios – Studio 10",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+21%2C+2026+11%3A45+am&item%5Bmbo_id%5D=716566&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Pointe+%26+Ballet+%28Gen%29+%C2%A313+Diana&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Diana’s friendly approach, experience and creativity has been inspiring dancers to work towards their objective in an enjoyable atmosphere with the accompaniment of live music. The lessons are aimed in giving individual attention to help with posture, alignment and coordination, with particular focus on expression, interpretation and musicality. Pointe work is included for those who want it.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Diana Conti"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-09-21",
-"start_time": "12:00",
-"end_time": "13:30",
-"duration_min": 90,
-"teacher": "Anna Du Boisson",
-"teacher_instagram": "https://www.instagram.com/ballet_with_anna_duboisson/",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+21%2C+2026+12%3A00+pm&item%5Bmbo_id%5D=713895&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Classical+Ballet+%28Gen%29+%C2%A313+Anna&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A basic knowledge of ballet is required and a love of dance. The focus of the class is on achieving a sound technique based on musicality. Any age from 12 up is most welcome. Dance with me in the studio or on Zoom with live music by John Sweeny and Nicki Williamson",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Anna Du Boisson"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Jazz",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Adv",
-"date": "2026-09-21",
-"start_time": "12:00",
-"end_time": "13:30",
-"duration_min": 90,
-"teacher": "Christie Lee Manning (cover)",
-"teacher_instagram": "https://www.instagram.com/christieleemanning/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+21%2C+2026+12%3A00+pm&item%5Bmbo_id%5D=678531&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Jazz+%28Adv%29+%C2%A313+Katrina+Lopes&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This class is aimed for dancers who want push their versatility, musicality, and technique. This advanced level class centres around different styles of jazz routines each week. Focusing on connecting to the music and performance, while seamlessly incorporating technical elements throughout.",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Christie Lee Manning (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Contemporary Jazz Fusion",
-"style_raw": "Contemporary",
-"level_raw": "Int/Adv",
-"date": "2026-09-21",
-"start_time": "12:30",
-"end_time": "13:30",
-"duration_min": 60,
-"teacher": "Arianna Elsworth (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+21%2C+2026+12%3A30+pm&item%5Bmbo_id%5D=725206&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Contemporary+Jazz+Fusion+%28Int%2FAdv%29+%C2%A312+Becky&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "CONTEMPORARY JAZZ FUSION Becky’s class offers a journey of self-expression and artistic exploration. Expect a dynamic blend of contemporary and jazz techniques, with a focus on individuality and discovering your own unique artistry. Becky creates a nurturing, uplifting environment where every dancer is encouraged to shine in their own way, fostering a space where creativity has no limits. You’ll leave class feeling inspired, confident, and accomplished.",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Arianna Elsworth (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Musical Theatre Dance",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "All",
-"date": "2026-09-21",
-"start_time": "12:30",
-"end_time": "13:30",
-"duration_min": 60,
-"teacher": "Amber Rose",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£11",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+21%2C+2026+12%3A30+pm&item%5Bmbo_id%5D=679056&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Musical+Theatre+Dance%28Int%29+%C2%A311+AmberRose&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This intermediate level class offers Musical Theatre Jazz routines which enable dancers to learn exciting and energising choreography, based on routines from popular musical theatre shows and films. The routines will be fun and the music will be loud (not suitable for those with sensitive ears/hearing). Amber Rose runs her own dance Academy and her teenage students often join the class.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Musical Theatre",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Amber Rose"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Advanced/Prof",
-"date": "2026-09-21",
-"start_time": "13:00",
-"end_time": "14:30",
-"duration_min": 90,
-"teacher": "Raymond Chai",
-"teacher_instagram": "https://www.instagram.com/raymondochai/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Mon.+Sep+21%2C+2026++1%3A00+pm&item%5Bmbo_id%5D=80342&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Raymond+Chai+-+ADV%2FPRO+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION The professional classes are mainly for dancers of advanced or professional level from age 14 upwards. These classes are geared to help dancers maintain and further their technique, strengthen the core centre, w",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Raymond Chai"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet",
@@ -6519,7 +6302,7 @@
 "start_time": "20:30",
 "end_time": "22:00",
 "duration_min": 90,
-"teacher": "Guest Faculty",
+"teacher": "Yejun",
 "teacher_instagram": "",
 "venue": "The Manor LDN – Studio 5",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
@@ -6538,7 +6321,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Guest Faculty"
+"Yejun"
 ]
 },
 {
@@ -12660,7 +12443,7 @@
 "start_time": "20:30",
 "end_time": "22:00",
 "duration_min": 90,
-"teacher": "Guest Faculty",
+"teacher": "Denzil Sampson",
 "teacher_instagram": "",
 "venue": "The Manor LDN – Studio 2",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
@@ -12679,7 +12462,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Guest Faculty"
+"Denzil Sampson"
 ]
 },
 {
@@ -14541,6 +14324,37 @@
 "style_review": "",
 "teachers": [
 "Yuliia Palaida"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// T-BOY CLASS",
+"style_raw": "Choreography",
+"level_raw": "Advanced",
+"date": "2026-09-25",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Nigel T-Boy",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 1",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£22",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "First class in London lest danceee friendsss",
+"cancelled": false,
+"level_group": "Advanced",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"teachers": [
+"Nigel T-Boy"
 ]
 },
 {
@@ -16847,8 +16661,8 @@
 "start_time": "13:00",
 "end_time": "14:25",
 "duration_min": 85,
-"teacher": "Calvin Fernandes",
-"teacher_instagram": "https://www.instagram.com/callyferns/",
+"teacher": "Mangalya Parmar",
+"teacher_instagram": "",
 "venue": "Base – Astaire Studio",
 "address": "4 Tinworth Street, Vauxhall, London",
 "postcode": "SE11 5EJ",
@@ -16866,7 +16680,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Calvin Fernandes"
+"Mangalya Parmar"
 ]
 },
 {
@@ -20509,7 +20323,7 @@
 "start_time": "14:30",
 "end_time": "16:00",
 "duration_min": 90,
-"teacher": "Guest Faculty",
+"teacher": "Julius Burphy",
 "teacher_instagram": "",
 "venue": "The Manor LDN – Studio 1",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
@@ -20528,7 +20342,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Guest Faculty"
+"Julius Burphy"
 ]
 },
 {
@@ -21656,7 +21470,7 @@
 "start_time": "12:30",
 "end_time": "14:00",
 "duration_min": 90,
-"teacher": "Guest Faculty",
+"teacher": "CJ Johnson",
 "teacher_instagram": "",
 "venue": "The Manor LDN – Studio 3",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
@@ -21675,7 +21489,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Guest Faculty"
+"CJ Johnson"
 ]
 },
 {
@@ -22298,15 +22112,15 @@
 },
 {
 "school": "Base Dance Studios",
-"class_name": "Not Just Hip Hop",
-"style_raw": "Not Just Hip Hop",
-"level_raw": "Open/All",
+"class_name": "Pop Up Class",
+"style_raw": "Pop Up Class",
+"level_raw": "",
 "date": "2026-09-28",
 "start_time": "19:00",
 "end_time": "20:25",
 "duration_min": 85,
-"teacher": "Doug Da Silva",
-"teacher_instagram": "",
+"teacher": "Arben Giga",
+"teacher_instagram": "https://www.instagram.com/arbengiga/",
 "venue": "Base – James Brown Studio",
 "address": "4 Tinworth Street, Vauxhall, London",
 "postcode": "SE11 5EJ",
@@ -22316,15 +22130,15 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.basedancestudios.com/book-your-class",
 "source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: Open/All\r\n\r\nEnergy, Vibe and Style - This class is for students who are looking for these 3 things in their dance. This open class for all level students who like to challenge themselves, will help you build your confidence and find your own unique groove and style of dance. You will get exposed to different steps, moods and feels with a high level of musicality and story telling. This class is an amalgamation of inspiration from different dance forms from Afro Beats, Brazilian Funk, House, Locking, Popping, Break Dance, Contemporary and Hip Hop: Hence the name \"Not Just Hip Hop”.",
+"description": "Comfort Fedoke is an Emmy Award-winning Nigerian-American dancer, choreographer, actor, and singer who gained fame on So You Think You Can Dance before returning as a judge. She serves as Associate Choreographer for Universal Pictures' Wicked and London’s West End revival of Cabaret, with additional screen credits including Footloose, Step Up All In, and Disney+’s The Hip Hop Nutcracker. Alongside performing live with artists like Taylor Swift, Rihanna, and Drake, Fedoke has starred in major campaigns for Nike and Pepsi, hosted for Red Bull TV, co-created the immersive dance project A/VOID, an",
 "cancelled": false,
 "level_group": "All Level",
-"style_group": "Hip-Hop / Street Styles",
+"style_group": "Other",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "teachers": [
-"Doug Da Silva"
+"Arben Giga"
 ]
 },
 {
@@ -24524,37 +24338,6 @@
 "style_review": "",
 "teachers": [
 "Beyoncé Sunley"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Lukas McFarlane Masterclass",
-"style_raw": "Choreography",
-"level_raw": "Adv/Pro",
-"date": "2026-09-30",
-"start_time": "19:00",
-"end_time": "21:00",
-"duration_min": 120,
-"teacher": "Lukas McFarlane",
-"teacher_instagram": "https://www.instagram.com/lukas_mcfarlane/",
-"venue": "The Manor LDN – Studio 1",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£20",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "A rare pop up class with Lukas McFarlane. Come train with one of the industries leading choreographers. ",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Lukas McFarlane"
 ]
 },
 {
