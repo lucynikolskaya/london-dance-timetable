@@ -47,15 +47,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 
 /* ---- hero: dark band, headline, photo ---- */
 .hero{--shift:2%;position:relative;background:var(--bar);color:var(--bar-ink);overflow:hidden;isolation:isolate}
-.hero img{position:absolute;top:0;bottom:0;left:var(--shift);width:100%;height:100%;object-fit:cover;object-position:50% 52%;z-index:-2}
+.hero img{position:absolute;top:0;bottom:0;right:0;left:auto;height:100%;width:auto;max-width:72%;object-fit:contain;object-position:100% 50%;z-index:-2}
 /* the headline sits on the dark half; the gradient keeps it readable over the photo */
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;
-  background:linear-gradient(100deg,var(--bar) 0%,var(--bar) 30%,rgba(20,20,16,.82) 45%,rgba(20,20,16,.30) 66%,rgba(20,20,16,.05) 100%)}
-.hero .wrap{position:relative;padding-block:clamp(18px,3.1vw,38px)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--bar) 0%,var(--bar) 50%,rgba(20,20,16,.82) 60%,rgba(20,20,16,.28) 70%,rgba(20,20,16,0) 80%)}
+.hero .wrap{position:relative;padding-block:clamp(20px,3.4vw,42px)}
 .hero h1{font-family:var(--display);font-size:clamp(30px,5.2vw,56px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin:0;max-width:11ch;text-wrap:balance}
 .hero p{margin:8px 0 0;font-size:clamp(14px,1.5vw,17px);color:#D7D5C8;max-width:30ch}
 @media (max-width:560px){
-  .hero img{left:0;right:0;object-position:44% 35%}
+  .hero img{left:0;right:0;width:100%;max-width:none;object-fit:cover;object-position:46% 36%}
   .hero::after{background:linear-gradient(170deg,rgba(20,20,16,.94) 0%,rgba(20,20,16,.80) 55%,rgba(20,20,16,.62) 100%)}
   .hero h1{max-width:none}
 }
