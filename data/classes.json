@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-22T03:25:51",
+"generated_at": "2026-09-22T05:25:44",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -10095,7 +10095,7 @@
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
+"price": "£14",
 "price_note": "(cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
@@ -25244,7 +25244,7 @@
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
+"price": "£14",
 "price_note": "(cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
@@ -26867,6 +26867,37 @@
 "style_review": "",
 "teachers": [
 "Ellie-Georgia Carder"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Hip Hop Choreography",
+"style_raw": "Hip Hop",
+"level_raw": "All Level",
+"date": "2026-10-04",
+"start_time": "16:30",
+"end_time": "18:00",
+"duration_min": 90,
+"teacher": "Yao Yao",
+"teacher_instagram": "https://www.instagram.com/yao.yao_mz/",
+"venue": "The Manor LDN – Studio 2",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£15",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "This choreography-based class blends Hip Hop with influences from Jazz Funk, House, and other street styles, with a focus on musicality, movement texture, dynamics, and performance quality. Designed to help dancers refine their execution, expand their movement vocabulary, and develop a more confident and authentic style of movement.",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Yao Yao"
 ]
 },
 {
