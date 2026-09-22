@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-22T01:32:03",
+"generated_at": "2026-09-22T03:25:51",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -11291,6 +11291,35 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Tuide - GRLS",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2026-09-25",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sk9mu-20260925183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ROOKIE] K-POP CLASS | Open to beginners and absolute beginners. | This class focuses on enjoying and learning the basics with K-pop choreography. | With short choreography lengths and repetitive practice, we will help you overcome your fear of dancing and enable you to dance. | [Rookie Level Class] Choreography segments last approximately 25-35 seconds. | Gain confidence in dancing and develop your fundamentals. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, please inform the instructor after the sess",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": []
+},
+{
 "school": "DGC Dance",
 "class_name": "BTS - ON",
 "style_raw": "K-Pop",
@@ -12095,6 +12124,35 @@
 "teachers": [
 "Yan"
 ]
+},
+{
+"school": "K-pop in London",
+"class_name": "Swadika - Lisa: Performance ver.",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-09-25",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s3nhi-20260925200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ROOKIE] K-POP CLASS | Open to beginners and absolute beginners. | This class focuses on enjoying and learning the basics with K-pop choreography. | With short choreography lengths and repetitive practice, we will help you overcome your fear of dancing and enable you to dance. | [Rookie Level Class] Choreography segments last approximately 25-35 seconds. | Gain confidence in dancing and develop your fundamentals. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, please inform the instructor after the sess",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": []
 },
 {
 "school": "Pineapple Dance Studios",
