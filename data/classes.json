@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-22T21:24:47",
+"generated_at": "2026-09-22T23:24:16",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -247,192 +247,6 @@
 "style_review": "",
 "teachers": [
 "Shawn Aimey"
-]
-},
-{
-"school": "K-pop in London",
-"class_name": "Basic Dance Details with Kpop Choreography: Upper Body Moves / Clean / Texture",
-"style_raw": "K-Pop – Basic Training",
-"level_raw": "All Level",
-"date": "2026-09-22",
-"start_time": "20:15",
-"end_time": "21:45",
-"duration_min": 90,
-"teacher": "Min",
-"teacher_instagram": "",
-"venue": "The Castle Centre",
-"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
-"postcode": "SE1 6FG",
-"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
-"price": "£16",
-"price_note": "class passes from £13.00/class",
-"drop_in_or_course": "Course / workshop",
-"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sl91m-20260922201500",
-"source_url": "https://bookwhen.com/kpopinlondonmin",
-"description": "(TRAINING) BASIC DANCE DETAILS WITH K-POP CHOREO | Upper Body Moves / Clean / Texture — Build Better Movement Quality | Want to go beyond simply memorising choreography and make your dancing look | cleaner, more detailed, and more expressive | ? | This Basic Training class uses | K-pop choreography as a training tool | to focus on the small details that can make a big difference in the overall quality of your dancing. | Rather than learning a full choreography quickly, we’ll break down selected movements and explore | how to use the upper body, how to create cleaner lines, and how to add diffe",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Min"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Heels",
-"style_raw": "Heels",
-"level_raw": "Advanced",
-"date": "2026-09-22",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Zoë Slatter",
-"teacher_instagram": "https://www.instagram.com/zoeslatter/",
-"venue": "The Manor LDN – Studio 2",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "(cover teacher)",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "I am always aspiring to bring something new and challenging to every class while making sure everyone uses the right heel technique, feels confident, and brings out all their strongest attributes. You’ll never know what to expect, because I am always combining different dance styles in my choreographies. Nevertheless, I always make sure my classes are filled with positive energy and that I am - as Justin Timberlake would say - “bringing sexy back”. ",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Zoë Slatter"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "JBP IMPROVERS COMMERCIAL",
-"style_raw": "Commercial",
-"level_raw": "Intermediate",
-"date": "2026-09-22",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Joshua Pilmore",
-"teacher_instagram": "https://www.instagram.com/joshuabasspilmore/",
-"venue": "The Manor LDN – Studio 6",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Join Josh as he takes you through the foundations and technique of commercial dance.  Expect to be worked hard in a fun and supportive environment that challenges and aids you on your journey.  Whether you want to be a professional dancer or just want to have some fun after a long day at work - this class is for you ! ",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Joshua Pilmore"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Pop-Up// Jazz with Fletcher Dobinson",
-"style_raw": "Jazz",
-"level_raw": "Int/Adv",
-"date": "2026-09-22",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Fletcher Dobinson",
-"teacher_instagram": "https://www.instagram.com/fdobinson/",
-"venue": "The Manor LDN – Studio 1",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Class will start with a through warm up and move on to choreography inspired and influenced by various jazz styles. From theatre, to stage choreography this is a class to challenge your artistic style, pick up and artistry. ",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Fletcher Dobinson"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Pop-Up// Yejun London Dance Workshop",
-"style_raw": "Choreography",
-"level_raw": "All Level",
-"date": "2026-09-22",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Yejun",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 5",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£24",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Yejun is a professional Korean dancer and choreographer currently on tour with Big Bang! A member of Team I AM and Street Men Fighter winner, Yejun has been involved in choreography for Stray Kids, NCT Wish, &Team, THE BOYZ, HUTA and more.  Instagram link: www.instagram.com/x_yejun_x",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Yejun"
-]
-},
-{
-"school": "MVMT (The Manor LDN)",
-"class_name": "Beginners Commercial",
-"style_raw": "Commercial",
-"level_raw": "Beginner",
-"date": "2026-09-22",
-"start_time": "20:30",
-"end_time": "21:30",
-"duration_min": 60,
-"teacher": "Melly Cardell",
-"teacher_instagram": "https://www.instagram.com/mellycardell/",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15 (1 MVMT credit)",
-"price_note": "1 MVMT credit = £15 single, from £13.25 in packs",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Discover your natural groove, lines and shapes  whilst learning full out choreography to your favourite music. Each week we will explore different styles within commercial keeping it exciting and giving you all the dynamics. Come vibe with me !! ",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Melly Cardell"
 ]
 },
 {
@@ -7857,7 +7671,7 @@
 "start_time": "18:00",
 "end_time": "19:00",
 "duration_min": 60,
-"teacher": "Zoë Slatter",
+"teacher": "Zoe Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 12",
 "address": "7 Langley Street, Covent Garden, London",
@@ -7876,7 +7690,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Zoë Slatter"
+"Zoe Slatter"
 ]
 },
 {
@@ -14912,7 +14726,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Zoë Slatter",
+"Zoe Slatter",
 "Martina Fornaro"
 ]
 },
@@ -16043,7 +15857,7 @@
 "start_time": "13:30",
 "end_time": "14:30",
 "duration_min": 60,
-"teacher": "Zoë Slatter",
+"teacher": "Zoe Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 5",
 "address": "7 Langley Street, Covent Garden, London",
@@ -16062,7 +15876,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Zoë Slatter"
+"Zoe Slatter"
 ]
 },
 {
@@ -16229,7 +16043,7 @@
 "start_time": "14:45",
 "end_time": "16:00",
 "duration_min": 75,
-"teacher": "Zoë Slatter",
+"teacher": "Zoe Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
@@ -16248,7 +16062,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Zoë Slatter"
+"Zoe Slatter"
 ]
 },
 {
@@ -23981,7 +23795,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Zoë Slatter",
+"Zoe Slatter",
 "Martina Fornaro"
 ]
 },
