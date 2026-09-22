@@ -1,37 +1,6 @@
 {
-"generated_at": "2026-09-22T07:30:55",
+"generated_at": "2026-09-22T09:27:18",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Beginner Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beg",
-"date": "2026-09-22",
-"start_time": "09:15",
-"end_time": "10:30",
-"duration_min": 75,
-"teacher": "Samantha Amelia",
-"teacher_instagram": "https://www.instagram.com/samanthaamelia/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Sep+22%2C+2026++9%3A15+am&item%5Bmbo_id%5D=718584&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Beginner+Ballet+%C2%A313+Samantha+Amelia&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A welcoming class for adults new to ballet or returning after a break. Learn the basics of posture, movement, and musicality at a gentle, supportive pace. No experience needed! Just come ready to move, stretch, and enjoy the beauty of ballet.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Samantha Amelia"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Theatre Tap",
@@ -196,8 +165,8 @@
 "start_time": "10:30",
 "end_time": "12:00",
 "duration_min": 90,
-"teacher": "Adam Denman",
-"teacher_instagram": "https://www.instagram.com/adamjamesdenman/",
+"teacher": "Xavier Pellin (cover)",
+"teacher_instagram": "https://www.instagram.com/xavierpellin/",
 "venue": "Pineapple Dance Studios – Studio 1",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -215,7 +184,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Adam Denman"
+"Xavier Pellin (cover)"
 ]
 },
 {
@@ -5757,7 +5726,7 @@
 "price": "£12",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Wed.+Sep+23%2C+2026++7%3A15+pm&item%5Bmbo_id%5D=748319&item%5Bmbo_location_id%5D=2&item%5Bname%5D=80s%2F90s+Dance%21+%28Beg%29+%C2%A312+Anthony+King+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "The 80s|90s Dance Class! Now you can dance in the style of the 80's & 90's to the hits of Britney, Prince, Madonna, Duran Duran and more in a fun dance class which is accessible to all! Anthony King will teach you to dance to the hits of the 80's & 90's with all the iconic moves and choreography combining, commercial, street, hip-hop and various dance styles, made simple for people of all levels... with a new song and choreography each week!",
 "cancelled": false,
@@ -9965,8 +9934,8 @@
 "start_time": "12:30",
 "end_time": "13:30",
 "duration_min": 60,
-"teacher": "Oliver Lea",
-"teacher_instagram": "https://www.instagram.com/oliverlea98/",
+"teacher": "Poppy Radford (cover)",
+"teacher_instagram": "https://www.instagram.com/_poppy_radford_/",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -9984,7 +9953,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Oliver Lea"
+"Poppy Radford (cover)"
 ]
 },
 {
@@ -20413,8 +20382,8 @@
 "start_time": "19:00",
 "end_time": "20:00",
 "duration_min": 60,
-"teacher": "Oliver Lea",
-"teacher_instagram": "https://www.instagram.com/oliverlea98/",
+"teacher": "Zoe Slatter (cover)",
+"teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 9",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -20432,7 +20401,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Oliver Lea"
+"Zoe Slatter (cover)"
 ]
 },
 {
@@ -22850,6 +22819,37 @@
 "level_review": "",
 "style_review": "",
 "teachers": []
+},
+{
+"school": "The Manor LDN",
+"class_name": "Anastasia Vlasova",
+"style_raw": "Frame Up",
+"level_raw": "All Level",
+"date": "2026-09-29",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Anastasia Frame Up",
+"teacher_instagram": "https://www.instagram.com/frameup_uk/",
+"venue": "The Manor LDN – Studio 2",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£21",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "FRAME UP is a choreography-based heels class focused on confidence, musicality, technique, and performance. The class combines strong feminine movement, floorwork, lines, and detailed choreography in a supportive environment, helping dancers develop both their technique and individual style.",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Anastasia Frame Up"
+]
 },
 {
 "school": "The Manor LDN",
