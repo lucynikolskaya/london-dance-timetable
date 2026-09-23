@@ -32,3 +32,11 @@ CREATE INDEX IF NOT EXISTS idx_members_project ON members(project_id);
 
 -- Applied to the live database on 2026-09-20, after the board already existed:
 --   ALTER TABLE projects ADD COLUMN kind TEXT NOT NULL DEFAULT 'cover';
+
+-- Counts Dance Buddy requests so one visitor cannot run up the bill.
+-- Keys look like "<hashed ip>:2026-09-23" (a day) or "...:2026-09-23T14" (an hour).
+CREATE TABLE IF NOT EXISTS rate (
+  k       TEXT PRIMARY KEY,
+  n       INTEGER NOT NULL DEFAULT 0,
+  seen_at TEXT NOT NULL
+);

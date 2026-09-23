@@ -195,6 +195,96 @@ async function deleteProject(request, env, id) {
   return json({ ok: true });
 }
 
+/* ---- Dance Buddy ------------------------------------------------------
+   The page talks to Claude through here, so the API key stays on the server.
+   The model, its token ceiling and the request limits are all fixed here and
+   cannot be raised by the page, or this would be an open proxy on Lucy's bill. */
+
+const BUDDY_MODEL = "claude-haiku-4-5-20251001";
+const BUDDY_MAX_TOKENS = 900;
+const LIMITS = { hour: 10, day: 40, globalDay: 1500 };   // per visitor, and for the whole site
+
+async function hashIP(ip, salt) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(salt + "|" + ip));
+  return [...new Uint8Array(buf)].slice(0, 10).map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+/** Adds one to a counter and says whether it went over. Never throws. */
+async function bump(env, key, cap) {
+  try {
+    await env.DB.prepare(
+      `INSERT INTO rate (k, n, seen_at) VALUES (?1, 1, ?2)
+       ON CONFLICT(k) DO UPDATE SET n = n + 1, seen_at = ?2`
+    ).bind(key, nowISO()).run();
+    const row = await env.DB.prepare("SELECT n FROM rate WHERE k = ?").bind(key).first();
+    return !row || row.n <= cap;
+  } catch {
+    return true;                       // a counter problem must not take the assistant down
+  }
+}
+
+async function danceBuddy(request, env) {
+  if (!env.ANTHROPIC_API_KEY)
+    return json({ error: "Dance Buddy is not switched on yet.", code: "no_key" }, 503);
+
+  let body;
+  try { body = await request.json(); } catch { return bad("Could not read that."); }
+
+  const messages = Array.isArray(body.messages) ? body.messages : null;
+  if (!messages || !messages.length) return bad("Nothing to send.");
+  if (messages.length > 24) return bad("That conversation is too long. Start a new one.");
+
+  const system = typeof body.system === "string" ? body.system.slice(0, 12000) : "";
+  const tools = Array.isArray(body.tools) ? body.tools.slice(0, 6) : [];
+
+  const wire = JSON.stringify({ messages, tools });
+  if (wire.length > 180000) return bad("That got too big. Start a new question.");
+
+  // Per visitor, then for the site as a whole.
+  const ip = request.headers.get("cf-connecting-ip") || "anon";
+  const id = await hashIP(ip, env.ADMIN_KEY || "ldt");
+  const now = new Date().toISOString();
+  const day = now.slice(0, 10), hour = now.slice(0, 13);
+
+  if (!(await bump(env, `${id}:${hour}`, LIMITS.hour)))
+    return json({ error: "That is a lot of questions in one hour. Try again a bit later.", code: "rate_limited" }, 429);
+  if (!(await bump(env, `${id}:${day}`, LIMITS.day)))
+    return json({ error: "You have reached today's limit for Dance Buddy. It resets tomorrow.", code: "rate_limited" }, 429);
+  if (!(await bump(env, `global:${day}`, LIMITS.globalDay)))
+    return json({ error: "Dance Buddy is busy today and has hit its daily limit. The timetable itself still works.", code: "rate_limited" }, 429);
+
+  let res;
+  try {
+    res = await fetch("https://api.anthropic.com/v1/messages", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        "x-api-key": env.ANTHROPIC_API_KEY,
+        "anthropic-version": "2023-06-01",
+      },
+      body: JSON.stringify({
+        model: BUDDY_MODEL,
+        max_tokens: BUDDY_MAX_TOKENS,
+        ...(system ? { system } : {}),
+        ...(tools.length ? { tools } : {}),
+        messages,
+      }),
+    });
+  } catch (e) {
+    return json({ error: "Could not reach Claude. Please try again.", code: "upstream_error" }, 502);
+  }
+
+  const data = await res.json().catch(() => null);
+  if (!res.ok || !data) {
+    console.error("buddy upstream", res.status, data && data.error && data.error.message);
+    const code = res.status === 429 ? "rate_limited" : "upstream_error";
+    return json({ error: "Claude is not answering just now. Please try again.", code }, res.status === 429 ? 429 : 502);
+  }
+
+  // Only what the page needs; the rest of the upstream reply stays here.
+  return json({ content: data.content || [], stop_reason: data.stop_reason });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -202,10 +292,16 @@ export default {
     // Everything that is not the cover-group API is a file in site/.
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
 
-    if (!env.DB) return noDB();
+    // Dance Buddy needs no database, so it is reachable even if D1 is not bound.
+    if (!env.DB && url.pathname !== "/api/buddy") return noDB();
 
     try {
       const method = request.method;
+
+      if (url.pathname === "/api/buddy") {
+        if (method !== "POST") return bad("Method not allowed.", 405);
+        return await danceBuddy(request, env);
+      }
 
       if (url.pathname === "/api/projects") {
         if (method === "GET") return await listProjects(env);

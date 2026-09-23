@@ -331,7 +331,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
     <button>Heels classes near King's Cross on Saturday</button>
   </div>
   <div class="composer"><textarea id="askInput" rows="1" placeholder="Tell me what you like, your level, when you're free…" aria-label="Your message"></textarea><button class="send" id="askSend">Send</button></div>
-  <div class="foot">Dance Buddy answers with Claude, using only this page's timetable. Uses your Claude account.</div>
+  <div class="foot">Dance Buddy answers with Claude, using only this page's timetable. It can be wrong, so check the school’s own page before you book.</div>
 </section>
 
 <script>
@@ -832,15 +832,53 @@ async function boot(){
   assistantBoot();
 }
 boot();
+/* Dance Buddy off claude.ai. Same shape as the platform's sample(), so everything
+   below it is unchanged: the tools still run here in the page, and only the
+   conversation crosses to the Worker, which holds the API key. */
+function siteSample(){
+  const call=async (payload,signal)=>{
+    const r=await fetch("/api/buddy",{method:"POST",signal,headers:{"content-type":"application/json"},body:JSON.stringify(payload)});
+    let d=null; try{ d=await r.json(); }catch(e){}
+    if(!r.ok||!d) throw Object.assign(new Error((d&&d.error)||"Dance Buddy is not answering."),{code:(d&&d.code)||"upstream_error"});
+    return d;
+  };
+  const fn=async (input,opts={})=>{
+    const arr=Array.isArray(input)?input:[{role:"user",content:String(input)}];
+    // the rules block is passed as the first message; it belongs in "system"
+    const system=(arr.length>1&&arr[0].role==="user")?String(arr[0].content):"";
+    const convo=(system?arr.slice(1):arr).map(m=>({role:m.role,content:m.content}));
+    const defs=(opts.tools||[]).map(t=>({name:t.name,description:t.description,input_schema:t.inputSchema}));
+    let text="";
+    for(let round=0;round<5;round++){
+      if(opts.signal?.aborted) throw Object.assign(new Error("cancelled"),{code:"cancelled",text});
+      const d=await call({system,messages:convo,tools:defs},opts.signal);
+      const blocks=d.content||[];
+      const said=blocks.filter(b=>b.type==="text").map(b=>b.text).join("").trim();
+      if(said){ text=said; opts.onText?.({text}); }
+      const uses=blocks.filter(b=>b.type==="tool_use");
+      if(!uses.length) break;
+      convo.push({role:"assistant",content:blocks});
+      const results=[];
+      for(const u of uses){
+        const tool=(opts.tools||[]).find(t=>t.name===u.name);
+        let out; try{ out=tool?await tool.execute(u.input):{error:"no such tool"}; }
+        catch(err){ out={error:String(err&&err.message||err)}; }
+        results.push({type:"tool_result",tool_use_id:u.id,content:JSON.stringify(out).slice(0,20000)});
+      }
+      convo.push({role:"user",content:results});
+    }
+    return {text,modelTierApplied:"haiku"};
+  };
+  fn.limits=async()=>({tools:true,images:false});
+  return fn;
+}
+
 function assistantBoot(){
-// ---- assistant (Claude via the page's "sample" capability) ----
+// ---- assistant (Claude through /api/buddy, or the platform's own sample on claude.ai) ----
 (async function(){
   const fab=$("#askFab"), drawer=$("#drawer"), msgs=$("#msgs"), input=$("#askInput"), send=$("#askSend"), starters=$("#starters");
   let sample=null; try{ sample=await window.claude?.use?.("sample"); }catch(e){ sample=null; }
-  if(!sample){                                          // outside claude.ai: hand over to the Claude-hosted copy, where Dance Buddy runs on the visitor's own account
-    const link=document.createElement("a"); link.className="ask-fab"; link.href="https://claude.ai/artifact/9QMddzP4bEXX1hUbFvYiKw"; link.target="_blank"; link.rel="noopener";
-    link.innerHTML=fab.innerHTML.replace("Ask Dance Buddy","Ask Dance Buddy on Claude"); fab.replaceWith(link); return;
-  }
+  if(!sample) sample=siteSample();                      // on our own domain the chat goes through /api/buddy
   let canTools=false; try{ canTools=!!(await sample.limits()).tools; }catch(e){}
   fab.hidden=false;
   const TIER="quick";                                   // testing the fastest/cheapest tier (Haiku-class); "default" is the balanced one
@@ -947,13 +985,13 @@ Then one short closing line of advice. Use only bullets and bold; no headings, n
     const bubble=add("ai",""); bubble.innerHTML='<span class="thinking">Thinking…</span>';
     busy=true; send.textContent="Stop"; send.classList.add("stop"); ctl=new AbortController();
     try{
-      const t0=Date.now();
       const {text,modelTierApplied}=await sample([{role:"user",content:RULES()},...turns.slice(-8)],{cache:false,signal:ctl.signal,modelTier:TIER,tools:canTools?tools:undefined,onText:({text})=>{ bubble.innerHTML=md(text); msgs.scrollTop=msgs.scrollHeight; }});
-      bubble.innerHTML=md(text)+`<div class="tier">${esc(modelTierApplied||TIER)} tier \u00b7 ${Math.round((Date.now()-t0)/1000)}s</div>`; turns.push({role:"assistant",content:text});
+      bubble.innerHTML=md(text); turns.push({role:"assistant",content:text});
     }catch(e){
-      const copy={not_granted:"You have not allowed this page to use Claude, so the assistant is off for now.",sampling_disabled:"Claude is not available on this account.",rate_limited:"Too many requests just now. Try again in a minute.",refused:"I can't help with that one. Try asking about classes, styles, levels or teachers.",prompt_too_large:"That got too long. Start a new question.",upstream_error:"Connection problem. Please try again.",cancelled:""};
+      if(e&&e.name==="AbortError") e={code:"cancelled"};
+      const copy={no_key:"Dance Buddy is not switched on yet. The timetable itself works as usual.",not_granted:"You have not allowed this page to use Claude, so the assistant is off for now.",sampling_disabled:"Claude is not available on this account.",rate_limited:"That is a lot of questions at once. Give it a few minutes.",refused:"I can't help with that one. Try asking about classes, styles, levels or teachers.",prompt_too_large:"That got too long. Start a new question.",upstream_error:"Connection problem. Please try again.",cancelled:""};
       if(e.code==="cancelled"){ if(e.text) bubble.innerHTML=md(e.text); else bubble.remove(); }
-      else { bubble.innerHTML=(e.text?md(e.text)+"\n\n":"")+'<span class="err">'+esc(copy[e.code]||copy.upstream_error)+"</span>"; if(e.code==="not_granted"||e.code==="sampling_disabled"){ setTimeout(()=>{ close(); fab.hidden=true; },2500); } }
+      else { bubble.innerHTML=(e.text?md(e.text)+"\n\n":"")+'<span class="err">'+esc(copy[e.code]||copy.upstream_error)+"</span>"; if(e.code==="not_granted"||e.code==="sampling_disabled"||e.code==="no_key"){ setTimeout(()=>{ close(); fab.hidden=true; },3000); } }
       turns.pop();
     }finally{ busy=false; ctl=null; send.textContent="Send"; send.classList.remove("stop"); }
   }
