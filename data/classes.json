@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-23T07:31:52",
+"generated_at": "2026-09-23T09:27:23",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -15268,8 +15268,8 @@
 "start_time": "12:00",
 "end_time": "13:30",
 "duration_min": 90,
-"teacher": "Anna Du Boisson",
-"teacher_instagram": "https://www.instagram.com/ballet_with_anna_duboisson/",
+"teacher": "Mavin Khoo (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 11",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -15287,7 +15287,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Anna Du Boisson"
+"Mavin Khoo (cover)"
 ]
 },
 {
@@ -24392,7 +24392,7 @@
 },
 {
 "school": "The Manor LDN",
-"class_name": "Pop Up// Artist Class - Commercial Choreography",
+"class_name": "Pop Up// Artist Class - Commercial Choreography with Selina Chrysostomou",
 "style_raw": "Choreography",
 "level_raw": "Advanced",
 "date": "2026-10-02",
@@ -24410,13 +24410,13 @@
 "drop_in_or_course": "Event / pop-up",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
-"description": "In this class, you’ll learn the official choreography from the music video “Don’t Rush Me”, by UK artist, Sissy Ford.\r\nThis will be a partnering class, come with a friend or be partnered with someone new in class!\r\nThis class will be high energy, and a safe environment to work on dynamics, musicality, and partnering.\r\nYou will also have a chance to be seen by the artist, as Sissy Ford will join us at the end of class as well.\r\nOptional filming!",
+"description": "In this class, you’ll learn the official choreography from the music video “Don’t Rush Me”, by UK artist, Sissy Ford.This will be a partnering class, come with a friend or be partnered with someone new in class!This class will be high energy, and a safe environment to work on dynamics, musicality, and partnering.You will also have a chance to be seen by the artist, as Sissy Ford will join us at the end of class as well.Optional filming!",
 "cancelled": false,
 "level_group": "Advanced",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "teachers": [
 "Selina Chrysostomou"
 ]
