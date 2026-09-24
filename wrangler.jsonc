@@ -19,5 +19,13 @@
     }
   ],
 
+  // Attaching the domain here means the deploy provisions it and writes the DNS,
+  // so there is nothing to click in the dashboard. The zone must sit in the same
+  // Cloudflare account, which it does, being registered there.
+  "routes": [
+    { "pattern": "dancetimetable.com", "custom_domain": true },
+    { "pattern": "www.dancetimetable.com", "custom_domain": true }
+  ],
+
   "observability": { "enabled": true }
 }
