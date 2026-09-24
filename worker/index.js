@@ -333,6 +333,12 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
+    // The timetable gets an address of its own, like every other tab, while the
+    // bare domain keeps serving it for anyone who just types the name.
+    if (url.pathname === "/timetable" || url.pathname === "/timetable/") {
+      return env.ASSETS.fetch(new Request(new URL("/", url), request));
+    }
+
     // Everything that is not the cover-group API is a file in site/.
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
 
