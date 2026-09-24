@@ -333,12 +333,6 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // One canonical address: www sends you to the bare domain.
-    if (url.hostname.startsWith("www.")) {
-      url.hostname = url.hostname.slice(4);
-      return Response.redirect(url.toString(), 301);
-    }
-
     // Everything that is not the cover-group API is a file in site/.
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
 
