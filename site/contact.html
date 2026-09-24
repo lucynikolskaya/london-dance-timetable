@@ -66,8 +66,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .prose a{color:var(--ink)}
 .prose a:hover{color:var(--accent)}
 .prose ul{margin:0 0 16px;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;max-width:66ch}
-.prose li{display:flex;gap:11px;line-height:1.55}
-.prose li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);flex:0 0 auto;margin-top:9px}
+.prose li{display:block;position:relative;padding-left:19px;line-height:1.55}
+.prose li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--lime)}
 .prose li b{font-weight:600}
 .lead{font-size:clamp(17px,2.2vw,19px);color:var(--muted);max-width:60ch;line-height:1.55}
 .panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:10px;padding:16px 18px;margin:22px 0;max-width:66ch}

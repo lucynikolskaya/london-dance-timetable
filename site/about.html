@@ -66,8 +66,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .prose a{color:var(--ink)}
 .prose a:hover{color:var(--accent)}
 .prose ul{margin:0 0 16px;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;max-width:66ch}
-.prose li{display:flex;gap:11px;line-height:1.55}
-.prose li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);flex:0 0 auto;margin-top:9px}
+.prose li{display:block;position:relative;padding-left:19px;line-height:1.55}
+.prose li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--lime)}
 .prose li b{font-weight:600}
 .lead{font-size:clamp(17px,2.2vw,19px);color:var(--muted);max-width:60ch;line-height:1.55}
 .panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:10px;padding:16px 18px;margin:22px 0;max-width:66ch}
@@ -106,45 +106,57 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 
 <main class="wrap">
   <div class="prose">
-    <p class="lead">A non-commercial project that puts the drop-in dance timetables of nine London schools on one page, so you do not have to open nine websites to find out what is on tonight.</p>
+    <p class="lead">A non-commercial project, made because working out where to dance tonight meant opening one London dance school website after another. It gathers the timetables of nine schools in one place and refreshes them automatically.</p>
 
     <div class="facts">
-      <div><b>906</b><span>classes listed</span></div>
+      <div><b id="n-classes">&mdash;</b><span>classes listed</span></div>
       <div><b>9</b><span>London schools</span></div>
-      <div><b>399</b><span>teachers named</span></div>
+      <div><b id="n-teachers">&mdash;</b><span>teachers named</span></div>
       <div><b>2h</b><span>refresh cycle</span></div>
     </div>
 
-    <h2>Why it exists</h2>
-    <p>Working out where to dance on a given evening meant opening Pineapple, then Danceworks, then The Manor, then five more, each with its own layout and its own idea of what &ldquo;beginner&rdquo; means. This started as a tool for one person and turned into something worth sharing.</p>
+    <h2>The schools</h2>
+    <p>Pineapple Dance Studios, Danceworks, The Manor LDN and its beginner programme MVMT, Base Dance Studios, XY Studio, Studio 808, K-pop in London, DGC Dance and Lumix.</p>
+    <p>If your school is not here and you would like it to be, or you would rather it was not, <a href="./contact.html">say so</a>.</p>
 
-    <h2>Where the classes come from</h2>
-    <p>Every class is read automatically from the school&rsquo;s own booking page, the same page you would look at yourself. Nothing is typed in by hand and nothing is invented. The timetable refreshes every two hours.</p>
+    <h2>How the timetable works</h2>
     <ul>
-      <li><b>Styles and levels stay in the school&rsquo;s own words.</b> A class called &ldquo;Heel&rsquo;ography, Beg/Int&rdquo; still says that. The filter groups sit alongside those words, they do not replace them.</li>
-      <li><b>Schools publish different distances ahead.</b> Pineapple and Danceworks show about a week, others two to three. A quiet day usually means &ldquo;not published yet&rdquo;, and the page says so.</li>
-      <li><b>Prices and times can change after we read them.</b> The school&rsquo;s page is always the last word.</li>
+      <li><b>Everything is in time order.</b> Pick a day, and the classes run from morning to night, whichever school they belong to.</li>
+      <li><b>Every class is read from the school&rsquo;s own booking page</b>, the same page you would open yourself, and refreshed every two hours. Nothing is typed in by hand and nothing is invented.</li>
+      <li><b>Styles and levels stay in the school&rsquo;s own words.</b> A class called &ldquo;Heel&rsquo;ography, Beg/Int&rdquo; still says that. My filter groups sit alongside those words rather than replacing them.</li>
+      <li><b>Schools publish different distances ahead.</b> Pineapple and Danceworks show about a week, the others two to three. A thin day usually means &ldquo;not published yet&rdquo;, not &ldquo;nothing on&rdquo;, and the page says which schools are missing.</li>
     </ul>
 
+    <h2>About the Book button</h2>
+    <p>It takes you as far as the school&rsquo;s booking system allows, and that varies. For Pineapple, Danceworks, XY Studio, Studio 808, K-pop in London, DGC and Lumix it opens the exact class you picked. For Base and The Manor it opens their own timetable page, and you find the class there, because their platforms do not offer a link to a single class.</p>
+    <p>I know the second kind is a little more work. I hope the timetable still earns its place by showing you the whole picture in one go, so that choosing is easy and only the last click takes any effort.</p>
+
     <h2>Nothing is sold here</h2>
-    <p><b>Book</b> goes straight to the school&rsquo;s own booking page, at the school&rsquo;s own price. There is no commission, no markup, no account to create and no payment taken on this site. We are not an agent for any school and we are not part of any group formed on the cover-group board.</p>
+    <p><b>Book</b> always goes to the school, at the school&rsquo;s own price. No commission, no markup, no account to create, no payment taken on this site. I am not an agent for any school and not part of any group formed on the cover-group board.</p>
 
     <h2>What else is on the site</h2>
     <ul>
-      <li><b>Find your dance group</b> is a noticeboard for people looking to learn or film a cover together. People post, people join, and they carry on in Instagram DMs.</li>
+      <li><b>Find your dance group</b> is a noticeboard for people looking to learn or film a cover together. You post, people join, and you carry on in Instagram DMs.</li>
       <li><b>Studios for rent</b> is a hand-collected list of London rehearsal studios with room sizes and hourly prices, linking to each studio&rsquo;s own booking page.</li>
-      <li><b>Saved</b> keeps the classes you star. They live in your browser only.</li>
-      <li><b>Dance Buddy</b> is a chat that searches the timetable and highlights what it recommends on the page.</li>
+      <li><b>Saved</b> keeps the classes you star. They stay in your browser, and stay on that page until you remove them.</li>
+      <li><b>Dance Buddy</b> is a chat that searches the timetable and highlights what it suggests on the page behind it.</li>
     </ul>
+
+    <h2>Tell me what would make this better</h2>
+    <div class="panel">
+      <p><b>I would genuinely like your feedback.</b> What you could not find, what was confusing, a filter that is missing, a school you wish was here, anything that made you close the tab.</p>
+      <p>This is a personal, non-profit effort, built in evenings rather than by a team. That means it is rough in places, and it also means a good suggestion can be live the same week. <a href="./contact.html">Write to me</a> or email <a href="mailto:hello@dancetimetable.com?subject=London%20Dance%20Timetable">hello@dancetimetable.com</a>.</p>
+      <p>I love London&rsquo;s dance community and I would like to give something back to it. That is the whole motive here.</p>
+    </div>
 
     <h2>Teachers and schools</h2>
     <div class="panel">
-      <p><b>If anything here is wrong, we will fix it.</b> A misspelled name, the wrong level, an Instagram link you would rather not have listed, a class that is not yours.</p>
-      <p>Tell us on the <a href="./contact.html">contact page</a>, or email <a href="mailto:hello@dancetimetable.com?subject=London%20Dance%20Timetable">hello@dancetimetable.com</a>. It will be corrected, usually the same day. Removal requests are honoured without argument and without asking why.</p>
+      <p><b>If anything here is wrong, I will fix it.</b> A misspelled name, the wrong level, an Instagram link you would rather not have listed, a class that is not yours.</p>
+      <p>Tell me on the <a href="./contact.html">contact page</a>, or email <a href="mailto:hello@dancetimetable.com?subject=London%20Dance%20Timetable">hello@dancetimetable.com</a>. It will be corrected, usually the same day. Removal requests are honoured without argument and without asking why.</p>
     </div>
 
-    <h2>What we do not do</h2>
-    <p>We do not review, rate or rank anyone. We do not take bookings or payments. We do not sell data, run adverts or share anything about who visits. There are no tracking cookies on this site.</p>
+    <h2>What I do not do</h2>
+    <p>I do not review, rate or rank anyone. I take no bookings and no payments. I do not sell data, run adverts or share anything about who visits, and there are no tracking cookies on this site.</p>
   </div>
 
   <div class="foot">
@@ -152,3 +164,17 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     <p class="sitelinks"><a href="./">Back to the timetable</a> <span aria-hidden="true">&middot;</span> <a href="./contact.html">Contact</a></p>
   </div>
 </main>
+
+<script>
+/* The counts come from the same file the timetable reads, so they never go stale. */
+(async () => {
+  try {
+    const d = await (await fetch("classes.json", { cache: "no-store" })).json();
+    const teachers = new Set(d.classes.map(c => c.teacher).filter(Boolean));
+    document.getElementById("n-classes").textContent = d.classes.length;
+    document.getElementById("n-teachers").textContent = teachers.size;
+  } catch {
+    // leave the dashes rather than show a number that might be wrong
+  }
+})();
+</script>
