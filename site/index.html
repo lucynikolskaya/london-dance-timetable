@@ -35,6 +35,10 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .tabs a{font-size:13.5px;font-weight:500;text-decoration:none;color:#A8A79C;white-space:nowrap;padding-block:12px;border-bottom:2.5px solid transparent;transition:color .15s}
 .tabs a:hover{color:var(--bar-ink)}
 .tabs a[aria-current]{color:var(--bar-ink);border-bottom-color:var(--lime)}
+.tabs a{display:inline-flex;align-items:center;gap:6px}
+.tabs .hrt{width:14px;height:14px;fill:currentColor;flex:0 0 auto}
+.tabs a[aria-current] .hrt{fill:var(--lime)}
+
 @media (max-width:560px){
   .topbar .wrap{min-height:0;padding-block:4px}
   .wordmark{font-size:19px;padding-block:9px}
@@ -279,7 +283,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
     <a href="./" aria-current="page">All classes timetable</a>
     <a href="./groups.html">Find your dance group</a>
     <a href="./studios.html">Studios for rent</a>
-    <a href="./saved.html">Saved</a>
+    <a href="./saved.html"><svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.35-1.24C5.9 14.86 3 12.22 3 8.93 3 6.3 5.07 4.25 7.7 4.25c1.5 0 2.95.7 3.9 1.8.95-1.1 2.4-1.8 3.9-1.8 2.63 0 4.7 2.05 4.7 4.68 0 3.29-2.9 5.93-7.65 10.13z"/></svg>Saved</a>
   </nav>
 </div></header>
 
@@ -364,10 +368,26 @@ const HORIZON={};   // school -> last date it has published, so a thin day can b
 let showKids=false;
 // Identifies a class by what it is, so it survives the timetable being rebuilt.
 function keyOf(r){ return [r.school,r.date,r.start_time,r.class_name].join("|"); }
-let saved=new Set((load("ldt.saved",[])||[]).filter(k=>typeof k==="string"));  // positional ids from the old scheme are dropped
+// A saved class keeps its own copy of the details. The timetable only holds a
+// rolling two weeks, so without this a starred class would vanish once its date
+// fell out of the window; with it, it stays until the viewer removes it.
+const SNAP=["school","date","start_time","end_time","class_name","style_raw","level_raw","level_group",
+            "teacher","venue","postcode","price","booking_url","duration_min"];
+function snapshot(r){ const o={k:keyOf(r),saved_at:new Date().toISOString()}; for(const f of SNAP) o[f]=r[f]; return o; }
+let saved=(()=>{                                     // older versions stored bare keys; keep them
+  const m=new Map();
+  for(const e of (load("ldt.saved",[])||[])){
+    if(typeof e==="string") m.set(e,{k:e});
+    else if(e&&typeof e.k==="string") m.set(e.k,e);
+  }
+  return m;
+})();
 
 let savedOnly=false;
-function toggleSaved(k){ saved.has(k)?saved.delete(k):saved.add(k); save("ldt.saved",[...saved]); }
+function toggleSaved(r){
+  if(saved.has(r._key)) saved.delete(r._key); else saved.set(r._key,snapshot(r));
+  save("ldt.saved",[...saved.values()].slice(-500));   // plenty, and keeps one browser's store small
+}
 
 function load(key,def){try{const v=localStorage.getItem(key);return v?JSON.parse(v):def}catch(e){return def}}
 function save(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch(e){}}
@@ -669,7 +689,7 @@ function renderList(){
       <button class="fav" aria-pressed="${isSaved}" aria-label="${isSaved?"Remove from saved":"Save this class"}" title="${isSaved?"Saved":"Save"}">${HEART}</button>
       ${r.booking_url?`<a class="book" href="${esc(r.booking_url)}" target="_blank" rel="noopener">Book \u2192</a>`:`<span class="book na">At the door</span>`}`;
     el.querySelector(".fav").addEventListener("click",ev=>{
-      toggleSaved(r._key);
+      toggleSaved(r);
       const b=ev.currentTarget, on=saved.has(r._key);
       b.setAttribute("aria-pressed",String(on));
       b.setAttribute("aria-label",on?"Remove from saved":"Save this class");

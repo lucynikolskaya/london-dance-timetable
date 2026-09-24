@@ -34,6 +34,10 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .tabs a{font-size:13.5px;font-weight:500;text-decoration:none;color:#A8A79C;white-space:nowrap;padding-block:12px;border-bottom:2.5px solid transparent;transition:color .15s}
 .tabs a:hover{color:var(--bar-ink)}
 .tabs a[aria-current]{color:var(--bar-ink);border-bottom-color:var(--lime)}
+.tabs a{display:inline-flex;align-items:center;gap:6px}
+.tabs .hrt{width:14px;height:14px;fill:currentColor;flex:0 0 auto}
+.tabs a[aria-current] .hrt{fill:var(--lime)}
+
 @media (max-width:560px){
   .topbar .wrap{min-height:0;padding-block:4px}
   .wordmark{font-size:19px;padding-block:9px}
@@ -111,7 +115,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     <a href="./">All classes timetable</a>
     <a href="./groups.html">Find your dance group</a>
     <a href="./studios.html">Studios for rent</a>
-    <a href="./saved.html" aria-current="page">Saved</a>
+    <a href="./saved.html" aria-current="page"><svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.35-1.24C5.9 14.86 3 12.22 3 8.93 3 6.3 5.07 4.25 7.7 4.25c1.5 0 2.95.7 3.9 1.8.95-1.1 2.4-1.8 3.9-1.8 2.63 0 4.7 2.05 4.7 4.68 0 3.29-2.9 5.93-7.65 10.13z"/></svg>Saved</a>
   </nav>
 </div></header>
 
@@ -130,7 +134,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   <p class="note" id="note"></p>
   <div id="list"></div>
   <div class="foot">
-    <p>Saved classes live in this browser only. They are not sent anywhere and will not follow you to another phone or laptop, and clearing your site data clears them. Prices and times can still change, so the school&rsquo;s own page is always the last word.</p>
+    <p>Saved classes live in this browser only. They are not sent anywhere and will not follow you to another phone or laptop, and clearing your site data clears them. Everything you star stays here until you remove it, including classes that have already happened and ones that have since dropped off the timetable. Prices and times can change, so the school&rsquo;s own page is always the last word.</p>
     <p class="sitelinks"><a href="./about.html">About this project</a> <span aria-hidden="true">&middot;</span> <a href="./contact.html">Contact</a></p>
   </div>
 </main>
@@ -149,12 +153,21 @@ const MON = ["January","February","March","April","May","June","July","August","
 /* The same key the timetable saves under: what the class is, not where it sat. */
 const keyOf = r => [r.school, r.date, r.start_time, r.class_name].join("|");
 
+/* Each saved class carries its own copy of the details, so it stays here even
+   after its date drops out of the timetable's rolling two-week window. Older
+   versions stored bare keys; those still work, they just have less to show. */
 function readSaved() {
-  try { return new Set((JSON.parse(localStorage.getItem("ldt.saved") || "[]") || []).filter(k => typeof k === "string")); }
-  catch { return new Set(); }
+  const m = new Map();
+  try {
+    for (const e of (JSON.parse(localStorage.getItem("ldt.saved") || "[]") || [])) {
+      if (typeof e === "string") m.set(e, { k: e });
+      else if (e && typeof e.k === "string") m.set(e.k, e);
+    }
+  } catch {}
+  return m;
 }
-function writeSaved(set) {
-  try { localStorage.setItem("ldt.saved", JSON.stringify([...set])); } catch {}
+function writeSaved(map) {
+  try { localStorage.setItem("ldt.saved", JSON.stringify([...map.values()])); } catch {}
 }
 
 /* London's today, whatever the device clock is set to. */
@@ -191,17 +204,21 @@ function render() {
     return;
   }
 
-  const rows = DATA.classes.filter(r => saved.has(keyOf(r)));
-  const found = new Set(rows.map(keyOf));
-  const missing = [...saved].filter(k => !found.has(k));
-  const upcoming = rows.filter(r => r.date >= today).sort((a, b) => a.date.localeCompare(b.date) || a.start_time.localeCompare(b.start_time));
-  const past = rows.filter(r => r.date < today);
+  // The live timetable is fresher, so prefer it; fall back to the stored copy.
+  const live = new Map(DATA.classes.map(r => [keyOf(r), r]));
+  const rows = [...saved.values()].map(snap => {
+    const r = live.get(snap.k);
+    return r ? Object.assign({}, r, { _live: true }) : Object.assign({}, snap, { _live: false });
+  }).filter(r => r.date);
+
+  const upcoming = rows.filter(r => r.date >= today)
+    .sort((a, b) => a.date.localeCompare(b.date) || String(a.start_time).localeCompare(String(b.start_time)));
+  const past = rows.filter(r => r.date < today)
+    .sort((a, b) => b.date.localeCompare(a.date) || String(a.start_time).localeCompare(String(b.start_time)));
 
   $("#count").textContent = saved.size + (saved.size === 1 ? " class saved" : " classes saved");
-  $("#note").innerHTML = missing.length
-    ? esc(missing.length) + (missing.length === 1 ? " saved class is" : " saved classes are") +
-      " no longer on the timetable. A school may have removed it, or it may simply have dropped out of the two-week window. " +
-      '<button type="button" id="tidy" style="background:none;border:0;padding:0;font:inherit;color:var(--ink);text-decoration:underline;cursor:pointer">Clear those</button>'
+  $("#note").textContent = past.length
+    ? "Classes you have already been to stay here until you remove them."
     : "";
 
   let html = "";
@@ -216,14 +233,12 @@ function render() {
     html += "</div>";
   }
   if (past.length) {
-    html += '<div class="dayhead">Already happened <span>' + past.length + "</span></div><div class=\"rows\">";
-    for (const r of past.sort((a, b) => b.date.localeCompare(a.date))) html += rowHTML(r, true);
+    html += '<div class="dayhead">Already happened <span>' + past.length +
+            (past.length === 1 ? " class" : " classes") + "</span></div><div class=\"rows\">";
+    for (const r of past) html += rowHTML(r, true);
     html += "</div>";
   }
   list.innerHTML = html;
-
-  const tidy = $("#tidy");
-  if (tidy) tidy.addEventListener("click", () => { const s = readSaved(); missing.forEach(k => s.delete(k)); writeSaved(s); render(); });
 
   for (const b of list.querySelectorAll(".drop"))
     b.addEventListener("click", () => { const s = readSaved(); s.delete(b.dataset.k); writeSaved(s); render(); });
@@ -236,13 +251,15 @@ function rowHTML(r, gone) {
   return '<article class="row' + (gone ? " gone" : "") + '">' +
     '<div class="t">' + time + (r.duration_min ? "<small>" + r.duration_min + " min</small>" : "") + "</div>" +
     '<div class="main"><div class="nm">' + (styleDiffers ? '<span class="sty">' + esc(r.style_raw) + " · </span>" : "") +
-      esc(r.class_name) + (gone ? '<span class="tagpast">past</span>' : "") + "</div>" +
+      esc(r.class_name) + (gone ? '<span class="tagpast">past</span>' : "") +
+      (!gone && !r._live ? '<span class="tagpast">off the timetable</span>' : "") + "</div>" +
       '<div class="who">' + [r.teacher ? esc(r.teacher) : "", esc(r.level_raw || r.level_group)].filter(Boolean).join(" · ") + "</div></div>" +
     '<div class="place"><b>' + esc(SCHOOL_SHORT[r.school] || r.school) + "</b>" + esc(r.venue || "") + "</div>" +
     priceHTML(r) +
     '<button class="drop" data-k="' + esc(keyOf(r)) + '" title="Remove from saved" aria-label="Remove from saved">' + HEART + "</button>" +
-    (r.booking_url ? '<a class="book" href="' + esc(r.booking_url) + '" target="_blank" rel="noopener">Book →</a>'
-                   : '<span class="book na">At the door</span>') +
+    (gone ? '<span class="book na">Been and gone</span>'
+          : r.booking_url ? '<a class="book" href="' + esc(r.booking_url) + '" target="_blank" rel="noopener">Book →</a>'
+                          : '<span class="book na">At the door</span>') +
     "</article>";
 }
 
