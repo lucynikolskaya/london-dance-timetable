@@ -22,6 +22,10 @@
   // Attaching the domain here means the deploy provisions it and writes the DNS,
   // so there is nothing to click in the dashboard. The zone must sit in the same
   // Cloudflare account, which it does, being registered there.
+  // Declaring routes turns the workers.dev address off unless this says otherwise,
+  // and links to it are already out in the world.
+  "workers_dev": true,
+
   "routes": [
     { "pattern": "dancetimetable.com", "custom_domain": true },
     { "pattern": "www.dancetimetable.com", "custom_domain": true }
