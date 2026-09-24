@@ -285,6 +285,50 @@ async function danceBuddy(request, env) {
   return json({ content: data.content || [], stop_reason: data.stop_reason });
 }
 
+/* ---- contact form ----------------------------------------------------
+   Messages land in the database rather than an inbox, because the project has
+   no mail server yet. Lucy reads them on the contact page with the admin key. */
+
+const SUBJECTS = ["correction", "removal", "school", "other"];
+
+async function postMessage(request, env) {
+  let body;
+  try { body = await request.json(); } catch { return bad("Could not read the form."); }
+
+  if (cleanText(body.website, 100)) return json({ ok: true });   // a bot filled the hidden field
+
+  const name = cleanText(body.name, 80);
+  const email = cleanText(body.email, 160);
+  const text = cleanText(body.body, 4000);
+  const subject = SUBJECTS.includes(body.subject) ? body.subject : "other";
+
+  if (!name) return bad("Please give a name we can reply to.");
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) return bad("That email address does not look right.");
+  if (text.length < 10) return bad("Please say a little more, so the message is worth answering.");
+
+  const ip = request.headers.get("cf-connecting-ip") || "anon";
+  const id = await hashIP(ip, env.ADMIN_KEY || "ldt");
+  const day = nowISO().slice(0, 10);
+  if (!(await bump(env, `msg:${id}:${day}`, 5)))
+    return json({ error: "You have sent a few messages today already. Email instead if it is urgent.", code: "rate_limited" }, 429);
+
+  await env.DB.prepare(
+    `INSERT INTO messages (id, name, email, subject, body, created_at) VALUES (?,?,?,?,?,?)`
+  ).bind(newId() + newId().slice(0, 4), name, email, subject, text, nowISO()).run();
+
+  return json({ ok: true }, 201);
+}
+
+async function listMessages(request, env) {
+  if (!env.ADMIN_KEY || request.headers.get("x-admin-key") !== env.ADMIN_KEY)
+    return bad("Not for you.", 403);
+  const { results } = await env.DB.prepare(
+    `SELECT id, name, email, subject, body, created_at, handled
+       FROM messages ORDER BY created_at DESC LIMIT 200`
+  ).all();
+  return json({ messages: results });
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -297,6 +341,12 @@ export default {
 
     try {
       const method = request.method;
+
+      if (url.pathname === "/api/contact") {
+        if (method === "POST") return await postMessage(request, env);
+        if (method === "GET") return await listMessages(request, env);
+        return bad("Method not allowed.", 405);
+      }
 
       if (url.pathname === "/api/buddy") {
         if (method !== "POST") return bad("Method not allowed.", 405);

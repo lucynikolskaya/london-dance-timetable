@@ -102,6 +102,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 }
 .foot{padding-block:26px 60px;font-size:12.5px;color:var(--muted);line-height:1.6;max-width:70ch}
 .foot a{color:var(--ink)}
+.sitelinks{margin-top:14px;font-size:13px}
+.sitelinks a{color:var(--ink);text-underline-offset:3px}
+.sitelinks a:hover{color:var(--accent)}
+.sitelinks span{color:var(--muted);margin-inline:4px}
+
 </style>
 
 <header class="topbar"><div class="wrap">
@@ -110,13 +115,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     <a href="./">All classes timetable</a>
     <a href="./groups.html">Find your dance group</a>
     <a href="./studios.html" aria-current="page">Studios for rent</a>
+    <a href="./saved.html">Saved</a>
   </nav>
 </div></header>
 
 <section class="hero" style="--shift:0">
   <div class="wrap">
-    <h1>Rehearse somewhere</h1>
-    <p>What London studios charge by the hour</p>
+    <h1>Find your studio</h1>
+    <p>London studios with prices, straight through to their own booking pages</p>
   </div>
 </section>
 
@@ -209,7 +215,6 @@ for (const b of document.querySelectorAll(".sorts button"))
   }
   render();
   $("#foot").innerHTML = `<p>${esc(DATA.note)}</p>
-    <p>Nothing here is a booking. Every link goes to the studio's own page, and you book and pay there. If a price is wrong or your studio should be listed, email
-    <a href="mailto:hello@everyclasslondon.com?subject=Studio%20hire%20list">hello@everyclasslondon.com</a>.</p>`;
+    <p>Nothing here is a booking. Every link goes to the studio's own page, and you book and pay there. If a price is wrong or your studio should be listed, the <a href="./contact.html">contact page</a>.</p>` + `<p class=\"sitelinks\"><a href=\"./about.html\">About this project</a> <span aria-hidden=\"true\">&middot;</span> <a href=\"./contact.html\">Contact</a></p>`;
 })();
 </script>

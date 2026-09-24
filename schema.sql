@@ -40,3 +40,15 @@ CREATE TABLE IF NOT EXISTS rate (
   n       INTEGER NOT NULL DEFAULT 0,
   seen_at TEXT NOT NULL
 );
+
+-- Messages left on the contact page. Read from the page itself with the admin key.
+CREATE TABLE IF NOT EXISTS messages (
+  id         TEXT PRIMARY KEY,
+  name       TEXT NOT NULL,
+  email      TEXT NOT NULL,
+  subject    TEXT NOT NULL,          -- correction | removal | school | other
+  body       TEXT NOT NULL,
+  created_at TEXT NOT NULL,
+  handled    INTEGER NOT NULL DEFAULT 0
+);
+CREATE INDEX IF NOT EXISTS idx_messages_new ON messages(handled, created_at DESC);

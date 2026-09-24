@@ -1,0 +1,257 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Saved Classes</title>
+<meta name="description" content="The London dance classes you starred, kept in this browser.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+/* Same single-theme light palette as the timetable. */
+:root{color-scheme:light;
+  --bg:#F2EFE4; --surface:#FBF9F2; --ink:#14140F; --muted:#6C6A5E; --line:#DED9C7; --line-strong:#C3BDA8;
+  --bar:#141410; --bar-ink:#F6F4EA;
+  --lime:#C8F24E; --lime-ink:#14140F;
+  --accent:#D8215C;
+  --chip:#E7E3D4; --chip-on:#14140F; --chip-on-ink:#F6F4EA;
+  --book:#14140F; --book-ink:#C8F24E;
+  --display:"Anton","Arial Narrow",Impact,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip;max-width:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1260px;margin:0 auto;padding-inline:20px}
+@media (max-width:560px){.wrap{padding-inline:16px}}
+
+.topbar{position:sticky;top:0;z-index:30;background:var(--bar);color:var(--bar-ink);padding-top:env(safe-area-inset-top,0px)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
+.wordmark{font-family:var(--display);font-size:23px;letter-spacing:.015em;text-transform:uppercase;text-decoration:none;line-height:1;display:inline-flex;align-items:center;gap:7px;padding-block:12px}
+.wordmark i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:inline-block;font-style:normal}
+.tabs{display:flex;gap:22px;align-items:center;padding-bottom:2px}
+.tabs a{font-size:13.5px;font-weight:500;text-decoration:none;color:#A8A79C;white-space:nowrap;padding-block:12px;border-bottom:2.5px solid transparent;transition:color .15s}
+.tabs a:hover{color:var(--bar-ink)}
+.tabs a[aria-current]{color:var(--bar-ink);border-bottom-color:var(--lime)}
+@media (max-width:560px){
+  .topbar .wrap{min-height:0;padding-block:4px}
+  .wordmark{font-size:19px;padding-block:9px}
+  /* three tabs do not fit a phone's width, so the row scrolls sideways */
+  .tabs{gap:18px;width:100%;border-top:1px solid #2A2A22;overflow-x:auto;scrollbar-width:none;
+    margin-inline:-16px;padding-inline:16px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
+}
+.hero{--shift:2%;position:relative;background:var(--bar);color:var(--bar-ink);overflow:hidden;isolation:isolate}
+.hero img{position:absolute;top:0;bottom:0;left:var(--shift);width:100%;height:100%;object-fit:cover;object-position:50% 46%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,var(--bar) 0%,var(--bar) 30%,rgba(20,20,16,.82) 45%,rgba(20,20,16,.30) 66%,rgba(20,20,16,.05) 100%)}
+.hero .wrap{position:relative;padding-block:clamp(18px,3.1vw,38px)}
+.hero h1{font-family:var(--display);font-size:clamp(30px,5.2vw,56px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin:0;max-width:11ch;text-wrap:balance}
+.hero p{margin:8px 0 0;font-size:clamp(14px,1.5vw,17px);color:#D7D5C8;max-width:34ch}
+@media (max-width:560px){
+  .hero img{left:0;right:0;object-position:50% 35%}
+  .hero::after{background:linear-gradient(170deg,rgba(20,20,16,.94) 0%,rgba(20,20,16,.80) 55%,rgba(20,20,16,.62) 100%)}
+  .hero h1{max-width:none}
+}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;padding-block:24px 6px}
+.bar h2{font-family:var(--display);font-size:clamp(20px,2.6vw,26px);text-transform:uppercase;letter-spacing:.02em;margin:0}
+.bar .count{font-size:13px;color:var(--muted);margin-left:auto}
+.note{font-size:13px;color:var(--muted);line-height:1.55;max-width:66ch;margin:0 0 6px}
+.note a{color:var(--ink)}
+
+.dayhead{font-family:var(--display);font-size:clamp(18px,2.4vw,22px);text-transform:uppercase;letter-spacing:.02em;
+  margin:26px 0 0;padding-bottom:7px;border-bottom:1.5px solid var(--ink)}
+.dayhead span{font-family:var(--body);font-size:13px;font-weight:400;color:var(--muted);text-transform:none;letter-spacing:0;margin-left:9px}
+.rows{display:flex;flex-direction:column}
+.row{display:grid;grid-template-columns:118px minmax(0,1fr) minmax(130px,190px) 66px 34px auto;gap:6px 16px;
+  padding-block:14px;border-bottom:1px solid var(--line);align-items:center}
+.row.gone{opacity:.55}
+.t{font-family:var(--cond);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.t small{display:block;font-family:var(--body);font-weight:400;font-size:11px;color:var(--muted);margin-top:3px}
+.nm{font-size:15.5px;font-weight:700;line-height:1.3}
+.nm .sty{font-weight:400;color:var(--muted)}
+.who{font-size:13px;color:var(--muted);margin-top:2px}
+.place{font-size:13px;color:var(--muted)}
+.place b{display:block;color:var(--ink);font-weight:500}
+.price{font-family:var(--cond);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.price .na{font-family:var(--body);font-weight:400;font-size:11px;color:var(--muted);display:block;line-height:1.3}
+.drop{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;color:var(--accent)}
+.drop:hover{background:var(--chip)}
+.drop svg{width:19px;height:19px;fill:currentColor}
+.book{display:inline-flex;align-items:center;gap:7px;background:var(--book);color:var(--book-ink);border-radius:8px;
+  padding:10px 17px;font-weight:700;font-size:13.5px;text-decoration:none;white-space:nowrap}
+.book:hover{background:#2C2C22}
+.book.na{background:transparent;color:var(--muted);border:1px dashed var(--line-strong);font-weight:500}
+.tagpast{font-size:11px;border-radius:999px;padding:2px 8px;background:var(--chip);color:var(--muted);margin-left:8px;white-space:nowrap}
+@media (max-width:820px){
+  .row{grid-template-columns:76px minmax(0,1fr) auto;gap:4px 12px;align-items:start;padding-block:14px}
+  .t{grid-row:1}.main{grid-column:2;grid-row:1}
+  .place{grid-column:2;grid-row:2;margin-top:6px}
+  .price{grid-column:3;grid-row:1;text-align:right}
+  .drop{grid-column:3;grid-row:2;justify-self:end}
+  .book{grid-column:2/-1;grid-row:3;justify-self:start;margin-top:9px;padding:9px 15px}
+}
+.state{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:32px 20px;text-align:center;color:var(--muted);font-size:14.5px;line-height:1.6;margin-top:18px}
+.state b{color:var(--ink);display:block;font-family:var(--display);font-size:22px;text-transform:uppercase;letter-spacing:.02em;margin-bottom:8px}
+.state .go{display:inline-block;margin-top:14px;background:var(--book);color:var(--book-ink);border-radius:8px;padding:10px 18px;font-weight:700;font-size:13.5px;text-decoration:none}
+.foot{padding-block:26px 60px;font-size:12.5px;color:var(--muted);line-height:1.6;max-width:70ch}
+.foot a{color:var(--ink)}
+.sitelinks{margin-top:14px;font-size:13px}
+.sitelinks a{color:var(--ink);text-underline-offset:3px}
+.sitelinks a:hover{color:var(--accent)}
+.sitelinks span{color:var(--muted);margin-inline:4px}
+
+</style>
+
+<header class="topbar"><div class="wrap">
+  <a class="wordmark" href="./">London Dance Timetable<i></i></a>
+  <nav class="tabs">
+    <a href="./">All classes timetable</a>
+    <a href="./groups.html">Find your dance group</a>
+    <a href="./studios.html">Studios for rent</a>
+    <a href="./saved.html" aria-current="page">Saved</a>
+  </nav>
+</div></header>
+
+<section class="hero" style="--shift:0">
+  <div class="wrap">
+    <h1>Your saved classes</h1>
+    <p>Everything you starred on the timetable</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="bar">
+    <h2>Saved</h2>
+    <span class="count" id="count"></span>
+  </div>
+  <p class="note" id="note"></p>
+  <div id="list"></div>
+  <div class="foot">
+    <p>Saved classes live in this browser only. They are not sent anywhere and will not follow you to another phone or laptop, and clearing your site data clears them. Prices and times can still change, so the school&rsquo;s own page is always the last word.</p>
+    <p class="sitelinks"><a href="./about.html">About this project</a> <span aria-hidden="true">&middot;</span> <a href="./contact.html">Contact</a></p>
+  </div>
+</main>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+const SCHOOL_SHORT = {"Pineapple Dance Studios":"Pineapple","Danceworks":"Danceworks","The Manor LDN":"The Manor",
+  "MVMT (The Manor LDN)":"MVMT","Base Dance Studios":"Base","XY Studio":"XY Studio","Studio 808":"Studio 808",
+  "K-pop in London":"K-pop in London","DGC Dance":"DGC","Lumix (LUM3X)":"Lumix"};
+const DOW = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const MON = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+
+/* The same key the timetable saves under: what the class is, not where it sat. */
+const keyOf = r => [r.school, r.date, r.start_time, r.class_name].join("|");
+
+function readSaved() {
+  try { return new Set((JSON.parse(localStorage.getItem("ldt.saved") || "[]") || []).filter(k => typeof k === "string")); }
+  catch { return new Set(); }
+}
+function writeSaved(set) {
+  try { localStorage.setItem("ldt.saved", JSON.stringify([...set])); } catch {}
+}
+
+/* London's today, whatever the device clock is set to. */
+function todayISO() {
+  const p = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London", year: "numeric", month: "2-digit", day: "2-digit" })
+    .formatToParts(new Date()).reduce((a, x) => (a[x.type] = x.value, a), {});
+  return p.year + "-" + p.month + "-" + p.day;
+}
+const dayLabel = iso => { const d = new Date(iso + "T12:00:00");
+  return DOW[d.getDay()] + ", " + d.getDate() + " " + MON[d.getMonth()]; };
+
+const money = t => String(t).replace(/£(\d+)\.(\d)(?!\d)/g, (m, a, b) => "£" + a + "." + b + "0");
+function priceHTML(r) {
+  if (!r.price) return '<div class="price"><span class="na">see school</span></div>';
+  const p = money(r.price), m = p.match(/^(£[\d.]+(?:–[\d.]+)?)(.*)$/);
+  if (m) { const note = m[2].trim().replace(/^\(|\)$/g, "").trim();
+    return '<div class="price">' + esc(m[1]) + (note ? '<span class="na">' + esc(note) + "</span>" : "") + "</div>"; }
+  return '<div class="price" style="font-size:13px;font-family:var(--body);font-weight:500">' + esc(p) + "</div>";
+}
+
+const HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.35-1.24C5.9 14.86 3 12.22 3 8.93 3 6.3 5.07 4.25 7.7 4.25c1.5 0 2.95.7 3.9 1.8.95-1.1 2.4-1.8 3.9-1.8 2.63 0 4.7 2.05 4.7 4.68 0 3.29-2.9 5.93-7.65 10.13z"/></svg>';
+
+let DATA = null;
+
+function render() {
+  const saved = readSaved();
+  const list = $("#list"), today = todayISO();
+
+  if (!saved.size) {
+    $("#count").textContent = "";
+    $("#note").textContent = "";
+    list.innerHTML = '<div class="state"><b>Nothing saved yet</b>Tap the heart beside any class on the timetable and it will wait for you here.' +
+      '<br><a class="go" href="./">Go to the timetable →</a></div>';
+    return;
+  }
+
+  const rows = DATA.classes.filter(r => saved.has(keyOf(r)));
+  const found = new Set(rows.map(keyOf));
+  const missing = [...saved].filter(k => !found.has(k));
+  const upcoming = rows.filter(r => r.date >= today).sort((a, b) => a.date.localeCompare(b.date) || a.start_time.localeCompare(b.start_time));
+  const past = rows.filter(r => r.date < today);
+
+  $("#count").textContent = saved.size + (saved.size === 1 ? " class saved" : " classes saved");
+  $("#note").innerHTML = missing.length
+    ? esc(missing.length) + (missing.length === 1 ? " saved class is" : " saved classes are") +
+      " no longer on the timetable. A school may have removed it, or it may simply have dropped out of the two-week window. " +
+      '<button type="button" id="tidy" style="background:none;border:0;padding:0;font:inherit;color:var(--ink);text-decoration:underline;cursor:pointer">Clear those</button>'
+    : "";
+
+  let html = "";
+  if (upcoming.length) {
+    let day = "";
+    html += '<div class="rows">';
+    for (const r of upcoming) {
+      if (r.date !== day) { day = r.date;
+        html += '</div><div class="dayhead">' + esc(dayLabel(day)) + "</div><div class=\"rows\">"; }
+      html += rowHTML(r, false);
+    }
+    html += "</div>";
+  }
+  if (past.length) {
+    html += '<div class="dayhead">Already happened <span>' + past.length + "</span></div><div class=\"rows\">";
+    for (const r of past.sort((a, b) => b.date.localeCompare(a.date))) html += rowHTML(r, true);
+    html += "</div>";
+  }
+  list.innerHTML = html;
+
+  const tidy = $("#tidy");
+  if (tidy) tidy.addEventListener("click", () => { const s = readSaved(); missing.forEach(k => s.delete(k)); writeSaved(s); render(); });
+
+  for (const b of list.querySelectorAll(".drop"))
+    b.addEventListener("click", () => { const s = readSaved(); s.delete(b.dataset.k); writeSaved(s); render(); });
+}
+
+function rowHTML(r, gone) {
+  const norm = x => (x || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const styleDiffers = r.style_raw && !norm(r.class_name).includes(norm(r.style_raw));
+  const time = esc(r.start_time) + (r.end_time ? " – " + esc(r.end_time) : "");
+  return '<article class="row' + (gone ? " gone" : "") + '">' +
+    '<div class="t">' + time + (r.duration_min ? "<small>" + r.duration_min + " min</small>" : "") + "</div>" +
+    '<div class="main"><div class="nm">' + (styleDiffers ? '<span class="sty">' + esc(r.style_raw) + " · </span>" : "") +
+      esc(r.class_name) + (gone ? '<span class="tagpast">past</span>' : "") + "</div>" +
+      '<div class="who">' + [r.teacher ? esc(r.teacher) : "", esc(r.level_raw || r.level_group)].filter(Boolean).join(" · ") + "</div></div>" +
+    '<div class="place"><b>' + esc(SCHOOL_SHORT[r.school] || r.school) + "</b>" + esc(r.venue || "") + "</div>" +
+    priceHTML(r) +
+    '<button class="drop" data-k="' + esc(keyOf(r)) + '" title="Remove from saved" aria-label="Remove from saved">' + HEART + "</button>" +
+    (r.booking_url ? '<a class="book" href="' + esc(r.booking_url) + '" target="_blank" rel="noopener">Book →</a>'
+                   : '<span class="book na">At the door</span>') +
+    "</article>";
+}
+
+(async () => {
+  try { DATA = await (await fetch("classes.json", { cache: "no-store" })).json(); }
+  catch (e) {
+    $("#list").innerHTML = '<div class="state"><b>Could not load</b>The timetable data did not load. Try reloading the page.</div>';
+    return;
+  }
+  render();
+})();
+</script>

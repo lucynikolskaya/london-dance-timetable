@@ -120,6 +120,11 @@ textarea{resize:vertical;min-height:70px}
 .state{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:26px 18px;text-align:center;color:var(--muted);font-size:14.5px;grid-column:1/-1}
 .state b{color:var(--ink);display:block;font-family:var(--display);font-size:22px;text-transform:uppercase;letter-spacing:.02em;margin-bottom:6px}
 .note{font-size:12.5px;color:var(--muted);padding-block:0 30px;max-width:64ch}
+.sitelinks{margin-top:14px;font-size:13px}
+.sitelinks a{color:var(--ink);text-underline-offset:3px}
+.sitelinks a:hover{color:var(--accent)}
+.sitelinks span{color:var(--muted);margin-inline:4px}
+
 </style>
 
 <header class="topbar"><div class="wrap">
@@ -128,13 +133,14 @@ textarea{resize:vertical;min-height:70px}
     <a href="./">All classes timetable</a>
     <a href="./groups.html" aria-current="page">Find your dance group</a>
     <a href="./studios.html">Studios for rent</a>
+    <a href="./saved.html">Saved</a>
   </nav>
 </div></header>
 
 <section class="hero">
   <img src="img/hero-groups.webp" alt="" fetchpriority="high" width="1860" height="845">
   <div class="wrap">
-    <h1>Find your people</h1>
+    <h1>Find your crew</h1>
     <p>Create or join a group to rehearse or record a dance cover of any song</p>
   </div>
 </section>
@@ -184,6 +190,7 @@ textarea{resize:vertical;min-height:70px}
   </div>
 
   <p class="note">Everything on this page is posted by the people using it. We do not check it, and we are not part of any group that forms here. Meet in a public studio, and use your own judgement.</p>
+  <p class="sitelinks"><a href="./about.html">About this project</a> <span aria-hidden="true">&middot;</span> <a href="./contact.html">Contact</a></p>
 </main>
 
 <script>

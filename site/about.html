@@ -1,0 +1,150 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>About</title>
+<meta name="description" content="What the London Dance Timetable is, where the classes come from, and how to get something corrected.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+/* Same single-theme light palette as the timetable. */
+:root{color-scheme:light;
+  --bg:#F2EFE4; --surface:#FBF9F2; --ink:#14140F; --muted:#6C6A5E; --line:#DED9C7; --line-strong:#C3BDA8;
+  --bar:#141410; --bar-ink:#F6F4EA;
+  --lime:#C8F24E; --lime-ink:#14140F;
+  --accent:#D8215C;
+  --chip:#E7E3D4; --chip-on:#14140F; --chip-on-ink:#F6F4EA;
+  --book:#14140F; --book-ink:#C8F24E;
+  --display:"Anton","Arial Narrow",Impact,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip;max-width:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1260px;margin:0 auto;padding-inline:20px}
+@media (max-width:560px){.wrap{padding-inline:16px}}
+
+.topbar{position:sticky;top:0;z-index:30;background:var(--bar);color:var(--bar-ink);padding-top:env(safe-area-inset-top,0px)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
+.wordmark{font-family:var(--display);font-size:23px;letter-spacing:.015em;text-transform:uppercase;text-decoration:none;line-height:1;display:inline-flex;align-items:center;gap:7px;padding-block:12px}
+.wordmark i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:inline-block;font-style:normal}
+.tabs{display:flex;gap:22px;align-items:center;padding-bottom:2px}
+.tabs a{font-size:13.5px;font-weight:500;text-decoration:none;color:#A8A79C;white-space:nowrap;padding-block:12px;border-bottom:2.5px solid transparent;transition:color .15s}
+.tabs a:hover{color:var(--bar-ink)}
+.tabs a[aria-current]{color:var(--bar-ink);border-bottom-color:var(--lime)}
+@media (max-width:560px){
+  .topbar .wrap{min-height:0;padding-block:4px}
+  .wordmark{font-size:19px;padding-block:9px}
+  /* three tabs do not fit a phone's width, so the row scrolls sideways */
+  .tabs{gap:18px;width:100%;border-top:1px solid #2A2A22;overflow-x:auto;scrollbar-width:none;
+    margin-inline:-16px;padding-inline:16px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
+}
+.hero{--shift:2%;position:relative;background:var(--bar);color:var(--bar-ink);overflow:hidden;isolation:isolate}
+.hero img{position:absolute;top:0;bottom:0;left:var(--shift);width:100%;height:100%;object-fit:cover;object-position:50% 46%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,var(--bar) 0%,var(--bar) 30%,rgba(20,20,16,.82) 45%,rgba(20,20,16,.30) 66%,rgba(20,20,16,.05) 100%)}
+.hero .wrap{position:relative;padding-block:clamp(18px,3.1vw,38px)}
+.hero h1{font-family:var(--display);font-size:clamp(30px,5.2vw,56px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin:0;max-width:11ch;text-wrap:balance}
+.hero p{margin:8px 0 0;font-size:clamp(14px,1.5vw,17px);color:#D7D5C8;max-width:34ch}
+@media (max-width:560px){
+  .hero img{left:0;right:0;object-position:50% 35%}
+  .hero::after{background:linear-gradient(170deg,rgba(20,20,16,.94) 0%,rgba(20,20,16,.80) 55%,rgba(20,20,16,.62) 100%)}
+  .hero h1{max-width:none}
+}
+.prose{padding-block:28px 10px}
+.prose h2{font-family:var(--display);font-size:clamp(20px,2.7vw,26px);text-transform:uppercase;letter-spacing:.02em;margin:34px 0 10px;line-height:1.1}
+.prose h2:first-child{margin-top:0}
+.prose p{margin:0 0 16px;max-width:66ch;line-height:1.6}
+.prose a{color:var(--ink)}
+.prose a:hover{color:var(--accent)}
+.prose ul{margin:0 0 16px;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;max-width:66ch}
+.prose li{display:flex;gap:11px;line-height:1.55}
+.prose li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);flex:0 0 auto;margin-top:9px}
+.prose li b{font-weight:600}
+.lead{font-size:clamp(17px,2.2vw,19px);color:var(--muted);max-width:60ch;line-height:1.55}
+.panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:10px;padding:16px 18px;margin:22px 0;max-width:66ch}
+.panel p{margin:0 0 10px}
+.panel p:last-child{margin:0}
+.panel b{font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.facts div{background:var(--surface);padding:13px 14px}
+.facts b{display:block;font-family:var(--display);font-size:26px;line-height:1}
+.facts span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+.foot{padding-block:24px 60px;font-size:12.5px;color:var(--muted);line-height:1.6;max-width:70ch;border-top:1px solid var(--line);margin-top:34px}
+.foot a{color:var(--ink)}
+.sitelinks{margin-top:14px;font-size:13px}
+.sitelinks a{color:var(--ink);text-underline-offset:3px}
+.sitelinks a:hover{color:var(--accent)}
+.sitelinks span{color:var(--muted);margin-inline:4px}
+
+</style>
+
+<header class="topbar"><div class="wrap">
+  <a class="wordmark" href="./">London Dance Timetable<i></i></a>
+  <nav class="tabs">
+    <a href="./">All classes timetable</a>
+    <a href="./groups.html">Find your dance group</a>
+    <a href="./studios.html">Studios for rent</a>
+    <a href="./saved.html">Saved</a>
+  </nav>
+</div></header>
+
+<section class="hero" style="--shift:0">
+  <div class="wrap">
+    <h1>About this project</h1>
+    <p>One page instead of nine</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="prose">
+    <p class="lead">A non-commercial project that puts the drop-in dance timetables of nine London schools on one page, so you do not have to open nine websites to find out what is on tonight.</p>
+
+    <div class="facts">
+      <div><b>906</b><span>classes listed</span></div>
+      <div><b>9</b><span>London schools</span></div>
+      <div><b>399</b><span>teachers named</span></div>
+      <div><b>2h</b><span>refresh cycle</span></div>
+    </div>
+
+    <h2>Why it exists</h2>
+    <p>Working out where to dance on a given evening meant opening Pineapple, then Danceworks, then The Manor, then five more, each with its own layout and its own idea of what &ldquo;beginner&rdquo; means. This started as a tool for one person and turned into something worth sharing.</p>
+
+    <h2>Where the classes come from</h2>
+    <p>Every class is read automatically from the school&rsquo;s own booking page, the same page you would look at yourself. Nothing is typed in by hand and nothing is invented. The timetable refreshes every two hours.</p>
+    <ul>
+      <li><b>Styles and levels stay in the school&rsquo;s own words.</b> A class called &ldquo;Heel&rsquo;ography, Beg/Int&rdquo; still says that. The filter groups sit alongside those words, they do not replace them.</li>
+      <li><b>Schools publish different distances ahead.</b> Pineapple and Danceworks show about a week, others two to three. A quiet day usually means &ldquo;not published yet&rdquo;, and the page says so.</li>
+      <li><b>Prices and times can change after we read them.</b> The school&rsquo;s page is always the last word.</li>
+    </ul>
+
+    <h2>Nothing is sold here</h2>
+    <p><b>Book</b> goes straight to the school&rsquo;s own booking page, at the school&rsquo;s own price. There is no commission, no markup, no account to create and no payment taken on this site. We are not an agent for any school and we are not part of any group formed on the cover-group board.</p>
+
+    <h2>What else is on the site</h2>
+    <ul>
+      <li><b>Find your dance group</b> is a noticeboard for people looking to learn or film a cover together. People post, people join, and they carry on in Instagram DMs.</li>
+      <li><b>Studios for rent</b> is a hand-collected list of London rehearsal studios with room sizes and hourly prices, linking to each studio&rsquo;s own booking page.</li>
+      <li><b>Saved</b> keeps the classes you star. They live in your browser only.</li>
+      <li><b>Dance Buddy</b> is a chat that searches the timetable and highlights what it recommends on the page.</li>
+    </ul>
+
+    <h2>Teachers and schools</h2>
+    <div class="panel">
+      <p><b>If anything here is wrong, we will fix it.</b> A misspelled name, the wrong level, an Instagram link you would rather not have listed, a class that is not yours.</p>
+      <p>Tell us on the <a href="./contact.html">contact page</a> and it will be corrected, usually the same day. Removal requests are honoured without argument and without asking why.</p>
+    </div>
+
+    <h2>What we do not do</h2>
+    <p>We do not review, rate or rank anyone. We do not take bookings or payments. We do not sell data, run adverts or share anything about who visits. There are no tracking cookies on this site.</p>
+  </div>
+
+  <div class="foot">
+    <p>Listings are read from each school&rsquo;s own booking page and refreshed through the day. Nearest stations and line colours come from Transport for London. Journey times are estimates from TfL&rsquo;s journey planner, measured from the centre of a postcode district at 6:30pm on a weekday. <a href="./contact.html">Get in touch</a></p>
+    <p class="sitelinks"><a href="./">Back to the timetable</a> <span aria-hidden="true">&middot;</span> <a href="./contact.html">Contact</a></p>
+  </div>
+</main>

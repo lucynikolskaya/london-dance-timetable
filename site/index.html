@@ -224,6 +224,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .foot h3{font-family:var(--display);font-size:19px;text-transform:uppercase;letter-spacing:.02em;margin:0 0 8px;color:var(--ink)}
 .foot p{margin:0 0 9px;max-width:68ch}
 .foot a{color:var(--ink)}
+.sitelinks{margin-top:14px;font-size:13px}
+.sitelinks a{color:var(--ink);text-underline-offset:3px}
+.sitelinks a:hover{color:var(--accent)}
+.sitelinks span{color:var(--muted);margin-inline:4px}
+
 .ask-fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:30;display:inline-flex;align-items:center;gap:8px;background:var(--book);color:var(--book-ink);border-radius:999px;padding:13px 18px;font-weight:700;font-size:13.5px;letter-spacing:.02em;box-shadow:0 10px 28px rgba(20,20,16,.32)}
 .ask-fab svg{width:18px;height:18px}
 .ask-fab[hidden]{display:none}
@@ -274,6 +279,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
     <a href="./" aria-current="page">All classes timetable</a>
     <a href="./groups.html">Find your dance group</a>
     <a href="./studios.html">Studios for rent</a>
+    <a href="./saved.html">Saved</a>
   </nav>
 </div></header>
 
@@ -356,9 +362,12 @@ let showPast=false; // whether today's already-finished classes are expanded
 let when={mode:"any",from:"17:00",to:"21:00"};   // start-time window: any | after | before | between
 const HORIZON={};   // school -> last date it has published, so a thin day can be explained
 let showKids=false;
-let saved=new Set(load("ldt.saved",[]));   // class ids this browser has starred
+// Identifies a class by what it is, so it survives the timetable being rebuilt.
+function keyOf(r){ return [r.school,r.date,r.start_time,r.class_name].join("|"); }
+let saved=new Set((load("ldt.saved",[])||[]).filter(k=>typeof k==="string"));  // positional ids from the old scheme are dropped
+
 let savedOnly=false;
-function toggleSaved(id){ saved.has(id)?saved.delete(id):saved.add(id); save("ldt.saved",[...saved]); }
+function toggleSaved(k){ saved.has(k)?saved.delete(k):saved.add(k); save("ldt.saved",[...saved]); }
 
 function load(key,def){try{const v=localStorage.getItem(key);return v?JSON.parse(v):def}catch(e){return def}}
 function save(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch(e){}}
@@ -383,7 +392,7 @@ function passesTravel(r){
 }
 function passes(r, skipFacet){
   if(hl.has(r._id)) return true;                       // Dance Buddy's picks are never hidden by filters
-  if(savedOnly && !saved.has(r._id)) return false;
+  if(savedOnly && !saved.has(r._key)) return false;
   if(!showKids && r.audience==="Kids/Teens") return false;
   for(const f of FACETS){ if(f===skipFacet) continue; if(!sel[f].size) continue;
     if(MULTI.has(f)){ if(!(r[f]||[]).some(v=>sel[f].has(v))) return false; } else if(!sel[f].has(r[f])) return false; }
@@ -643,7 +652,7 @@ function renderList(){
     const teacher=r.teacher?`<span><b>${esc(r.teacher)}</b>${handle?` <a class="ig" href="${esc(r.teacher_instagram)}" target="_blank" rel="noopener" title="@${esc(handle)} on Instagram" aria-label="${esc(r.teacher)} on Instagram">${IG}</a>`:""}</span>`:"";
     const timeText=esc(r.start_time)+(r.end_time?`<span class="endt"> \u2013 ${esc(r.end_time)}</span>`:"");
     const HEART=`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 20.3l-1.35-1.24C5.9 14.86 3 12.22 3 8.93 3 6.3 5.07 4.25 7.7 4.25c1.5 0 2.95.7 3.9 1.8.95-1.1 2.4-1.8 3.9-1.8 2.63 0 4.7 2.05 4.7 4.68 0 3.29-2.9 5.93-7.65 10.13z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>`;
-    const isSaved=saved.has(r._id);
+    const isSaved=saved.has(r._key);
     el.innerHTML=`
       <div class="t">${timeText}${r.duration_min?`<small>${r.duration_min} min</small>`:""}</div>
       <div class="main">
@@ -660,8 +669,8 @@ function renderList(){
       <button class="fav" aria-pressed="${isSaved}" aria-label="${isSaved?"Remove from saved":"Save this class"}" title="${isSaved?"Saved":"Save"}">${HEART}</button>
       ${r.booking_url?`<a class="book" href="${esc(r.booking_url)}" target="_blank" rel="noopener">Book \u2192</a>`:`<span class="book na">At the door</span>`}`;
     el.querySelector(".fav").addEventListener("click",ev=>{
-      toggleSaved(r._id);
-      const b=ev.currentTarget, on=saved.has(r._id);
+      toggleSaved(r._key);
+      const b=ev.currentTarget, on=saved.has(r._key);
       b.setAttribute("aria-pressed",String(on));
       b.setAttribute("aria-label",on?"Remove from saved":"Save this class");
       renderChips();
@@ -797,7 +806,7 @@ async function boot(){
   }catch(e){ $("#meta").textContent="Could not load the timetable data."; $("#list").innerHTML=`<div class="empty">The class data file could not be loaded. Try reloading the page.</div>`; return; }
   DATA.classes=DATA.classes.filter(r=>r.style_group!=="Not dance");
   for(const r of DATA.classes){ const k=(SCHOOL_SHORT[r.school]||r.school).replace(/^MVMT$/,"The Manor"); if(!HORIZON[k]||r.date>HORIZON[k]) HORIZON[k]=r.date; }
-  DATA.classes.forEach((r,i)=>{ r._id=i; });
+  DATA.classes.forEach((r,i)=>{ r._id=i; r._key=keyOf(r); });
   for(const r of DATA.classes){ r.venue_base=venueBase(r.venue); r.stations=((VENUES[pcKey(r.postcode)]||{}).stations||[]).map(x=>x.name); }
   const savedSel=load("ldt.sel",{}); for(const f of FACETS){ if(savedSel[f]) sel[f]=new Set(savedSel[f]); }
   const known=new Set(DATA.classes.flatMap(r=>r.stations)); sel.stations=new Set([...sel.stations].filter(k=>known.has(k)));
@@ -827,6 +836,7 @@ async function boot(){
       <p>Nothing is sold here and no commission is taken. <b>Book</b> always goes straight to the school's own booking page, at the school's own price.</p>
       <p class="reach"><b>A school or a teacher?</b> If you would like anything corrected, or your classes or Instagram link removed, just email and it will be done. <a href="mailto:hello@everyclasslondon.com?subject=London%20Dance%20Timetable">hello@everyclasslondon.com</a></p>
     </section>
+    <p class="sitelinks"><a href="./about.html">About this project</a> <span aria-hidden="true">\u00b7</span> <a href="./contact.html">Contact</a></p>
     <p style="font-size:12.5px">Timetables come from each school's own booking page and are refreshed through the day; prices and times can still change, so the school's page is always the last word. Nearest stations and line colours from Transport for London. Journey times are estimates from TfL's journey planner, measured from the centre of your postcode district at 6:30pm on a weekday.</p>`;
   renderAll();
   assistantBoot();

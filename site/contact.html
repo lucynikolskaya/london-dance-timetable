@@ -1,0 +1,243 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact</title>
+<meta name="description" content="Questions, corrections and removal requests for the London Dance Timetable.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+/* Same single-theme light palette as the timetable. */
+:root{color-scheme:light;
+  --bg:#F2EFE4; --surface:#FBF9F2; --ink:#14140F; --muted:#6C6A5E; --line:#DED9C7; --line-strong:#C3BDA8;
+  --bar:#141410; --bar-ink:#F6F4EA;
+  --lime:#C8F24E; --lime-ink:#14140F;
+  --accent:#D8215C;
+  --chip:#E7E3D4; --chip-on:#14140F; --chip-on-ink:#F6F4EA;
+  --book:#14140F; --book-ink:#C8F24E;
+  --display:"Anton","Arial Narrow",Impact,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip;max-width:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1260px;margin:0 auto;padding-inline:20px}
+@media (max-width:560px){.wrap{padding-inline:16px}}
+
+.topbar{position:sticky;top:0;z-index:30;background:var(--bar);color:var(--bar-ink);padding-top:env(safe-area-inset-top,0px)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
+.wordmark{font-family:var(--display);font-size:23px;letter-spacing:.015em;text-transform:uppercase;text-decoration:none;line-height:1;display:inline-flex;align-items:center;gap:7px;padding-block:12px}
+.wordmark i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:inline-block;font-style:normal}
+.tabs{display:flex;gap:22px;align-items:center;padding-bottom:2px}
+.tabs a{font-size:13.5px;font-weight:500;text-decoration:none;color:#A8A79C;white-space:nowrap;padding-block:12px;border-bottom:2.5px solid transparent;transition:color .15s}
+.tabs a:hover{color:var(--bar-ink)}
+.tabs a[aria-current]{color:var(--bar-ink);border-bottom-color:var(--lime)}
+@media (max-width:560px){
+  .topbar .wrap{min-height:0;padding-block:4px}
+  .wordmark{font-size:19px;padding-block:9px}
+  /* three tabs do not fit a phone's width, so the row scrolls sideways */
+  .tabs{gap:18px;width:100%;border-top:1px solid #2A2A22;overflow-x:auto;scrollbar-width:none;
+    margin-inline:-16px;padding-inline:16px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
+}
+.hero{--shift:2%;position:relative;background:var(--bar);color:var(--bar-ink);overflow:hidden;isolation:isolate}
+.hero img{position:absolute;top:0;bottom:0;left:var(--shift);width:100%;height:100%;object-fit:cover;object-position:50% 46%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,var(--bar) 0%,var(--bar) 30%,rgba(20,20,16,.82) 45%,rgba(20,20,16,.30) 66%,rgba(20,20,16,.05) 100%)}
+.hero .wrap{position:relative;padding-block:clamp(18px,3.1vw,38px)}
+.hero h1{font-family:var(--display);font-size:clamp(30px,5.2vw,56px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin:0;max-width:11ch;text-wrap:balance}
+.hero p{margin:8px 0 0;font-size:clamp(14px,1.5vw,17px);color:#D7D5C8;max-width:34ch}
+@media (max-width:560px){
+  .hero img{left:0;right:0;object-position:50% 35%}
+  .hero::after{background:linear-gradient(170deg,rgba(20,20,16,.94) 0%,rgba(20,20,16,.80) 55%,rgba(20,20,16,.62) 100%)}
+  .hero h1{max-width:none}
+}
+.prose{padding-block:28px 10px}
+.prose h2{font-family:var(--display);font-size:clamp(20px,2.7vw,26px);text-transform:uppercase;letter-spacing:.02em;margin:34px 0 10px;line-height:1.1}
+.prose h2:first-child{margin-top:0}
+.prose p{margin:0 0 16px;max-width:66ch;line-height:1.6}
+.prose a{color:var(--ink)}
+.prose a:hover{color:var(--accent)}
+.prose ul{margin:0 0 16px;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;max-width:66ch}
+.prose li{display:flex;gap:11px;line-height:1.55}
+.prose li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--lime);flex:0 0 auto;margin-top:9px}
+.prose li b{font-weight:600}
+.lead{font-size:clamp(17px,2.2vw,19px);color:var(--muted);max-width:60ch;line-height:1.55}
+.panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:10px;padding:16px 18px;margin:22px 0;max-width:66ch}
+.panel p{margin:0 0 10px}
+.panel p:last-child{margin:0}
+.panel b{font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.facts div{background:var(--surface);padding:13px 14px}
+.facts b{display:block;font-family:var(--display);font-size:26px;line-height:1}
+.facts span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+.foot{padding-block:24px 60px;font-size:12.5px;color:var(--muted);line-height:1.6;max-width:70ch;border-top:1px solid var(--line);margin-top:34px}
+.foot a{color:var(--ink)}
+.sitelinks{margin-top:14px;font-size:13px}
+.sitelinks a{color:var(--ink);text-underline-offset:3px}
+.sitelinks a:hover{color:var(--accent)}
+.sitelinks span{color:var(--muted);margin-inline:4px}
+
+
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:34px;align-items:start;padding-block:28px 10px}
+@media (max-width:760px){.cols{grid-template-columns:1fr;gap:24px}}
+.reasons{display:flex;flex-direction:column;gap:14px;margin:20px 0 0}
+.reason{border-top:1px solid var(--line);padding-top:13px}
+.reason b{display:block;font-family:var(--cond);font-weight:600;font-size:15px;letter-spacing:.02em;text-transform:uppercase}
+.reason span{display:block;font-size:13.5px;color:var(--muted);margin-top:3px;line-height:1.5}
+form{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
+form h2{font-family:var(--display);font-size:22px;text-transform:uppercase;letter-spacing:.02em;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:520px){.grid{grid-template-columns:1fr}}
+label{display:flex;flex-direction:column;gap:5px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600}
+label.wide{grid-column:1/-1}
+input,select,textarea{border:1px solid var(--line);border-radius:9px;padding:10px 11px;font:inherit;font-size:14.5px;background:var(--bg);color:var(--ink);width:100%;text-transform:none;letter-spacing:normal;font-weight:400}
+textarea{resize:vertical;min-height:120px}
+.hint{font-size:12px;color:var(--muted);text-transform:none;letter-spacing:normal;font-weight:400}
+.pot{position:absolute;left:-9999px;width:1px;height:1px}
+.actions{display:flex;gap:12px;align-items:center;margin-top:16px;flex-wrap:wrap}
+.btn{background:var(--book);color:var(--book-ink);border:0;border-radius:8px;padding:11px 19px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.btn:hover{background:#2C2C22}
+.btn:disabled{opacity:.5;cursor:default}
+.msg{font-size:13.5px;font-weight:500}
+.msg.bad{color:var(--accent)}
+.msg.good{color:#16723F}
+.inbox{margin-top:30px}
+.inbox[hidden]{display:none}
+.inbox h2{font-family:var(--display);font-size:20px;text-transform:uppercase;margin:0 0 12px}
+.note-item{border:1px solid var(--line);border-radius:10px;padding:13px 15px;margin-bottom:10px;background:var(--surface)}
+.note-item .h{display:flex;flex-wrap:wrap;gap:6px 12px;font-size:12.5px;color:var(--muted);margin-bottom:7px;align-items:baseline}
+.note-item .h b{color:var(--ink);font-weight:600;font-size:14px}
+.note-item .tag{background:var(--chip);border-radius:999px;padding:2px 9px;font-size:11px}
+.note-item p{margin:0;font-size:14px;line-height:1.55;white-space:pre-wrap}
+</style>
+
+<header class="topbar"><div class="wrap">
+  <a class="wordmark" href="./">London Dance Timetable<i></i></a>
+  <nav class="tabs">
+    <a href="./">All classes timetable</a>
+    <a href="./groups.html">Find your dance group</a>
+    <a href="./studios.html">Studios for rent</a>
+    <a href="./saved.html">Saved</a>
+  </nav>
+</div></header>
+
+<section class="hero" style="--shift:0">
+  <div class="wrap">
+    <h1>Get in touch</h1>
+    <p>Corrections, removals and everything else</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="cols">
+    <div class="prose">
+      <h2>Get in touch</h2>
+      <p class="lead">Questions, corrections and removal requests all land in the same place, and all get answered.</p>
+
+      <div class="reasons">
+        <div class="reason"><b>Something is wrong</b><span>A name spelled wrong, the wrong level or price, a class that finished months ago. Tell us which class and we will fix it.</span></div>
+        <div class="reason"><b>Take my details down</b><span>If you are a teacher and would rather not be listed, or want your Instagram link removed, say so. It is done without argument and without asking why.</span></div>
+        <div class="reason"><b>I run a school</b><span>If you would like your timetable added, or taken off, get in touch. Adding a school takes a day or two.</span></div>
+        <div class="reason"><b>Anything else</b><span>Ideas, a studio missing from the hire list, or just to say hello.</span></div>
+      </div>
+
+      <div class="panel" style="margin-top:22px">
+        <p><b>Replies usually come within a day or two.</b> This is one person and a laptop, not a support desk.</p>
+        <p>Your message is stored so it can be answered and nothing else. It is never shared, sold or added to any mailing list.</p>
+      </div>
+    </div>
+
+    <form id="form">
+      <h2>Send a message</h2>
+      <div class="grid">
+        <label class="wide">Your name<input id="f-name" required maxlength="80" autocomplete="name"></label>
+        <label class="wide">Email<input id="f-email" type="email" required maxlength="160" autocomplete="email">
+          <span class="hint">So we can reply. Nothing else is done with it.</span></label>
+        <label class="wide">What is this about
+          <select id="f-subject">
+            <option value="correction">Something on the site is wrong</option>
+            <option value="removal">Please remove my details</option>
+            <option value="school">I run a school or studio</option>
+            <option value="other">Something else</option>
+          </select>
+        </label>
+        <label class="wide">Message<textarea id="f-body" required maxlength="4000" placeholder="If it is about a particular class, the day, time and school help us find it quickly."></textarea></label>
+      </div>
+      <input class="pot" id="f-website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="actions">
+        <button class="btn" type="submit" id="send">Send message</button>
+        <span class="msg" id="said"></span>
+      </div>
+    </form>
+  </div>
+
+  <section class="inbox" id="inbox" hidden>
+    <h2>Inbox</h2>
+    <div id="messages"></div>
+  </section>
+
+  <div class="foot">
+    <p>This is a non-commercial project. Nothing is sold here and no commission is taken. Read more <a href="./about.html">about it</a>.</p>
+    <p class="sitelinks"><a href="./about.html">About this project</a> <span aria-hidden="true">&middot;</span> <a href="./">Back to the timetable</a></p>
+  </div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c =>
+  ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+
+/* ?admin=KEY is remembered once and wiped from the address bar. */
+const ADMIN = (() => {
+  const q = new URLSearchParams(location.search).get("admin");
+  try {
+    if (q) { localStorage.setItem("ldt.adminkey", q); history.replaceState(null, "", location.pathname); return q; }
+    return localStorage.getItem("ldt.adminkey") || "";
+  } catch { return q || ""; }
+})();
+
+$("#form").addEventListener("submit", async e => {
+  e.preventDefault();
+  const said = $("#said"); said.textContent = ""; said.className = "msg";
+  $("#send").disabled = true;
+  try {
+    const r = await fetch("/api/contact", {
+      method: "POST", headers: { "content-type": "application/json" },
+      body: JSON.stringify({
+        name: $("#f-name").value, email: $("#f-email").value, subject: $("#f-subject").value,
+        body: $("#f-body").value, website: $("#f-website").value })
+    });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(d.error || "That did not send.");
+    $("#form").reset();
+    said.textContent = "Sent. Thank you \u2014 you will hear back within a day or two.";
+    said.className = "msg good";
+  } catch (ex) {
+    said.textContent = ex.message;
+    said.className = "msg bad";
+  } finally { $("#send").disabled = false; }
+});
+
+/* The site owner sees what has come in, on this same page. */
+const SUBJECT = { correction: "Correction", removal: "Removal request", school: "School or studio", other: "Other" };
+(async () => {
+  if (!ADMIN) return;
+  try {
+    const r = await fetch("/api/contact", { headers: { "x-admin-key": ADMIN } });
+    if (!r.ok) return;
+    const { messages } = await r.json();
+    $("#inbox").hidden = false;
+    $("#messages").innerHTML = messages.length ? messages.map(m => `
+      <div class="note-item">
+        <div class="h"><b>${esc(m.name)}</b><span>${esc(m.email)}</span>
+          <span class="tag">${esc(SUBJECT[m.subject] || m.subject)}</span>
+          <span>${new Date(m.created_at).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</span></div>
+        <p>${esc(m.body)}</p>
+      </div>`).join("") : "<p class=\"hint\">Nothing yet.</p>";
+  } catch {}
+})();
+</script>
+</main>
