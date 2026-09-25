@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-25T21:25:01",
+"generated_at": "2026-09-25T23:25:21",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -155,35 +155,6 @@
 "teachers": [
 "Ysé Beal"
 ]
-},
-{
-"school": "K-pop in London",
-"class_name": "Sawadika - Lisa: Performance ver.",
-"style_raw": "K-Pop",
-"level_raw": "All Level",
-"date": "2026-09-25",
-"start_time": "20:00",
-"end_time": "21:30",
-"duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "St Marylebone School",
-"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
-"postcode": "W1U 5BA",
-"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
-"price": "£16",
-"price_note": "class passes from £13.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s3nhi-20260925200000",
-"source_url": "https://bookwhen.com/kpopinlondonmin",
-"description": "KMDC [ROOKIE] K-POP CLASS | Open to beginners and absolute beginners. | This class focuses on enjoying and learning the basics with K-pop choreography. | With short choreography lengths and repetitive practice, we will help you overcome your fear of dancing and enable you to dance. | [Rookie Level Class] Choreography segments last approximately 25-35 seconds. | Gain confidence in dancing and develop your fundamentals. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, please inform the instructor after the sess",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": []
 },
 {
 "school": "Pineapple Dance Studios",
@@ -1093,7 +1064,7 @@
 "start_time": "12:00",
 "end_time": "13:00",
 "duration_min": 60,
-"teacher": "Dominic Simpson",
+"teacher": "Nikoo Saeki (cover)",
 "teacher_instagram": "",
 "venue": "Danceworks – Studio 5",
 "address": "16 Balderton Street, Mayfair, London",
@@ -1112,7 +1083,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Dominic Simpson"
+"Nikoo Saeki (cover)"
 ]
 },
 {
