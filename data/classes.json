@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-25T07:31:47",
+"generated_at": "2026-09-25T09:28:18",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -1412,7 +1412,7 @@
 "address": "The Manor LDN Dance Studio, Unit 5, Clifton House Clifton Terrace, London, N4 3JP",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£17",
+"price": "Pass only (from £14.00/class)",
 "price_note": "class passes from £14.00/class",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/studio808/e/ev-s3ne3-20260925180000",
@@ -2407,7 +2407,7 @@
 "price": "£65",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Bclass_schedule_id%5D=17540&item%5Binfo%5D=Fri.+Sep+25%2C+2026++8%3A00+pm&item%5Bmbo_id%5D=744140&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Introduction+to+Reggaeton+4wk+Course+%C2%A365+%2816%2B%29&item%5Btype%5D=Enrollment&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Feel the fun Reggaeton vibes with our authentic 4 week dance course at Pineapple Dance Studios with Marina Angemi from Argentina! Reggaeton is a high energy, fun, spicy, and free-spirited style that mixes latin music, reggae, and hip hop with explicit lyrics in Spanish - Marina will translate them in every class! During this beginner friendly course, you will learn basic Reggaeton moves such as the very popular 'perreo', have fun whilst shaking it off, and enhance your self confidence by loosening up in a safe space. No previous dance experience is necessary to take this beginner friendly cour",
 "cancelled": false,
@@ -13281,7 +13281,7 @@
 "duration_min": 90,
 "teacher": "Hannah Arbury",
 "teacher_instagram": "https://www.instagram.com/hannah.arbury/",
-"venue": "The Manor LDN – Studio 2",
+"venue": "The Manor LDN – Studio 6",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -13374,7 +13374,7 @@
 "duration_min": 60,
 "teacher": "Jamie Mason",
 "teacher_instagram": "https://www.instagram.com/jamiemason__/",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 2",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -13994,7 +13994,7 @@
 "duration_min": 60,
 "teacher": "Melly Cardell",
 "teacher_instagram": "https://www.instagram.com/mellycardell/",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 2",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -14273,7 +14273,7 @@
 "duration_min": 90,
 "teacher": "Lowri Jackson",
 "teacher_instagram": "",
-"venue": "The Manor LDN – Studio 2",
+"venue": "The Manor LDN – Studio 6",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -14831,7 +14831,7 @@
 "duration_min": 60,
 "teacher": "Tarek Khwiss",
 "teacher_instagram": "https://www.instagram.com/tarekkhwiss/",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 2",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -24264,6 +24264,37 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Commercial Choreography",
+"style_raw": "Choreography",
+"level_raw": "BEG/INT",
+"date": "2026-10-05",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Jocelyn",
+"teacher_instagram": "https://www.instagram.com/boomdiggidy_/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £11.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sga83-20261005203000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Jocelyn"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Musical Theatre Jazz",
 "style_raw": "Jazz",
@@ -25067,6 +25098,37 @@
 "style_review": "",
 "teachers": [
 "Shawn Aimey"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk Choreography",
+"style_raw": "Commercial/Jazzfunk Choreography",
+"level_raw": "INT",
+"date": "2026-10-06",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Siyu",
+"teacher_instagram": "https://www.instagram.com/siyu.lu0106/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "class passes from £11.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-shi70-20261006190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Siyu"
 ]
 },
 {
@@ -26152,6 +26214,37 @@
 "style_review": "",
 "teachers": [
 "Luci Hong"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Hiphop Choreography",
+"style_raw": "Choreography",
+"level_raw": "BEG/INT",
+"date": "2026-10-07",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Minmin",
+"teacher_instagram": "https://www.instagram.com/minmin_yyyy/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £11.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-s4ls9-20261007190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Minmin"
 ]
 },
 {
