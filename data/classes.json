@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-25T03:25:13",
+"generated_at": "2026-09-25T05:26:55",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -1708,35 +1708,6 @@
 ]
 },
 {
-"school": "K-pop in London",
-"class_name": "Tuide - GRLS",
-"style_raw": "K-Pop",
-"level_raw": "Rookie",
-"date": "2026-09-25",
-"start_time": "18:30",
-"end_time": "20:00",
-"duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "St Marylebone School",
-"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
-"postcode": "W1U 5BA",
-"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
-"price": "£16",
-"price_note": "class passes from £13.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sk9mu-20260925183000",
-"source_url": "https://bookwhen.com/kpopinlondonmin",
-"description": "KMDC [ROOKIE] K-POP CLASS | Open to beginners and absolute beginners. | This class focuses on enjoying and learning the basics with K-pop choreography. | With short choreography lengths and repetitive practice, we will help you overcome your fear of dancing and enable you to dance. | [Rookie Level Class] Choreography segments last approximately 25-35 seconds. | Gain confidence in dancing and develop your fundamentals. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, please inform the instructor after the sess",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": []
-},
-{
 "school": "DGC Dance",
 "class_name": "BTS - ON",
 "style_raw": "K-Pop",
@@ -2436,7 +2407,7 @@
 "price": "£65",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Bclass_schedule_id%5D=17540&item%5Binfo%5D=Fri.+Sep+25%2C+2026++8%3A00+pm&item%5Bmbo_id%5D=744140&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Introduction+to+Reggaeton+4wk+Course+%C2%A365+%2816%2B%29&item%5Btype%5D=Enrollment&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Feel the fun Reggaeton vibes with our authentic 4 week dance course at Pineapple Dance Studios with Marina Angemi from Argentina! Reggaeton is a high energy, fun, spicy, and free-spirited style that mixes latin music, reggae, and hip hop with explicit lyrics in Spanish - Marina will translate them in every class! During this beginner friendly course, you will learn basic Reggaeton moves such as the very popular 'perreo', have fun whilst shaking it off, and enhance your self confidence by loosening up in a safe space. No previous dance experience is necessary to take this beginner friendly cour",
 "cancelled": false,
@@ -23805,7 +23776,7 @@
 "start_time": "19:00",
 "end_time": "20:00",
 "duration_min": 60,
-"teacher": "Maisie Randle",
+"teacher": "Anastasiia Artiushok",
 "teacher_instagram": "",
 "venue": "The Manor LDN – Studio 2",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
@@ -23824,7 +23795,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Maisie Randle"
+"Anastasiia Artiushok"
 ]
 },
 {
@@ -26274,6 +26245,37 @@
 "style_review": "",
 "teachers": [
 "Eleni Koutis"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "New Way Vogue",
+"style_raw": "Vogue",
+"level_raw": "Beg / Int",
+"date": "2026-10-07",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Sattva Ninja",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 3",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "An all-levels class exploring the origins, foundations, and core elements of New Way Vogue. We’ll dive into the classical approach, focusing on the precision, control and quality of the movements in order to authentically express oneself through the art-form while remaining connected to their roots.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Sattva Ninja"
 ]
 },
 {
