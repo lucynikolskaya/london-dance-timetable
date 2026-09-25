@@ -893,7 +893,7 @@ function siteSample(){
     const convo=(system?arr.slice(1):arr).map(m=>({role:m.role,content:m.content}));
     const defs=(opts.tools||[]).map(t=>({name:t.name,description:t.description,input_schema:t.inputSchema}));
     let text="";
-    for(let round=0;round<5;round++){
+    for(let round=0;round<3;round++){
       if(opts.signal?.aborted) throw Object.assign(new Error("cancelled"),{code:"cancelled",text});
       const d=await call({system,messages:convo,tools:defs},opts.signal);
       const blocks=d.content||[];
@@ -942,7 +942,7 @@ function assistantBoot(){
   input.addEventListener("input",()=>{ input.style.height="auto"; input.style.height=Math.min(120,input.scrollHeight)+"px"; });
   send.addEventListener("click",()=>{ if(busy){ ctl?.abort(); } else ask(); });
 
-  const compact=r=>({id:r._id,...(travel.times?{within_travel_limit:passesTravel(r)}:{}),day:fmtDay(r.date),date:r.date,start:r.start_time,mins:r.duration_min,name:r.class_name,style:r.style_raw,style_group:r.style_group,level:r.level_raw,level_group:r.level_group,teacher:r.teacher,school:SCHOOL_SHORT[r.school]||r.school,venue:r.venue_base,station:(VENUES[pcKey(r.postcode)]?.stations?.[0]?.name)||"",price:r.price,kids:r.audience==="Kids/Teens"});
+  const compact=r=>({id:r._id,...(travel.times?{far:!passesTravel(r)}:{}),day:fmtDay(r.date),start:r.start_time,mins:r.duration_min,name:r.class_name,style:r.style_raw,level:r.level_raw||r.level_group,teacher:r.teacher,school:SCHOOL_SHORT[r.school]||r.school,station:(VENUES[pcKey(r.postcode)]?.stations?.[0]?.name)||"",price:r.price});
   const today=todayISO();
   const uniq=a=>[...new Set(a.filter(Boolean))];
   const options=()=>({
@@ -966,7 +966,7 @@ function assistantBoot(){
     if(q.type){ const t=norm(q.type); rows=rows.filter(r=>norm(r.drop_in_or_course).includes(t)); }
     if(q.station){ const st=norm(q.station); rows=rows.filter(r=>(VENUES[pcKey(r.postcode)]?.stations||[]).some(s=>norm(s.name).includes(st))); }
     rows.sort((a,b)=>a.date.localeCompare(b.date)||a.start_time.localeCompare(b.start_time));
-    const total=rows.length; rows=rows.slice(0,q.limit&&q.limit<=40?q.limit:25);
+    const total=rows.length; rows=rows.slice(0,q.limit&&q.limit<=20?q.limit:12);
     return {total, shown:rows.length, classes:rows.map(compact)};
   }
   function applyFilters(q){
@@ -987,8 +987,8 @@ function assistantBoot(){
     return {applied:true, day_selected:fmtDay(selectedDate), classes_shown_on_page:n, highlighted:hl.size, highlighted_on_days:days};
   }
   const tools=[
-    {name:"search_classes",description:"Search the timetable (next two weeks). Returns up to 25 matching classes as compact JSON with day, start time, name, school wording for style/level, the filter groups, teacher, school, venue, nearest station and price, plus the total count. Combine filters; leave a field out to not filter on it.",
-     inputSchema:{type:"object",properties:{teacher:{type:"string",description:"part of a teacher's name"},school:{type:"string"},style_groups:{type:"array",items:{type:"string"},description:"one or more of the style groups"},level_groups:{type:"array",items:{type:"string"},description:"one or more of the level groups"},day:{type:"string",description:"a single day, e.g. 'Saturday' or '2026-09-27'"},date_from:{type:"string",description:"start of a date range, YYYY-MM-DD"},date_to:{type:"string",description:"end of a date range, YYYY-MM-DD"},after:{type:"string",description:"earliest start HH:MM"},before:{type:"string",description:"latest start HH:MM"},text:{type:"string",description:"free text matched against class name and description"},station:{type:"string",description:"nearby station name"},type:{type:"string",description:"'drop-in', 'course' or 'event'"},include_kids:{type:"boolean"},limit:{type:"number"}}},
+    {name:"search_classes",description:"Search the timetable (next two weeks). Returns up to 12 matching classes as compact JSON with day, start time, name, school wording for style/level, the filter groups, teacher, school, venue, nearest station and price, plus the total count. Combine filters; leave a field out to not filter on it.",
+     inputSchema:{type:"object",properties:{teacher:{type:"string",description:"part of a teacher's name"},school:{type:"string"},style_groups:{type:"array",items:{type:"string"},description:"one or more of the style groups"},level_groups:{type:"array",items:{type:"string"},description:"one or more of the level groups"},day:{type:"string",description:"a single day, e.g. 'Saturday' or '2026-09-27'"},date_from:{type:"string",description:"start of a date range, YYYY-MM-DD"},date_to:{type:"string",description:"end of a date range, YYYY-MM-DD"},after:{type:"string",description:"earliest start HH:MM"},before:{type:"string",description:"latest start HH:MM"},text:{type:"string",description:"free text matched against class name and description"},station:{type:"string",description:"nearby station name"},type:{type:"string",description:"'drop-in', 'course' or 'event'"},include_kids:{type:"boolean"},limit:{type:"number",description:"up to 20; 12 by default"}}},
      execute:input=>search(input)},
     {name:"show_in_timetable",description:"Show your recommendation on the page behind the chat: pass class_ids (from search results) to highlight exactly those classes and mark their days in the day strip, and/or set filters. The page jumps to the first highlighted day and scrolls to the first highlighted class. Call this once, after deciding, with every class you name. Returns what is now shown.",
      inputSchema:{type:"object",properties:{class_ids:{type:"array",items:{type:"number"},description:"ids of the classes you are recommending, from search_classes"},style_groups:{type:"array",items:{type:"string"}},level_groups:{type:"array",items:{type:"string"}},schools:{type:"array",items:{type:"string"}},teachers:{type:"array",items:{type:"string"}},stations:{type:"array",items:{type:"string"},description:"nearby station names to filter by"},date:{type:"string",description:"day to select, e.g. 'Saturday 27 Sep' or 2026-09-27"}}},

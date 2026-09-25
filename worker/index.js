@@ -201,7 +201,7 @@ async function deleteProject(request, env, id) {
    cannot be raised by the page, or this would be an open proxy on Lucy's bill. */
 
 const BUDDY_MODEL = "claude-haiku-4-5-20251001";
-const BUDDY_MAX_TOKENS = 900;
+const BUDDY_MAX_TOKENS = 600;   // the answer is a short line plus at most six bullets
 const LIMITS = { hour: 10, day: 40, globalDay: 1500 };   // per visitor, and for the whole site
 
 async function hashIP(ip, salt) {
