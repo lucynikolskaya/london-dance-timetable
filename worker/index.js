@@ -202,7 +202,10 @@ async function deleteProject(request, env, id) {
 
 const BUDDY_MODEL = "claude-haiku-4-5-20251001";
 const BUDDY_MAX_TOKENS = 600;   // the answer is a short line plus at most six bullets
-const LIMITS = { hour: 10, day: 40, globalDay: 1500 };   // per visitor, and for the whole site
+// Per visitor, and for the whole site in a day. Set for a site expecting a
+// couple of questions a day, with room for one curious visitor to explore
+// without using up everyone else's budget. Raise them when traffic arrives.
+const LIMITS = { hour: 8, day: 20, globalDay: 100 };
 
 async function hashIP(ip, salt) {
   const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(salt + "|" + ip));
@@ -251,7 +254,7 @@ async function danceBuddy(request, env) {
   if (!(await bump(env, `${id}:${day}`, LIMITS.day)))
     return json({ error: "You have reached today's limit for Dance Buddy. It resets tomorrow.", code: "rate_limited" }, 429);
   if (!(await bump(env, `global:${day}`, LIMITS.globalDay)))
-    return json({ error: "Dance Buddy is busy today and has hit its daily limit. The timetable itself still works.", code: "rate_limited" }, 429);
+    return json({ error: "Dance Buddy has answered all it can today. It resets tomorrow, and the timetable itself works as usual.", code: "rate_limited" }, 429);
 
   let res;
   try {
