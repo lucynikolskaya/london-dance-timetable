@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-25T05:26:55",
+"generated_at": "2026-09-25T07:31:47",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -7733,7 +7733,7 @@
 "duration_min": 90,
 "teacher": "Pineapple Teacher",
 "teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 1",
+"venue": "Pineapple Dance Studios – Studio 79",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
 "nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
@@ -23584,6 +23584,37 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Beginners K-pop",
+"style_raw": "K-pop",
+"level_raw": "Beginners",
+"date": "2026-10-05",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "Tia",
+"teacher_instagram": "https://www.instagram.com/tia_yty/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £11.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sany0-20261005180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Tia"
+]
+},
+{
 "school": "Studio 808",
 "class_name": "TWICE - 'What is Love?'",
 "style_raw": "Kpop",
@@ -23889,6 +23920,37 @@
 "style_review": "",
 "teachers": [
 "Doug Da Silva"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Beginners Choreography",
+"style_raw": "Choreography",
+"level_raw": "Beginners",
+"date": "2026-10-05",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Aisyah",
+"teacher_instagram": "https://www.instagram.com/aisyahkm/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£15",
+"price_note": "class passes from £11.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-s3uf3-20261005190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Aisyah"
 ]
 },
 {
@@ -24633,6 +24695,37 @@
 "style_review": "",
 "teachers": [
 "Indigo Wong"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk Choreography",
+"style_raw": "Commercial/Jazzfunk Choreography",
+"level_raw": "Beginners",
+"date": "2026-10-06",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "Siyu",
+"teacher_instagram": "https://www.instagram.com/siyu.lu0106/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £11.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sqzyq-20261006180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Siyu"
 ]
 },
 {
@@ -25687,6 +25780,37 @@
 "style_review": "",
 "teachers": [
 "Kane Foley"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Beginners Hiphop",
+"style_raw": "Hiphop",
+"level_raw": "Beginner",
+"date": "2026-10-07",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "Sabina",
+"teacher_instagram": "https://www.instagram.com/sabinakim._/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £11.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sx35j-20261007180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"teachers": [
+"Sabina"
 ]
 },
 {
