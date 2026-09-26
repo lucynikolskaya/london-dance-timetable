@@ -51,5 +51,16 @@ jobs:
           git config user.name "timetable-bot"
           git config user.email "timetable-bot@users.noreply.github.com"
           git add data site/classes.json
-          git diff --cached --quiet || git commit -m "Refresh timetable $(TZ=Europe/London date +'%Y-%m-%d %H:%M %Z')"
-          git push
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh timetable $(TZ=Europe/London date +'%Y-%m-%d %H:%M %Z')"
+          # A person pushing while this run was scraping would otherwise have the
+          # bot's push rejected and the whole run marked failed. Rebase onto
+          # whatever arrived and try again; the data files are ours alone, so a
+          # rebase here cannot conflict with an edit to the site.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            echo "push rejected, rebasing onto origin/main (attempt $attempt)"
+            git pull --rebase origin main
+          done
+          echo "could not push after three attempts" >&2
+          exit 1
