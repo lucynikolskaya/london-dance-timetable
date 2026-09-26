@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-26T19:28:08",
+"generated_at": "2026-09-26T23:24:57",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -185,37 +185,6 @@
 "style_review": "",
 "teachers": [
 "Alejandro Villalobos"
-]
-},
-{
-"school": "K-pop in London",
-"class_name": "I am Slave 4 U - Britney Spears",
-"style_raw": "K-Pop – Commercial",
-"level_raw": "All Level",
-"date": "2026-09-26",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "Mac",
-"teacher_instagram": "https://www.instagram.com/macdaniel_palima/",
-"venue": "Gymbox Elephant & Castle",
-"address": "Gymbox Elephant & Castle, 38 New Kent Road, London, SE1 6TJ",
-"postcode": "SE1 6TJ",
-"nearest_tube": "Elephant & Castle (Thameslink, National Rail, Bakerloo, Northern); Borough (Northern)",
-"price": "£16",
-"price_note": "class passes from £13.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-spo33-20260926180000",
-"source_url": "https://bookwhen.com/kpopinlondonmin",
-"description": "KMDC [LYRICAL/COMMERCIAL] CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning the instructor's choreography. | The Lyrical Class employs choreography created based on classical genres (contemporary dance, Korean dance, ballet, jazz, etc.). | The Commercial Class utilizes choreography based on street genres (hip-hop, urban, heels, girls' moves, etc.). | Enhance your skills across various dance genres. | Enjoy dancing to a variety of music beyond K-pop. | All [LYRICAL/COMMERCIAL] classes are focused on improving beginners' dancing skills a",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Mac"
 ]
 },
 {
@@ -475,8 +444,8 @@
 "start_time": "10:00",
 "end_time": "11:00",
 "duration_min": 60,
-"teacher": "Matt Walker (cover)",
-"teacher_instagram": "https://www.instagram.com/mattwalker5678/",
+"teacher": "Kimberly Chan",
+"teacher_instagram": "https://www.instagram.com/kimberlinachan/",
 "venue": "Danceworks – Studio 5",
 "address": "16 Balderton Street, Mayfair, London",
 "postcode": "W1K 6TN",
@@ -494,7 +463,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Matt Walker (cover)"
+"Kimberly Chan"
 ]
 },
 {
@@ -723,8 +692,8 @@
 "start_time": "11:00",
 "end_time": "12:00",
 "duration_min": 60,
-"teacher": "Matt Walker (cover)",
-"teacher_instagram": "https://www.instagram.com/mattwalker5678/",
+"teacher": "Kimberly Chan",
+"teacher_instagram": "https://www.instagram.com/kimberlinachan/",
 "venue": "Danceworks – Studio 5",
 "address": "16 Balderton Street, Mayfair, London",
 "postcode": "W1K 6TN",
@@ -742,7 +711,7 @@
 "level_review": "",
 "style_review": "",
 "teachers": [
-"Matt Walker (cover)"
+"Kimberly Chan"
 ]
 },
 {
@@ -794,7 +763,7 @@
 "price": "£12",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026+11%3A15+am&item%5Bmbo_id%5D=743324&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Absolute+Beginner+Locking+%C2%A312+Vi&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "This class is for the completely beginners or people who's never tried locking dance before. The class will cover ・How to enjoy and dance with music ・How to drill locking basic or basic in other styles used in locking such as body isolation, simple steps and rhythm training. ・Fun choreography",
 "cancelled": false,
@@ -1260,7 +1229,7 @@
 "price": "£12",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026+12%3A15+pm&item%5Bmbo_id%5D=745967&item%5Bmbo_location_id%5D=2&item%5Bname%5D=House+%28Beg%29+%C2%A312+Vi+Hiroki&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "This is a 1-hour class focused on one or two simple but essential foundations of House dance. Each movement will be broken down and explained carefully from the ground up. Class Structure Warm-up, light strength training, and rhythm training – 15 minutes Learning and exploring fundamental techniques and their applications – 15 minutes A simple yet challenging combination using those techniques – 30 minutes",
 "cancelled": false,
@@ -2710,7 +2679,7 @@
 "duration_min": 90,
 "teacher": "Samantha Elmer",
 "teacher_instagram": "https://www.instagram.com/samanthaelmerr_/",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 1",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -3059,7 +3028,7 @@
 "price": "£15",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026++4%3A30+pm&item%5Bmbo_id%5D=752412&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Maxy+Razor%27s+Workshop+%C2%A315+%28All%2FInt%29+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "A 1.5 hour workshop to learn Maxy’s Choreography to George Michael's Careless Whisper.",
 "cancelled": false,
@@ -6183,7 +6152,7 @@
 "address": "The Marshall Building (Weston Studio), 44 Lincoln's Inn Fields, London, WC2A 3LY",
 "postcode": "WC2A 3LY",
 "nearest_tube": "Holborn (Central, Piccadilly); Temple (Circle, District); Chancery Lane (Central)",
-"price": "£30",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
 "booking_url": "https://bookwhen.com/lum3x/e/ev-sd5k0-20260928193000",
@@ -20102,7 +20071,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Choreography",
+"class_name": "Choreography ‘Timbaland - The Way I Are’",
 "style_raw": "Choreography",
 "level_raw": "INT",
 "date": "2026-10-04",
@@ -21199,7 +21168,7 @@
 "address": "The Marshall Building (Weston Studio), 44 Lincoln's Inn Fields, London, WC2A 3LY",
 "postcode": "WC2A 3LY",
 "nearest_tube": "Holborn (Central, Piccadilly); Temple (Circle, District); Chancery Lane (Central)",
-"price": "£30",
+"price": "£16",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
 "booking_url": "https://bookwhen.com/lum3x/e/ev-sd5k0-20261005193000",
