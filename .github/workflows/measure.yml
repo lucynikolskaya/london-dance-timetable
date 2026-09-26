@@ -1,0 +1,52 @@
+name: Measure class fill
+
+# Records the live booking count of every class at Pineapple, The Manor and
+# Base, once an hour. A class leaves these feeds when it starts, so the last
+# reading for a class is its final observed booking count.
+#
+# This is research, not part of the site: it only ever appends to
+# research/fill_log.csv. Delete this file to stop it.
+
+on:
+  schedule:
+    - cron: "5 * * * *"        # every hour, at :05 past
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fill-measure
+  cancel-in-progress: false
+
+jobs:
+  measure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Record one snapshot
+        env:
+          TZ: Europe/London
+        run: python measure_fill.py
+
+      - name: Commit the snapshot
+        run: |
+          git config user.name "timetable-bot"
+          git config user.email "timetable-bot@users.noreply.github.com"
+          git add research/fill_log.csv
+          git diff --cached --quiet && exit 0
+          git commit -m "Fill snapshot $(TZ=Europe/London date +'%Y-%m-%d %H:%M %Z')"
+          # The timetable job pushes too, and a person may push at any time.
+          # fill_log.csv is written only here, so a rebase cannot conflict.
+          for attempt in 1 2 3; do
+            git push && exit 0
+            echo "push rejected, rebasing onto origin/main (attempt $attempt)"
+            git pull --rebase origin main
+          done
+          echo "could not push after three attempts" >&2
+          exit 1
