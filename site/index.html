@@ -452,6 +452,18 @@ function whenLabel(){
 }
 function rowsFor(date){ return DATA.classes.filter(r=>r.date===date && passes(r)); }
 
+/* Opening on a day whose classes have all finished is useless. If nothing is
+   left today, start on the next day that has something. Respects a day chosen
+   in the link, and a future day this browser was last looking at. */
+let jumpedFrom=null;
+function openingDate(){
+  const today=todayISO(), now=nowHM();
+  if(rowsFor(today).some(r=>!r.end_time||r.end_time>=now)) return today;
+  const later=[...new Set(DATA.classes.map(r=>r.date))].filter(d=>d>today).sort();
+  for(const d of later) if(rowsFor(d).length){ jumpedFrom=today; return d; }
+  return today;
+}
+
 // ---- render day strip ----
 function renderDays(){
   const days=[...new Set(DATA.classes.map(r=>r.date))].sort();
@@ -466,7 +478,7 @@ function renderDays(){
     const dt=fmtDate(iso), n=rowsFor(iso).length;
     const b=document.createElement("button"); b.className="day"+(iso===today?" today":""); b.setAttribute("role","tab"); b.setAttribute("aria-selected",String(iso===selectedDate)); b.dataset.date=iso;
     b.innerHTML=`<span class="dow">${iso===today?"Today":DOW[dt.getDay()]}</span><span class="num">${dt.getDate()}</span><span class="cnt">${n?n+" classes":"\u2014"}</span>`;
-    b.addEventListener("click",()=>{selectedDate=iso;save("ldt.date",iso);renderDays();renderList();});
+    b.addEventListener("click",()=>{selectedDate=iso;jumpedFrom=null;save("ldt.date",iso);renderDays();renderList();});
     el.appendChild(b);
   }
   const sd=fmtDate(selectedDate); $("#month").textContent=MON[sd.getMonth()]+" "+sd.getFullYear();
@@ -641,7 +653,8 @@ function renderList(){
   const dt=fmtDate(selectedDate), today=todayISO(), now=nowHM();
   $("#dayname").textContent=(selectedDate===today?"Today \u00b7 ":"")+DOW[dt.getDay()]+", "+dt.getDate()+" "+MON[dt.getMonth()].slice(0,3);
   const ttNote=(when.mode!=="any"?` \u00b7 ${whenLabel().toLowerCase()}`:"")+(travel.times?` \u00b7 within ${travel.minutes} min of ${esc(travel.postcode.toUpperCase())}`:"");
-  $("#daysub").innerHTML=`${rows.length} class${rows.length===1?"":"es"}${ttNote}`;
+  const jumped=jumpedFrom && selectedDate!==jumpedFrom ? ` \u00b7 nothing left today, so here is the next day with classes` : "";
+  $("#daysub").innerHTML=`${rows.length} class${rows.length===1?"":"es"}${ttNote}${jumped}`;
   // a day past a school's horizon is missing data, not a quiet day: say which schools and until when
   const notYet=[...new Set(Object.entries(HORIZON).filter(([k,d])=>d<selectedDate).map(([k])=>k))].sort();
   const hz=$("#horizon");
@@ -850,6 +863,10 @@ async function boot(){
   const fromURL=readURL();                                  // a shared link overrides this browser's own memory
   if(fromURL && travel.fromURL){
     try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(travel.postcode)]; if(row) travel.times=row; }catch(e){}
+  }
+  if(!fromURL){                                           // a link naming a day always wins
+    const today=todayISO();
+    if(!selectedDate || selectedDate<=today) selectedDate=openingDate();
   }
   $("#kids").checked=showKids;
   const gen=new Date(DATA.generated_at);
