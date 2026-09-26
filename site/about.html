@@ -51,6 +51,9 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .tabs a{display:inline-flex;align-items:center;gap:6px}
 .tabs .hrt{width:14px;height:14px;fill:currentColor;flex:0 0 auto}
 .tabs a[aria-current] .hrt{fill:var(--lime)}
+.tabs .short{display:none}
+@media (max-width:700px){.tabs .full{display:none}.tabs .short{display:inline}}
+
 
 @media (max-width:560px){
   .topbar .wrap{min-height:0;padding-block:4px}
@@ -88,9 +91,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .panel p{margin:0 0 10px}
 .panel p:last-child{margin:0}
 .panel b{font-weight:600}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+@media (min-width:560px){.facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:980px){.facts{grid-template-columns:repeat(6,minmax(0,1fr))}}
 .facts div{background:var(--surface);padding:13px 14px}
-.facts b{display:block;font-family:var(--display);font-size:26px;line-height:1}
+.facts b{display:block;font-family:var(--display);font-size:clamp(22px,4vw,26px);line-height:1;font-variant-numeric:tabular-nums}
 .facts span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
 .foot{padding-block:24px 60px;font-size:12.5px;color:var(--muted);line-height:1.6;max-width:70ch;border-top:1px solid var(--line);margin-top:34px}
 .foot a{color:var(--ink)}
@@ -104,10 +109,11 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="./">London Dance Timetable<i></i></a>
   <nav class="tabs">
-    <a href="/timetable">All classes timetable</a>
-    <a href="./groups.html">Find your dance group</a>
-    <a href="./studios.html">Studios for rent</a>
-    <a href="./saved.html"><svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.35-1.24C5.9 14.86 3 12.22 3 8.93 3 6.3 5.07 4.25 7.7 4.25c1.5 0 2.95.7 3.9 1.8.95-1.1 2.4-1.8 3.9-1.8 2.63 0 4.7 2.05 4.7 4.68 0 3.29-2.9 5.93-7.65 10.13z"/></svg>Saved</a>
+    <a href="/timetable"><span class="full">All classes timetable</span><span class="short">Classes</span></a>
+    <a href="./groups.html"><span class="full">Find your dance group</span><span class="short">Groups</span></a>
+    <a href="./studios.html"><span class="full">Studios for rent</span><span class="short">Studios</span></a>
+    <a href="./saved.html"><svg class="hrt" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3l-1.35-1.24C5.9 14.86 3 12.22 3 8.93 3 6.3 5.07 4.25 7.7 4.25c1.5 0 2.95.7 3.9 1.8.95-1.1 2.4-1.8 3.9-1.8 2.63 0 4.7 2.05 4.7 4.68 0 3.29-2.9 5.93-7.65 10.13z"/></svg><span class="full">Saved</span><span class="short">Saved</span></a>
+    <a href="./about.html" aria-current="page"><span class="full">About</span><span class="short">About</span></a>
   </nav>
 </div></header>
 
@@ -120,12 +126,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 
 <main class="wrap">
   <div class="prose">
-    <p class="lead">A non-commercial project, made because working out where to dance tonight meant opening one London dance school website after another. It gathers the timetables of nine schools in one place and refreshes them automatically.</p>
+    <p class="lead">A non-commercial project, made because working out where to dance tonight meant opening one London dance school website after another. It gathers the timetables of nine schools in one place and refreshes them every two hours.</p>
 
     <div class="facts">
-      <div><b id="n-classes">&mdash;</b><span>classes listed</span></div>
+      <div><b id="n-week">&mdash;</b><span>classes a week</span></div>
       <div><b>9</b><span>London schools</span></div>
+      <div><b id="n-styles">&mdash;</b><span>dance styles</span></div>
       <div><b id="n-teachers">&mdash;</b><span>teachers named</span></div>
+      <div><b>8</b><span>ways to filter</span></div>
       <div><b>2h</b><span>refresh cycle</span></div>
     </div>
 
@@ -175,7 +183,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 
   <div class="foot">
     <p>Listings are read from each school&rsquo;s own booking page and refreshed through the day. Nearest stations and line colours come from Transport for London. Journey times are estimates from TfL&rsquo;s journey planner, measured from the centre of a postcode district at 6:30pm on a weekday. <a href="./contact.html">Get in touch</a></p>
-    <p class="sitelinks"><a href="./">Back to the timetable</a> <span aria-hidden="true">&middot;</span> <a href="./contact.html">Contact</a></p>
+    <p class="sitelinks"><a href="./contact.html">Contact</a></p>
   </div>
 </main>
 
@@ -184,9 +192,28 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 (async () => {
   try {
     const d = await (await fetch("classes.json", { cache: "no-store" })).json();
-    const teachers = new Set(d.classes.map(c => c.teacher).filter(Boolean));
-    document.getElementById("n-classes").textContent = d.classes.length;
-    document.getElementById("n-teachers").textContent = teachers.size;
+    const cs = d.classes;
+
+    /* A week's worth is only honest over days every school has published. The
+       timetable runs two weeks ahead, but the far end is thin because Pineapple
+       and Danceworks only publish about seven days out; averaging over those
+       would undercount badly. So: average the days inside every school's
+       horizon, then multiply by seven. */
+    const horizon = {};
+    for (const c of cs) if (!horizon[c.school] || c.date > horizon[c.school]) horizon[c.school] = c.date;
+    const cutoff = Object.values(horizon).sort()[0];
+    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+
+    const perDay = {};
+    for (const c of cs) if (c.date >= today && c.date <= cutoff) perDay[c.date] = (perDay[c.date] || 0) + 1;
+    const days = Object.keys(perDay);
+    if (days.length) {
+      const mean = days.reduce((a, k) => a + perDay[k], 0) / days.length;
+      document.getElementById("n-week").textContent = "~" + Math.round(mean * 7 / 10) * 10;
+    }
+
+    document.getElementById("n-teachers").textContent = new Set(cs.map(c => c.teacher).filter(Boolean)).size;
+    document.getElementById("n-styles").textContent = new Set(cs.map(c => c.style_group).filter(Boolean)).size;
   } catch {
     // leave the dashes rather than show a number that might be wrong
   }
