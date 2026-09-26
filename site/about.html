@@ -207,10 +207,14 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
     const horizon = {};
     for (const c of cs) if (!horizon[c.school] || c.date > horizon[c.school]) horizon[c.school] = c.date;
     const cutoff = Object.values(horizon).sort()[0];
-    const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" }).format(new Date());
+    /* Today is always partial: a class that has finished drops out of the feed,
+       so by the evening today looks nearly empty and drags the average down.
+       Count only whole days, starting tomorrow. */
+    const from = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/London" })
+      .format(new Date(Date.now() + 864e5));
 
     const perDay = {};
-    for (const c of cs) if (c.date >= today && c.date <= cutoff) perDay[c.date] = (perDay[c.date] || 0) + 1;
+    for (const c of cs) if (c.date >= from && c.date <= cutoff) perDay[c.date] = (perDay[c.date] || 0) + 1;
     const days = Object.keys(perDay);
     if (days.length) {
       const mean = days.reduce((a, k) => a + perDay[k], 0) / days.length;
