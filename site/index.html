@@ -329,7 +329,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
       <button class="chip" id="chip-travel" aria-expanded="false" data-facet="travel">Travel time <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
       <button class="chip" id="chip-saved" aria-pressed="false" hidden>Saved <span class="n"></span></button>
       <button class="chip clear" id="chip-clear" hidden>Clear all</button>
-      <button class="chip clear" id="chip-link">Copy link</button>
       <label class="tog"><input type="checkbox" id="kids"> Include kids &amp; teens classes</label>
     </div>
     <div class="panel" id="panel" hidden></div>
@@ -753,12 +752,6 @@ function readURL(){
   if(from){ travel.postcode=from; travel.minutes=parseInt(q.get("mins"),10)||40; travel.fromURL=true; }
   return true;
 }
-async function copyLink(btn){
-  writeURL();
-  try{ await navigator.clipboard.writeText(location.href); }
-  catch(e){ const t=document.createElement("textarea"); t.value=location.href; document.body.appendChild(t); t.select(); try{document.execCommand("copy")}catch(_){} t.remove(); }
-  const was=btn.textContent; btn.textContent="Link copied"; setTimeout(()=>{btn.textContent=was;},1600);
-}
 function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear(); savedOnly=false; when={mode:"any",from:"17:00",to:"21:00"}; save("ldt.when",when);
   save("ldt.sel",{}); save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});   // remember the postcode, but leave the filter off
   renderAll(); }
@@ -784,7 +777,6 @@ $("#chip-saved").addEventListener("click",()=>{ savedOnly=!savedOnly; openFacet=
   new MutationObserver(sync).observe(strip,{childList:true});
   sync();
 })();
-$("#chip-link").addEventListener("click",e=>copyLink(e.currentTarget));
 $("#kids").addEventListener("change",e=>{showKids=e.target.checked;save("ldt.kids",showKids);renderAll();});
 document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&openFacet){openFacet=null;renderChips();renderPanel();} });
 
