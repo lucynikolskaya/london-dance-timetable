@@ -65,15 +65,21 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
   .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
 }
 .hero{--shift:2%;position:relative;background:var(--bar);color:var(--bar-ink);overflow:hidden;isolation:isolate}
+.hero picture{display:contents}
 .hero img{position:absolute;top:0;bottom:0;left:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(100deg,var(--bar) 0%,var(--bar) 26%,rgba(20,20,16,.80) 40%,rgba(20,20,16,.34) 62%,rgba(20,20,16,.12) 100%)}
 .hero .wrap{position:relative;padding-block:clamp(22px,3.8vw,50px)}
 .hero h1{font-family:var(--display);font-size:clamp(30px,5.2vw,56px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin:0;max-width:11ch;text-wrap:balance}
 .hero p{margin:8px 0 0;font-size:clamp(14px,1.5vw,17px);color:#D7D5C8;max-width:34ch}
-@media (max-width:560px){
-  .hero img{left:0;right:0;width:100%;max-width:none;object-fit:cover;object-position:50% 36%}
-  .hero::after{background:linear-gradient(170deg,rgba(20,20,16,.94) 0%,rgba(20,20,16,.80) 55%,rgba(20,20,16,.62) 100%)}
-  .hero h1{max-width:none}
+/* On a phone the photo costs a screenful, but this heading is the page's title,
+   so the words stay and only the picture goes. */
+@media (max-width:700px){
+  .hero{overflow:visible}
+  .hero img{display:none}
+  .hero::after{display:none}
+  .hero .wrap{padding-block:16px 18px}
+  .hero h1{font-size:26px;max-width:none}
+  .hero p{margin-top:5px;font-size:13.5px;max-width:none}
 }
 .bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-block:26px 16px}
 .btn{background:var(--book);color:var(--book-ink);border-radius:8px;padding:11px 19px;font-weight:700;font-size:14px}
@@ -160,7 +166,10 @@ textarea{resize:vertical;min-height:70px}
 </div></header>
 
 <section class="hero">
-  <img src="img/hero-groups.webp" alt="" fetchpriority="high" width="1860" height="845">
+  <picture>
+    <source media="(min-width:701px)" srcset="img/hero-groups.webp" width="1860" height="845">
+    <img alt="" width="1860" height="845" fetchpriority="high">
+  </picture>
   <div class="wrap">
     <h1>Find your crew</h1>
     <p>Create or join a group to rehearse or record a dance cover of any song</p>

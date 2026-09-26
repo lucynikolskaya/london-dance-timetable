@@ -71,10 +71,15 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 .hero .wrap{position:relative;padding-block:clamp(18px,3.1vw,38px)}
 .hero h1{font-family:var(--display);font-size:clamp(30px,5.2vw,56px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin:0;max-width:11ch;text-wrap:balance}
 .hero p{margin:8px 0 0;font-size:clamp(14px,1.5vw,17px);color:#D7D5C8;max-width:34ch}
-@media (max-width:560px){
-  .hero img{left:0;right:0;object-position:50% 35%}
-  .hero::after{background:linear-gradient(170deg,rgba(20,20,16,.94) 0%,rgba(20,20,16,.80) 55%,rgba(20,20,16,.62) 100%)}
-  .hero h1{max-width:none}
+/* On a phone the photo costs a screenful, but this heading is the page's title,
+   so the words stay and only the picture goes. */
+@media (max-width:700px){
+  .hero{overflow:visible}
+  .hero img{display:none}
+  .hero::after{display:none}
+  .hero .wrap{padding-block:16px 18px}
+  .hero h1{font-size:26px;max-width:none}
+  .hero p{margin-top:5px;font-size:13.5px;max-width:none}
 }
 .prose{padding-block:28px 10px}
 .prose h2{font-family:var(--display);font-size:clamp(20px,2.7vw,26px);text-transform:uppercase;letter-spacing:.02em;margin:34px 0 10px;line-height:1.1}
@@ -157,7 +162,6 @@ textarea{resize:vertical;min-height:120px}
 <main class="wrap">
   <div class="cols">
     <div class="prose">
-      <h2>Get in touch</h2>
       <p class="lead">Questions, corrections and removal requests all land in the same place, and all get answered.</p>
 
       <div class="reasons">
