@@ -17,13 +17,13 @@ RULES = [
     (r"bolly|bhangra|semi.?classical|south asian|capoeira|belly ?dance", "Bollywood & World"),
     (r"vogu|waack|popping|poppin|locking|breaking|krump|waving|shuffl|house\b|frame up|old ?way|new way|street|battle|80s/90s|foundation", "Hip-Hop / Street Styles"),
     (r"michael jackson|\bmj\b", "Jazz Funk / Commercial"),
-    (r"afro|amapiano|dancehall|azonto|twerk", "Afro, Dancehall & Twerk"),
-    (r"salsa|bachata|reggaeton|latin|ballroom|tango|samba|strictly|line danc|kizomba|zouk", "Latin & Ballroom"),
+    (r"afro|amapiano|dancehall|azonto|twerk|kuduro|baile funk|brazilian funk|waistline|whin(?:e|ing)", "Afro, Dancehall & Twerk"),
+    (r"salsa|bachata|regg?aeton|raggaeton|latin|ballroom|tango|samba|strictly|line danc|kizomba|zouk", "Latin & Ballroom"),
     (r"stepper|stepping", "Fitness & Conditioning"),
     (r"flamenco|andalusian", "Latin & Ballroom"),
     (r"belly ?dance", "Bollywood & World"),
     (r"hula|folk|line danc", "World & Other"),
-    (r"zumba|yoga|stretch|barre|pilates|hiit|cardio|aerobic|tumbling|conditioning|posture|warm up|lengthen|sculpt|fitness|workout|acro", "Fitness & Conditioning"),
+    (r"zumba|yoga|stretch|barre|pilates|hiit|cardio|aerobic|tumbling|conditioning|posture|warm up|lengthen|sculpt|fitness|workout|acro|circuit|step.?bands|glute", "Fitness & Conditioning"),
     (r"hip.?hop|smooth|rnb|r&b|urban|soul", "Hip-Hop / Street Styles"),
     (r"commercial|(?<!k[- ])\bpop\b(?![- ]?up)|tiktok|cheer|feminine|hot girl|performance|stage", "Jazz Funk / Commercial"),
     (r"choreo|artist class|masterclass|pop-?up|workshop|signature|class with", "Jazz Funk / Commercial"),
@@ -107,7 +107,10 @@ def apply(rows):
         # belongs nowhere else. "Street & Afro" is locked to street styles and is
         # still an afro class, so the wording gets to add groups on top.
         primary = r.extra["style_group"]
-        extra = [g for g in style_groups(r.style_raw, nn or r.style_raw) if g != primary]
+        # "Other" is what the rules say when they recognise nothing; it is never a
+        # second home for a class that already has a real one.
+        extra = [g for g in style_groups(r.style_raw, nn or r.style_raw)
+                 if g != primary and g != "Other"]
         r.extra["style_groups"] = [primary] + extra if primary else extra
         # ARC files its children's classes under a series, not in the title,
         # so a scraper that already knows the answer keeps it.
