@@ -15,6 +15,8 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://dancetimetable.com/">
+<!-- A landing page built from this file puts its <base> and its chosen filter here. -->
+<!--PRESET--><!--/PRESET-->
 <meta name="description" content="Drop-in dance classes across London dance studios, in one timetable.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap">
@@ -368,14 +370,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
   <!-- Filled by build_seo.py so the classes exist in the HTML for crawlers
        that do not run scripts. The page's own code replaces it on load. -->
   <div class="list" id="list"><!--SSR-->
-<h3 class="ssrday">Sunday, 27 September 2026</h3>
-<p class="ssrrow"><b>11:30</b> &ndash; 12:55 &mdash; <a href="https://www.basedancestudios.com/book-your-class" rel="nofollow noopener">Beginners Choreography</a> with Jaron Johnson<br><span>Jazz Funk / Commercial &middot; Beginners &middot; Base Dance Studios &middot; Base – Jackson Studio &middot; £12–15 (1 Base credit)</span></p>
-<p class="ssrrow"><b>12:00</b> &ndash; 13:30 &mdash; <a href="https://arcscheduler.com/calendar.php" rel="nofollow noopener">ENHYPEN | XO</a> with Athena<br><span>K-Pop &middot; Beg &middot; ARC Dance Studio &middot; Arc Studio &middot; £13</span></p>
-<p class="ssrrow"><b>13:00</b> &ndash; 14:25 &mdash; <a href="https://www.basedancestudios.com/book-your-class" rel="nofollow noopener">Choreography</a> with Jaron Johnson<br><span>Jazz Funk / Commercial &middot; Int/Adv &middot; Base Dance Studios &middot; Base – Jackson Studio &middot; £12–15 (1 Base credit)</span></p>
-<p class="ssrrow"><b>14:00</b> &ndash; 16:00 &mdash; <a href="https://arcscheduler.com/calendar.php" rel="nofollow noopener">&amp;TEAM | GOOD BOY</a> with Matz<br><span>K-Pop &middot; Int/Gen &middot; ARC Dance Studio &middot; Arc Studio &middot; £17</span></p>
-<p class="ssrrow"><b>16:00</b> &ndash; 20:00 &mdash; <a href="https://www.basedancestudios.com/book-your-class" rel="nofollow noopener">Funk Music Beginner Battle ( AUDIENCE SPECTATOR TICKET)</a> with Funk Music Beginner Battle<br><span>Hip-Hop / Street Styles &middot; Beginner &middot; Base Dance Studios &middot; Base – Jackson Studio &middot; £12–15 (1 Base credit)</span></p>
-<p class="ssrrow"><b>16:00</b> &ndash; 20:00 &mdash; <a href="https://www.basedancestudios.com/book-your-class" rel="nofollow noopener">Funk Music Beginner Battle (BATTLERS TICKET)</a> with Funk Music Beginner Battle<br><span>Hip-Hop / Street Styles &middot; Beginner &middot; Base Dance Studios &middot; Base – Jackson Studio &middot; £12–15 (1 Base credit)</span></p>
-<p class="ssrrow"><b>19:00</b> &ndash; 20:25 &mdash; <a href="https://www.basedancestudios.com/book-your-class" rel="nofollow noopener">Hip Hop</a> with Monami Miwa<br><span>Hip-Hop / Street Styles &middot; Advanced &middot; Base Dance Studios &middot; Base – Astaire Studio &middot; £12–15 (1 Base credit)</span></p>
 <h3 class="ssrday">Monday, 28 September 2026</h3>
 <p class="ssrrow"><b>08:00</b> &ndash; 09:30 &mdash; <a href="https://bookwhen.com/kpopinlondonmin/e/ev-sbofd-20260928080000" rel="nofollow noopener">Fashion - Cortis</a> with Chaerin Kim<br><span>K-Pop &middot; Rookie &middot; K-pop in London &middot; St Marylebone School &middot; £16</span></p>
 <p class="ssrrow"><b>10:00</b> &ndash; 11:00 &mdash; <a href="https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026+10%3A00+am&amp;item%5Bmbo_id%5D=701759&amp;item%5Bmbo_location_id%5D=2&amp;item%5Bname%5D=Hot+Girl+Commercial+%28All%29+%C2%A312+Balli+Logan&amp;item%5Btype%5D=Class&amp;theme=none&amp;widget_type=schedule" rel="nofollow noopener">Hot Girl Commercial</a> with Balli Logan<br><span>Jazz Funk / Commercial &middot; All &middot; Pineapple Dance Studios &middot; Pineapple Dance Studios – Studio 1 &middot; £12</span></p>
@@ -653,7 +647,7 @@ const FACET_LABEL={style_groups:"Style",level_group:"Level",drop_in_or_course:"T
 const MULTI=new Set(["stations","teachers","style_groups"]);   // facets where a class carries several values
 const TYPE_ORDER=["Drop-in","Course / workshop","Event / pop-up"];
 
-let DATA=null, VENUES={}, selectedDate=null, openFacet=null;
+let DATA=null, VENUES={}, selectedDate=null, openFacet=null, dateNamed=false;
 let sel={style_groups:new Set(),level_group:new Set(),drop_in_or_course:new Set(),school:new Set(),teachers:new Set(),stations:new Set()};
 let travel={postcode:"",minutes:40,times:null,status:""}; // times: {POSTCODE: minutes|null}
 let hl=new Set();   // class ids the assistant pointed at
@@ -1036,10 +1030,24 @@ function writeURL(){
   const url=location.pathname+(q.toString()?"?"+q:"");
   try{ history.replaceState(null,"",url); }catch(e){}      // a framed preview may refuse; the page still works
 }
+/* A landing page such as /style/k-pop is this same page with one filter already
+   chosen. It says so in PRESET rather than in the query string, so the address
+   stays clean and shareable. The slice is the whole point of the page, so it
+   starts from that filter alone, not from whatever this browser last had on,
+   and the panel opens so the choice is visible rather than hidden in a chip. */
+function readPreset(){
+  const p=window.PRESET;
+  if(!p||!p.facet||!p.value||!FACETS.includes(p.facet)) return false;
+  for(const f of FACETS) sel[f].clear();
+  sel[p.facet].add(p.value);
+  openFacet=p.facet;
+  savedOnly=false; showPast=false;
+  return true;
+}
 function readURL(){
   let q; try{ q=new URLSearchParams(location.search); }catch(e){ return false; }
   if(![...q.keys()].length) return false;
-  const d=q.get("d"); if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)) selectedDate=d;
+  const d=q.get("d"); if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)){ selectedDate=d; dateNamed=true; }
   for(const f of FACETS){ const v=q.get(URLKEY[f]); if(v) sel[f]=new Set(v.split("~").filter(Boolean)); }
   const wm=q.get("when"); if(["after","before","between"].includes(wm)){ when.mode=wm; when.from=q.get("wf")||when.from; when.to=q.get("wt")||when.to; }
   if(q.get("kids")==="1") showKids=true;
@@ -1050,7 +1058,8 @@ function readURL(){
 function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear(); savedOnly=false; when={mode:"any",from:"17:00",to:"21:00"}; save("ldt.when",when);
   save("ldt.sel",{}); save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});   // remember the postcode, but leave the filter off
   renderAll(); }
-function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList(); writeURL(); }
+function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList();
+  if(!window.PRESET) writeURL(); }   // a landing page keeps its own tidy address
 
 // ---- wiring ----
 document.querySelectorAll(".chip[data-facet]").forEach(ch=>ch.addEventListener("click",e=>{
@@ -1138,13 +1147,14 @@ async function boot(){
   if(st){ travel.postcode=st.postcode||""; travel.minutes=st.minutes||40;
     if(st.postcode && st.active!==false){ try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(st.postcode)]; if(row) travel.times=row; }catch(e){} } }
   selectedDate=load("ldt.date",null);
-  const fromURL=readURL();                                  // a shared link overrides this browser's own memory
+  const preset=readPreset();                                // a landing page decides its own filter
+  const fromURL=readURL()||preset;                          // a shared link overrides this browser's own memory
   if(fromURL && travel.fromURL){
     try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(travel.postcode)]; if(row) travel.times=row; }catch(e){}
   }
-  if(!fromURL){                                           // a link naming a day always wins
+  if(!dateNamed){                                         // a link naming a day always wins
     const today=todayISO();
-    if(!selectedDate || selectedDate<=today) selectedDate=openingDate();
+    if(preset || !selectedDate || selectedDate<=today) selectedDate=openingDate();
   }
   $("#kids").checked=showKids;
   const gen=new Date(DATA.generated_at);
@@ -1335,5 +1345,5 @@ Then one short closing line of advice. Use only bullets and bold; no headings, n
 })();
 </script>
 <!--LD-->
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://dancetimetable.com/#website","url":"https://dancetimetable.com/","name":"London Dance Timetable","description":"917 drop-in dance classes from 13 London dance schools in one timetable, refreshed every two hours.","inLanguage":"en-GB"},{"@type":"ItemList","name":"Dance classes in London","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Event","name":"Beginners Choreography","startDate":"2026-09-27T11:30:00+01:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Base – Jackson Studio","address":{"@type":"PostalAddress","streetAddress":"4 Tinworth Street, Vauxhall, London","postalCode":"SE11 5EJ","addressLocality":"London","addressCountry":"GB"}},"organizer":{"@type":"Organization","name":"Base Dance Studios"},"isAccessibleForFree":false,"image":"https://dancetimetable.com/img/og-cover.jpg","description":"Beginners Choreography with Jaron Johnson at Base Dance Studios, London. Level: Beginners.","endDate":"2026-09-27T12:55:00+01:00","performer":{"@type":"Person","name":"Jaron Johnson"},"url":"https://www.basedancestudios.com/book-your-class","offers":{"@type":"Offer","price":"12","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://www.basedancestudios.com/book-your-class"}}},{"@type":"ListItem","position":2,"item":{"@type":"Event","name":"ENHYPEN | XO","startDate":"2026-09-27T12:00:00+01:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Arc Studio","address":{"@type":"PostalAddress","streetAddress":"6 Aztec Row, 1 Berners Road, London","postalCode":"N1 0PW","addressLocality":"London","addressCountry":"GB"}},"organizer":{"@type":"Organization","name":"ARC Dance Studio"},"isAccessibleForFree":false,"image":"https://dancetimetable.com/img/og-cover.jpg","description":"ENHYPEN | XO with Athena at ARC Dance Studio, London. Level: Beg.","endDate":"2026-09-27T13:30:00+01:00","performer":{"@type":"Person","name":"Athena"},"url":"https://arcscheduler.com/calendar.php","offers":{"@type":"Offer","price":"13","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://arcscheduler.com/calendar.php"}}},{"@type":"ListItem","position":3,"item":{"@type":"Event","name":"Choreography","startDate":"2026-09-27T13:00:00+01:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Base – Jackson Studio","address":{"@type":"PostalAddress","streetAddress":"4 Tinworth Street, Vauxhall, London","postalCode":"SE11 5EJ","addressLocality":"London","addressCountry":"GB"}},"organizer":{"@type":"Organization","name":"Base Dance Studios"},"isAccessibleForFree":false,"image":"https://dancetimetable.com/img/og-cover.jpg","description":"Choreography with Jaron Johnson at Base Dance Studios, London. Level: Int/Adv.","endDate":"2026-09-27T14:25:00+01:00","performer":{"@type":"Person","name":"Jaron Johnson"},"url":"https://www.basedancestudios.com/book-your-class","offers":{"@type":"Offer","price":"12","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://www.basedancestudios.com/book-your-class"}}},{"@type":"ListItem","position":4,"item":{"@type":"Event","name":"&TEAM | GOOD BOY","startDate":"2026-09-27T14:00:00+01:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Arc Studio","address":{"@type":"PostalAddress","streetAddress":"6 Aztec Row, 1 Berners Road, London","postalCode":"N1 0PW","addressLocality":"London","addressCountry":"GB"}},"organizer":{"@type":"Organization","name":"ARC Dance Studio"},"isAccessibleForFree":false,"image":"https://dancetimetable.com/img/og-cover.jpg","description":"&TEAM | GOOD BOY with Matz at ARC Dance Studio, London. Level: Int/Gen.","endDate":"2026-09-27T16:00:00+01:00","performer":{"@type":"Person","name":"Matz"},"url":"https://arcscheduler.com/calendar.php","offers":{"@type":"Offer","price":"17","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://arcscheduler.com/calendar.php"}}},{"@type":"ListItem","position":5,"item":{"@type":"Event","name":"Funk Music Beginner Battle ( AUDIENCE SPECTATOR TICKET)","startDate":"2026-09-27T16:00:00+01:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Base – Jackson Studio","address":{"@type":"PostalAddress","streetAddress":"4 Tinworth Street, Vauxhall, London","postalCode":"SE11 5EJ","addressLocality":"London","addressCountry":"GB"}},"organizer":{"@type":"Organization","name":"Base Dance Studios"},"isAccessibleForFree":false,"image":"https://dancetimetable.com/img/og-cover.jpg","description":"AUDIENCE SPECTATOR TICKET Beginner Battle (All Styles) + a few showcases Event Schedule: 3:30 PM – Set-up 4:00 PM – Doors Open 4:30 PM – Preselection 5:00 PM – DJ Time 5:20 PM – Revival Battle 5:40 PM – Call-out Battle 5:50 PM – Top 16 / Top 8 6:15 PM – DJ Time 6:35 PM – Showcases (2–3 performances)","endDate":"2026-09-27T20:00:00+01:00","performer":{"@type":"Person","name":"Funk Music Beginner Battle"},"url":"https://www.basedancestudios.com/book-your-class","offers":{"@type":"Offer","price":"12","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://www.basedancestudios.com/book-your-class"}}},{"@type":"ListItem","position":6,"item":{"@type":"Event","name":"Funk Music Beginner Battle (BATTLERS TICKET)","startDate":"2026-09-27T16:00:00+01:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Base – Jackson Studio","address":{"@type":"PostalAddress","streetAddress":"4 Tinworth Street, Vauxhall, London","postalCode":"SE11 5EJ","addressLocality":"London","addressCountry":"GB"}},"organizer":{"@type":"Organization","name":"Base Dance Studios"},"isAccessibleForFree":false,"image":"https://dancetimetable.com/img/og-cover.jpg","description":"Beginner Battle (All Styles) + a few showcases Event Schedule: 3:30 PM – Set-up 4:00 PM – Doors Open 4:30 PM – Preselection 5:00 PM – DJ Time 5:20 PM – Revival Battle 5:40 PM – Call-out Battle 5:50 PM – Top 16 / Top 8 6:15 PM – DJ Time 6:35 PM – Showcases (2–3 performances) 6:50 PM – Top 4 / Finals ","endDate":"2026-09-27T20:00:00+01:00","performer":{"@type":"Person","name":"Funk Music Beginner Battle"},"url":"https://www.basedancestudios.com/book-your-class","offers":{"@type":"Offer","price":"12","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://www.basedancestudios.com/book-your-class"}}},{"@type":"ListItem","position":7,"item":{"@type":"Event","name":"Hip Hop","startDate":"2026-09-27T19:00:00+01:00","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","eventStatus":"https://schema.org/EventScheduled","location":{"@type":"Place","name":"Base – Astaire Studio","address":{"@type":"PostalAddress","streetAddress":"4 Tinworth Street, Vauxhall, London","postalCode":"SE11 5EJ","addressLocality":"London","addressCountry":"GB"}},"organizer":{"@type":"Organization","name":"Base Dance Studios"},"isAccessibleForFree":false,"image":"https://dancetimetable.com/img/og-cover.jpg","description":"Hip Hop with Monami Miwa at Base Dance Studios, London. Level: Advanced.","endDate":"2026-09-27T20:25:00+01:00","performer":{"@type":"Person","name":"Monami Miwa"},"url":"https://www.basedancestudios.com/book-your-class","offers":{"@type":"Offer","price":"12","priceCurrency":"GBP","availability":"https://schema.org/InStock","url":"https://www.basedancestudios.com/book-your-class"}}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://dancetimetable.com/#website","url":"https://dancetimetable.com/","name":"London Dance Timetable","description":"917 drop-in dance classes from 13 London dance schools in one timetable, refreshed every two hours.","inLanguage":"en-GB"},{"@type":"ItemList","name":"Dance classes in London","numberOfItems":0,"itemListElement":[]}]}</script>
 <!--/LD-->

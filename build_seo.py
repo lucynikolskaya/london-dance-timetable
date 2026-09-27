@@ -40,12 +40,23 @@ def _between(text, marker, body):
 
 
 def _upcoming(rows, days):
-    today = datetime.date.today()
-    last = (today + datetime.timedelta(days - 1)).isoformat()
+    """What is still to come, not what the day happened to contain.
+
+    Listing this morning's classes at nine in the evening is wrong for a reader
+    and wrong for a search result. A class counts as still coming until it ends.
+    """
+    now = datetime.datetime.now()
+    today = now.date().isoformat()
+    hhmm = now.strftime("%H:%M")
+    last = (now.date() + datetime.timedelta(days - 1)).isoformat()
+
+    def ahead(r):
+        if r["date"] != today:
+            return today < r["date"] <= last
+        return (r.get("end_time") or r["start_time"]) >= hhmm
+
     out = [r for r in rows
-           if today.isoformat() <= r["date"] <= last
-           and not r.get("cancelled")
-           and r.get("audience") != "Kids/Teens"]
+           if ahead(r) and not r.get("cancelled") and r.get("audience") != "Kids/Teens"]
     return sorted(out, key=lambda r: (r["date"], r["start_time"]))
 
 
