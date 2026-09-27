@@ -140,6 +140,9 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 /* Without a size these render at the file's own width, which fills the panel.
    Several logos have no transparency, so the white plate is deliberate: it
    makes them read as marks rather than as stray white patches on the cream. */
+/* Ventures and ARC are white-on-black marks: on the usual white plate they
+   would vanish, so they keep a dark one. */
+.logo.onblack{background:#141410;border-color:#2A2A22}
 .opt .logo{height:16px;width:auto;min-width:16px;max-width:46px;object-fit:contain;
   background:#fff;border:1px solid var(--line);border-radius:3px;padding:1px 2px;flex:0 0 auto}
 .panel .selected{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-bottom:11px;padding-bottom:11px;border-bottom:1px solid var(--line)}
@@ -191,6 +194,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .place{font-size:13px;color:var(--muted);min-width:0;display:flex;flex-direction:column;gap:3px}
 .place .sch{display:flex;align-items:center;gap:6px;color:var(--ink);font-weight:500;min-width:0}
 .place .sch img{width:15px;height:15px;object-fit:contain;flex:0 0 auto;border-radius:3px;background:#fff}
+.place .sch img.onblack{background:#141410}
 .place .sch span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .price{font-family:var(--cond);font-weight:600;font-size:17px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .price .na{font-family:var(--body);font-weight:400;font-size:11px;color:var(--muted);display:block;line-height:1.3}
@@ -699,7 +703,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 const $=s=>document.querySelector(s);
 const SCHOOL_ORDER=["Pineapple Dance Studios","Danceworks","The Manor LDN","MVMT (The Manor LDN)","Base Dance Studios","XY Studio","Studio 808","K-pop in London","DGC Dance","Lumix (LUM3X)"];
 const SCHOOL_COLOR={"Pineapple Dance Studios":"#C8A300","Danceworks":"#0F6E56","The Manor LDN":"#2C6FD6","MVMT (The Manor LDN)":"#A047D6","Base Dance Studios":"#D65A1F","XY Studio":"#D8215C","Studio 808":"#5A5A5A","K-pop in London":"#E0489A","DGC Dance":"#1F8FA8","Lumix (LUM3X)":"#7A3E9D","Ventures Studio":"#1F7A6C","ARC Dance Studio":"#B03D77"};
-const SCHOOL_LOGO={"Pineapple Dance Studios":"logos/pineapple.png","Danceworks":"logos/danceworks.png","The Manor LDN":"logos/manor.svg","MVMT (The Manor LDN)":"logos/mvmt.svg","Base Dance Studios":"logos/base.png","XY Studio":"logos/xystudio.png","Studio 808":"logos/studio808.png","K-pop in London":"logos/kpopinlondon.png","DGC Dance":"logos/dgc.png","Lumix (LUM3X)":"logos/lumix.png"};
+const DARK_LOGO=new Set(["Ventures Studio","ARC Dance Studio"]);
+const SCHOOL_LOGO={"Pineapple Dance Studios":"logos/pineapple.png","Danceworks":"logos/danceworks.png","The Manor LDN":"logos/manor.svg","MVMT (The Manor LDN)":"logos/mvmt.svg","Base Dance Studios":"logos/base.png","XY Studio":"logos/xystudio.png","Studio 808":"logos/studio808.png","K-pop in London":"logos/kpopinlondon.png","DGC Dance":"logos/dgc.png","Lumix (LUM3X)":"logos/lumix.png","Ventures Studio":"logos/ventures.png","ARC Dance Studio":"logos/arc.png"};
 const SCHOOL_SHORT={"Pineapple Dance Studios":"Pineapple","Danceworks":"Danceworks","The Manor LDN":"The Manor","MVMT (The Manor LDN)":"MVMT","Base Dance Studios":"Base","XY Studio":"XY Studio","Studio 808":"Studio 808","K-pop in London":"K-pop in London","DGC Dance":"DGC","Lumix (LUM3X)":"Lumix","Ventures Studio":"Ventures","ARC Dance Studio":"ARC"};
 const LINE_COLOR={"Bakerloo":"#B36305","Central":"#E32017","Circle":"#FFD300","District":"#00782A","Hammersmith & City":"#F3A9BB","Jubilee":"#A0A5A9","Metropolitan":"#9B0056","Northern":"#000000","Piccadilly":"#003688","Victoria":"#0098D4","Waterloo & City":"#95CDBA","Elizabeth line":"#6950A1","DLR":"#00A4A7","Overground":"#EE7C0E","Tram":"#84B817","Thameslink":"#E9438D","National Rail":"#A0A0A0"};
 const LEVEL_ORDER=["Beginner","Beg/Int","Intermediate","Int/Adv","Advanced","Adv/Pro","Pro","All Level"];
@@ -915,7 +920,7 @@ function renderPanel(){
       const b=document.createElement("button"); b.className="opt"+(sel[openFacet].has(k)?" on":"");
       const label=openFacet==="school"?(SCHOOL_SHORT[k]||k):k;
       let lead="";
-      if(openFacet==="school") lead=SCHOOL_LOGO[k]?`<img class="logo" src="${SCHOOL_LOGO[k]}" alt="">`:`<span class="dot" style="background:${SCHOOL_COLOR[k]||"#888"}"></span>`;
+      if(openFacet==="school") lead=SCHOOL_LOGO[k]?`<img class="logo${DARK_LOGO.has(k)?" onblack":""}" src="${SCHOOL_LOGO[k]}" alt="">`:`<span class="dot" style="background:${SCHOOL_COLOR[k]||"#888"}"></span>`;
       if(openFacet==="stations") lead=`<span class="lines">${stationDots(k)}</span>`;
       if(openFacet==="level_group") lead=`<span class="lvldot lvlchip" data-lvl="${esc(k)}"></span>`;
       b.innerHTML=`${lead}${esc(label)} <span class="n">${n}</span>`;
@@ -1045,7 +1050,7 @@ function renderList(){
         <button class="more" aria-expanded="false">Show details</button>
       </div>
       <div class="place">
-        <span class="sch">${SCHOOL_LOGO[r.school]?`<img src="${SCHOOL_LOGO[r.school]}" alt="" loading="lazy">`:""}<span>${esc(SCHOOL_SHORT[r.school]||r.school)}</span></span>
+        <span class="sch">${SCHOOL_LOGO[r.school]?`<img class="${DARK_LOGO.has(r.school)?"onblack":""}" src="${SCHOOL_LOGO[r.school]}" alt="" loading="lazy">`:""}<span>${esc(SCHOOL_SHORT[r.school]||r.school)}</span></span>
         ${stationsHTML(r.postcode)}
       </div>
       ${priceHTML(r)}
