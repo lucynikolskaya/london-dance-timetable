@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-27T11:16:19",
+"generated_at": "2026-09-27T11:25:11",
 "classes": [
 {
 "school": "MVMT (The Manor LDN)",
@@ -2512,37 +2512,6 @@
 "style_review": "",
 "teachers": [
 "Jose Alves"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Commercial Choreography",
-"style_raw": "Commercial",
-"level_raw": "Int/Adv",
-"date": "2026-09-27",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Kate Orrells",
-"teacher_instagram": "https://www.instagram.com/kateeorrells/",
-"venue": "The Manor LDN – Studio 6",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Commercial inspired choreography. Choreography will be full-out, high energy and good vibes. A space free of judgement and pressure.",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Kate Orrells"
 ]
 },
 {
