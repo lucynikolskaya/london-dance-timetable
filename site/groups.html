@@ -152,10 +152,16 @@ textarea{resize:vertical;min-height:70px}
 .sitelinks a:hover{color:var(--accent)}
 .sitelinks span{color:var(--muted);margin-inline:4px}
 
+/* iOS Safari zooms the whole page in when a focused field's text is under
+   16px, which shunts the layout sideways and hides the day strip. Only
+   touch screens need the larger text, so the desktop sizes stay as they are. */
+@media (pointer:coarse){
+  input,select,textarea{font-size:16px}
+}
 </style>
 
 <header class="topbar"><div class="wrap">
-  <a class="wordmark" href="./">London Dance Timetable<i></i></a>
+  <a class="wordmark" href="./">Dance Timetable<i></i></a>
   <nav class="tabs">
     <a href="/timetable"><span class="full">All classes timetable</span><span class="short">Classes</span></a>
     <a href="./groups.html" aria-current="page"><span class="full">Find your dance group</span><span class="short">Groups</span></a>
