@@ -108,6 +108,7 @@ def run():
         d["cancelled"] = bool(r.extra.get("cancelled"))
         for k in ("level_group", "style_group", "audience", "level_review", "style_review"): d[k] = r.extra.get(k, "")
         d["style_groups"] = r.extra.get("style_groups") or ([d["style_group"]] if d["style_group"] else [])
+        d["level_groups"] = r.extra.get("level_groups") or ([d["level_group"]] if d["level_group"] else [])
         d["teachers"] = r.extra.get("teachers", [r.teacher] if r.teacher else [])
     review = [d for d in dicts if d["level_review"] or d["style_review"]]
     print(f"needs review: {len(review)} rows with labels not in the locked mappings")
@@ -125,7 +126,7 @@ def write_site_data(dicts):
     """Slim JSON for the website (site/classes.json) with venue coordinates and stations."""
     import re as _re
     v = json.load(open(common.VENUE_CACHE)) if os.path.exists(common.VENUE_CACHE) else {}
-    keep = ["school","class_name","style_group","style_groups","style_raw","level_group","level_raw","audience","date","start_time","end_time","duration_min",
+    keep = ["school","class_name","style_group","style_groups","style_raw","level_group","level_groups","level_raw","audience","date","start_time","end_time","duration_min",
             "teacher","teachers","teacher_instagram","venue","address","postcode","price","price_note","drop_in_or_course","booking_url","description","cancelled"]
     rows = [{k: r.get(k, "") for k in keep} for r in dicts if r.get("style_group") != "Not dance"]   # singing etc. stays out of the dance timetable
     venues = {_re.sub(r"\s+","",k).upper(): {"lat": x.get("lat"), "lon": x.get("lon"), "stations": x.get("list", [])} for k, x in v.items()}

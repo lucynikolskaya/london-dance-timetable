@@ -33,7 +33,7 @@ SHORT = {"Pineapple Dance Studios": "Pineapple", "The Manor LDN": "The Manor",
          "Ventures Studio": "Ventures", "ARC Dance Studio": "ARC",
          "Studio 68 London": "Studio 68", "Playground London": "Playground"}
 
-FACET_OF = {"style": "style_groups", "school": "school", "level": "level_group"}
+FACET_OF = {"style": "style_groups", "school": "school", "level": "level_groups"}
 
 
 def _e(s):
@@ -172,8 +172,9 @@ def build(rows):
             if g and g not in SKIP_STYLES:
                 groups["style"][g].append(r)
         groups["school"][r["school"]].append(r)
-        if r.get("level_group"):
-            groups["level"][r["level_group"]].append(r)
+        for g in r.get("level_groups") or [r.get("level_group")]:
+            if g:
+                groups["level"][g].append(r)
 
     template = pathlib.Path("site/index.html").read_text(encoding="utf-8")
     urls = []

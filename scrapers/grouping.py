@@ -96,6 +96,33 @@ LEVEL_FALLBACK = [(r"beg.{0,3}/.{0,3}int|elem/int|improver", "Beg/Int"),
                   (r"\bint\b|intermediate", "Intermediate"),
                   (r"all|open|general|gen\b|mixed", "All Level")]
 
+# ---------- absolute beginners ----------
+# Schools rarely grade a class "absolute beginner"; they say it in the blurb,
+# "open to beginners and absolute beginners". That welcome is what a first-timer
+# is actually looking for, so it earns its own group.
+#
+# The wording cuts both ways, though: "not suitable for absolute beginners" and
+# "ABSOLUTE BEGINNERS, please try my beginners class on Thursday" use the same
+# words to say the opposite, and filing those as beginner-friendly would send a
+# nervous first-timer into an intermediate ballet class. So a mention only
+# counts when nothing just before it takes it back.
+ABSOLUTE = "Absolute Beginner"
+_WELCOME = re.compile(r"absolute\s*beginner|complete\s*beginner|total\s*beginner|"
+                      r"never\s*danced|no\s*(?:prior\s*)?experience|brand\s*new to", re.I)
+_DENIED = re.compile(r"\b(?:not|isn'?t|aren'?t)\b[^.!?]{0,40}$|"
+                     r"\b(?:un)?suitable\s+for\s+the\s+levels|challenging\s+for[^.!?]{0,20}$|"
+                     r"please\s+try[^.!?]{0,40}$|not\s+recommended[^.!?]{0,40}$", re.I)
+
+
+def welcomes_absolute_beginners(row):
+    for text in (row.level_raw, row.class_name, row.description):
+        t = text or ""
+        for m in _WELCOME.finditer(t):
+            if not _DENIED.search(t[max(0, m.start() - 90):m.start()]):
+                return True
+    return False
+
+
 def apply(rows):
     lv, st = _load()
     for r in rows:
@@ -127,4 +154,10 @@ def apply(rows):
         # "All Level" over an explicit Int/Adv sends people to the wrong room.
         if r.extra["style_group"] == "K-Pop" and not (r.level_raw or "").strip():
             r.extra["level_group"] = "All Level"
+        # A class can be two levels at once the way it can be two styles: one that
+        # says "open to beginners and absolute beginners" belongs under both.
+        groups = [r.extra["level_group"]]
+        if welcomes_absolute_beginners(r) and ABSOLUTE not in groups:
+            groups.insert(0, ABSOLUTE)
+        r.extra["level_groups"] = [g for g in groups if g]
     return rows
