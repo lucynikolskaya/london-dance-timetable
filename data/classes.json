@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-27T11:36:01",
+"generated_at": "2026-09-27T11:40:17",
 "classes": [
 {
 "school": "MVMT (The Manor LDN)",
@@ -28,6 +28,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Chani Bell"
 ]
@@ -59,6 +62,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -90,6 +97,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Maika Jimenez Blanco"
 ]
@@ -121,6 +131,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Tatiana Ferreira"
 ]
@@ -152,6 +165,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Nefeli Fotiadi (cover)"
 ]
@@ -183,6 +199,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Natalie Twist"
 ]
@@ -214,6 +234,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Chani Bell"
 ]
@@ -245,6 +269,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Poppy"
 ]
@@ -276,6 +303,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Athena"
 ]
@@ -307,6 +337,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -338,6 +371,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Vi Hiroki"
 ]
@@ -369,6 +405,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Ani Khets",
 "Yuki Price"
@@ -401,6 +440,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Laura Harrison"
 ]
@@ -432,6 +474,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Fleur Murray"
 ]
@@ -463,6 +509,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sam Samurai"
 ]
@@ -494,6 +543,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Thomas Walton"
 ]
@@ -525,6 +577,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Hsing Ya"
 ]
@@ -556,6 +611,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Juan Rodriguez"
 ]
@@ -587,6 +645,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Suyoung Park"
 ]
@@ -618,6 +679,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Nelson Batista"
 ]
@@ -649,6 +713,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Katie Valentine (cover)"
 ]
@@ -680,6 +747,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beccy Boom"
 ]
@@ -711,6 +781,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -742,6 +816,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Nevin"
 ]
@@ -773,6 +851,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Kurtis Lee"
 ]
@@ -804,6 +886,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -835,6 +920,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Amy Ireland"
 ]
@@ -866,6 +954,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Fumy Opeyemi"
 ]
@@ -897,6 +988,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Fleur Murray"
 ]
@@ -928,6 +1023,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Calvin Francis"
 ]
@@ -959,6 +1058,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Phil Comley"
 ]
@@ -990,6 +1092,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz"
+],
 "teachers": [
 "Sheila Sangster",
 "Ellie Stephenson"
@@ -1022,6 +1128,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Pineapple Teacher"
 ]
@@ -1053,6 +1162,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Tatiana Ferreira (cover)"
 ]
@@ -1084,6 +1196,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beccy Boom"
 ]
@@ -1115,6 +1230,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melvin"
 ]
@@ -1146,6 +1264,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Matz"
 ]
@@ -1177,6 +1298,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Alice Gregory"
 ]
@@ -1208,6 +1332,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ellie Beck-Martin (cover)"
 ]
@@ -1239,6 +1366,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Christina Mittelmaier"
 ]
@@ -1270,6 +1400,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Calvin Francis"
 ]
@@ -1301,6 +1434,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Juan Rodriguez"
 ]
@@ -1332,6 +1468,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao Yao"
 ]
@@ -1363,6 +1502,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Elisa Bei"
 ]
@@ -1394,6 +1536,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Julius Burphy"
 ]
@@ -1425,6 +1571,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Franziska Rosenzweig"
 ]
@@ -1456,6 +1605,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Polly Towers"
 ]
@@ -1487,6 +1639,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Fumy Opeyemi"
 ]
@@ -1518,6 +1673,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Musical Theatre",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Pineapple Teacher"
 ]
@@ -1549,6 +1708,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Thomas Langdale"
 ]
@@ -1580,6 +1743,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Li Li Hodge"
 ]
@@ -1611,6 +1777,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -1640,6 +1809,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sophia"
 ]
@@ -1671,6 +1844,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Christina Mittelmaier"
 ]
@@ -1702,6 +1878,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -1733,6 +1912,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Natalia Ford"
 ]
@@ -1764,6 +1946,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Bebe"
 ]
@@ -1795,6 +1980,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hsing Ya"
 ]
@@ -1826,6 +2014,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Thomas Langdale"
 ]
@@ -1857,6 +2049,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Stuart Thomas"
 ]
@@ -1888,6 +2083,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Samantha Elmer"
 ]
@@ -1919,6 +2117,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Margarida Peneda"
 ]
@@ -1950,6 +2151,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Zoe Slatter",
 "Martina Fornaro"
@@ -1982,6 +2186,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ellie-Georgia Carder"
 ]
@@ -2013,6 +2220,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Funk Music Beginner Battle"
 ]
@@ -2044,6 +2254,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Funk Music Beginner Battle"
 ]
@@ -2075,6 +2288,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Tempest Rose"
 ]
@@ -2106,6 +2322,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Franziska Rosenzweig"
 ]
@@ -2137,6 +2356,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kerri De Aguiar"
 ]
@@ -2168,6 +2390,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Arisa Nishio (cover)"
 ]
@@ -2199,6 +2424,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Hannah Frost"
 ]
@@ -2230,6 +2458,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Maxy Razor"
 ]
@@ -2261,6 +2493,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao Yao"
 ]
@@ -2292,6 +2528,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Ballet",
+"Contemporary"
+],
 "teachers": [
 "Stephen Quildan"
 ]
@@ -2323,6 +2563,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Dhrumil Soni"
 ]
@@ -2354,6 +2597,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Tanya Ryzhova"
 ]
@@ -2385,6 +2631,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Itsmia"
 ]
@@ -2416,6 +2666,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hsing Ya",
 "Luci Hong"
@@ -2448,6 +2701,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Jose Alves"
 ]
@@ -2479,6 +2735,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Naz Pourzal"
 ]
@@ -2510,6 +2769,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Monami Miwa"
 ]
@@ -2541,6 +2803,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Hanz & Laystaa"
 ]
@@ -2572,6 +2837,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -2601,6 +2869,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Balli Logan"
 ]
@@ -2632,6 +2903,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Connor Hughes"
 ]
@@ -2663,6 +2937,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Sophie Benbelaid (cover)"
 ]
@@ -2694,6 +2971,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Denzil Bailey"
 ]
@@ -2725,6 +3005,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Benjamin Ella"
 ]
@@ -2756,6 +3039,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Danny Becker",
 "Blythe Jandoo"
@@ -2788,6 +3074,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Stacey Monahan"
 ]
@@ -2819,6 +3109,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Richard Bermange"
 ]
@@ -2850,6 +3143,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Diana Conti"
 ]
@@ -2881,6 +3177,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Mavin Khoo (cover)"
 ]
@@ -2912,6 +3211,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Benjamin Ella"
 ]
@@ -2943,6 +3245,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Katrina Lopes"
 ]
@@ -2974,6 +3279,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz"
+],
 "teachers": [
 "Arianna Elsworth (cover)"
 ]
@@ -3005,6 +3314,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Amber Rose"
 ]
@@ -3036,6 +3348,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "CJ Johnson"
 ]
@@ -3067,6 +3383,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Raymond Chai"
 ]
@@ -3098,6 +3417,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Owen Morris (cover)"
 ]
@@ -3129,6 +3451,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Zoe Slatter"
 ]
@@ -3160,6 +3485,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Stacey Monahan"
 ]
@@ -3191,6 +3520,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "George Beet"
 ]
@@ -3222,6 +3554,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Dennis Anin Badu"
 ]
@@ -3253,6 +3589,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Dmitri Gruzdev"
 ]
@@ -3284,6 +3623,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jared Hageman"
 ]
@@ -3315,6 +3657,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Zoe Slatter"
 ]
@@ -3346,6 +3692,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Ian Knowles"
 ]
@@ -3377,6 +3726,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "George Beet"
 ]
@@ -3408,6 +3761,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Joe Kelland"
 ]
@@ -3439,6 +3795,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Phoebe Lindenbach"
 ]
@@ -3470,6 +3829,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Dmitri Gruzdev"
 ]
@@ -3501,6 +3863,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Orla Barker"
 ]
@@ -3532,6 +3898,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Neal Piron"
 ]
@@ -3563,6 +3932,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Randall Watson"
 ]
@@ -3594,6 +3966,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -3625,6 +4000,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Vi Hiroki"
 ]
@@ -3656,6 +4034,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Kat Elward"
 ]
@@ -3687,6 +4068,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Aleta Thompson"
 ]
@@ -3718,6 +4102,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Sam Parry"
 ]
@@ -3749,6 +4136,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Chloe May Jackson"
 ]
@@ -3780,6 +4170,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adela Ramirez"
 ]
@@ -3811,6 +4204,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Amie Mills"
 ]
@@ -3842,6 +4239,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Lada Kasynets"
 ]
@@ -3873,6 +4274,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ysé Beal"
 ]
@@ -3904,6 +4308,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Alex Turner"
 ]
@@ -3935,6 +4342,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -3966,6 +4376,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Fleur Murray"
 ]
@@ -3997,6 +4411,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Lucy Turner"
 ]
@@ -4028,6 +4445,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Karen Estabrook"
 ]
@@ -4059,6 +4479,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz"
+],
 "teachers": [
 "Sophie McIntosh"
 ]
@@ -4090,6 +4514,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "George Beet"
 ]
@@ -4121,6 +4548,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dominic Simpson"
 ]
@@ -4152,6 +4582,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "David Blake"
 ]
@@ -4183,6 +4616,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Thomas Langdale"
 ]
@@ -4214,6 +4651,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Jayla James"
 ]
@@ -4245,6 +4685,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Petrelle Dias"
 ]
@@ -4276,6 +4719,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jonathan Reid"
 ]
@@ -4307,6 +4753,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Tia"
 ]
@@ -4338,6 +4787,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -4367,6 +4819,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Martin"
 ]
@@ -4398,6 +4854,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Jenny Stones"
 ]
@@ -4429,6 +4888,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "John Graham"
 ]
@@ -4460,6 +4922,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Chloe May Jackson"
 ]
@@ -4491,6 +4956,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -4522,6 +4990,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Nafisah Baba"
 ]
@@ -4553,6 +5024,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Josh Denyer"
 ]
@@ -4584,6 +5058,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Danielle Murdock"
 ]
@@ -4615,6 +5092,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -4644,6 +5124,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Denzil Bailey (cover)"
 ]
@@ -4675,6 +5158,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Joe Kelland (cover)"
 ]
@@ -4706,6 +5192,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -4737,6 +5226,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Sophie McIntosh"
 ]
@@ -4768,6 +5261,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "George Beet"
 ]
@@ -4799,6 +5295,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Absolute Bollywood"
 ]
@@ -4830,6 +5329,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sarah Jane"
 ]
@@ -4861,6 +5363,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Nelson Batista"
 ]
@@ -4892,6 +5397,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Alex Chambers"
 ]
@@ -4923,6 +5432,11 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Fitness & Conditioning",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sisco Gomez"
 ]
@@ -4954,6 +5468,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Alja Ursic Arko"
 ]
@@ -4985,6 +5503,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anastasiia Artiushok"
 ]
@@ -5016,6 +5537,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jeremy Lee"
 ]
@@ -5047,6 +5572,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Nicola Mac"
 ]
@@ -5078,6 +5606,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Other"
+],
 "teachers": [
 "Arben Giga"
 ]
@@ -5109,6 +5640,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Aisyah"
 ]
@@ -5140,6 +5675,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Olivia Song"
 ]
@@ -5171,6 +5710,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "John Graham"
 ]
@@ -5202,6 +5745,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"World & Other"
+],
 "teachers": [
 "The Country Roses"
 ]
@@ -5233,6 +5780,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Pablo Rodriguez"
 ]
@@ -5264,6 +5814,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Poppy"
 ]
@@ -5295,6 +5848,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Megan Lea"
 ]
@@ -5326,6 +5882,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Dennis Anin Badu"
 ]
@@ -5357,6 +5917,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Inga George"
 ]
@@ -5388,6 +5951,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Danielle Murdock"
 ]
@@ -5419,6 +5985,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Shelaine Prince"
 ]
@@ -5450,6 +6019,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Karina"
 ]
@@ -5481,6 +6053,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Dhyey kotak"
 ]
@@ -5512,6 +6087,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Sammi Lee Jayne"
 ]
@@ -5543,6 +6121,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Edgars Menikis"
 ]
@@ -5574,6 +6155,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Amauche Ezeonu"
 ]
@@ -5605,6 +6189,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Lois Samphier (cover)"
 ]
@@ -5636,6 +6224,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dominic Simpson"
 ]
@@ -5667,6 +6258,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Beccy Boom"
 ]
@@ -5698,6 +6293,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "George Beet"
 ]
@@ -5729,6 +6327,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"World & Other"
+],
 "teachers": [
 "The Country Roses"
 ]
@@ -5760,6 +6362,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Suki Rabbit"
 ]
@@ -5791,6 +6396,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Leilah Isaac"
 ]
@@ -5822,6 +6430,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Eleni Koutis"
 ]
@@ -5853,6 +6464,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Nic Matei"
 ]
@@ -5884,6 +6499,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Carolyn Rupp"
 ]
@@ -5915,6 +6534,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Karteer Mugler"
 ]
@@ -5946,6 +6568,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kieron Simms"
 ]
@@ -5977,6 +6603,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Randall Watson"
 ]
@@ -6008,6 +6637,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Danni Cash"
 ]
@@ -6039,6 +6671,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Elisa Bei"
 ]
@@ -6070,6 +6705,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yanis Marshall"
 ]
@@ -6101,6 +6740,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Natalie Ford"
 ]
@@ -6132,6 +6774,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jocelyn"
 ]
@@ -6163,6 +6809,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kino"
 ]
@@ -6194,6 +6844,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Poppy"
 ]
@@ -6225,6 +6878,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Samantha Amelia"
 ]
@@ -6256,6 +6912,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Mike Denman"
 ]
@@ -6287,6 +6946,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Julie Alltree"
 ]
@@ -6318,6 +6980,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Edd Mitton"
 ]
@@ -6349,6 +7014,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet",
+"Fitness & Conditioning"
+],
 "teachers": [
 "Alice Crawford"
 ]
@@ -6380,6 +7049,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Denzil Bailey"
 ]
@@ -6411,6 +7083,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Adam Denman"
 ]
@@ -6442,6 +7118,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Pearce Barron"
 ]
@@ -6473,6 +7152,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Laura Hills"
 ]
@@ -6504,6 +7187,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Tiffany Hedman"
 ]
@@ -6535,6 +7221,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Anna Du Boisson"
 ]
@@ -6566,6 +7255,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Carolyn Rupp"
 ]
@@ -6597,6 +7289,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Steph Martis"
 ]
@@ -6628,6 +7324,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Diezel Morar"
 ]
@@ -6659,6 +7358,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Giovanna Lamboglia"
 ]
@@ -6690,6 +7392,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "David Kierce"
 ]
@@ -6721,6 +7426,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Alex Wright"
 ]
@@ -6752,6 +7461,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Poppy Radford"
 ]
@@ -6783,6 +7495,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Clemence Aimee"
 ]
@@ -6814,6 +7529,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Raymond Chai"
 ]
@@ -6845,6 +7563,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Drew Shuttleworth"
 ]
@@ -6876,6 +7597,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Josephine Holling"
 ]
@@ -6907,6 +7631,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Elaine Simpson"
 ]
@@ -6938,6 +7666,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Gabbie Love"
 ]
@@ -6969,6 +7701,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Alisha Thompson"
 ]
@@ -7000,6 +7735,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Juan Rodriguez"
 ]
@@ -7031,6 +7769,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Diezel Morar"
 ]
@@ -7062,6 +7804,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jared Hageman"
 ]
@@ -7093,6 +7838,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Ella Gilling"
 ]
@@ -7124,6 +7872,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Jacqui Jameson"
 ]
@@ -7155,6 +7907,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Christina Andrea"
 ]
@@ -7186,6 +7941,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Luci Hong"
 ]
@@ -7217,6 +7975,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Christina Mittelmaier"
 ]
@@ -7248,6 +8009,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -7279,6 +8044,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Hannah Arbury"
 ]
@@ -7310,6 +8078,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Jenny Stones"
 ]
@@ -7341,6 +8112,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Adam Scott"
 ]
@@ -7372,6 +8147,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jamie Mason"
 ]
@@ -7403,6 +8181,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Elaine Simpson"
 ]
@@ -7434,6 +8215,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Fleur Murray"
 ]
@@ -7465,6 +8250,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Ella Gilling"
 ]
@@ -7496,6 +8284,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ani Khets"
 ]
@@ -7527,6 +8318,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Phil Comley"
 ]
@@ -7558,6 +8352,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Chani Bell"
 ]
@@ -7589,6 +8387,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "BMDGDY Teacher"
 ]
@@ -7620,6 +8421,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Tatiana Ferreira (cover)"
 ]
@@ -7651,6 +8456,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "George Butler"
 ]
@@ -7682,6 +8490,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Marky J"
 ]
@@ -7713,6 +8524,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Indigo Wong"
 ]
@@ -7744,6 +8558,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Siyu"
 ]
@@ -7775,6 +8593,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Li Li Hodge (cover)"
 ]
@@ -7806,6 +8627,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Claire Street"
 ]
@@ -7837,6 +8661,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Tarja de Silva"
 ]
@@ -7868,6 +8695,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Raymond Chai"
 ]
@@ -7899,6 +8729,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Vi Hiroki"
 ]
@@ -7930,6 +8764,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Sassy Lil-J"
 ]
@@ -7961,6 +8798,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Jas Aulakh"
 ]
@@ -7992,6 +8832,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -8023,6 +8866,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Ines"
 ]
@@ -8054,6 +8900,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Fleur Murray"
 ]
@@ -8085,6 +8935,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Edgars Menikis"
 ]
@@ -8116,6 +8969,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "BMDGDY Teacher"
 ]
@@ -8147,6 +9003,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Stuart Thomas"
 ]
@@ -8178,6 +9037,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Suyoung Park"
 ]
@@ -8209,6 +9071,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jamie Mason"
 ]
@@ -8240,6 +9106,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Joshua Pilmore"
 ]
@@ -8271,6 +9140,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Lowri Jackson"
 ]
@@ -8302,6 +9175,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Weronika Wiktoria"
 ]
@@ -8333,6 +9209,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Alja Ursic Arko"
 ]
@@ -8364,6 +9244,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Dhyey kotak"
 ]
@@ -8395,6 +9278,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Olya Temna"
 ]
@@ -8426,6 +9313,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anastasia Vlasova"
 ]
@@ -8457,6 +9347,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Natalia Delmastro"
 ]
@@ -8488,6 +9382,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Shawn Aimey"
 ]
@@ -8519,6 +9416,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Siyu"
 ]
@@ -8550,6 +9451,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sophia"
 ]
@@ -8581,6 +9486,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Nileeka Bose"
 ]
@@ -8612,6 +9520,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kwan Chan"
 ]
@@ -8643,6 +9554,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -8674,6 +9589,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Marina Angemi"
 ]
@@ -8705,6 +9623,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Sisco Gomez"
 ]
@@ -8736,6 +9657,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ella Gilling"
 ]
@@ -8767,6 +9692,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Tiger Heslop"
 ]
@@ -8798,6 +9726,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Adam Denman"
 ]
@@ -8829,6 +9760,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Chani Bell"
 ]
@@ -8860,6 +9794,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Tarek Khwiss"
 ]
@@ -8891,6 +9828,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Sophia"
 ]
@@ -8922,6 +9862,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz"
+],
 "teachers": [
 "Sheila Sangster",
 "Ellie Stephenson"
@@ -8954,6 +9898,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -8985,6 +9932,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Richard Bermange"
 ]
@@ -9016,6 +9966,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Edgars Menikis"
 ]
@@ -9047,6 +10000,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Cally Ferns"
 ]
@@ -9078,6 +10035,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Li Li Hodge (cover)"
 ]
@@ -9109,6 +10069,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
 "teachers": []
 },
 {
@@ -9138,6 +10102,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Maxy Razor"
 ]
@@ -9169,6 +10136,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kieran Lai"
 ]
@@ -9200,6 +10170,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Mia Wu"
 ]
@@ -9231,6 +10204,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Vi Hiroki"
 ]
@@ -9262,6 +10239,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jack Palmer"
 ]
@@ -9293,6 +10273,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Marina Angemi"
 ]
@@ -9324,6 +10307,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Brina Brecelj"
 ]
@@ -9355,6 +10341,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Joshua Pilmore"
 ]
@@ -9386,6 +10375,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -9417,6 +10409,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "HomeBros ."
 ]
@@ -9448,6 +10443,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Poppy Tremlett"
 ]
@@ -9479,6 +10478,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Diva Miyake-Mugler"
 ]
@@ -9510,6 +10513,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jeremy"
 ]
@@ -9541,6 +10548,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Anais"
 ]
@@ -9572,6 +10583,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Rowan Hicks"
 ]
@@ -9603,6 +10617,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Dmitri Gruzdev"
 ]
@@ -9634,6 +10651,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "David Kierce"
 ]
@@ -9665,6 +10685,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Lucy Jane Adcock"
 ]
@@ -9696,6 +10720,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Beaux Harris"
 ]
@@ -9727,6 +10754,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Tiffany Hedman"
 ]
@@ -9758,6 +10788,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Anna Du Boisson"
 ]
@@ -9789,6 +10822,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Christina Mittelmaier"
 ]
@@ -9820,6 +10856,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Ellie Beck-Martin (cover)"
 ]
@@ -9851,6 +10890,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Fletcher Dobinson"
 ]
@@ -9882,6 +10924,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Christina Mittelmaier"
 ]
@@ -9913,6 +10958,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Raymond Chai"
 ]
@@ -9944,6 +10992,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Vincent Merouze"
 ]
@@ -9975,6 +11026,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jemima Gillespie"
 ]
@@ -10006,6 +11060,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Alex Turner"
 ]
@@ -10037,6 +11094,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Inga George"
 ]
@@ -10068,6 +11128,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Ian Knowles"
 ]
@@ -10099,6 +11162,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Carolyn Rupp"
 ]
@@ -10130,6 +11196,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Poppy Radford"
 ]
@@ -10161,6 +11230,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Megan Lea"
 ]
@@ -10192,6 +11264,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Yvonne Rossi"
 ]
@@ -10223,6 +11299,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Julie Alltree"
 ]
@@ -10254,6 +11333,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jack Goldsmith"
 ]
@@ -10285,6 +11368,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Lydia Holt"
 ]
@@ -10316,6 +11403,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Annenicole Manole"
 ]
@@ -10347,6 +11438,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -10378,6 +11472,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Alisha Thompson"
 ]
@@ -10409,6 +11506,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Neal Piron",
 "Shaun Niles"
@@ -10441,6 +11541,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Julie Alltree"
 ]
@@ -10472,6 +11575,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Moririn ."
 ]
@@ -10503,6 +11609,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Jana Bednarova"
 ]
@@ -10534,6 +11643,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jordan Melchor"
 ]
@@ -10565,6 +11678,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Manon Servage"
 ]
@@ -10596,6 +11712,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kash Powell"
 ]
@@ -10627,6 +11747,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Natalie Bennyworth"
 ]
@@ -10658,6 +11781,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Annenicole Manole"
 ]
@@ -10689,6 +11815,11 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Georgia Cameron"
 ]
@@ -10720,6 +11851,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Janine Somcio"
 ]
@@ -10751,6 +11886,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Maria Yacoob"
 ]
@@ -10782,6 +11920,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "John Graham"
 ]
@@ -10813,6 +11954,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Christina Andrea"
 ]
@@ -10844,6 +11988,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Poppy Radford"
 ]
@@ -10875,6 +12022,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jonathan Reid"
 ]
@@ -10906,6 +12056,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Alexa Khammud"
 ]
@@ -10937,6 +12090,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ezzy Nzewi"
 ]
@@ -10968,6 +12125,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Philip Comley"
 ]
@@ -10999,6 +12159,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jenny Stones"
 ]
@@ -11030,6 +12193,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao"
 ]
@@ -11061,6 +12227,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Kane Foley"
 ]
@@ -11092,6 +12261,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sabina"
 ]
@@ -11123,6 +12295,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Sophia"
 ]
@@ -11154,6 +12329,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Layla"
 ]
@@ -11185,6 +12363,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -11216,6 +12397,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Neal Piron",
 "Shaun Niles"
@@ -11248,6 +12432,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Marky J"
 ]
@@ -11279,6 +12466,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Liani Devito"
 ]
@@ -11310,6 +12500,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Olga Sabadoch"
 ]
@@ -11341,6 +12534,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Garry Lee"
 ]
@@ -11372,6 +12568,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Natalie Twist"
 ]
@@ -11403,6 +12603,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "John Graham"
 ]
@@ -11434,6 +12638,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Mr. Ben"
 ]
@@ -11465,6 +12672,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz"
+],
 "teachers": [
 "Sophie McIntosh"
 ]
@@ -11496,6 +12707,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sarah Jane"
 ]
@@ -11527,6 +12741,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Jenny Stones"
 ]
@@ -11558,6 +12776,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ysé Beal"
 ]
@@ -11589,6 +12811,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Siyu Lu"
 ]
@@ -11620,6 +12845,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Edgars Menikis"
 ]
@@ -11651,6 +12879,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Ljay Halliday"
 ]
@@ -11682,6 +12913,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Alexandra Vladimirov"
 ]
@@ -11713,6 +12947,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -11744,6 +12981,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Zaniah Fae"
 ]
@@ -11775,6 +13016,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Atul Bajaj"
 ]
@@ -11806,6 +13050,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yuichiro Okamoto"
 ]
@@ -11837,6 +13085,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Yao"
 ]
@@ -11868,6 +13119,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Luci Hong"
 ]
@@ -11899,6 +13153,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Minmin"
 ]
@@ -11930,6 +13188,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Nick"
 ]
@@ -11961,6 +13222,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -11990,6 +13254,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Layla"
 ]
@@ -12021,6 +13289,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anthony King"
 ]
@@ -12052,6 +13323,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Marko Stamenkovic"
 ]
@@ -12083,6 +13357,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Avalon Rathgeb",
 "Old Kent Rd"
@@ -12115,6 +13392,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Bima Padilla"
 ]
@@ -12146,6 +13426,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Poppy"
 ]
@@ -12177,6 +13460,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Rosa"
 ]
@@ -12208,6 +13494,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Christina Andrea"
 ]
@@ -12239,6 +13528,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Hannah Frost"
 ]
@@ -12270,6 +13562,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Demss Dakotaa"
 ]
@@ -12301,6 +13596,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -12330,6 +13628,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "George Beet"
 ]
@@ -12361,6 +13662,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Natalie Twist"
 ]
@@ -12392,6 +13696,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Sophie McIntosh"
 ]
@@ -12423,6 +13731,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Jas Aulakh"
 ]
@@ -12454,6 +13765,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Siyu Lu"
 ]
@@ -12485,6 +13799,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Chiara Gala"
 ]
@@ -12516,6 +13833,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao"
 ]
@@ -12547,6 +13868,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Rhen"
 ]
@@ -12578,6 +13903,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Julia Boguslavets"
 ]
@@ -12609,6 +13937,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Sabina Kim"
 ]
@@ -12640,6 +13971,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Arben Giga"
 ]
@@ -12671,6 +14005,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jonathan Reid"
 ]
@@ -12702,6 +14039,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Poppy Radford"
 ]
@@ -12733,6 +14073,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Marina Angemi"
 ]
@@ -12764,6 +14107,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Shona Wilson"
 ]
@@ -12795,6 +14142,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Eleni Koutis"
 ]
@@ -12826,6 +14176,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sattva Ninja"
 ]
@@ -12857,6 +14210,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -12888,6 +14244,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Garry Lee"
 ]
@@ -12919,6 +14278,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jordan James Douglas"
 ]
@@ -12950,6 +14312,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jeremy"
 ]
@@ -12981,6 +14347,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Samantha Amelia"
 ]
@@ -13012,6 +14381,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet",
+"Contemporary"
+],
 "teachers": [
 "Richard Bermange (cover)"
 ]
@@ -13043,6 +14416,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Dmitri Gruzdev"
 ]
@@ -13074,6 +14450,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Christina Mittelmaier"
 ]
@@ -13105,6 +14484,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Jacqui Jameson"
 ]
@@ -13136,6 +14519,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Inga George"
 ]
@@ -13167,6 +14553,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Anna Du Boisson"
 ]
@@ -13198,6 +14587,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Natalie Bennyworth"
 ]
@@ -13229,6 +14621,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Laura Hills"
 ]
@@ -13260,6 +14656,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Juan Rodriguez"
 ]
@@ -13291,6 +14690,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Raymond Chai"
 ]
@@ -13322,6 +14724,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ella Gilling"
 ]
@@ -13353,6 +14758,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Kat Elward"
 ]
@@ -13384,6 +14792,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adela Ramirez"
 ]
@@ -13415,6 +14826,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Alfie Kennedy"
 ]
@@ -13446,6 +14860,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "David Kierce"
 ]
@@ -13477,6 +14894,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Becky Izad"
 ]
@@ -13508,6 +14928,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Rolfe Klement"
 ]
@@ -13539,6 +14962,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Katharine Pearson"
 ]
@@ -13570,6 +14997,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Denzil Bailey"
 ]
@@ -13601,6 +15031,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Morrie Harris"
 ]
@@ -13632,6 +15065,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Sam Bateson"
 ]
@@ -13663,6 +15099,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Ella Gilling"
 ]
@@ -13694,6 +15133,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Polly Towers"
 ]
@@ -13725,6 +15168,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adela Ramirez"
 ]
@@ -13756,6 +15202,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -13787,6 +15237,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Christina Andrea"
 ]
@@ -13818,6 +15271,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Poppy Olivia"
 ]
@@ -13849,6 +15306,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Samara Tong"
 ]
@@ -13880,6 +15340,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Sisco Gomez"
 ]
@@ -13911,6 +15374,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Hannah Frost"
 ]
@@ -13942,6 +15408,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Maxy Razor"
 ]
@@ -13973,6 +15443,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Tempest Rose"
 ]
@@ -14004,6 +15477,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melody McAvoy"
 ]
@@ -14035,6 +15512,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Fleur Murray"
 ]
@@ -14066,6 +15547,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Eddie Slattery"
 ]
@@ -14097,6 +15581,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Absolute Bollywood"
 ]
@@ -14128,6 +15615,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Thomas Langdale"
 ]
@@ -14159,6 +15650,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ezzy Nzewi"
 ]
@@ -14190,6 +15685,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dominic Simpson"
 ]
@@ -14221,6 +15719,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Gaia Frucco"
 ]
@@ -14252,6 +15753,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": []
 },
 {
@@ -14281,6 +15786,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Junsei"
 ]
@@ -14312,6 +15820,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ani Khets"
 ]
@@ -14343,6 +15854,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Charlie Downs"
 ]
@@ -14374,6 +15888,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Madeleine Waters"
 ]
@@ -14405,6 +15922,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Adele Joel"
 ]
@@ -14436,6 +15956,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Philip McDermott"
 ]
@@ -14467,6 +15990,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -14498,6 +16024,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Rosa"
 ]
@@ -14529,6 +16058,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anthony King"
 ]
@@ -14560,6 +16093,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Jorge & Elena"
 ]
@@ -14591,6 +16127,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Verona Patterson"
 ]
@@ -14622,6 +16161,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Stuart Thomas"
 ]
@@ -14653,6 +16195,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Maika Jimenez Blanco"
 ]
@@ -14684,6 +16229,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Eliska Bouzkova"
 ]
@@ -14715,6 +16263,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Nelson Batista"
 ]
@@ -14746,6 +16297,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dan Park"
 ]
@@ -14777,6 +16332,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Rowan Chambers"
 ]
@@ -14808,6 +16367,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Eryn Bates"
 ]
@@ -14839,6 +16402,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Weronika Wiktoria"
 ]
@@ -14870,6 +16437,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Hana Desiree"
 ]
@@ -14901,6 +16471,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "John Graham",
 "Marko Stamenkovic"
@@ -14933,6 +16507,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -14964,6 +16541,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Louis Lewinson"
 ]
@@ -14995,6 +16575,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Klaudia Karwan"
 ]
@@ -15026,6 +16609,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Andi Vega"
 ]
@@ -15057,6 +16644,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -15086,6 +16676,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hyobin"
 ]
@@ -15117,6 +16710,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -15146,6 +16742,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Olivia Song"
 ]
@@ -15177,6 +16777,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Aaron/Team BollyCo"
 ]
@@ -15208,6 +16812,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Tiger Heslop"
 ]
@@ -15239,6 +16847,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Eddie Slattery"
 ]
@@ -15270,6 +16881,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Marina Angemi"
 ]
@@ -15301,6 +16915,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Christina Mittelmaier"
 ]
@@ -15332,6 +16949,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Nina Jayne Carroll (cover)"
 ]
@@ -15363,6 +16983,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -15394,6 +17017,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Danielle Murdock"
 ]
@@ -15425,6 +17051,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Adam Denman"
 ]
@@ -15456,6 +17086,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Shelaine Prince"
 ]
@@ -15487,6 +17120,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Nelson Batista"
 ]
@@ -15518,6 +17154,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Anais T."
 ]
@@ -15549,6 +17188,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Brooke (Fiya House)"
 ]
@@ -15580,6 +17222,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Not dance"
+],
 "teachers": [
 "Anto Buckley"
 ]
@@ -15611,6 +17256,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Maxy Razor"
 ]
@@ -15642,6 +17290,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Marina Angemi"
 ]
@@ -15673,6 +17324,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "London Waacking Movement"
 ]
@@ -15704,6 +17358,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Eliska Bouzkova"
 ]
@@ -15735,6 +17392,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Brina & Weronika"
 ]
@@ -15766,6 +17426,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Eryn Bates"
 ]
@@ -15797,6 +17461,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Alizé"
 ]
@@ -15828,6 +17495,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Jayla James"
 ]
@@ -15859,6 +17529,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Natalia Delmastro"
 ]
@@ -15890,6 +17564,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Bebe"
 ]
@@ -15921,6 +17598,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Johnny"
 ]
@@ -15952,6 +17633,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Ruth Mair Howard-Jones"
 ]
@@ -15983,6 +17667,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Amy Ireland"
 ]
@@ -16014,6 +17701,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Jaye Elster"
 ]
@@ -16045,6 +17736,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Dmitri Gruzdev"
 ]
@@ -16076,6 +17770,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Josephine Holling"
 ]
@@ -16107,6 +17804,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Balli Logan"
 ]
@@ -16138,6 +17838,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Lizzy Tan (cover)"
 ]
@@ -16169,6 +17872,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "George Beet"
 ]
@@ -16200,6 +17906,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Alice Crawford"
 ]
@@ -16231,6 +17940,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Alfie Kennedy"
 ]
@@ -16262,6 +17974,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Anna Du Boisson"
 ]
@@ -16293,6 +18008,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Amy Ireland"
 ]
@@ -16324,6 +18042,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Polly Towers (cover)"
 ]
@@ -16355,6 +18076,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Fleur Murray"
 ]
@@ -16386,6 +18111,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Jazz"
+],
 "teachers": [
 "Becky Izad"
 ]
@@ -16417,6 +18146,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Giovanna Lamboglia"
 ]
@@ -16448,6 +18180,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Tarik Frimpong"
 ]
@@ -16479,6 +18214,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "David Kierce"
 ]
@@ -16510,6 +18248,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "George Beet"
 ]
@@ -16541,6 +18283,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Ani Khets",
 "Yuki Price"
@@ -16573,6 +18318,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Denzil Bailey"
 ]
@@ -16604,6 +18352,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Ian Knowles"
 ]
@@ -16635,6 +18386,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Charlotte Sigrist"
 ]
@@ -16666,6 +18420,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Xavier Pellin"
 ]
@@ -16697,6 +18454,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Polly Towers"
 ]
@@ -16728,6 +18489,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Benjamin Ella"
 ]
@@ -16759,6 +18523,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Amie Mills"
 ]
@@ -16790,6 +18558,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Becky Izad"
 ]
@@ -16821,6 +18592,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Stuart Winter"
 ]
@@ -16852,6 +18627,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Calvin Francis"
 ]
@@ -16883,6 +18661,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Jahna Lucero"
 ]
@@ -16914,6 +18696,10 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Chloe May Jackson"
 ]
@@ -16945,6 +18731,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Inga George"
 ]
@@ -16976,6 +18765,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -17007,6 +18800,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Alex Codd"
 ]
@@ -17038,6 +18834,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Zoe Slatter"
 ]
@@ -17069,6 +18868,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ani Khets"
 ]
@@ -17100,6 +18902,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Tarja de Silva"
 ]
@@ -17131,6 +18936,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "Phil Comley"
 ]
@@ -17162,6 +18970,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Maisie Hall"
 ]
@@ -17193,6 +19005,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Nathaniel SB Jones"
 ]
@@ -17224,6 +19039,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Kimberly Chan (cover)"
 ]
@@ -17255,6 +19073,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Tarek Khwiss"
 ]
@@ -17286,6 +19107,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Olivia"
 ]
@@ -17317,6 +19141,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": []
 },
 {
@@ -17346,6 +19173,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Hannah Frost"
 ]
@@ -17377,6 +19207,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "We Are Synthetics"
 ]
@@ -17408,6 +19241,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Liani Devito"
 ]
@@ -17439,6 +19275,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Natalie Twist"
 ]
@@ -17470,6 +19310,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Ruth Mair Howard-Jones"
 ]
@@ -17501,6 +19344,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Alice Crawford"
 ]
@@ -17532,6 +19378,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary",
+"Fitness & Conditioning"
+],
 "teachers": [
 "Ellen Munro"
 ]
@@ -17563,6 +19413,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yuliia Palaida"
 ]
@@ -17594,6 +19448,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -17623,6 +19480,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hyobin"
 ]
@@ -17654,6 +19514,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "HaYeon"
 ]
@@ -17685,6 +19548,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Phoebe Lindenbach"
 ]
@@ -17716,6 +19582,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Tyler Avery"
 ]
@@ -17747,6 +19616,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Inga George"
 ]
@@ -17778,6 +19650,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Stuart Thomas"
 ]
@@ -17809,6 +19684,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "Kimberly Chan (cover)"
 ]
@@ -17840,6 +19718,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Rush Campbell"
 ]
@@ -17871,6 +19752,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Gadget Louboutin"
 ]
@@ -17902,6 +19786,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Tarek Khwiss"
 ]
@@ -17933,6 +19820,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Isaac Clark"
 ]
@@ -17964,6 +19854,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ysé Beal"
 ]
@@ -17995,6 +19888,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Kieron Simms"
 ]
@@ -18026,6 +19923,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Itsmia"
 ]
@@ -18057,6 +19958,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Kirsten Dodgen"
 ]
@@ -18088,6 +19993,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Fluid Flow"
 ]
@@ -18119,6 +20027,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Jahna Lucero"
 ]
@@ -18150,6 +20061,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Tiger Heslop"
 ]
@@ -18181,6 +20095,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Tarja de Silva"
 ]
@@ -18212,6 +20129,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Natalie Twist"
 ]
@@ -18243,6 +20163,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Suleman Mirza"
 ]
@@ -18274,6 +20198,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Alejandro Villalobos"
 ]
@@ -18305,6 +20232,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Aisyah"
 ]
@@ -18336,6 +20267,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Joshua Arkey"
 ]
@@ -18367,6 +20302,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Tink McClay"
 ]
@@ -18398,6 +20336,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Moririn ."
 ]
@@ -18429,6 +20370,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Inga George"
 ]
@@ -18460,6 +20404,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Selina Chrysostomou"
 ]
@@ -18491,6 +20439,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yan"
 ]
@@ -18522,6 +20473,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -18551,6 +20505,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Nevin"
 ]
@@ -18582,6 +20540,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Ballet",
+"Fitness & Conditioning"
+],
 "teachers": [
 "Ruth Mair Howard-Jones"
 ]
@@ -18613,6 +20575,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Zac Clark"
 ]
@@ -18644,6 +20609,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Ballet",
+"Fitness & Conditioning"
+],
 "teachers": [
 "Kim Mendez"
 ]
@@ -18675,6 +20644,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Ruth Mair Howard-Jones"
 ]
@@ -18706,6 +20678,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Chloe May Jackson"
 ]
@@ -18737,6 +20712,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Karen Estabrook"
 ]
@@ -18768,6 +20746,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -18799,6 +20780,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Takkies Dinwiddy"
 ]
@@ -18830,6 +20814,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -18861,6 +20849,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Dmitri Gruzdev"
 ]
@@ -18892,6 +20883,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Amber Doyle"
 ]
@@ -18923,6 +20917,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Maria Yacoob"
 ]
@@ -18954,6 +20951,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Karen Estabrook"
 ]
@@ -18985,6 +20985,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Tap",
+"Jazz"
+],
 "teachers": [
 "Derek Hartley"
 ]
@@ -19016,6 +21020,10 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Chloe May Jackson"
 ]
@@ -19047,6 +21055,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "George Butler"
 ]
@@ -19078,6 +21089,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Ruth Mair Howard-Jones"
 ]
@@ -19109,6 +21123,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -19140,6 +21158,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Raymond Chai"
 ]
@@ -19171,6 +21192,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Yvonne Rossi"
 ]
@@ -19202,6 +21226,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sarah Jane"
 ]
@@ -19233,6 +21261,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Madeleine Waters"
 ]
@@ -19264,6 +21295,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Heels & Feels (Faculty)"
 ]
@@ -19295,6 +21329,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Yung Yan Yin"
 ]
@@ -19326,6 +21363,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Marky J"
 ]
@@ -19357,6 +21397,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Xavier Logan"
 ]
@@ -19388,6 +21431,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Tap",
+"Jazz"
+],
 "teachers": [
 "Derek Hartley"
 ]
@@ -19419,6 +21466,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hsing Ya"
 ]
@@ -19450,6 +21500,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Ballet",
+"Fitness & Conditioning"
+],
 "teachers": [
 "Luke Abnett"
 ]
@@ -19481,6 +21535,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Jenny Stones"
 ]
@@ -19512,6 +21569,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dominic Simpson"
 ]
@@ -19543,6 +21603,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -19574,6 +21637,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre"
+],
 "teachers": [
 "George Beet"
 ]
@@ -19605,6 +21671,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Joshua Barwick"
 ]
@@ -19636,6 +21705,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jimmy Williams"
 ]
@@ -19667,6 +21739,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Karen Estabrook"
 ]
@@ -19698,6 +21773,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "We Are Synthetics"
 ]
@@ -19729,6 +21807,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Yao Yao"
 ]
@@ -19760,6 +21841,9 @@
 "audience": "Kids/Teens",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hsing Ya"
 ]
@@ -19791,6 +21875,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Eliska Bouzkova"
 ]
@@ -19822,6 +21909,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sarah Jane"
 ]
@@ -19853,6 +21943,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Contemporary",
+"Jazz"
+],
 "teachers": [
 "Yvonne Rossi"
 ]
@@ -19884,6 +21978,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Raymond Chai"
 ]
@@ -19915,6 +22012,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -19946,6 +22046,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -19977,6 +22080,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Calvin Fernandes"
 ]
@@ -20008,6 +22115,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Unapologetic"
 ]
@@ -20039,6 +22150,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -20070,6 +22184,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Joshua Barwick (cover)"
 ]
@@ -20101,6 +22218,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Janine Somcio"
 ]
@@ -20132,6 +22253,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Marko Stamenkovic"
 ]
@@ -20163,6 +22287,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jonathan Reid"
 ]
@@ -20194,6 +22321,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Kim Hyobin"
 ]
@@ -20225,6 +22355,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Angela Gorgol"
 ]
@@ -20256,6 +22390,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Beccy Boom"
 ]
@@ -20287,6 +22425,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Tia"
 ]
@@ -20318,6 +22459,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -20347,6 +22491,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Adel Balint"
 ]
@@ -20378,6 +22525,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Contemporary",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Melissa Lauriello",
 "Annie Blomfield"
@@ -20410,6 +22561,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Noel Rodriguez"
 ]
@@ -20441,6 +22595,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anastasia Frame Up"
 ]
@@ -20472,6 +22629,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Alejandro Villalobos"
 ]
@@ -20503,6 +22663,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "YaoYao & Luci"
 ]
@@ -20534,6 +22697,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "John Graham"
 ]
@@ -20565,6 +22732,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Tap"
+],
 "teachers": [
 "George Beet"
 ]
@@ -20596,6 +22766,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Zac Clark"
 ]
@@ -20627,6 +22801,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -20658,6 +22835,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Moh"
 ]
@@ -20689,6 +22869,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Phoebe Lindenbach"
 ]
@@ -20720,6 +22903,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Adam Pudney"
 ]
@@ -20751,6 +22937,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Stefan Puxon"
 ]
@@ -20782,6 +22971,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melvin"
 ]
@@ -20813,6 +23005,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Sassy Lil-J"
 ]
@@ -20844,6 +23039,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Nefeli Fotiadi"
 ]
@@ -20875,6 +23073,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Panagiotis Pavlopoulos"
 ]
@@ -20906,6 +23107,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Sophie Benbelaid (cover)"
 ]
@@ -20937,6 +23141,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ezzy Nzewi"
 ]
@@ -20968,6 +23176,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Rachel-Raye"
 ]
@@ -20999,6 +23211,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Maria"
 ]
@@ -21030,6 +23246,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Ponciano Almeida"
 ]
@@ -21061,6 +23280,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Yuliia Palaida"
 ]
@@ -21092,6 +23314,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Antonio Susinni"
 ]
@@ -21123,6 +23349,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Aleta Thompson"
 ]
@@ -21154,6 +23384,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Sujin"
 ]
@@ -21185,6 +23418,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Diana Conti (cover)"
 ]
@@ -21216,6 +23452,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Luci Hong"
 ]
@@ -21247,6 +23486,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Madeleine Waters"
 ]
@@ -21278,6 +23520,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Angelique Parvez"
 ]
@@ -21309,6 +23554,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Aisyah"
 ]
@@ -21340,6 +23589,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Dmitri Gruzdev"
 ]
@@ -21371,6 +23623,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Stephanie Arthur"
 ]
@@ -21402,6 +23658,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Ruth Murray"
 ]
@@ -21433,6 +23692,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Eliska Bouzkova"
 ]
@@ -21464,6 +23726,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet",
+"Contemporary"
+],
 "teachers": [
 "Richard Bermange"
 ]
@@ -21495,6 +23761,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Jana Bednarova"
 ]
@@ -21526,6 +23795,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Caroline Rambor"
 ]
@@ -21557,6 +23829,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Min"
 ]
@@ -21588,6 +23864,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Stefan Puxon"
 ]
@@ -21619,6 +23898,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Ballet"
+],
 "teachers": [
 "Sophie Elizabeth"
 ]
@@ -21650,6 +23932,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Divya Nebel"
 ]
@@ -21681,6 +23966,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Luci Hong"
 ]
@@ -21712,6 +24000,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Chani Bell"
 ]
@@ -21743,6 +24034,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Chani Bell"
 ]
@@ -21774,6 +24068,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -21805,6 +24103,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Chani Bell"
 ]
@@ -21836,6 +24138,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Kamilla Halid"
 ]
@@ -21867,6 +24172,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -21898,6 +24207,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sophia"
 ]
@@ -21929,6 +24242,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jacob Fearey"
 ]
@@ -21960,6 +24277,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Kamilla Halid"
 ]
@@ -21991,6 +24311,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melvin"
 ]
@@ -22022,6 +24345,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -22051,6 +24377,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao Yao"
 ]
@@ -22082,6 +24411,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Elisa Bei"
 ]
@@ -22113,6 +24445,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Li Li Hodge"
 ]
@@ -22144,6 +24479,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -22173,6 +24511,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Arisa"
 ]
@@ -22204,6 +24546,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sabina"
 ]
@@ -22235,6 +24581,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Samantha Elmer"
 ]
@@ -22266,6 +24615,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Margarida Peneda"
 ]
@@ -22297,6 +24649,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Zoe Slatter",
 "Martina Fornaro"
@@ -22329,6 +24684,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ellie-Georgia Carder"
 ]
@@ -22360,6 +24718,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao Yao"
 ]
@@ -22391,6 +24753,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Bebe"
 ]
@@ -22422,6 +24787,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jan Michael"
 ]
@@ -22453,6 +24822,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kate Orrells"
 ]
@@ -22484,6 +24857,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
 "teachers": [
 "Min"
 ]
@@ -22515,6 +24892,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Monami Miwa"
 ]
@@ -22546,6 +24926,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jared Hageman"
 ]
@@ -22577,6 +24960,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Orla Barker"
 ]
@@ -22608,6 +24995,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Randall Watson"
 ]
@@ -22639,6 +25029,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Sam Parry"
 ]
@@ -22670,6 +25063,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Amie Mills"
 ]
@@ -22701,6 +25098,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Lada Kasynets"
 ]
@@ -22732,6 +25133,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Adam Maclean"
 ]
@@ -22763,6 +25167,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ysé Beal"
 ]
@@ -22794,6 +25201,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Petrelle Dias"
 ]
@@ -22825,6 +25235,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jonathan Reid"
 ]
@@ -22856,6 +25269,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Tia"
 ]
@@ -22887,6 +25303,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": []
 },
 {
@@ -22916,6 +25335,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Martin"
 ]
@@ -22947,6 +25370,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Josh Denyer"
 ]
@@ -22978,6 +25404,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Danielle Murdock"
 ]
@@ -23009,6 +25438,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Alex Chambers"
 ]
@@ -23040,6 +25473,11 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Fitness & Conditioning",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sisco Gomez"
 ]
@@ -23071,6 +25509,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Alja Ursic Arko"
 ]
@@ -23102,6 +25544,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anastasiia Artiushok"
 ]
@@ -23133,6 +25578,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jeremy Lee"
 ]
@@ -23164,6 +25613,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Nicola Mac"
 ]
@@ -23195,6 +25647,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Doug Da Silva"
 ]
@@ -23226,6 +25681,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Aisyah"
 ]
@@ -23257,6 +25716,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Layla"
 ]
@@ -23288,6 +25751,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Poppy"
 ]
@@ -23319,6 +25785,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Danielle Murdock"
 ]
@@ -23350,6 +25819,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Shelaine Prince"
 ]
@@ -23381,6 +25853,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Karina"
 ]
@@ -23412,6 +25887,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Beccy Boom"
 ]
@@ -23443,6 +25922,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kieron Simms"
 ]
@@ -23474,6 +25957,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Randall Watson"
 ]
@@ -23505,6 +25991,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Danni Cash"
 ]
@@ -23536,6 +26025,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Elisa Bei"
 ]
@@ -23567,6 +26059,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Natalie Ford"
 ]
@@ -23598,6 +26093,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jocelyn"
 ]
@@ -23629,6 +26128,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Laura Hills"
 ]
@@ -23660,6 +26163,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Steph Martis"
 ]
@@ -23691,6 +26198,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Drew Shuttleworth"
 ]
@@ -23722,6 +26232,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Diezel Morar"
 ]
@@ -23753,6 +26267,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jared Hageman"
 ]
@@ -23784,6 +26301,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -23815,6 +26336,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Hannah Arbury"
 ]
@@ -23846,6 +26370,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Jenny Stones"
 ]
@@ -23877,6 +26404,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Adam Scott"
 ]
@@ -23908,6 +26439,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jamie Mason"
 ]
@@ -23939,6 +26473,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Elaine Simpson"
 ]
@@ -23970,6 +26507,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "George Butler"
 ]
@@ -24001,6 +26541,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Marky J"
 ]
@@ -24032,6 +26575,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Indigo Wong"
 ]
@@ -24063,6 +26609,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Siyu"
 ]
@@ -24094,6 +26644,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dylan"
 ]
@@ -24125,6 +26678,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -24156,6 +26712,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Ines"
 ]
@@ -24187,6 +26746,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Bailey"
 ]
@@ -24218,6 +26780,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jamie Mason"
 ]
@@ -24249,6 +26815,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Joshua Pilmore"
 ]
@@ -24280,6 +26849,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Lowri Jackson"
 ]
@@ -24311,6 +26884,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jacqueline Morrison"
 ]
@@ -24342,6 +26918,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Alja Ursic Arko"
 ]
@@ -24373,6 +26953,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Dhyey kotak"
 ]
@@ -24404,6 +26987,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Olya Temna"
 ]
@@ -24435,6 +27022,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Natalia Delmastro"
 ]
@@ -24466,6 +27057,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Shawn Aimey"
 ]
@@ -24497,6 +27091,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Siyu"
 ]
@@ -24528,6 +27126,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Layla"
 ]
@@ -24559,6 +27161,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Tarek Khwiss"
 ]
@@ -24590,6 +27195,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Sophia"
 ]
@@ -24621,6 +27229,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
 "teachers": []
 },
 {
@@ -24650,6 +27262,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anastasia Frame Up"
 ]
@@ -24681,6 +27296,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Brina Brecelj"
 ]
@@ -24712,6 +27330,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Joshua Pilmore"
 ]
@@ -24743,6 +27364,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -24774,6 +27398,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "HomeBros ."
 ]
@@ -24805,6 +27432,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Poppy Tremlett"
 ]
@@ -24836,6 +27467,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Diva Miyake-Mugler"
 ]
@@ -24867,6 +27502,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Ines"
 ]
@@ -24898,6 +27536,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jeremy"
 ]
@@ -24929,6 +27571,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Anais"
 ]
@@ -24960,6 +27606,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Musical Theatre",
+"Jazz"
+],
 "teachers": [
 "Lucy Jane Adcock"
 ]
@@ -24991,6 +27641,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Fletcher Dobinson"
 ]
@@ -25022,6 +27675,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Jemima Gillespie"
 ]
@@ -25053,6 +27709,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Carolyn Rupp"
 ]
@@ -25084,6 +27743,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jack Goldsmith"
 ]
@@ -25115,6 +27778,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Annenicole Manole"
 ]
@@ -25146,6 +27813,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jordan Melchor"
 ]
@@ -25177,6 +27848,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Manon Servage"
 ]
@@ -25208,6 +27882,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Natalie Bennyworth"
 ]
@@ -25239,6 +27916,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Fitness & Conditioning"
+],
 "teachers": [
 "Annenicole Manole"
 ]
@@ -25270,6 +27950,11 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Georgia Cameron"
 ]
@@ -25301,6 +27986,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao"
 ]
@@ -25332,6 +28020,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Kane Foley"
 ]
@@ -25363,6 +28054,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sabina"
 ]
@@ -25394,6 +28088,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Sophia"
 ]
@@ -25425,6 +28122,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dylan"
 ]
@@ -25456,6 +28156,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Garry Lee"
 ]
@@ -25487,6 +28190,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Ljay Halliday"
 ]
@@ -25518,6 +28224,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Marlie Goddard"
 ]
@@ -25549,6 +28258,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -25580,6 +28292,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sammi Lee Jayne"
 ]
@@ -25611,6 +28327,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Zaniah Fae"
 ]
@@ -25642,6 +28362,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World"
+],
 "teachers": [
 "Atul Bajaj"
 ]
@@ -25673,6 +28396,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yuichiro Okamoto"
 ]
@@ -25704,6 +28431,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Yao"
 ]
@@ -25735,6 +28465,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Luci Hong"
 ]
@@ -25766,6 +28499,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Minmin"
 ]
@@ -25797,6 +28534,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Yan"
 ]
@@ -25828,6 +28568,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Layla"
 ]
@@ -25859,6 +28603,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Rosa"
 ]
@@ -25890,6 +28637,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Demss Dakotaa"
 ]
@@ -25921,6 +28671,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Grace"
 ]
@@ -25952,6 +28705,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yao"
 ]
@@ -25983,6 +28740,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Shona Wilson"
 ]
@@ -26014,6 +28775,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Eleni Koutis"
 ]
@@ -26045,6 +28809,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sattva Ninja"
 ]
@@ -26076,6 +28843,11 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Heels",
+"Afro, Dancehall & Twerk",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Amber Rae"
 ]
@@ -26107,6 +28879,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -26138,6 +28913,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Garry Lee"
 ]
@@ -26169,6 +28947,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Fi Kim"
 ]
@@ -26200,6 +28981,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jordan James Douglas"
 ]
@@ -26231,6 +29015,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jeremy"
 ]
@@ -26262,6 +29050,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Natalie Bennyworth"
 ]
@@ -26293,6 +29084,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Alfie Kennedy"
 ]
@@ -26324,6 +29118,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Morrie Harris"
 ]
@@ -26355,6 +29152,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Sam Bateson"
 ]
@@ -26386,6 +29186,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -26417,6 +29221,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Christina Andrea"
 ]
@@ -26448,6 +29255,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Poppy Olivia"
 ]
@@ -26479,6 +29290,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Samara Tong"
 ]
@@ -26510,6 +29324,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Kelsey 'Hydro' Miller"
 ]
@@ -26541,6 +29359,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Denise Tan"
 ]
@@ -26572,6 +29393,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Sisco Gomez"
 ]
@@ -26603,6 +29427,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Gaia Frucco"
 ]
@@ -26634,6 +29461,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": []
 },
 {
@@ -26663,6 +29494,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hyobin"
 ]
@@ -26694,6 +29528,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Alex"
 ]
@@ -26725,6 +29562,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -26756,6 +29596,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dan Park"
 ]
@@ -26787,6 +29631,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Rowan Chambers"
 ]
@@ -26818,6 +29666,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Eryn Bates"
 ]
@@ -26849,6 +29701,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Jacqueline Morrison"
 ]
@@ -26880,6 +29736,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Hana Desiree"
 ]
@@ -26911,6 +29770,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "John Graham",
 "Marko Stamenkovic"
@@ -26943,6 +29806,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Wallis Pipe"
 ]
@@ -26974,6 +29840,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Louis Lewinson"
 ]
@@ -27005,6 +29874,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Klaudia Karwan"
 ]
@@ -27036,6 +29908,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Andi Vega"
 ]
@@ -27067,6 +29943,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Karina"
 ]
@@ -27098,6 +29977,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Arisa"
 ]
@@ -27129,6 +30012,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -27160,6 +30046,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Danielle Murdock"
 ]
@@ -27191,6 +30080,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Anais T."
 ]
@@ -27222,6 +30114,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Brina & Weronika"
 ]
@@ -27253,6 +30148,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Eryn Bates"
 ]
@@ -27284,6 +30183,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Alizé"
 ]
@@ -27315,6 +30217,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Jayla James"
 ]
@@ -27346,6 +30251,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Natalia Delmastro"
 ]
@@ -27377,6 +30286,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Bebe"
 ]
@@ -27408,6 +30320,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Vy"
 ]
@@ -27439,6 +30355,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Amélie Pollock"
 ]
@@ -27470,6 +30389,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Alexzandra Sarmiento"
 ]
@@ -27501,6 +30423,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Amie Mills"
 ]
@@ -27532,6 +30458,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -27563,6 +30493,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz"
+],
 "teachers": [
 "Alex Codd"
 ]
@@ -27594,6 +30527,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Martin"
 ]
@@ -27625,6 +30562,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Tarek Khwiss"
 ]
@@ -27656,6 +30596,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Olivia"
 ]
@@ -27687,6 +30630,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yuliia Palaida"
 ]
@@ -27718,6 +30665,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Hyobin"
 ]
@@ -27749,6 +30699,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Mia"
 ]
@@ -27780,6 +30733,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Gadget Louboutin"
 ]
@@ -27811,6 +30767,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Tarek Khwiss"
 ]
@@ -27842,6 +30801,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Isaac Clark"
 ]
@@ -27873,6 +30835,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ysé Beal"
 ]
@@ -27904,6 +30869,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Kieron Simms"
 ]
@@ -27935,6 +30904,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Nevin"
 ]
@@ -27966,6 +30938,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Aisyah"
 ]
@@ -27997,6 +30973,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Yan"
 ]
@@ -28028,6 +31007,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Dylan"
 ]
@@ -28059,6 +31042,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Afro, Dancehall & Twerk"
+],
 "teachers": [
 "Takkies Dinwiddy"
 ]
@@ -28090,6 +31076,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "George Butler"
 ]
@@ -28121,6 +31110,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Madeleine Waters"
 ]
@@ -28152,6 +31144,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Heels & Feels (Faculty)"
 ]
@@ -28183,6 +31178,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Yung Yan Yin"
 ]
@@ -28214,6 +31212,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -28245,6 +31246,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -28276,6 +31280,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Varvara Perri"
 ]
@@ -28307,6 +31315,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melly Cardell"
 ]
@@ -28338,6 +31349,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Bollywood & World",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Calvin Fernandes"
 ]
@@ -28369,6 +31384,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Unapologetic"
 ]
@@ -28400,6 +31419,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": []
 },
 {
@@ -28429,6 +31452,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Beccy Boom"
 ]
@@ -28460,6 +31487,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"K-Pop"
+],
 "teachers": [
 "Tia"
 ]
@@ -28491,6 +31521,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Anastasia Frame Up"
 ]
@@ -28522,6 +31555,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Latin & Ballroom"
+],
 "teachers": [
 "Alejandro Villalobos"
 ]
@@ -28553,6 +31589,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Beyoncé Sunley"
 ]
@@ -28584,6 +31623,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Moh"
 ]
@@ -28615,6 +31657,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": []
 },
 {
@@ -28644,6 +31690,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melvin"
 ]
@@ -28675,6 +31724,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Ezzy Nzewi"
 ]
@@ -28706,6 +31759,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Angelique Parvez"
 ]
@@ -28737,6 +31793,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Aisyah"
 ]
@@ -28768,6 +31828,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Contemporary"
+],
 "teachers": [
 "Jana Bednarova"
 ]
@@ -28799,6 +31862,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Heels"
+],
 "teachers": [
 "Caroline Rambor"
 ]
@@ -28830,6 +31896,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -28861,6 +31931,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Jaron Johnson"
 ]
@@ -28892,6 +31966,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Nevin"
 ]
@@ -28923,6 +32001,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Melvin"
 ]
@@ -28954,6 +32035,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Junsei"
 ]
@@ -28985,6 +32070,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Sabina"
 ]
@@ -29016,6 +32105,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Ellie-Georgia Carder"
 ]
@@ -29047,6 +32139,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Bebe"
 ]
@@ -29078,6 +32173,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Itsmia"
 ]
@@ -29109,6 +32208,10 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Fi Kim"
 ]
@@ -29140,6 +32243,9 @@
 "audience": "",
 "level_review": "",
 "style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
 "teachers": [
 "Monami Miwa"
 ]
@@ -29171,6 +32277,11 @@
 "audience": "",
 "level_review": "",
 "style_review": "new style label",
+"style_groups": [
+"Afro, Dancehall & Twerk",
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
 "teachers": [
 "Hanz & Laystaa"
 ]

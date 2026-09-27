@@ -25,7 +25,7 @@ RULES = [
     (r"hula|folk|line danc", "World & Other"),
     (r"zumba|yoga|stretch|barre|pilates|hiit|cardio|aerobic|tumbling|conditioning|posture|warm up|lengthen|sculpt|fitness|workout|acro", "Fitness & Conditioning"),
     (r"hip.?hop|smooth|rnb|r&b|urban|soul", "Hip-Hop / Street Styles"),
-    (r"commercial|\bpop\b(?![- ]?up)|tiktok|cheer|feminine|hot girl|performance|stage", "Jazz Funk / Commercial"),
+    (r"commercial|(?<!k[- ])\bpop\b(?![- ]?up)|tiktok|cheer|feminine|hot girl|performance|stage", "Jazz Funk / Commercial"),
     (r"choreo|artist class|masterclass|pop-?up|workshop|signature|class with", "Jazz Funk / Commercial"),
     (r"singing|acting", "Not dance"),
 ]
@@ -43,6 +43,27 @@ def _first_hit(text):
     for pat, grp in RULES:
         if re.search(pat, text.lower()): return grp
     return ""
+
+def _all_hits(text):
+    """Every group the wording points at, in rule order. A class really can be two
+    things at once: "Street & Afro" is both, and so is "Commercial Hip Hop"."""
+    out = []
+    for pat, grp in RULES:
+        if re.search(pat, text.lower()) and grp not in out: out.append(grp)
+    return out
+
+_CHOREO_ONLY = re.compile(r"choreo", re.I)
+
+def style_groups(category, name):
+    """All the groups a class belongs in, the primary one first."""
+    primary = style_by_rules(category, name)
+    hits = _all_hits(name) or _all_hits(category)
+    groups = [primary] + [g for g in hits if g != primary]
+    # A class called only "Choreography" could as easily be commercial or street,
+    # and Lucy would rather it turned up under both than be filed under a guess.
+    if set(groups) == {"Jazz Funk / Commercial"} and _CHOREO_ONLY.search(f"{name} {category}"):
+        groups.append("Hip-Hop / Street Styles")
+    return [g for g in groups if g and g != "Other"] or ["Other"]
 
 GENERIC = {"Jazz Funk / Commercial"}   # what the catch-all choreography/pop-up rule lands on
 def style_by_rules(category, name):
@@ -82,6 +103,12 @@ def apply(rows):
         if skey in st: r.extra["style_group"] = st[skey]; r.extra["style_review"] = ""
         else:
             r.extra["style_group"] = style_by_rules(r.style_raw, nn or r.style_raw); r.extra["style_review"] = "new style label"
+        # A locked decision says where a class primarily belongs; it does not say it
+        # belongs nowhere else. "Street & Afro" is locked to street styles and is
+        # still an afro class, so the wording gets to add groups on top.
+        primary = r.extra["style_group"]
+        extra = [g for g in style_groups(r.style_raw, nn or r.style_raw) if g != primary]
+        r.extra["style_groups"] = [primary] + extra if primary else extra
         # ARC files its children's classes under a series, not in the title,
         # so a scraper that already knows the answer keeps it.
         r.extra["audience"] = r.extra.get("audience") or audience(r.style_raw, r.class_name)

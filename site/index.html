@@ -346,7 +346,7 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
     </div>
     <div class="days" id="days" role="tablist" aria-label="Choose a day"></div>
     <div class="filters" id="filters">
-      <button class="chip" id="chip-style" aria-expanded="false" data-facet="style_group">Style <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <button class="chip" id="chip-style" aria-expanded="false" data-facet="style_groups">Style <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
       <button class="chip" id="chip-level" aria-expanded="false" data-facet="level_group">Level <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
       <button class="chip" id="chip-when" aria-expanded="false" data-facet="when">Start time <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
       <button class="chip" id="chip-type" aria-expanded="false" data-facet="drop_in_or_course">Type <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -705,13 +705,13 @@ const SCHOOL_LOGO={"Pineapple Dance Studios":"logos/pineapple.png","Danceworks":
 const SCHOOL_SHORT={"Pineapple Dance Studios":"Pineapple","Danceworks":"Danceworks","The Manor LDN":"The Manor","MVMT (The Manor LDN)":"MVMT","Base Dance Studios":"Base","XY Studio":"XY Studio","Studio 808":"Studio 808","K-pop in London":"K-pop in London","DGC Dance":"DGC","Lumix (LUM3X)":"Lumix","Ventures Studio":"Ventures","ARC Dance Studio":"ARC"};
 const LINE_COLOR={"Bakerloo":"#B36305","Central":"#E32017","Circle":"#FFD300","District":"#00782A","Hammersmith & City":"#F3A9BB","Jubilee":"#A0A5A9","Metropolitan":"#9B0056","Northern":"#000000","Piccadilly":"#003688","Victoria":"#0098D4","Waterloo & City":"#95CDBA","Elizabeth line":"#6950A1","DLR":"#00A4A7","Overground":"#EE7C0E","Tram":"#84B817","Thameslink":"#E9438D","National Rail":"#A0A0A0"};
 const LEVEL_ORDER=["Beginner","Beg/Int","Intermediate","Int/Adv","Advanced","Adv/Pro","Pro","All Level"];
-const FACETS=["style_group","level_group","drop_in_or_course","school","teachers","stations"];
-const FACET_LABEL={style_group:"Style",level_group:"Level",drop_in_or_course:"Type",school:"School",teachers:"Teacher",stations:"Location"};
-const MULTI=new Set(["stations","teachers"]);   // facets where a class carries several values
+const FACETS=["style_groups","level_group","drop_in_or_course","school","teachers","stations"];
+const FACET_LABEL={style_groups:"Style",level_group:"Level",drop_in_or_course:"Type",school:"School",teachers:"Teacher",stations:"Location"};
+const MULTI=new Set(["stations","teachers","style_groups"]);   // facets where a class carries several values
 const TYPE_ORDER=["Drop-in","Course / workshop","Event / pop-up"];
 
 let DATA=null, VENUES={}, selectedDate=null, openFacet=null;
-let sel={style_group:new Set(),level_group:new Set(),drop_in_or_course:new Set(),school:new Set(),teachers:new Set(),stations:new Set()};
+let sel={style_groups:new Set(),level_group:new Set(),drop_in_or_course:new Set(),school:new Set(),teachers:new Set(),stations:new Set()};
 let travel={postcode:"",minutes:40,times:null,status:""}; // times: {POSTCODE: minutes|null}
 let hl=new Set();   // class ids the assistant pointed at
 let showPast=false; // whether today's already-finished classes are expanded
@@ -1070,7 +1070,7 @@ function renderList(){
         <p class="addr"><b>${esc(r.venue)}</b> \u00b7 ${esc(r.address)}${r.postcode?", "+esc(r.postcode):""}</p>
         ${stationsHTML(r.postcode,true)}${tt}
         ${r.price_note?`<p class="tt">${esc(r.price_note)}</p>`:""}
-        <p class="tt">Filters place this class under ${esc(r.style_group)} \u00b7 ${esc(r.level_group)}</p>`;
+        <p class="tt">Filters place this class under ${esc((r.style_groups||[r.style_group]).join(" and "))} \u00b7 ${esc(r.level_group)}</p>`;
       el.appendChild(d); b.textContent="Hide details"; b.setAttribute("aria-expanded","true");
     });
     frag.appendChild(el);
@@ -1082,7 +1082,7 @@ function renderList(){
 }
 
 // ---- the page's state lives in the address bar, so any view can be sent as a link ----
-const URLKEY={style_group:"style",level_group:"level",drop_in_or_course:"type",school:"school",teachers:"teacher",stations:"near"};
+const URLKEY={style_groups:"style",level_group:"level",drop_in_or_course:"type",school:"school",teachers:"teacher",stations:"near"};
 function writeURL(){
   const q=new URLSearchParams();
   if(selectedDate) q.set("d",selectedDate);
@@ -1294,7 +1294,7 @@ function assistantBoot(){
   const today=todayISO();
   const uniq=a=>[...new Set(a.filter(Boolean))];
   const options=()=>({
-    style_groups:uniq(DATA.classes.map(r=>r.style_group)), level_groups:LEVEL_ORDER,
+    style_groups:uniq(DATA.classes.flatMap(r=>r.style_groups||[r.style_group])), level_groups:LEVEL_ORDER,
     schools:SCHOOL_ORDER.map(k=>SCHOOL_SHORT[k]||k), days:uniq(DATA.classes.map(r=>r.date)).filter(d=>d>=today).map(fmtDay),
     teachers_count:uniq(DATA.classes.map(r=>r.teacher)).length
   });
@@ -1303,7 +1303,7 @@ function assistantBoot(){
     let rows=DATA.classes.filter(r=>r.date>=today && (q.include_kids?true:r.audience!=="Kids/Teens"));
     if(q.teacher){ const words=norm(q.teacher).split(/\s+/).filter(w=>w.length>2); rows=rows.filter(r=>{const t=norm(r.teacher); return t.includes(norm(q.teacher))||words.some(w=>t.includes(w));}); }
     if(q.school) rows=rows.filter(r=>norm(r.school).includes(norm(q.school))||norm(SCHOOL_SHORT[r.school]).includes(norm(q.school)));
-    if(q.style_groups&&q.style_groups.length) rows=rows.filter(r=>q.style_groups.some(g=>norm(r.style_group)===norm(g)));
+    if(q.style_groups&&q.style_groups.length) rows=rows.filter(r=>(r.style_groups||[r.style_group]).some(rg=>q.style_groups.some(g=>norm(rg)===norm(g))));
     if(q.level_groups&&q.level_groups.length) rows=rows.filter(r=>q.level_groups.some(g=>norm(r.level_group)===norm(g)));
     if(q.day){ const d=norm(q.day); rows=rows.filter(r=>norm(fmtDay(r.date)).includes(d)||r.date===q.day); }
     if(q.date_from) rows=rows.filter(r=>r.date>=q.date_from);
@@ -1323,7 +1323,7 @@ function assistantBoot(){
     const anyFilter=["style_groups","level_groups","schools","teachers","stations"].some(k=>Array.isArray(q[k])&&q[k].length);
     if(anyFilter) for(const f of FACETS) sel[f].clear();
     const pick=(facet,vals,map)=>{ if(!vals) return; (Array.isArray(vals)?vals:[vals]).forEach(v=>{ const k=map?map(v):v; if(k) sel[facet].add(k); }); };
-    pick("style_group",q.style_groups); pick("level_group",q.level_groups);
+    pick("style_groups",q.style_groups); pick("level_group",q.level_groups);
     pick("school",q.schools,v=>SCHOOL_ORDER.find(k=>k.toLowerCase().includes(String(v).toLowerCase())||(SCHOOL_SHORT[k]||"").toLowerCase()===String(v).toLowerCase()));
     pick("teachers",q.teachers,v=>uniq(DATA.classes.flatMap(r=>r.teachers||[])).find(t=>t.toLowerCase().includes(String(v).toLowerCase())));
     pick("stations",q.stations,v=>uniq(DATA.classes.flatMap(r=>r.stations)).find(t=>t.toLowerCase().includes(String(v).toLowerCase())));
