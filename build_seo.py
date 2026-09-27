@@ -15,6 +15,8 @@ It also writes robots.txt and sitemap.xml, which the site did not have.
 """
 import datetime, html, json, pathlib, re
 
+import build_facets
+
 SITE = "https://dancetimetable.com"
 SSR_DAYS = 3          # days of classes written into the HTML
 LD_DAYS = 1           # days described as schema.org Events; a longer list
@@ -96,6 +98,18 @@ def ld_events(rows):
             "organizer": {"@type": "Organization", "name": r.get("school")},
             "isAccessibleForFree": False,
         }
+        # Google asks for an image and a description on an Event. The cover photo
+        # is the honest choice: a school's logo is a brand mark, not a picture of
+        # the class. A class with no description of its own gets a plain factual
+        # one rather than nothing.
+        item["image"] = f"{SITE}/img/og-cover.jpg"
+        d = re.sub(r"\s+", " ", (r.get("description") or "")).strip()
+        if len(d) < 40:                     # "Level: Beginners" is not a description
+            who = f" with {r['teacher']}" if r.get("teacher") else ""
+            lvl = r.get("level_raw") or r.get("level_group") or ""
+            d = (f"{r.get('class_name')}{who} at {r.get('school')}, London"
+                 + (f". Level: {lvl}." if lvl else "."))
+        item["description"] = d[:300]
         if r.get("end_time"):
             item["endDate"] = f'{r["date"]}T{r["end_time"]}:00+01:00'
         if r.get("teacher"):
@@ -143,12 +157,13 @@ Sitemap: {SITE}/sitemap.xml
 """
 
 
-def sitemap():
+def sitemap(extra=()):
     today = datetime.date.today().isoformat()
+    entries = list(PAGES) + [(p, "0.6", "daily") for p in extra]
     body = "\n".join(
         f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod>"
         f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>"
-        for p, pri, freq in PAGES)
+        for p, pri, freq in entries)
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.w3.org/1999/sitemap/0.9">\n'
             f"{body}\n</urlset>\n").replace(
@@ -167,8 +182,18 @@ def run(dicts, n_schools):
     s = _between(s, "LD", "\n" + ld_block(ld_rows, len(dicts), n_schools) + "\n")
     idx.write_text(s, encoding="utf-8")
 
+    # The landing pages are rebuilt once a day; the rest of the time the ones
+    # already on disk are simply listed in the sitemap again.
+    if build_facets.due():
+        facets = build_facets.build(dicts)
+        built = f"{len(facets)} landing pages rebuilt"
+    else:
+        facets = build_facets.existing()
+        built = f"{len(facets)} landing pages left as they are"
+
     (site / "robots.txt").write_text(robots(), encoding="utf-8")
-    (site / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
+    (site / "sitemap.xml").write_text(sitemap(facets), encoding="utf-8")
 
     print(f"seo: {len(ssr_rows)} classes written into index.html, "
-          f"{len(ld_rows)} as schema.org Events, robots.txt and sitemap.xml refreshed")
+          f"{len(ld_rows)} as schema.org Events, {built}, "
+          f"sitemap has {len(PAGES) + len(facets)} urls")
