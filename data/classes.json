@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-27T07:30:55",
+"generated_at": "2026-09-27T09:26:35",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -702,7 +702,7 @@
 "price": "£11",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026+11%3A15+am&item%5Bmbo_id%5D=651758&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Zumba+%28All%29+%C2%A311+Bima+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Join me for an exhilarating hour of dance fitness celebrating music and dance styles from all over the world, including Salsa, Merengue, Dancehall, Hip Hop (and even a splash of Kpop!) to name but a few. I’m here to dispel any preconceptions that Zumba is just shimmying and hip wiggling! Whether you’re new to fitness, looking for a high impact workout or simply just want to clear your head and de-stress, there is something for everyone in this class. No dance experience is needed - just a willingness to let go of your inhibitions and have fun!",
 "cancelled": false,
@@ -1696,7 +1696,7 @@
 "price": "£12",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026++2%3A00+pm&item%5Bmbo_id%5D=748596&item%5Bmbo_location_id%5D=2&item%5Bname%5D=AIN%27T+IN+LA+%28ADELA%29+COMMERCIAL+SPECIAL+%C2%A312+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "You’re not in LA… but you are at Pineapple! Come dance to Adela’s Ain’t in LA in the iconic Pineapple Dance Studios! Expect a fun, feel-good routine filled with grooves, attitude, playful moments and plenty of personality. This class is an adult class, 14+ years",
 "cancelled": false,
@@ -2842,7 +2842,7 @@
 "price": "£15",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026++4%3A30+pm&item%5Bmbo_id%5D=752412&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Maxy+Razor%27s+Workshop+%C2%A315+%28All%2FInt%29+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "A 1.5 hour workshop to learn Maxy’s Choreography to George Michael's Careless Whisper.",
 "cancelled": false,
