@@ -86,9 +86,15 @@ def _load():
         for r in csv.DictReader(open(p)): st[(r["school"], r["category_raw"].strip().lower(), r["class_name_normalised"].strip().lower())] = r["style_group"]
     return lv, st
 
-LEVEL_FALLBACK = [(r"absolute|beginner|\bbeg\b|rookie|foundation|intro", "Beginner"), (r"beg.{0,3}/.{0,3}int|elem/int|improver", "Beg/Int"),
-                  (r"int.{0,3}/.{0,3}adv", "Int/Adv"), (r"adv.{0,3}/.{0,3}pro", "Adv/Pro"), (r"\bpro\b|professional", "Pro"),
-                  (r"adv", "Advanced"), (r"\bint\b|intermediate", "Intermediate"), (r"all|open|general|gen\b|mixed", "All Level")]
+# Order matters: a label naming two levels has to be read as the pair it is.
+# "BEG/INT" matched the plain beginner rule first and was filed as Beginner,
+# which only stayed hidden because every school using it was already locked.
+LEVEL_FALLBACK = [(r"beg.{0,3}/.{0,3}int|elem/int|improver", "Beg/Int"),
+                  (r"int.{0,3}/.{0,3}adv", "Int/Adv"), (r"adv.{0,3}/.{0,3}pro", "Adv/Pro"),
+                  (r"absolute|beginner|\bbeg\b|rookie|foundation|intro", "Beginner"),
+                  (r"\bpro\b|professional", "Pro"), (r"adv", "Advanced"),
+                  (r"\bint\b|intermediate", "Intermediate"),
+                  (r"all|open|general|gen\b|mixed", "All Level")]
 
 def apply(rows):
     lv, st = _load()

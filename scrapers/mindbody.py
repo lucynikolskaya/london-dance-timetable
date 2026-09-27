@@ -92,3 +92,18 @@ def danceworks_parser(name, typ, level, staff):
     out.update(class_name=cls, teacher=teacher, level=level or lvl_code, style=typ,
                kind="Course / workshop" if re.search(r"course|workshop|intensive|masterclass|pop-up", name, re.I) else "Drop-in")
     return out
+
+def playground_parser(name, typ, level, staff):
+    """Playground writes the level into the title as well as its own field, and
+    gives single-name teachers a trailing full stop ("Moririn ."). Their site
+    states a flat £14 for a standard class."""
+    n = clean(name)
+    n = re.sub(r"\s*\((?:beg|int|adv|all)[^)]*\)\s*$", "", n, flags=re.I).strip(" -\u2013")
+    up = f"{n} {typ}".upper()
+    style = ("Heels" if "HEELS" in up else
+             "Hip-Hop" if re.search(r"HIP\s?HOP", up) else
+             "Choreography")
+    teacher = re.sub(r"\s+\.$", "", clean(staff)).strip()
+    return dict(class_name=n.title() if n.isupper() else n, style=style,
+                level=clean(level), teacher=teacher, price="\u00a314",
+                price_note="standard class price from their schedule page")

@@ -20,13 +20,18 @@ def run():
         ("Bookwhen schools", lambda: bookwhen.scrape(DAYS)),
         ("ARC", lambda: arc.scrape(DAYS)),
         ("Studio 68", lambda: omnify.scrape(DAYS)),
+        ("Playground", lambda: mindbody.scrape("Playground London", "1c20102199ec",
+            "https://playgroundlondon.dance/schedule",
+            "Playground London", "Manningtree Street, Whitechapel, London", "E1 1LG",
+            "https://playgroundlondon.dance/schedule", mindbody.playground_parser)),
     ]
     # if a school's site is down at scrape time, keep its rows from the previous successful run
     previous = json.load(open("data/classes.json"))["classes"] if os.path.exists("data/classes.json") else []
     SCHOOL_KEYS = {"Pineapple": ["Pineapple Dance Studios"], "Danceworks": ["Danceworks"], "The Manor / MVMT": ["The Manor LDN", "MVMT (The Manor LDN)"],
                    "Base": ["Base Dance Studios"], "Bookwhen schools": ["XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "Lumix (LUM3X)", "Ventures Studio"],
                    "ARC": ["ARC Dance Studio"],
-                   "Studio 68": ["Studio 68 London"]}
+                   "Studio 68": ["Studio 68 London"],
+                   "Playground": ["Playground London"]}
     for name, fn in jobs:
         try:
             rows = fn(); all_rows += rows; report.append(f"{name}: {len(rows)} classes")

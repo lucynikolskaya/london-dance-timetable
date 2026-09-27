@@ -700,5 +700,33 @@
   ],
   "lat": 51.503552,
   "lon": -0.100969
+ },
+ "E11LG": {
+  "list": [
+   {
+    "name": "Aldgate East",
+    "lines": [
+     "District",
+     "Hammersmith & City"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 234
+   },
+   {
+    "name": "Aldgate",
+    "lines": [
+     "Circle",
+     "Metropolitan"
+    ],
+    "modes": [
+     "tube"
+    ],
+    "distance_m": 470
+   }
+  ],
+  "lat": 51.51551,
+  "lon": -0.069426
  }
 }
