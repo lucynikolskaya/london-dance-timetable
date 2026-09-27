@@ -118,7 +118,8 @@ def run():
     print("\n".join(report)); print("total", len(all_rows))
     write_site_data(dicts)
     schools = len({r["school"].replace("MVMT (The Manor LDN)", "The Manor LDN") for r in dicts})
-    build_seo.run(dicts, schools)
+    venues = json.load(open("site/classes.json")).get("venues", {})
+    build_seo.run(dicts, schools, venues)
     return dicts
 
 

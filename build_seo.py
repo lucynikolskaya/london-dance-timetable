@@ -18,7 +18,11 @@ import datetime, html, json, pathlib, re
 import build_facets
 
 SITE = "https://dancetimetable.com"
-SSR_DAYS = 3          # days of classes written into the HTML
+SSR_DAYS = 7          # days of classes written into the HTML. A week is what
+                      # someone planning actually wants, and what a crawler
+                      # gets to read.
+SSR_MAX = 300         # a crawler needs a fair sample of the week, not every
+                      # class in it; beyond this the page is weight, not content.
 LD_EVENTS = 40        # classes described as schema.org Events. Counted from
                       # now rather than "today", or the markup empties out
                       # every evening once the day's classes have run.
@@ -61,7 +65,7 @@ def _upcoming(rows, days):
     return sorted(out, key=lambda r: (r["date"], r["start_time"]))
 
 
-def ssr_list(rows):
+def ssr_list(rows, total=None):
     """The class list as plain HTML, grouped by day."""
     out, day = [], None
     for r in rows:
@@ -84,6 +88,9 @@ def ssr_list(rows):
                  if href else name)
         out.append(f'<p class="ssrrow">{line} &mdash; {title}{who}<br>'
                    f'<span>{meta}</span></p>')
+    rest = (total or len(rows)) - len(rows)
+    if rest > 0:
+        out.append(f'<p class="ssrrow"><span>and {rest} more over the next {SSR_DAYS} days</span></p>')
     return "\n".join(out)
 
 
@@ -195,21 +202,21 @@ def sitemap(extra=()):
                 "http://www.sitemaps.org/schemas/sitemap/0.9")
 
 
-def run(dicts, n_schools):
+def run(dicts, n_schools, venues=None):
     site = pathlib.Path("site")
     ssr_rows = _upcoming(dicts, SSR_DAYS)
     ld_rows = ssr_rows[:LD_EVENTS]
 
     idx = site / "index.html"
     s = idx.read_text(encoding="utf-8")
-    s = _between(s, "SSR", "\n" + ssr_list(ssr_rows) + "\n")
+    s = _between(s, "SSR", "\n" + ssr_list(ssr_rows[:SSR_MAX], len(ssr_rows)) + "\n")
     s = _between(s, "LD", "\n" + ld_block(ld_rows, len(dicts), n_schools) + "\n")
     idx.write_text(s, encoding="utf-8")
 
     # The landing pages are rebuilt once a day; the rest of the time the ones
     # already on disk are simply listed in the sitemap again.
     if build_facets.due():
-        facets = build_facets.build(dicts)
+        facets = build_facets.build(dicts, venues)
         built = f"{len(facets)} landing pages rebuilt"
     else:
         facets = build_facets.existing()

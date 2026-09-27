@@ -138,6 +138,16 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 .opt:hover{border-color:var(--line-strong)}
 .opt.on{background:var(--chip-on);color:var(--chip-on-ink);border-color:var(--chip-on)}
 .opt .n{opacity:.6;font-variant-numeric:tabular-nums;font-size:11.5px}
+.findrow{position:relative;display:flex;align-items:center;margin:0 0 10px}
+.findrow .findicon{position:absolute;left:11px;width:17px;height:17px;color:var(--muted);pointer-events:none}
+#find{width:100%;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);
+  font:inherit;font-size:15px;padding:11px 38px 11px 36px;-webkit-appearance:none}
+#find:focus{outline:none;border-color:var(--ink)}
+#find::-webkit-search-cancel-button{display:none}
+.findx{position:absolute;right:6px;width:28px;height:28px;border:0;border-radius:50%;background:var(--chip);
+  color:var(--muted);font-size:13px;line-height:1;cursor:pointer}
+.findx:hover{background:var(--line-strong);color:var(--ink)}
+@media (pointer:coarse){#find{font-size:16px}}
 /* The classes as served, before the script runs. Same content, plainer shape. */
 .ssrday{font-family:var(--display);font-size:19px;text-transform:uppercase;margin:22px 0 2px}
 .ssrrow{margin:0;padding:10px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.5}
@@ -351,6 +361,12 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
       <div class="meta" id="meta">Loading classes…</div>
     </div>
     <div class="days" id="days" role="tablist" aria-label="Choose a day"></div>
+    <div class="findrow">
+      <svg class="findicon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="find" type="search" autocomplete="off" spellcheck="false"
+             placeholder="Search a teacher, a style, a school&hellip;" aria-label="Search classes">
+      <button id="find-x" class="findx" hidden aria-label="Clear the search">&#10005;</button>
+    </div>
     <div class="filters" id="filters">
       <button class="chip" id="chip-style" aria-expanded="false" data-facet="style_groups">Style <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
       <button class="chip" id="chip-level" aria-expanded="false" data-facet="level_groups">Level <span class="n"></span> <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
@@ -477,6 +493,22 @@ function save(key,val){try{localStorage.setItem(key,JSON.stringify(val))}catch(e
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 function pcKey(pc){return (pc||"").replace(/\s+/g,"").toUpperCase()}
 function fold(s){return (s||"").normalize("NFKD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
+/* Free text over everything a person might type: "Joe Kelland", "afro",
+   "pineapple", "heels". Each word has to match somewhere, so two words narrow
+   rather than widen. Built once per class and kept, because it is read on
+   every keystroke. */
+let query="";
+function haystack(r){
+  if(r._hay===undefined) r._hay=fold([r.class_name,r.teacher,(r.teachers||[]).join(" "),
+    r.style_raw,(r.style_groups||[]).join(" "),r.level_raw,(r.level_groups||[]).join(" "),
+    r.school,SCHOOL_SHORT[r.school],r.venue,(r.stations||[]).join(" ")].filter(Boolean).join(" "));
+  return r._hay;
+}
+function matchesQuery(r){
+  if(!query) return true;
+  const hay=haystack(r);
+  return query.split(" ").every(w=>hay.includes(w));
+}
 function venueBase(v){return (v||"").split(" – ")[0].split(" - ")[0].trim()}
 function fmtDate(iso){const d=new Date(iso+"T12:00:00");return d}
 const DOWL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
@@ -497,6 +529,7 @@ function passes(r, skipFacet){
   if(hl.has(r._id)) return true;                       // Dance Buddy's picks are never hidden by filters
   if(savedOnly && !saved.has(r._key)) return false;
   if(!showKids && r.audience==="Kids/Teens") return false;
+  if(!matchesQuery(r)) return false;
   for(const f of FACETS){ if(f===skipFacet) continue; if(!sel[f].size) continue;
     if(MULTI.has(f)){ if(!(r[f]||[]).some(v=>sel[f].has(v))) return false; } else if(!sel[f].has(r[f])) return false; }
   if(skipFacet!=="travel" && !passesTravel(r)) return false;
@@ -597,7 +630,7 @@ function renderChips(){
   chipClear(tc,!!travel.times);
   const sv=$("#chip-saved"); sv.hidden=!saved.size; sv.classList.toggle("on",savedOnly);
   sv.setAttribute("aria-pressed",String(savedOnly)); sv.querySelector(".n").textContent=saved.size||"";
-  const any=FACETS.some(f=>sel[f].size)||travel.times||hl.size||when.mode!=="any"||savedOnly; $("#chip-clear").hidden=!any;
+  const any=FACETS.some(f=>sel[f].size)||travel.times||hl.size||when.mode!=="any"||savedOnly||!!query; $("#chip-clear").hidden=!any;
 }
 function renderPanel(){
   const p=$("#panel");
@@ -875,6 +908,7 @@ function writeURL(){
   const q=new URLSearchParams(), parts=[];
   for(const f of PATH_ORDER) if(sel[f].size===1) parts.push(PATHKEY[f],slugFor(f,[...sel[f]][0]));
   if(travel.times) parts.push("near-me");
+  if(query) q.set("q",$("#find").value.trim());
   if(selectedDate) q.set("d",selectedDate);
   for(const f of FACETS) if(sel[f].size && !(PATHKEY[f] && sel[f].size===1)) q.set(URLKEY[f],[...sel[f]].join("~"));
   if(travel.times&&travel.postcode) q.set("from",travel.postcode.toUpperCase().replace(/\s+/g,"")), q.set("mins",travel.minutes);
@@ -903,12 +937,13 @@ function readURL(){
   const d=q.get("d"); if(d&&/^\d{4}-\d{2}-\d{2}$/.test(d)){ selectedDate=d; dateNamed=true; }
   for(const f of FACETS){ const v=q.get(URLKEY[f]); if(v) sel[f]=new Set(v.split("~").filter(Boolean)); }
   const wm=q.get("when"); if(["after","before","between"].includes(wm)){ when.mode=wm; when.from=q.get("wf")||when.from; when.to=q.get("wt")||when.to; }
+  const qq=q.get("q"); if(qq){ query=fold(qq); const fi=$("#find"); if(fi){ fi.value=qq; $("#find-x").hidden=false; } }
   if(q.get("kids")==="1") showKids=true;
   const from=q.get("from");
   if(from){ travel.postcode=from; travel.minutes=parseInt(q.get("mins"),10)||40; travel.fromURL=true; }
   return true;
 }
-function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; hl.clear(); savedOnly=false; when={mode:"any",from:"17:00",to:"21:00"}; save("ldt.when",when);
+function clearAll(){ for(const f of FACETS) sel[f].clear(); query=""; const fi=$("#find"); if(fi) fi.value=""; travel.times=null; hl.clear(); savedOnly=false; when={mode:"any",from:"17:00",to:"21:00"}; save("ldt.when",when);
   save("ldt.sel",{}); save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});   // remember the postcode, but leave the filter off
   renderAll(); }
 function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList();
@@ -921,6 +956,22 @@ document.querySelectorAll(".chip[data-facet]").forEach(ch=>ch.addEventListener("
   openFacet=openFacet===f?null:f; $("#filters").classList.remove("folded"); renderChips(); renderPanel();
 }));
 $("#chip-clear").addEventListener("click",clearAll);
+$("#find").addEventListener("input",e=>{
+  query=fold(e.target.value);
+  $("#find-x").hidden=!e.target.value;
+  /* Searching a teacher who does not happen to teach today should show their
+     classes, not an empty day. The day strip still shows every day's count, so
+     nothing is hidden by the jump. */
+  if(query && !rowsFor(selectedDate).length){
+    const d=openingDate();
+    if(rowsFor(d).length){ selectedDate=d; jumpedFrom=null; save("ldt.date",d); }
+  }
+  renderDays(); renderChips(); renderList(); writeURL();      // the panel keeps its place
+});
+$("#find-x").addEventListener("click",()=>{
+  $("#find").value=""; query=""; $("#find-x").hidden=true;
+  renderDays(); renderChips(); renderList(); writeURL(); $("#find").focus();
+});
 $("#chip-saved").addEventListener("click",()=>{ savedOnly=!savedOnly; openFacet=null; renderChips(); renderPanel(); renderList(); });
 (function(){                                          // the arrows walk the day strip, a week at a time
   const strip=$("#days");

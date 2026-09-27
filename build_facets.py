@@ -33,7 +33,21 @@ SHORT = {"Pineapple Dance Studios": "Pineapple", "The Manor LDN": "The Manor",
          "Ventures Studio": "Ventures", "ARC Dance Studio": "ARC",
          "Studio 68 London": "Studio 68", "Playground London": "Playground"}
 
-FACET_OF = {"style": "style_groups", "school": "school", "level": "level_groups"}
+FACET_OF = {"style": "style_groups", "school": "school", "level": "level_groups",
+            "near": "stations"}
+
+
+VENUES = {}
+
+
+def _pc(s):
+    return (s or "").replace(" ", "").upper()
+
+
+def _stations(r):
+    """Every station the page itself would list for this class's venue."""
+    v = VENUES.get(_pc(r.get("postcode"))) or {}
+    return [s["name"] for s in (v.get("stations") or []) if s.get("name")]
 
 
 def _e(s):
@@ -61,11 +75,15 @@ def _price_range(rows):
     return f"£{lo:g}" if lo == hi else f"£{lo:g}–£{hi:g}"
 
 
+SSR_MAX = 120
+
+
 def _ssr(rows, heading):
     """The same plain list the timetable writes for crawlers, narrowed to this slice."""
+    shown, rest = rows[:SSR_MAX], max(0, len(rows) - SSR_MAX)
     out = [f'<h2 class="ssrday">{_e(heading)}</h2>']
     day = None
-    for r in rows:
+    for r in shown:
         if r["date"] != day:
             day = r["date"]
             nice = datetime.date.fromisoformat(day).strftime("%A, %-d %B %Y")
@@ -78,6 +96,8 @@ def _ssr(rows, heading):
         href, name = r.get("booking_url") or "", _e(r.get("class_name"))
         title = f'<a href="{_e(href)}" rel="nofollow noopener">{name}</a>' if href else name
         out.append(f'<p class="ssrrow">{when} &mdash; {title}{who}<br><span>{meta}</span></p>')
+    if rest:
+        out.append(f'<p class="ssrrow"><span>and {rest} more in the next {DAYS} days</span></p>')
     return "\n".join(out)
 
 
@@ -150,7 +170,9 @@ def _page(template, *, path, title, desc, facet, value, ssr, ld):
     return "/" + path[:-5]
 
 
-def build(rows):
+def build(rows, venues=None):
+    global VENUES
+    VENUES = venues or {}
     now = datetime.datetime.now()
     today, hhmm = now.date().isoformat(), now.strftime("%H:%M")
     last = (now.date() + datetime.timedelta(DAYS - 1)).isoformat()
@@ -166,7 +188,8 @@ def build(rows):
 
     groups = {"style": collections.defaultdict(list),
               "school": collections.defaultdict(list),
-              "level": collections.defaultdict(list)}
+              "level": collections.defaultdict(list),
+              "near": collections.defaultdict(list)}
     for r in live:
         for g in r.get("style_groups") or [r.get("style_group")]:
             if g and g not in SKIP_STYLES:
@@ -175,6 +198,8 @@ def build(rows):
         for g in r.get("level_groups") or [r.get("level_group")]:
             if g:
                 groups["level"][g].append(r)
+        for st in _stations(r):
+            groups["near"][st].append(r)
 
     template = pathlib.Path("site/index.html").read_text(encoding="utf-8")
     urls = []
@@ -197,6 +222,11 @@ def build(rows):
                 desc = (f"{len(rs)} drop-in classes at {name} over the next {DAYS} days, "
                         f"{price} a class, with times, teachers and prices.")
                 heading = f"{name} timetable"
+            elif kind == "near":
+                title = f"Dance classes near {name} — this week’s timetable"
+                desc = (f"{len(rs)} drop-in dance classes a short walk from {name}, over the "
+                        f"next {DAYS} days, {price} a class, across {schools} schools.")
+                heading = f"Dance classes near {name}"
             else:
                 title = f"{name} dance classes in London — this week’s timetable"
                 desc = (f"{len(rs)} {name.lower()} dance classes across {schools} London schools "
