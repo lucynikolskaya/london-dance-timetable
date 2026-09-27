@@ -927,7 +927,7 @@ function renderList(){
     el.innerHTML=`
       <div class="t">${timeText}${r.duration_min?`<small>${r.duration_min} min</small>`:""}</div>
       <div class="main">
-        <div class="name">${styleDiffers?`<span class="sty">${esc(r.style_raw)} \u00b7 </span>`:""}${esc(r.class_name)}${r.cancelled?` <span class="lvlchip" style="--lvfg:#8E1038;--lvbg:#FBE4EC">Cancelled</span>`:""}</div>
+        <div class="name">${esc(r.class_name)}${styleDiffers?`<span class="sty"> \u00b7 ${esc(r.style_raw)}</span>`:""}${r.cancelled?` <span class="lvlchip" style="--lvfg:#8E1038;--lvbg:#FBE4EC">Cancelled</span>`:""}</div>
         <div class="who">${[teacher,lvlChip].filter(Boolean).join('<span aria-hidden="true">\u00b7</span>')}</div>
         <div class="tags">${r.audience==="Kids/Teens"?`<span class="pill kids">Kids / teens</span>`:""}${r.drop_in_or_course&&r.drop_in_or_course!=="Drop-in"?`<span class="pill course">${esc(r.drop_in_or_course)}</span>`:""}</div>
         <button class="more" aria-expanded="false">Show details</button>
