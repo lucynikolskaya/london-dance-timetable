@@ -134,15 +134,22 @@ def _titlecase(s):
 
 # Ventures titles are strict: TEACHER [(@handle)] [STYLE] CHOREOGRAPHY - ARTIST 'SONG' [LEVEL].
 # The song is the part dancers actually choose by, so it becomes the class name.
+_LEVELISH = re.compile(r"beginner|absolute|improver|intermediate|advanced|"
+                       r"\bbeg\b|\bint\b|\badv\b|all level|open|general|pro\b", re.I)
+
 _VENT_STYLES = [("HIP HOP", "Hip-Hop"), ("HIP-HOP", "Hip-Hop"), ("AFRO", "Afro"),
                 ("HEELS", "Heels"), ("DANCEHALL", "Dancehall"), ("WAACKING", "Waacking"),
                 ("VOGUE", "Vogue"), ("FOUNDATION", "Foundations")]
 
 def rule_ventures(title):
     t = title.strip()
-    lvl = re.search(r"\[([^\]]+)\]\s*$", t)
+    # A title can end with several bracket groups: [ABSOLUTE BEGINNERS] [BRING A +1
+    # FOR FREE]. Only one of them is a level, so take the one that reads like one
+    # and leave the rest out of the level entirely.
+    groups = list(re.finditer(r"\[([^\]]+)\]", t))
+    lvl = next((g for g in reversed(groups) if _LEVELISH.search(g.group(1))), None)
     level = lvl.group(1).strip().title() if lvl else ""
-    body = t[:lvl.start()].strip() if lvl else t
+    body = t[:groups[0].start()].strip() if groups else t
     ig = re.search(r"\(@([\w.]+)\)", body)
     handle = ig.group(1) if ig else ""
     # the teacher is everything before the first bracket, "CHOREOGRAPHY" or " - "

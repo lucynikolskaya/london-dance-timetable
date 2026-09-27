@@ -15,7 +15,7 @@ RULES = [
     (r"\bjazz\b(?!\s*funk)|jazz styles|jazz technique|jazz fusion|jazz pop", "Jazz"),
     (r"jazz\s*funk|jazzfunk", "Jazz Funk / Commercial"),
     (r"bolly|bhangra|semi.?classical|south asian|capoeira|belly ?dance", "Bollywood & World"),
-    (r"vogu|waack|popping|poppin|locking|breaking|krump|waving|shuffl|house\b|frame up|old ?way|new way|street|battle|80s/90s", "Hip-Hop / Street Styles"),
+    (r"vogu|waack|popping|poppin|locking|breaking|krump|waving|shuffl|house\b|frame up|old ?way|new way|street|battle|80s/90s|foundation", "Hip-Hop / Street Styles"),
     (r"michael jackson|\bmj\b", "Jazz Funk / Commercial"),
     (r"afro|amapiano|dancehall|azonto|twerk", "Afro, Dancehall & Twerk"),
     (r"salsa|bachata|reggaeton|latin|ballroom|tango|samba|strictly|line danc|kizomba|zouk", "Latin & Ballroom"),
@@ -85,8 +85,10 @@ def apply(rows):
         # ARC files its children's classes under a series, not in the title,
         # so a scraper that already knows the answer keeps it.
         r.extra["audience"] = r.extra.get("audience") or audience(r.style_raw, r.class_name)
-        # K-Pop: schools rarely grade these classes, and an ungraded one is open to everybody.
-        # Treat every K-Pop class as All Level unless the school itself said beginner/rookie.
-        if r.extra["style_group"] == "K-Pop" and not re.search(r"beg|rookie|absolute|foundation|intro", r.level_raw or "", re.I):
+        # K-Pop: schools rarely grade these classes, and an ungraded one is open to
+        # everybody. But the school's own word comes first, always: this only fills
+        # a silence. K-pop in London and ARC do grade their classes, and saying
+        # "All Level" over an explicit Int/Adv sends people to the wrong room.
+        if r.extra["style_group"] == "K-Pop" and not (r.level_raw or "").strip():
             r.extra["level_group"] = "All Level"
     return rows

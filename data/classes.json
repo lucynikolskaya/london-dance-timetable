@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-27T11:25:11",
+"generated_at": "2026-09-27T11:32:27",
 "classes": [
 {
 "school": "MVMT (The Manor LDN)",
@@ -30,68 +30,6 @@
 "style_review": "",
 "teachers": [
 "Chani Bell"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Contemporary",
-"style_raw": "Contemporary",
-"level_raw": "Beg",
-"date": "2026-09-27",
-"start_time": "11:30",
-"end_time": "12:30",
-"duration_min": 60,
-"teacher": "Maria Yacoob",
-"teacher_instagram": "https://www.instagram.com/maria.yacoob/",
-"venue": "Pineapple Dance Studios – Studio 7",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026+11%3A30+am&item%5Bmbo_id%5D=664117&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Contemporary+%28Beg%2FGen%29+%C2%A312+Maria&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "If you want to try contemporary dance for the first time, or are coming to contemporary from a different dance discipline, this is the perfect class for you. Maria will take you through a warm-up and floor work skills practice, with beginner-friendly choreography that emphasises expression and emotion. Suitable for all ages including children. Suitable for ages 11 and over.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Maria Yacoob"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Interm/Advanced",
-"date": "2026-09-27",
-"start_time": "11:30",
-"end_time": "13:00",
-"duration_min": 90,
-"teacher": "Christina Mittelmaier",
-"teacher_instagram": "",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026+11%3A30+am&item%5Bmbo_id%5D=95165&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Christina+Mittelmaier+-+INT%2FADV+-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Christina’s varied experience as a dancer, teacher and coach plays a major part in her teaching, making her classes particularly dynamic and inspiring. While artistic expression is a main feature in her approach",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"teachers": [
-"Christina Mittelmaier"
 ]
 },
 {
@@ -336,7 +274,7 @@
 "level_group": "Beginner",
 "style_group": "K-Pop",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Athena"
@@ -799,10 +737,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Nevin"
@@ -1203,10 +1141,10 @@
 "source_url": "https://arcscheduler.com/calendar.php",
 "description": "",
 "cancelled": false,
-"level_group": "All Level",
+"level_group": "Intermediate",
 "style_group": "K-Pop",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Matz"
@@ -1697,10 +1635,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Advanced",
+"level_group": "Int/Adv",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Sophia"
@@ -2445,7 +2383,7 @@
 "level_group": "Intermediate",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Itsmia"
@@ -2598,10 +2536,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Hanz & Laystaa"
@@ -4427,7 +4365,7 @@
 "level_group": "Beginner",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Martin"
@@ -5200,7 +5138,7 @@
 "level_group": "Beginner",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Olivia Song"
@@ -6220,10 +6158,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Kino"
@@ -8607,10 +8545,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Sophia"
@@ -9567,10 +9505,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Jeremy"
@@ -9601,7 +9539,7 @@
 "level_group": "Int/Adv",
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Anais"
@@ -11212,9 +11150,9 @@
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
 "level_group": "All Level",
-"style_group": "Other",
+"style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Layla"
@@ -12047,10 +11985,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Layla"
@@ -12607,7 +12545,7 @@
 "level_group": "Intermediate",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Rhen"
@@ -13007,10 +12945,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Jeremy"
@@ -14341,7 +14279,7 @@
 "level_group": "All Level",
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Junsei"
@@ -15203,10 +15141,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Olivia Song"
@@ -15578,7 +15516,7 @@
 "level_group": "Beginner",
 "style_group": "Heels",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Anais T."
@@ -15981,7 +15919,7 @@
 "level_group": "Intermediate",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Johnny"
@@ -18083,10 +18021,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Itsmia"
@@ -18114,10 +18052,10 @@
 "source_url": "https://arcscheduler.com/calendar.php",
 "description": "",
 "cancelled": false,
-"level_group": "All Level",
+"level_group": "Int/Adv",
 "style_group": "K-Pop",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Kirsten Dodgen"
@@ -18608,10 +18546,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Nevin"
@@ -21214,7 +21152,7 @@
 "level_group": "All Level",
 "style_group": "K-Pop",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Sujin"
@@ -21738,7 +21676,7 @@
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Get ready to dance to a fun mix of K-pop hits—both fresh releases and fan favourites from boy and girl groups! We’ll kick off each class with a 10-minute focus on key foundations to help you build confidence and get the most out of the choreography. Each move and connection will be broken down clearly, so whether you’re new or experienced, you’ll leave the class having learned something new—and had a great time doing it!",
 "cancelled": false,
-"level_group": "All Level",
+"level_group": "Intermediate",
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
@@ -21955,10 +21893,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Advanced",
+"level_group": "Int/Adv",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Sophia"
@@ -22233,7 +22171,7 @@
 "level_group": "Intermediate",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Arisa"
@@ -22479,10 +22417,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Advanced",
+"level_group": "Int/Adv",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Jan Michael"
@@ -22976,7 +22914,7 @@
 "level_group": "Beginner",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Martin"
@@ -23317,7 +23255,7 @@
 "level_group": "Beginner",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Layla"
@@ -24152,9 +24090,9 @@
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
 "level_group": "All Level",
-"style_group": "Other",
+"style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Dylan"
@@ -24244,10 +24182,10 @@
 "source_url": "https://arcscheduler.com/calendar.php",
 "description": "",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Contemporary",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Bailey"
@@ -24585,10 +24523,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Layla"
@@ -24955,10 +24893,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Jeremy"
@@ -24989,7 +24927,7 @@
 "level_group": "Int/Adv",
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Anais"
@@ -25483,9 +25421,9 @@
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
 "level_group": "All Level",
-"style_group": "Other",
+"style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Dylan"
@@ -25885,10 +25823,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Layla"
@@ -26288,10 +26226,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Jeremy"
@@ -26731,9 +26669,9 @@
 },
 {
 "school": "Ventures Studio",
-"class_name": "'Foundations Class' [Absolute Beginners]",
+"class_name": "Foundations Class",
 "style_raw": "Foundations",
-"level_raw": "Bring A +1 For Free",
+"level_raw": "Absolute Beginners",
 "date": "2026-10-08",
 "start_time": "18:00",
 "end_time": "19:00",
@@ -26751,10 +26689,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "All Level",
-"style_group": "Other",
+"level_group": "Beginner",
+"style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Alex"
@@ -27124,7 +27062,7 @@
 "source_url": "https://bookwhen.com/lum3x",
 "description": "This class will cover the choreography of the first chorus (see snippets of the section on our instagram page @lum3x.studio)! | This class will be part of LUM3X SPOTLIGHT#6: Winter Frost on Sat 5 December! | Terms and Conditions: | We do not offer any refunds or ticket transfers. LUM3X Studio reserves the right to cancel or reschedule classes if necessary, in which case a refund or credit will be provided. | You confirm you are at least 16 years old, and fit to participate. If you have medical conditions, consult a doctor before attending and inform the instructor if necessary. | LUM3X Studio,",
 "cancelled": false,
-"level_group": "All Level",
+"level_group": "Intermediate",
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
@@ -27155,10 +27093,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Arisa"
@@ -27251,7 +27189,7 @@
 "level_group": "Beginner",
 "style_group": "Heels",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Anais T."
@@ -27465,10 +27403,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Vy"
@@ -27654,7 +27592,7 @@
 "level_group": "Intermediate",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Martin"
@@ -27809,7 +27747,7 @@
 "level_group": "Beginner",
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Mia"
@@ -27992,10 +27930,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Hip-Hop / Street Styles",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Nevin"
@@ -28085,10 +28023,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Dylan"
@@ -28444,7 +28382,7 @@
 "start_time": "13:00",
 "end_time": "15:00",
 "duration_min": 120,
-"teacher": "[Collab Class] Dylan X Junsei",
+"teacher": "",
 "teacher_instagram": "",
 "venue": "13 Miles Street",
 "address": "13 Miles Street, London, SW8 1RZ",
@@ -28457,14 +28395,12 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Advanced",
+"level_group": "Int/Adv",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
-"teachers": [
-"[Collab Class] Dylan X Junsei"
-]
+"teachers": []
 },
 {
 "school": "MVMT (The Manor LDN)",
@@ -28661,8 +28597,8 @@
 "start_time": "15:00",
 "end_time": "16:30",
 "duration_min": 90,
-"teacher": "[Happy Hour] Tshiella",
-"teacher_instagram": "https://www.instagram.com/tshiella_/",
+"teacher": "",
+"teacher_instagram": "",
 "venue": "13 Miles Street",
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
@@ -28677,11 +28613,9 @@
 "level_group": "All Level",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
-"teachers": [
-"[Happy Hour] Tshiella"
-]
+"teachers": []
 },
 {
 "school": "XY Studio",
@@ -28953,10 +28887,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Nevin"
@@ -29015,10 +28949,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Advanced",
+"level_group": "Int/Adv",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Junsei"
@@ -29142,7 +29076,7 @@
 "level_group": "Intermediate",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Itsmia"
@@ -29232,10 +29166,10 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beginner",
+"level_group": "Beg/Int",
 "style_group": "Afro, Dancehall & Twerk",
 "audience": "",
-"level_review": "new level label",
+"level_review": "",
 "style_review": "new style label",
 "teachers": [
 "Hanz & Laystaa"
