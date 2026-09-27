@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-27T17:26:25",
+"generated_at": "2026-09-27T19:28:34",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -140,143 +140,6 @@
 ]
 },
 {
-"school": "XY Studio",
-"class_name": "Commercial/Jazzfunk 'FLO - Leak it'",
-"style_raw": "Commercial/Jazzfunk",
-"level_raw": "INT",
-"date": "2026-09-27",
-"start_time": "15:30",
-"end_time": "17:30",
-"duration_min": 120,
-"teacher": "Bebe",
-"teacher_instagram": "https://www.instagram.com/bebe_ning1101/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£18",
-"price_note": "class passes from £11.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-s65d1-20260927153000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class. | Bebe Choreo Leak It | Bebe Choreo Leak it.mov | (43.1 MB)",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"teachers": [
-"Bebe"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Contemporary fusion",
-"style_raw": "Contemporary / Lyrical",
-"level_raw": "Int/Adv",
-"date": "2026-09-27",
-"start_time": "16:00",
-"end_time": "17:30",
-"duration_min": 90,
-"teacher": "Samantha Elmer",
-"teacher_instagram": "https://www.instagram.com/samanthaelmerr_/",
-"venue": "The Manor LDN – Studio 1",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Samantha's class is a safe and supportive space to explore movement through contemporary/lyrical choreography. Classes begin with a high energy warm up and lead straight into learning choreography, finishing with the opportunity to perform and film at the end of class (optional). Samantha strives for a friendly atmosphere and positive learning environment and hopes for students to leave class feeling accomplished and challenged. ",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Contemporary"
-],
-"teachers": [
-"Samantha Elmer"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Dancehall",
-"style_raw": "Dancehall",
-"level_raw": "All Level",
-"date": "2026-09-27",
-"start_time": "16:00",
-"end_time": "17:30",
-"duration_min": 90,
-"teacher": "Margarida Peneda",
-"teacher_instagram": "https://www.instagram.com/margarida_peneda/",
-"venue": "The Manor LDN – Studio 3",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Exploring the potential of the body by embracing Jamaican culture within a combination of different techniques (from social dances, old/mid/new school, flow, badman & female). Classes focus on personal expression and embracing the character of Jamaican entertainment whilst blending it with your style and personality. A space where there is no right or wrong, Dancehall is for everyone! From choreography to style edition - the class structure will vary every week.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Afro, Dancehall & Twerk"
-],
-"teachers": [
-"Margarida Peneda"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Heels",
-"style_raw": "Heels",
-"level_raw": "Int/Adv",
-"date": "2026-09-27",
-"start_time": "16:00",
-"end_time": "17:30",
-"duration_min": 90,
-"teacher": "Zoe Slatter / Martina Fornaro",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Intermediate Heels class lead by Zoë and Martina  who will alternate and sometimes teach collaborations together.Safe and friendly environment where you can train, learn fun and sexy heels routines while enjoying yourself!",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"teachers": [
-"Zoe Slatter",
-"Martina Fornaro"
-]
-},
-{
 "school": "Base Dance Studios",
 "class_name": "Funk Music Beginner Battle ( AUDIENCE SPECTATOR TICKET)",
 "style_raw": "Funk Music  Battle ( AUDIENCE SPECTATOR TICKET)",
@@ -342,144 +205,6 @@
 ],
 "teachers": [
 "Funk Music Beginner Battle"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Hip Hop Choreography",
-"style_raw": "Hip Hop",
-"level_raw": "All Level",
-"date": "2026-09-27",
-"start_time": "16:30",
-"end_time": "18:00",
-"duration_min": 90,
-"teacher": "Yao Yao",
-"teacher_instagram": "https://www.instagram.com/yao.yao_mz/",
-"venue": "The Manor LDN – Studio 2",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This choreography-based class blends Hip Hop with influences from Jazz Funk, House, and other street styles, with a focus on musicality, movement texture, dynamics, and performance quality. Designed to help dancers refine their execution, expand their movement vocabulary, and develop a more confident and authentic style of movement.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles",
-"Jazz Funk / Commercial"
-],
-"teachers": [
-"Yao Yao"
-]
-},
-{
-"school": "Ventures Studio",
-"class_name": "Fantomel, Kate Linn 'Dame Un Grrr'",
-"style_raw": "Choreography",
-"level_raw": "Intermediate",
-"date": "2026-09-27",
-"start_time": "17:00",
-"end_time": "18:30",
-"duration_min": 90,
-"teacher": "Itsmia",
-"teacher_instagram": "",
-"venue": "13 Miles Street",
-"address": "13 Miles Street, London, SW8 1RZ",
-"postcode": "SW8 1RZ",
-"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/ventures-studio/e/ev-snr54-20260927170000",
-"source_url": "https://bookwhen.com/ventures-studio",
-"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"teachers": [
-"Itsmia"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Intermediate",
-"date": "2026-09-27",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Jose Alves",
-"teacher_instagram": "https://www.instagram.com/josealves.1/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Sun.+Sep+27%2C+2026++5%3A30+pm&item%5Bmbo_id%5D=79717&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Jose+Alves+-+INT+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Throughout the class, Jose’s goal is to challenge you while ensuring that you are executing each movement with proper alignment and placement, and with musicality and fluidity. With a strong emphasis on these fu",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"teachers": [
-"Jose Alves"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Heels with Naz Pourzal & QueensMove",
-"style_raw": "Heels",
-"level_raw": "All Level",
-"date": "2026-09-27",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Naz Pourzal",
-"teacher_instagram": "https://www.instagram.com/nazpourzal/",
-"venue": "The Manor LDN – Studio 5",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "QueensMove - the intention and purpose lays within the name as we aim for dancers to feel like Queens & Kings by building their confidence and potential from within to their training. With feedback from our regular and new students we can assure this class is fun, open, judgement free and a safe space for dancers to learn heels.  There’s no specific style of heels every week as QueensMove offers to teach dancers to become versatile while dancing in a heel. Other dance styles are incorporated with heels and floor technique. With the training we also offer to strengthen your performance skills t",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"teachers": [
-"Naz Pourzal"
 ]
 },
 {
@@ -11316,7 +11041,7 @@
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
 "nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/ventures-studio/e/ev-s6l4u-20260930190000",
@@ -18109,7 +17834,7 @@
 },
 {
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Adéla 'Nicole Kidman'",
 "style_raw": "Choreography",
 "level_raw": "Beginners / Intermediate",
 "date": "2026-10-02",
