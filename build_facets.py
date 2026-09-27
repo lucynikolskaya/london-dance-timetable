@@ -24,6 +24,15 @@ DAYS = 7
 STAMP = pathlib.Path("site/.facets-built")
 SKIP_STYLES = {"Other", "World & Other", "Not dance"}
 
+# The address should read the way people say the name: /school/pineapple, not
+# /school/pineapple-dance-studios. These are the same short names the timetable
+# already shows in its filter.
+SHORT = {"Pineapple Dance Studios": "Pineapple", "The Manor LDN": "The Manor",
+         "MVMT (The Manor LDN)": "MVMT", "Base Dance Studios": "Base",
+         "Lumix (LUM3X)": "Lumix", "DGC Dance": "DGC",
+         "Ventures Studio": "Ventures", "ARC Dance Studio": "ARC",
+         "Studio 68 London": "Studio 68", "Playground London": "Playground"}
+
 FACET_OF = {"style": "style_groups", "school": "school", "level": "level_group"}
 
 
@@ -172,8 +181,9 @@ def build(rows):
         for name, rs in buckets.items():
             if len(rs) < MIN_CLASSES:
                 continue
-            path = f"{kind}/{slug(name)}.html"
-            url = f"{SITE}/{kind}/{slug(name)}"
+            sl = slug(SHORT.get(name, name)) if kind == "school" else slug(name)
+            path = f"{kind}/{sl}.html"
+            url = f"{SITE}/{kind}/{sl}"
             schools = len({r["school"] for r in rs})
             price = _price_range(rs)
             if kind == "style":

@@ -19,8 +19,9 @@ import build_facets
 
 SITE = "https://dancetimetable.com"
 SSR_DAYS = 3          # days of classes written into the HTML
-LD_DAYS = 1           # days described as schema.org Events; a longer list
-                      # only adds weight, it does not win richer results
+LD_EVENTS = 40        # classes described as schema.org Events. Counted from
+                      # now rather than "today", or the markup empties out
+                      # every evening once the day's classes have run.
 
 PAGES = [("/", "1.0", "hourly"), ("/groups.html", "0.5", "daily"),
          ("/studios.html", "0.7", "weekly"), ("/about.html", "0.5", "monthly"),
@@ -185,7 +186,7 @@ def sitemap(extra=()):
 def run(dicts, n_schools):
     site = pathlib.Path("site")
     ssr_rows = _upcoming(dicts, SSR_DAYS)
-    ld_rows = _upcoming(dicts, LD_DAYS)
+    ld_rows = ssr_rows[:LD_EVENTS]
 
     idx = site / "index.html"
     s = idx.read_text(encoding="utf-8")
