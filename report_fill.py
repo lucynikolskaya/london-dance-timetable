@@ -37,13 +37,18 @@ def main():
     print(f"{len(rows):,} readings over {len(runs)} runs, {runs[0][:16]} to {runs[-1][:16]} UTC")
     print(f"{len(last):,} distinct classes seen\n")
 
+    # Two feeds behave differently. Pineapple drops a class once it starts, so its
+    # last reading is the one taken shortly before. Base and The Manor keep the
+    # class, so their latest reading is the finished one. Both count as final; a
+    # class last seen hours before it starts is still filling and is left out.
     final = collections.defaultdict(list)
     for (school, _, start_s), (seen, r) in last.items():
         start = parse_start(start_s)
         if not start:
             continue
-        gap = (start - seen).total_seconds() / 3600
-        if -1 <= gap <= FINAL_WINDOW:            # last look was just before it began
+        hours_before = (start - seen).total_seconds() / 3600
+        settled = hours_before <= FINAL_WINDOW    # reading is at, after, or just before the start
+        if settled and start <= datetime.datetime.now():
             cap, bk = int(r["capacity"]), int(r["booked"])
             if cap:
                 final[school].append((bk, cap))

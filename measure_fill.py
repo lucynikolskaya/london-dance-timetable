@@ -68,8 +68,12 @@ def manor(days=8):
             cap = s.get("capacity")
             if not cap:
                 continue
+            # Lemonbar gives the time as {"hour": 19, "minutes": 0}, not a string
+            t = s.get("start_time")
+            hhmm = (f"{int(t['hour']):02d}:{int(t.get('minutes') or 0):02d}"
+                    if isinstance(t, dict) and t.get("hour") is not None else str(t or "").strip())
             out.append({"school": "The Manor LDN", "class_id": s.get("id") or s.get("slot_id"),
-                        "start_local": f"{day} {s.get('start_time') or ''}".strip(),
+                        "start_local": f"{day} {hhmm}".strip(),
                         "class_name": s.get("class_name") or "",
                         "teacher": s.get("instructor_name") or "",
                         "room": s.get("studio_name") or "",
