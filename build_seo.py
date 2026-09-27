@@ -1,0 +1,174 @@
+"""Make the timetable readable without JavaScript.
+
+The page fetches classes.json and draws the list in the browser. Googlebot
+renders JavaScript eventually, but the crawlers behind AI answers — GPTBot,
+ClaudeBot, PerplexityBot and the rest — read the HTML as served and run
+nothing. Before this, all any of them saw was "Loading classes…": 909
+characters and not one class.
+
+So the build writes the next few days of classes straight into index.html,
+between markers, and the page's own script replaces them the moment it runs.
+The same classes, the same words — what a crawler reads is what a visitor
+sees, which is the line that separates progressive enhancement from cloaking.
+
+It also writes robots.txt and sitemap.xml, which the site did not have.
+"""
+import datetime, html, json, pathlib, re
+
+SITE = "https://dancetimetable.com"
+SSR_DAYS = 3          # days of classes written into the HTML
+LD_DAYS = 1           # days described as schema.org Events; a longer list
+                      # only adds weight, it does not win richer results
+
+PAGES = [("/", "1.0", "hourly"), ("/groups.html", "0.5", "daily"),
+         ("/studios.html", "0.7", "weekly"), ("/about.html", "0.5", "monthly"),
+         ("/contact.html", "0.3", "monthly")]
+
+
+def _e(s):
+    return html.escape(str(s or ""), quote=True)
+
+
+def _between(text, marker, body):
+    """Replace whatever sits between <!--marker--> and <!--/marker-->."""
+    pat = re.compile(f"(<!--{marker}-->).*?(<!--/{marker}-->)", re.S)
+    if not pat.search(text):
+        raise SystemExit(f"index.html has no {marker} markers to fill")
+    return pat.sub(lambda m: m.group(1) + body + m.group(2), text)
+
+
+def _upcoming(rows, days):
+    today = datetime.date.today()
+    last = (today + datetime.timedelta(days - 1)).isoformat()
+    out = [r for r in rows
+           if today.isoformat() <= r["date"] <= last
+           and not r.get("cancelled")
+           and r.get("audience") != "Kids/Teens"]
+    return sorted(out, key=lambda r: (r["date"], r["start_time"]))
+
+
+def ssr_list(rows):
+    """The class list as plain HTML, grouped by day."""
+    out, day = [], None
+    for r in rows:
+        if r["date"] != day:
+            day = r["date"]
+            nice = datetime.date.fromisoformat(day).strftime("%A, %-d %B %Y")
+            out.append(f'<h3 class="ssrday">{_e(nice)}</h3>')
+        bits = [f'<b>{_e(r["start_time"])}</b>']
+        if r.get("end_time"):
+            bits.append(f'&ndash; {_e(r["end_time"])}')
+        line = " ".join(bits)
+        who = f' with {_e(r["teacher"])}' if r.get("teacher") else ""
+        lvl = r.get("level_raw") or r.get("level_group") or ""
+        meta = " &middot; ".join(filter(None, [
+            _e(r.get("style_group")), _e(lvl), _e(r.get("school")),
+            _e(r.get("venue")), _e(r.get("price"))]))
+        href = r.get("booking_url") or ""
+        name = _e(r.get("class_name"))
+        title = (f'<a href="{_e(href)}" rel="nofollow noopener">{name}</a>'
+                 if href else name)
+        out.append(f'<p class="ssrrow">{line} &mdash; {title}{who}<br>'
+                   f'<span>{meta}</span></p>')
+    return "\n".join(out)
+
+
+def ld_events(rows):
+    """schema.org Events, so a search engine can show times and prices."""
+    ev = []
+    for r in rows:
+        start = f'{r["date"]}T{r["start_time"]}:00+01:00'
+        item = {
+            "@type": "Event",
+            "name": r.get("class_name") or "Dance class",
+            "startDate": start,
+            "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+            "eventStatus": "https://schema.org/EventScheduled",
+            "location": {
+                "@type": "Place",
+                "name": r.get("venue") or r.get("school"),
+                "address": {"@type": "PostalAddress",
+                            "streetAddress": r.get("address") or "",
+                            "postalCode": r.get("postcode") or "",
+                            "addressLocality": "London",
+                            "addressCountry": "GB"},
+            },
+            "organizer": {"@type": "Organization", "name": r.get("school")},
+            "isAccessibleForFree": False,
+        }
+        if r.get("end_time"):
+            item["endDate"] = f'{r["date"]}T{r["end_time"]}:00+01:00'
+        if r.get("teacher"):
+            item["performer"] = {"@type": "Person", "name": r["teacher"]}
+        if r.get("booking_url"):
+            item["url"] = r["booking_url"]
+        money = re.search(r"\d+(?:\.\d+)?", r.get("price") or "")
+        if money:
+            item["offers"] = {"@type": "Offer", "price": money.group(0),
+                              "priceCurrency": "GBP",
+                              "availability": "https://schema.org/InStock",
+                              "url": r.get("booking_url") or SITE}
+        ev.append(item)
+    return ev
+
+
+def ld_block(rows, n_classes, n_schools):
+    site = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {"@type": "WebSite", "@id": f"{SITE}/#website", "url": SITE + "/",
+             "name": "London Dance Timetable",
+             "description": (f"{n_classes} drop-in dance classes from {n_schools} London "
+                             "dance schools in one timetable, refreshed every two hours."),
+             "inLanguage": "en-GB"},
+            {"@type": "ItemList", "name": "Dance classes in London",
+             "numberOfItems": len(rows),
+             "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": e}
+                                 for i, e in enumerate(ld_events(rows))]},
+        ],
+    }
+    return ('<script type="application/ld+json">'
+            + json.dumps(site, ensure_ascii=False, separators=(",", ":"))
+            + "</script>")
+
+
+def robots():
+    return f"""# Everything here is public and meant to be found, by search
+# engines and by the crawlers behind AI answers alike.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: {SITE}/sitemap.xml
+"""
+
+
+def sitemap():
+    today = datetime.date.today().isoformat()
+    body = "\n".join(
+        f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod>"
+        f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>"
+        for p, pri, freq in PAGES)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.w3.org/1999/sitemap/0.9">\n'
+            f"{body}\n</urlset>\n").replace(
+                "http://www.w3.org/1999/sitemap/0.9",
+                "http://www.sitemaps.org/schemas/sitemap/0.9")
+
+
+def run(dicts, n_schools):
+    site = pathlib.Path("site")
+    ssr_rows = _upcoming(dicts, SSR_DAYS)
+    ld_rows = _upcoming(dicts, LD_DAYS)
+
+    idx = site / "index.html"
+    s = idx.read_text(encoding="utf-8")
+    s = _between(s, "SSR", "\n" + ssr_list(ssr_rows) + "\n")
+    s = _between(s, "LD", "\n" + ld_block(ld_rows, len(dicts), n_schools) + "\n")
+    idx.write_text(s, encoding="utf-8")
+
+    (site / "robots.txt").write_text(robots(), encoding="utf-8")
+    (site / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
+
+    print(f"seo: {len(ssr_rows)} classes written into index.html, "
+          f"{len(ld_rows)} as schema.org Events, robots.txt and sitemap.xml refreshed")

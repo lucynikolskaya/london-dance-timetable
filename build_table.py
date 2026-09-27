@@ -2,6 +2,7 @@
 import sys, os, re, json, csv, collections, datetime, traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scrapers import common, mindbody, lemonbar, bsport, bookwhen, grouping
+import build_seo
 
 DAYS = int(os.environ.get("DAYS", 14))
 
@@ -105,6 +106,8 @@ def run():
     json.dump({"generated_at": datetime.datetime.now().isoformat(timespec="seconds"), "classes": dicts}, open("data/classes.json", "w"), ensure_ascii=False, indent=0)
     print("\n".join(report)); print("total", len(all_rows))
     write_site_data(dicts)
+    schools = len({r["school"].replace("MVMT (The Manor LDN)", "The Manor LDN") for r in dicts})
+    build_seo.run(dicts, schools)
     return dicts
 
 

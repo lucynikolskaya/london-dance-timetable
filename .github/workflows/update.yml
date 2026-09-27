@@ -50,7 +50,9 @@ jobs:
         run: |
           git config user.name "timetable-bot"
           git config user.email "timetable-bot@users.noreply.github.com"
-          git add data site/classes.json
+          # build_seo.py also rewrites the served HTML, robots and the sitemap,
+          # so those have to travel with the data or the page goes stale.
+          git add data site/classes.json site/index.html site/robots.txt site/sitemap.xml
           git diff --cached --quiet && exit 0
           git commit -m "Refresh timetable $(TZ=Europe/London date +'%Y-%m-%d %H:%M %Z')"
           # A person pushing while this run was scraping would otherwise have the
