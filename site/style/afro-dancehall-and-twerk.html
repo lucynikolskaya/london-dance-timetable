@@ -803,14 +803,73 @@ function renderList(){
 
 // ---- the page's state lives in the address bar, so any view can be sent as a link ----
 const URLKEY={style_groups:"style",level_group:"level",drop_in_or_course:"type",school:"school",teachers:"teacher",stations:"near"};
+/* ---- the address as a path ----
+   A chosen filter belongs in the address, where it can be read, copied and
+   sent to someone: /style/heels/level/beginner rather than ?style=Heels&level=…
+   One value per filter fits a path cleanly; pick two styles at once and that
+   filter falls back to a query, because /style/heels/style/k-pop reads as a
+   mistake. The day, the time of day and a postcode stay queries too: none of
+   them is a word anyone searches for. */
+const PATHKEY={style_groups:"style",level_group:"level",school:"school",
+               drop_in_or_course:"type",teachers:"teacher",stations:"near"};
+const PATH_ORDER=["style_groups","level_group","school","drop_in_or_course","teachers","stations"];
+const SLUGS={};
+function slugify(s){ return String(s).toLowerCase().replace(/&/g," and ")
+  .replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,""); }
+function buildSlugs(){
+  const vals={style_groups:new Set(),level_group:new Set(),school:new Set(),
+              drop_in_or_course:new Set(),teachers:new Set(),stations:new Set()};
+  for(const r of DATA.classes){
+    (r.style_groups||[r.style_group]).forEach(v=>v&&vals.style_groups.add(v));
+    if(r.level_group) vals.level_group.add(r.level_group);
+    if(r.school) vals.school.add(r.school);
+    if(r.drop_in_or_course) vals.drop_in_or_course.add(r.drop_in_or_course);
+    (r.teachers||[]).forEach(v=>v&&vals.teachers.add(v));
+    (r.stations||[]).forEach(v=>v&&vals.stations.add(v));
+  }
+  for(const f of PATH_ORDER){
+    const m=new Map();
+    for(const v of vals[f]){
+      m.set(slugify(v),v);
+      if(f==="school"&&SCHOOL_SHORT[v]) m.set(slugify(SCHOOL_SHORT[v]),v);   // /school/pineapple
+    }
+    SLUGS[f]=m;
+  }
+}
+function slugFor(f,v){ return f==="school"?slugify(SCHOOL_SHORT[v]||v):slugify(v); }
+function readPath(){
+  const segs=location.pathname.replace(/\.html$/,"").split("/").filter(Boolean);
+  let found=false, cleared=false, unknown=false;
+  for(let i=0;i<segs.length;i++){
+    if(segs[i]==="near-me"){ found=true; continue; }      // the postcode itself stays a query
+    const f=PATH_ORDER.find(k=>PATHKEY[k]===segs[i]);
+    if(!f){ unknown=true; continue; }
+    const v=segs[i+1]&&SLUGS[f]&&SLUGS[f].get(segs[i+1]);
+    if(v){
+      if(!cleared){ for(const g of FACETS) sel[g].clear(); cleared=true; }
+      sel[f].add(v); if(!openFacet) openFacet=f; found=true; i++;
+    }else{ unknown=true; i++; }
+  }
+  /* A made-up slug still gets the timetable rather than an error, which is
+     kinder than a dead end, but it is not a page worth indexing: without this
+     /style/not-a-style would answer 200 and read to a crawler as real. */
+  if(unknown){
+    const m=document.createElement("meta");
+    m.name="robots"; m.content="noindex,follow";
+    document.head.appendChild(m);
+  }
+  return found;
+}
 function writeURL(){
-  const q=new URLSearchParams();
+  const q=new URLSearchParams(), parts=[];
+  for(const f of PATH_ORDER) if(sel[f].size===1) parts.push(PATHKEY[f],slugFor(f,[...sel[f]][0]));
+  if(travel.times) parts.push("near-me");
   if(selectedDate) q.set("d",selectedDate);
-  for(const f of FACETS) if(sel[f].size) q.set(URLKEY[f],[...sel[f]].join("~"));
+  for(const f of FACETS) if(sel[f].size && !(PATHKEY[f] && sel[f].size===1)) q.set(URLKEY[f],[...sel[f]].join("~"));
   if(travel.times&&travel.postcode) q.set("from",travel.postcode.toUpperCase().replace(/\s+/g,"")), q.set("mins",travel.minutes);
   if(when.mode!=="any"){ q.set("when",when.mode); if(when.mode!=="before") q.set("wf",when.from); if(when.mode!=="after") q.set("wt",when.to); }
   if(showKids) q.set("kids","1");
-  const url=location.pathname+(q.toString()?"?"+q:"");
+  const url=(parts.length?"/"+parts.join("/"):"/")+(q.toString()?"?"+q:"");
   try{ history.replaceState(null,"",url); }catch(e){}      // a framed preview may refuse; the page still works
 }
 /* A landing page such as /style/k-pop is this same page with one filter already
@@ -842,7 +901,7 @@ function clearAll(){ for(const f of FACETS) sel[f].clear(); travel.times=null; h
   save("ldt.sel",{}); save("ldt.travel",{postcode:travel.postcode,minutes:travel.minutes,active:false});   // remember the postcode, but leave the filter off
   renderAll(); }
 function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList();
-  if(!window.PRESET) writeURL(); }   // a landing page keeps its own tidy address
+  writeURL(); }
 
 // ---- wiring ----
 document.querySelectorAll(".chip[data-facet]").forEach(ch=>ch.addEventListener("click",e=>{
@@ -930,14 +989,16 @@ async function boot(){
   if(st){ travel.postcode=st.postcode||""; travel.minutes=st.minutes||40;
     if(st.postcode && st.active!==false){ try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(st.postcode)]; if(row) travel.times=row; }catch(e){} } }
   selectedDate=load("ldt.date",null);
+  buildSlugs();
   const preset=readPreset();                                // a landing page decides its own filter
-  const fromURL=readURL()||preset;                          // a shared link overrides this browser's own memory
+  const fromPath=readPath();                                // /style/heels/level/beginner
+  const fromURL=readURL()||preset||fromPath;                // a shared link overrides this browser's own memory
   if(fromURL && travel.fromURL){
     try{ const r=await fetch("travel.json",{cache:"no-store"}); TRAVEL=await r.json(); const row=TRAVEL[outcodeOf(travel.postcode)]; if(row) travel.times=row; }catch(e){}
   }
   if(!dateNamed){                                         // a link naming a day always wins
     const today=todayISO();
-    if(preset || !selectedDate || selectedDate<=today) selectedDate=openingDate();
+    if(preset || fromPath || !selectedDate || selectedDate<=today) selectedDate=openingDate();
   }
   $("#kids").checked=showKids;
   const gen=new Date(DATA.generated_at);

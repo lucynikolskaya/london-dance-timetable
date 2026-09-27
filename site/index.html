@@ -1056,15 +1056,24 @@ function buildSlugs(){
 function slugFor(f,v){ return f==="school"?slugify(SCHOOL_SHORT[v]||v):slugify(v); }
 function readPath(){
   const segs=location.pathname.replace(/\.html$/,"").split("/").filter(Boolean);
-  let found=false, cleared=false;
+  let found=false, cleared=false, unknown=false;
   for(let i=0;i<segs.length;i++){
     if(segs[i]==="near-me"){ found=true; continue; }      // the postcode itself stays a query
     const f=PATH_ORDER.find(k=>PATHKEY[k]===segs[i]);
-    const v=f&&segs[i+1]&&SLUGS[f]&&SLUGS[f].get(segs[i+1]);
+    if(!f){ unknown=true; continue; }
+    const v=segs[i+1]&&SLUGS[f]&&SLUGS[f].get(segs[i+1]);
     if(v){
       if(!cleared){ for(const g of FACETS) sel[g].clear(); cleared=true; }
       sel[f].add(v); if(!openFacet) openFacet=f; found=true; i++;
-    }
+    }else{ unknown=true; i++; }
+  }
+  /* A made-up slug still gets the timetable rather than an error, which is
+     kinder than a dead end, but it is not a page worth indexing: without this
+     /style/not-a-style would answer 200 and read to a crawler as real. */
+  if(unknown){
+    const m=document.createElement("meta");
+    m.name="robots"; m.content="noindex,follow";
+    document.head.appendChild(m);
   }
   return found;
 }
