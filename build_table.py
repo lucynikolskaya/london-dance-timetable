@@ -1,7 +1,7 @@
 """Run every scraper and write data/classes.csv + data/classes.json + London dance timetable.xlsx"""
 import sys, os, re, json, csv, collections, datetime, traceback
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from scrapers import common, mindbody, lemonbar, bsport, bookwhen, grouping
+from scrapers import common, mindbody, lemonbar, bsport, bookwhen, arc, grouping
 import build_seo
 
 DAYS = int(os.environ.get("DAYS", 14))
@@ -18,11 +18,13 @@ def run():
         ("The Manor / MVMT", lambda: lemonbar.scrape(DAYS)),
         ("Base", lambda: bsport.scrape(DAYS)),
         ("Bookwhen schools", lambda: bookwhen.scrape(DAYS)),
+        ("ARC", lambda: arc.scrape(DAYS)),
     ]
     # if a school's site is down at scrape time, keep its rows from the previous successful run
     previous = json.load(open("data/classes.json"))["classes"] if os.path.exists("data/classes.json") else []
     SCHOOL_KEYS = {"Pineapple": ["Pineapple Dance Studios"], "Danceworks": ["Danceworks"], "The Manor / MVMT": ["The Manor LDN", "MVMT (The Manor LDN)"],
-                   "Base": ["Base Dance Studios"], "Bookwhen schools": ["XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "Lumix (LUM3X)"]}
+                   "Base": ["Base Dance Studios"], "Bookwhen schools": ["XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "Lumix (LUM3X)", "Ventures Studio"],
+                   "ARC": ["ARC Dance Studio"]}
     for name, fn in jobs:
         try:
             rows = fn(); all_rows += rows; report.append(f"{name}: {len(rows)} classes")

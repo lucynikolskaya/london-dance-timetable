@@ -17,6 +17,21 @@ def http_get(url, headers=None, timeout=40, retries=2):
             if attempt == retries: raise
             time.sleep(1.5)
 
+def http_post(url, fields, headers=None, timeout=40, retries=2):
+    """Form POST. ARC pages its calendar this way; nothing else needs it yet."""
+    body = urllib.parse.urlencode(fields).encode()
+    h = {"User-Agent": UA, "Content-Type": "application/x-www-form-urlencoded",
+         "X-Requested-With": "XMLHttpRequest"}
+    if headers: h.update(headers)
+    for attempt in range(retries + 1):
+        try:
+            req = urllib.request.Request(url, data=body, headers=h)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read().decode("utf-8", "ignore")
+        except Exception:
+            if attempt == retries: raise
+            time.sleep(1.5)
+
 def http_json(url, headers=None):
     return json.loads(http_get(url, headers))
 

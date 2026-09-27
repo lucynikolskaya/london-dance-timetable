@@ -82,7 +82,9 @@ def apply(rows):
         if skey in st: r.extra["style_group"] = st[skey]; r.extra["style_review"] = ""
         else:
             r.extra["style_group"] = style_by_rules(r.style_raw, nn or r.style_raw); r.extra["style_review"] = "new style label"
-        r.extra["audience"] = audience(r.style_raw, r.class_name)
+        # ARC files its children's classes under a series, not in the title,
+        # so a scraper that already knows the answer keeps it.
+        r.extra["audience"] = r.extra.get("audience") or audience(r.style_raw, r.class_name)
         # K-Pop: schools rarely grade these classes, and an ungraded one is open to everybody.
         # Treat every K-Pop class as All Level unless the school itself said beginner/rookie.
         if r.extra["style_group"] == "K-Pop" and not re.search(r"beg|rookie|absolute|foundation|intro", r.level_raw or "", re.I):

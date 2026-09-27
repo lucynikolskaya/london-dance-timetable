@@ -120,12 +120,56 @@ def rule_lumix(title):
     teacher = re.search(r"\(([A-Z][\w'.-]+)\s+Choreography\)", title) or re.search(r"\bwith\s+([A-Z][\w'.-]+)", title)
     return dict(style="K-Pop", teacher=teacher.group(1) if teacher else "", instagram="", level=_title_level(title))
 
+def _titlecase(s):
+    """Capitalise each word at its first letter, wherever that letter sits.
+
+    str.title() breaks on apostrophes (I'Ll) and on accented letters
+    (Beyonc\u00c9), and a quote at the front of a word hides the letter after it.
+    """
+    def word(m):
+        w = m.group(0)
+        i = next((k for k, c in enumerate(w) if c.isalpha()), None)
+        return w if i is None else w[:i] + w[i].upper() + w[i + 1:].lower()
+    return re.sub(r"\S+", word, s)
+
+# Ventures titles are strict: TEACHER [(@handle)] [STYLE] CHOREOGRAPHY - ARTIST 'SONG' [LEVEL].
+# The song is the part dancers actually choose by, so it becomes the class name.
+_VENT_STYLES = [("HIP HOP", "Hip-Hop"), ("HIP-HOP", "Hip-Hop"), ("AFRO", "Afro"),
+                ("HEELS", "Heels"), ("DANCEHALL", "Dancehall"), ("WAACKING", "Waacking"),
+                ("VOGUE", "Vogue"), ("FOUNDATION", "Foundations")]
+
+def rule_ventures(title):
+    t = title.strip()
+    lvl = re.search(r"\[([^\]]+)\]\s*$", t)
+    level = lvl.group(1).strip().title() if lvl else ""
+    body = t[:lvl.start()].strip() if lvl else t
+    ig = re.search(r"\(@([\w.]+)\)", body)
+    handle = ig.group(1) if ig else ""
+    # the teacher is everything before the first bracket, "CHOREOGRAPHY" or " - "
+    head = re.split(r"\s*\(|\s+CHOREOGRAPHY\b|\s+-\s+", body, maxsplit=1)[0]
+    teacher = re.sub(r"\s+", " ", head).strip(" -\u2013").title()
+    up = body.upper()
+    style = next((v for k, v in _VENT_STYLES if k in up), "Choreography")
+    # after the dash sits the song, unless the class has no set track
+    tail = body.split(" - ", 1)[1].strip() if " - " in body else ""
+    tail = tail.replace("\u2018", "'").replace("\u2019", "'").strip('" ')
+    if len(tail) > 1 and tail[0] == "'" and tail[-1] == "'":
+        tail = tail[1:-1].strip()                  # the whole thing was quoted, not a song
+    elif tail.count("'") == 1:                     # ARTIST 'SONG closes but never opens
+        tail += "'"
+    name = _titlecase(tail) if tail and not tail.upper().startswith("CHOREOGRAPHY CLASS") else ""
+    if not name:                                   # a class with no set track is still a class
+        name = "Foundation techniques" if "FOUNDATION" in up else "Choreography class"
+    return dict(style=style, teacher=teacher, instagram=(f"https://www.instagram.com/{handle}/" if handle else ""),
+                level=level or "All Level", name=name)
+
 SCHOOLS = {
     "xystudio": ("XY Studio", rule_xy),
     "studio808": ("Studio 808", rule_808),
     "kpopinlondonmin": ("K-pop in London", rule_kpopinlondon),
     "dgcdance": ("DGC Dance", rule_dgc),
     "lum3x": ("Lumix (LUM3X)", rule_lumix),
+    "ventures-studio": ("Ventures Studio", rule_ventures),
 }
 # (query param, heading text that precedes the teacher buttons, text that ends the block)
 TEACHER_FILTERS = {
@@ -159,7 +203,7 @@ def scrape(days=14):
                 note = f"class passes from £{cheapest:.2f}/class"
             if not price and ev["passes"]: price = f"Pass only (from £{cheapest:.2f}/class)"
             rows.append(ClassRow(
-                school=school, class_name=_strip_brackets(re.sub(r"\s+with\s+[A-Z][\w'.-]+(?:\s+[A-Z][\w'.-]+)?\s*$|\s+with\s+[A-Z][\w'.-]+(?=\s*[\(\[@])|@\S+", "", ev["title"])).strip(" -–"), style_raw=r["style"], level_raw=level,
+                school=school, class_name=r.get("name") or _strip_brackets(re.sub(r"\s+with\s+[A-Z][\w'.-]+(?:\s+[A-Z][\w'.-]+)?\s*$|\s+with\s+[A-Z][\w'.-]+(?=\s*[\(\[@])|@\S+", "", ev["title"])).strip(" -–"), style_raw=r["style"], level_raw=level,
                 date=date.isoformat(), start_time=st, end_time=et, duration_min=dur, teacher=r["teacher"],
                 teacher_instagram=r["instagram"], venue=venue, address=ev["location"], postcode=pc,
                 nearest_tube=nearest_stations(pc), price=price, price_note=note, drop_in_or_course=kind,
