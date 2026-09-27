@@ -165,6 +165,18 @@ User-agent: *
 Allow: /
 Disallow: /api/
 
+# One filter in the address is a page worth finding: /style/heels, /level/beginner,
+# /school/pineapple. Combining them is useful to a person and worth a link they
+# can send, but there are tens of thousands of combinations and every one is a
+# near-copy of the others, so they stay out of the index.
+Disallow: /style/*/
+Disallow: /level/*/
+Disallow: /school/*/
+Disallow: /type/
+Disallow: /teacher/
+Disallow: /near/
+Disallow: /near-me
+
 Sitemap: {SITE}/sitemap.xml
 """
 

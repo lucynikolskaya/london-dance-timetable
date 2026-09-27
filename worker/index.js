@@ -332,6 +332,8 @@ async function listMessages(request, env) {
   return json({ messages: results });
 }
 
+const FILTER_PATH = /^\/(style|level|school|type|teacher|near|near-me)(\/|$)/;
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
@@ -339,6 +341,15 @@ export default {
     // The timetable gets an address of its own, like every other tab, while the
     // bare domain keeps serving it for anyone who just types the name.
     if (url.pathname === "/timetable" || url.pathname === "/timetable/") {
+      return env.ASSETS.fetch(new Request(new URL("/", url), request));
+    }
+
+    // Filters live in the address: /style/heels, /level/beginner, and combinations
+    // of them. The single ones are real files, built nightly. A combination is
+    // not, so the timetable itself answers and reads the filters off the path.
+    if (FILTER_PATH.test(url.pathname)) {
+      const hit = await env.ASSETS.fetch(request);
+      if (hit.status !== 404) return hit;
       return env.ASSETS.fetch(new Request(new URL("/", url), request));
     }
 
