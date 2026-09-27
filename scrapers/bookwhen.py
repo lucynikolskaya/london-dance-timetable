@@ -51,8 +51,18 @@ def _event(slug, ev):
     desc = ""
     dm = re.search(r"\| Details \| (.*?) \| Tickets", t)
     if dm: desc = dm.group(1).strip(" |")[:600]
+    # Bookwhen names whoever leads the class in its own field, under the title:
+    # <div class="... event_header_leaders">with <a ...>Chaerin Kim</a></div>.
+    # It is the same markup for every school on the platform, and far more
+    # reliable than digging the name out of a class title.
+    lm = re.search(r'event_header_leaders[^>]*>(.*?)</div>', s, re.S)
+    leaders = ""
+    if lm:
+        names = re.findall(r'<a[^>]*>(.*?)</a>', lm.group(1), re.S) or [lm.group(1)]
+        leaders = ", ".join(dict.fromkeys(
+            n for n in (clean(re.sub(r"^\s*with\s+", "", html.unescape(x), flags=re.I)) for x in names) if n))
     return dict(code=ev, title=title, when=when, timespan=timespan, location=location, prices=prices, passes=passes,
-                description=desc, url=f"https://bookwhen.com/{slug}/e/{ev}")
+                description=desc, leaders=leaders, url=f"https://bookwhen.com/{slug}/e/{ev}")
 
 def _parse_time(span):
     def one(x):
@@ -199,6 +209,7 @@ def scrape(days=14):
             st, et, dur = _parse_time(ev["timespan"])
             r = rule(ev["title"])
             if not r["teacher"] and ev["code"] in tag_teachers: r["teacher"] = tag_teachers[ev["code"]]
+            if not r["teacher"]: r["teacher"] = ev.get("leaders", "")
             level = r["level"] or "All Level"          # Lucy's rule: unspecified level = All Level
             pc = postcode_from(ev["location"])
             venue = ev["location"].split(",")[0].strip()

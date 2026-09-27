@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-27T21:25:43",
+"generated_at": "2026-09-27T22:48:17",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -250,7 +250,7 @@
 "start_time": "08:00",
 "end_time": "09:30",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Chaerin Kim",
 "teacher_instagram": "",
 "venue": "St Marylebone School",
 "address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
@@ -271,7 +271,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Chaerin Kim"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -2677,7 +2679,7 @@
 "start_time": "18:30",
 "end_time": "20:00",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Maria Acosta",
 "teacher_instagram": "",
 "venue": "St Marylebone School",
 "address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
@@ -2698,7 +2700,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Maria Acosta"
+]
 },
 {
 "school": "Pineapple Dance Studios",
@@ -8028,7 +8032,7 @@
 "start_time": "20:15",
 "end_time": "21:45",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Minho Jung",
 "teacher_instagram": "",
 "venue": "The Castle Centre",
 "address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
@@ -8050,7 +8054,9 @@
 "K-Pop",
 "Contemporary"
 ],
-"teachers": []
+"teachers": [
+"Minho Jung"
+]
 },
 {
 "school": "Studio 68 London",
@@ -11389,7 +11395,7 @@
 "start_time": "19:00",
 "end_time": "21:00",
 "duration_min": 120,
-"teacher": "",
+"teacher": "Minho Jung",
 "teacher_instagram": "",
 "venue": "Sylvia Young Theatre School",
 "address": "Sylvia Young Theatre School, 1 Nutford Place, London, W1H 5YZ",
@@ -11410,7 +11416,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Minho Jung"
+]
 },
 {
 "school": "Ventures Studio",
@@ -15018,7 +15026,7 @@
 "start_time": "19:00",
 "end_time": "21:00",
 "duration_min": 120,
-"teacher": "",
+"teacher": "Minho Jung",
 "teacher_instagram": "",
 "venue": "St Marylebone School",
 "address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
@@ -15039,7 +15047,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Minho Jung"
+]
 },
 {
 "school": "DGC Dance",
@@ -17996,7 +18006,7 @@
 "start_time": "18:30",
 "end_time": "20:00",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Mac Daniel",
 "teacher_instagram": "",
 "venue": "St Marylebone School",
 "address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
@@ -18017,7 +18027,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Mac Daniel"
+]
 },
 {
 "school": "DGC Dance",
@@ -19021,7 +19033,7 @@
 "start_time": "20:00",
 "end_time": "21:30",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Maria Acosta",
 "teacher_instagram": "",
 "venue": "St Marylebone School",
 "address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
@@ -19042,7 +19054,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Maria Acosta"
+]
 },
 {
 "school": "Ventures Studio",
@@ -21007,7 +21021,7 @@
 "start_time": "14:00",
 "end_time": "15:30",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Maria Acosta",
 "teacher_instagram": "",
 "venue": "The Castle Centre",
 "address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
@@ -21028,7 +21042,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Maria Acosta"
+]
 },
 {
 "school": "Danceworks",
@@ -21786,6 +21802,39 @@
 ]
 },
 {
+"school": "Ventures Studio",
+"class_name": "Choreography class",
+"style_raw": "Choreography",
+"level_raw": "Beginners / Intermediate",
+"date": "2026-10-03",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "",
+"teacher_instagram": "",
+"venue": "13 Miles Street",
+"address": "13 Miles Street, London, SW8 1RZ",
+"postcode": "SW8 1RZ",
+"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
+"price": "£8",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/ventures-studio/e/ev-sxo75-20261003160000",
+"source_url": "https://bookwhen.com/ventures-studio",
+"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"teachers": []
+},
+{
 "school": "Pineapple Dance Studios",
 "class_name": "Capoeira",
 "style_raw": "World",
@@ -22404,6 +22453,39 @@
 ]
 },
 {
+"school": "Ventures Studio",
+"class_name": "Choreography class",
+"style_raw": "Choreography",
+"level_raw": "Beginners / Intermediate",
+"date": "2026-10-03",
+"start_time": "17:30",
+"end_time": "19:00",
+"duration_min": 90,
+"teacher": "",
+"teacher_instagram": "",
+"venue": "13 Miles Street",
+"address": "13 Miles Street, London, SW8 1RZ",
+"postcode": "SW8 1RZ",
+"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
+"price": "£8",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/ventures-studio/e/ev-sz8sp-20261003173000",
+"source_url": "https://bookwhen.com/ventures-studio",
+"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"teachers": []
+},
+{
 "school": "Pineapple Dance Studios",
 "class_name": "Hip Hop Foundation",
 "style_raw": "Hip Hop",
@@ -22925,7 +23007,7 @@
 "start_time": "14:00",
 "end_time": "15:30",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Mila Pan",
 "teacher_instagram": "",
 "venue": "The Castle Centre",
 "address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
@@ -22946,7 +23028,9 @@
 "style_groups": [
 "K-Pop"
 ],
-"teachers": []
+"teachers": [
+"Mila Pan"
+]
 },
 {
 "school": "The Manor LDN",
@@ -23495,6 +23579,41 @@
 ],
 "teachers": [
 "Monami Miwa"
+]
+},
+{
+"school": "Ventures Studio",
+"class_name": "Choreography class",
+"style_raw": "Choreography",
+"level_raw": "Intermediate",
+"date": "2026-10-04",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Bianca",
+"teacher_instagram": "https://www.instagram.com/bianca__cheung/",
+"venue": "13 Miles Street",
+"address": "13 Miles Street, London, SW8 1RZ",
+"postcode": "SW8 1RZ",
+"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
+"price": "£15",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/ventures-studio/e/ev-si5u7-20261004190000",
+"source_url": "https://bookwhen.com/ventures-studio",
+"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"teachers": [
+"Bianca"
 ]
 },
 {
@@ -26041,7 +26160,7 @@
 "start_time": "20:15",
 "end_time": "21:45",
 "duration_min": 90,
-"teacher": "",
+"teacher": "Minho Jung",
 "teacher_instagram": "",
 "venue": "The Castle Centre",
 "address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
@@ -26063,7 +26182,9 @@
 "K-Pop",
 "Contemporary"
 ],
-"teachers": []
+"teachers": [
+"Minho Jung"
+]
 },
 {
 "school": "Studio 68 London",
