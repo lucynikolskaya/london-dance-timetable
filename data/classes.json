@@ -1,44 +1,6 @@
 {
-"generated_at": "2026-09-28T13:39:33",
+"generated_at": "2026-09-28T15:35:21",
 "classes": [
-{
-"school": "The Manor LDN",
-"class_name": "Pop-up Class with CJ Johnson",
-"style_raw": "Choreography",
-"level_raw": "Intermediate",
-"date": "2026-09-28",
-"start_time": "12:30",
-"end_time": "14:00",
-"duration_min": 90,
-"teacher": "CJ Johnson",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 3",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This choreography class is all about exploring, expressing, and making bold choices. I like to create a safe, supportive space to dive into character, connect with the music, and discover what makes your movement uniquely you.",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"CJ Johnson"
-]
-},
 {
 "school": "Studio 68 London",
 "class_name": "HIIT",
@@ -75,119 +37,6 @@
 "teachers": []
 },
 {
-"school": "Playground London",
-"class_name": "Choreography",
-"style_raw": "Choreography",
-"level_raw": "INT/ADV",
-"date": "2026-09-28",
-"start_time": "14:00",
-"end_time": "15:30",
-"duration_min": 90,
-"teacher": "Emma Beatty",
-"teacher_instagram": "",
-"venue": "Playground London",
-"address": "Manningtree Street, Whitechapel, London",
-"postcode": "E1 1LG",
-"nearest_tube": "Aldgate East (District, Hammersmith & City); Aldgate (Circle, Metropolitan)",
-"price": "£14",
-"price_note": "standard class price from their schedule page",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://playgroundlondon.dance/schedule",
-"source_url": "https://playgroundlondon.dance/schedule",
-"description": "This class is designed for intermediate to advanced dancers and is open to all ages from 10 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Emma Beatty"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Street & Afro",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg/Int",
-"date": "2026-09-28",
-"start_time": "14:30",
-"end_time": "15:30",
-"duration_min": 60,
-"teacher": "Dennis Anin Badu",
-"teacher_instagram": "https://www.instagram.com/d_aninbadu/",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026++2%3A30+pm&item%5Bmbo_id%5D=739680&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Street+%26+Afro+%28Beg%2FInt%29+%C2%A313+Dennis+Anin+Badu&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Street & Afro for Beg/Int will be a space for dancers to learn/refine/refresh foundations step, technique and drills to start the class. Receiving feedback and pointers individually as well as a whole. That will then lead in to a routine that will incorporate those foundations within. This class will focus on quality over quantity with the combo.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles",
-"Afro, Dancehall & Twerk"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Dennis Anin Badu"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Intermediate",
-"date": "2026-09-28",
-"start_time": "14:30",
-"end_time": "16:00",
-"duration_min": 90,
-"teacher": "Dmitri Gruzdev",
-"teacher_instagram": "https://www.instagram.com/dmitrigruzdev/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026++2%3A30+pm&item%5Bmbo_id%5D=78882&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Dmitri+Gruzdev+-+INT+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION The classes are geared to help dancers maintain and further their technique, strengthen the core centre, work on their musicality and speed while at the same time investigate and explore deeper level of their ar",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Dmitri Gruzdev"
-]
-},
-{
 "school": "The Manor LDN",
 "class_name": "Jazz Styles",
 "style_raw": "Jazz",
@@ -198,7 +47,7 @@
 "duration_min": 90,
 "teacher": "Jared Hageman",
 "teacher_instagram": "https://www.instagram.com/jaredhageman/",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 5",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -222,156 +71,6 @@
 ],
 "teachers": [
 "Jared Hageman"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Heels Technique and Choreography",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg/Int",
-"date": "2026-09-28",
-"start_time": "14:45",
-"end_time": "16:00",
-"duration_min": 75,
-"teacher": "Zoe Slatter",
-"teacher_instagram": "https://www.instagram.com/zoeslatter/",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026++2%3A45+pm&item%5Bmbo_id%5D=710425&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Heels+Technique+and+Choreography+%28Beg%2FInt%29+%C2%A313+Zoe+Slatter&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A beginner/intermediate level class where we will work on heels technique and strength - so we feel confident dancing in heels. We will then end with some fun choreo to make us feel empowered and confident dancing in a heel!",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Zoe Slatter"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet",
-"style_raw": "Ballet",
-"level_raw": "Gen/Int",
-"date": "2026-09-28",
-"start_time": "15:00",
-"end_time": "16:30",
-"duration_min": 90,
-"teacher": "Ian Knowles",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=714681&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+%28Gen%2FInt%29+%C2%A313+Ian&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This class is a mixed level class. All ages welcome but you should have a basic knowledge of barre exercises and names of feet and arm positions.",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Ian Knowles"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Pro Theatre Jazz",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Adv/Pro",
-"date": "2026-09-28",
-"start_time": "15:00",
-"end_time": "16:30",
-"duration_min": 90,
-"teacher": "George Beet",
-"teacher_instagram": "https://www.instagram.com/beatswithbeet/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=679897&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Pro+Theatre+Jazz+%28Adv%2FPro%29+%C2%A313+George+Beet+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "BeatswithBeet classes can be found exclusively at Pineapple. George’s class focuses on style, performance and technique. Each class starts with a feel good, high intensity warm up followed by a routine. The world of Musical Theatre involves many different styles which we’ll cover from week to week. Push yourself to new limits in a safe, supportive environment. Please note, this class is aimed at professional/ advanced performers and heels are advised. For more information on George’s style visit @beatswithbeet on Instagram.",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Musical Theatre",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Musical Theatre",
-"Jazz"
-],
-"level_groups": [
-"Adv/Pro"
-],
-"teachers": [
-"George Beet"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial Fusion",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg",
-"date": "2026-09-28",
-"start_time": "15:30",
-"end_time": "16:30",
-"duration_min": 60,
-"teacher": "Joe Kelland",
-"teacher_instagram": "https://www.instagram.com/joe_kelland/",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026++3%3A30+pm&item%5Bmbo_id%5D=735255&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+Fusion+%28Beg%29+%C2%A312+Joe+Kelland&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "With a strong base in Commercial choreography, this class will sometimes pull in fusions of other styles, such as Hip Hop and Jazz. This class is perfect for beginners, building confidence and picking up new skills whilst having fun in a comfortable environment. See you there!",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Joe Kelland"
 ]
 },
 {
@@ -1582,7 +1281,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://playgroundlondon.dance/schedule",
+"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Mon.+Sep+28%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3542&item%5Bmbo_location_id%5D=1&item%5Bname%5D=BLAKE+X+CTG&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "",
 "cancelled": false,
@@ -2552,7 +2251,7 @@
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
 "nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "",
+"price": "£15",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/ventures-studio/e/ev-s2v1m-20260928190000",
@@ -3886,7 +3585,7 @@
 },
 {
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Adéla 'Kgb'",
 "style_raw": "Choreography",
 "level_raw": "Beginners / Intermediate",
 "date": "2026-09-28",
@@ -7430,7 +7129,7 @@
 },
 {
 "school": "Lumix (LUM3X)",
-"class_name": "LISA - 'SaWaDiKa'",
+"class_name": "LISA 'SaWaDiKa' - Sophia Choreography",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
 "date": "2026-09-29",
@@ -26340,7 +26039,7 @@
 },
 {
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Kwn, Kehlani 'Worst Behaviour'",
 "style_raw": "Choreography",
 "level_raw": "Intermediate",
 "date": "2026-10-04",
@@ -31942,14 +31641,14 @@
 },
 {
 "school": "Lumix (LUM3X)",
-"class_name": "LISA - 'SaWaDiKa'",
+"class_name": "LISA 'SaWaDiKa' - Grace Choreography",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
 "date": "2026-10-07",
 "start_time": "19:30",
 "end_time": "21:00",
 "duration_min": 90,
-"teacher": "Grace",
+"teacher": "",
 "teacher_instagram": "",
 "venue": "The Marshall Building (Weston Studio)",
 "address": "The Marshall Building (Weston Studio), 44 Lincoln's Inn Fields, London, WC2A 3LY",
@@ -31973,9 +31672,7 @@
 "level_groups": [
 "All Level"
 ],
-"teachers": [
-"Grace"
-]
+"teachers": []
 },
 {
 "school": "Base Dance Studios",
@@ -33476,9 +33173,9 @@
 },
 {
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Cash Cobain 'Feeeeeeeeeel'",
 "style_raw": "Choreography",
-"level_raw": "Beginners / Intermediate",
+"level_raw": "All Level",
 "date": "2026-10-08",
 "start_time": "19:00",
 "end_time": "20:30",
@@ -33496,7 +33193,7 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beg/Int",
+"level_group": "All Level",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
@@ -33506,7 +33203,7 @@
 "Hip-Hop / Street Styles"
 ],
 "level_groups": [
-"Beg/Int"
+"All Level"
 ],
 "teachers": [
 "Arisa"
