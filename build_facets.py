@@ -232,28 +232,44 @@ def build(rows, venues=None):
                 desc = (f"{len(rs)} {name.lower()} dance classes across {schools} London schools "
                         f"over the next {DAYS} days, {price} a class.")
                 heading = f"{name} dance classes in London"
-            urls.append(_page(template, path=path, title=title, desc=desc,
-                              facet=FACET_OF[kind], value=name,
-                              ssr=_ssr(rs, heading), ld=_ld(rs, heading, url)))
+            u = _page(template, path=path, title=title, desc=desc,
+                      facet=FACET_OF[kind], value=name,
+                      ssr=_ssr(rs, heading), ld=_ld(rs, heading, url))
+            label = SHORT.get(name, name) if kind == "school" else name
+            urls.append({"url": u, "label": label, "kind": kind})
 
-    STAMP.write_text(now.date().isoformat(), encoding="utf-8")
-    return sorted(urls)
+    urls.sort(key=lambda p: p["url"])
+    STAMP.write_text(json.dumps({"date": now.date().isoformat(), "pages": urls},
+                                ensure_ascii=False), encoding="utf-8")
+    return urls
+
+
+def _stamp():
+    try:
+        return json.loads(STAMP.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
 
 
 def due():
-    try:
-        return STAMP.read_text(encoding="utf-8").strip() != datetime.date.today().isoformat()
-    except FileNotFoundError:
-        return True
+    return _stamp().get("date") != datetime.date.today().isoformat()
 
 
 def existing():
     """The pages already on disk, for the runs that do not rebuild them.
 
-    The folders come from FACET_OF rather than a list of their own: when
-    stations were added, a hand-written list here quietly dropped eighteen
-    pages out of the sitemap while the files sat on disk.
+    Their real names come from the stamp the last build left, so a link can say
+    "Afro, Dancehall & Twerk" rather than what is left after slugging it. The
+    folders come from FACET_OF rather than a list of their own: when stations
+    were added, a hand-written list here quietly dropped eighteen pages out of
+    the sitemap while the files sat on disk.
     """
-    return sorted(f"/{kind}/{p.stem}"
-                  for kind in FACET_OF
-                  for p in pathlib.Path("site", kind).glob("*.html"))
+    known = {p["url"]: p for p in _stamp().get("pages", [])}
+    out = []
+    for kind in FACET_OF:
+        for p in sorted(pathlib.Path("site", kind).glob("*.html")):
+            u = f"/{kind}/{p.stem}"
+            out.append(known.get(u) or {"url": u, "kind": kind,
+                                        "label": p.stem.replace("-", " ").title()})
+    out.sort(key=lambda p: p["url"])
+    return out

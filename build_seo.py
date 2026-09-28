@@ -168,6 +168,28 @@ def ld_block(rows, n_classes, n_schools):
             + "</script>")
 
 
+def links_block(urls):
+    """Links to every page built from the timetable.
+
+    A page the site never links to is a page the site is not voting for; until
+    now these existed only in the sitemap. They are useful to a reader too:
+    seeing only heels classes took a trip into the filter panel.
+    """
+    groups = {"near": ("Dance classes by station", []), "style": ("By style", []),
+              "level": ("By level", []), "school": ("By school", [])}
+    for p in urls:
+        if p["kind"] in groups:
+            groups[p["kind"]][1].append((p["label"], p["url"]))
+    out = []
+    for kind in ("style", "level", "school", "near"):
+        title, items = groups[kind]
+        if not items:
+            continue
+        li = "".join(f'<li><a href="{_e(u)}">{_e(n)}</a></li>' for n, u in sorted(items))
+        out.append(f"<section><h2>{_e(title)}</h2><ul>{li}</ul></section>")
+    return "\n".join(out)
+
+
 def robots():
     return f"""# Everything here is public and meant to be found, by search
 # engines and by the crawlers behind AI answers alike.
@@ -193,7 +215,7 @@ Sitemap: {SITE}/sitemap.xml
 
 def sitemap(extra=()):
     today = datetime.date.today().isoformat()
-    entries = list(PAGES) + [(p, "0.6", "daily") for p in extra]
+    entries = list(PAGES) + [(p["url"], "0.6", "daily") for p in extra]
     body = "\n".join(
         f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod>"
         f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>"
@@ -218,14 +240,21 @@ def run(dicts, n_schools, venues=None):
 
     # The landing pages are rebuilt once a day; the rest of the time the ones
     # already on disk are simply listed in the sitemap again.
-    if build_facets.due():
-        facets = build_facets.build(dicts, venues)
-        built = f"{len(facets)} landing pages rebuilt"
-    else:
-        facets = build_facets.existing()
-        built = f"{len(facets)} landing pages left as they are"
+    facets = build_facets.existing()
+    rebuild = build_facets.due()
+
+    s = idx.read_text(encoding="utf-8")
+    idx.write_text(_between(s, "LINKS", "\n" + links_block(facets) + "\n"), encoding="utf-8")
 
     (site / "robots.txt").write_text(robots(), encoding="utf-8")
+    # Built last, from an index.html that already carries the links, so every
+    # landing page cross-links to all the others.
+    if rebuild:
+        facets = build_facets.build(dicts, venues)
+        s = idx.read_text(encoding="utf-8")
+        idx.write_text(_between(s, "LINKS", "\n" + links_block(facets) + "\n"), encoding="utf-8")
+    built = f"{len(facets)} landing pages {'rebuilt' if rebuild else 'left as they are'}"
+
     (site / "sitemap.xml").write_text(sitemap(facets), encoding="utf-8")
 
     print(f"seo: {len(ssr_rows)} classes written into index.html, "
