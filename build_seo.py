@@ -27,9 +27,12 @@ LD_EVENTS = 40        # classes described as schema.org Events. Counted from
                       # now rather than "today", or the markup empties out
                       # every evening once the day's classes have run.
 
-PAGES = [("/", "1.0", "hourly"), ("/groups.html", "0.5", "daily"),
-         ("/studios.html", "0.7", "weekly"), ("/about.html", "0.5", "monthly"),
-         ("/contact.html", "0.3", "monthly")]
+# Without the extension, because that is where each one actually answers:
+# /about.html redirects to /about, and a sitemap should name the destination,
+# not the doorway.
+PAGES = [("/", "1.0", "hourly"), ("/groups", "0.5", "daily"),
+         ("/studios", "0.7", "weekly"), ("/about", "0.5", "monthly"),
+         ("/contact", "0.3", "monthly")]
 
 
 def _e(s):

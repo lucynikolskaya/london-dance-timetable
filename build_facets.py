@@ -248,6 +248,12 @@ def due():
 
 
 def existing():
-    return sorted(f"/{d}/{p.stem}"
-                  for d in ("style", "school", "level")
-                  for p in pathlib.Path("site", d).glob("*.html"))
+    """The pages already on disk, for the runs that do not rebuild them.
+
+    The folders come from FACET_OF rather than a list of their own: when
+    stations were added, a hand-written list here quietly dropped eighteen
+    pages out of the sitemap while the files sat on disk.
+    """
+    return sorted(f"/{kind}/{p.stem}"
+                  for kind in FACET_OF
+                  for p in pathlib.Path("site", kind).glob("*.html"))
