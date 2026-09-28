@@ -1,44 +1,6 @@
 {
-"generated_at": "2026-09-28T01:39:54",
+"generated_at": "2026-09-28T09:35:38",
 "classes": [
-{
-"school": "K-pop in London",
-"class_name": "Fashion - Cortis",
-"style_raw": "K-Pop",
-"level_raw": "Rookie",
-"date": "2026-09-28",
-"start_time": "08:00",
-"end_time": "09:30",
-"duration_min": 90,
-"teacher": "Chaerin Kim",
-"teacher_instagram": "",
-"venue": "St Marylebone School",
-"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
-"postcode": "W1U 5BA",
-"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
-"price": "£16",
-"price_note": "class passes from £13.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sbofd-20260928080000",
-"source_url": "https://bookwhen.com/kpopinlondonmin",
-"description": "KMDC [ROOKIE] K-POP CLASS | Open to beginners and absolute beginners. | This class focuses on enjoying and learning the basics with K-pop choreography. | With short choreography lengths and repetitive practice, we will help you overcome your fear of dancing and enable you to dance. | [Rookie Level Class] Choreography segments last approximately 25-35 seconds. | Gain confidence in dancing and develop your fundamentals. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, please inform the instructor after the sess",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"K-Pop"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Chaerin Kim"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Hot Girl Commercial",
@@ -19889,7 +19851,7 @@
 },
 {
 "school": "ARC Dance Studio",
-"class_name": "KIRSTEN DODGEN MASTERCLASS (Early Bird)",
+"class_name": "KIRSTEN DODGEN MASTERCLASS",
 "style_raw": "K-Pop",
 "level_raw": "Int/Adv",
 "date": "2026-10-02",
@@ -19899,10 +19861,10 @@
 "teacher": "Kirsten Dodgen",
 "teacher_instagram": "",
 "venue": "Rambert",
-"address": "KIRSTEN DODGEN MASTERCLASS (Early Bird) 19:00 - 20:30 Pop-Up KIRSTEN DODGEN RAMBERT LEVEL: INT/ ADV The amazing KIRSTEN DODGEN is back in London for one night only! Join powerhouse performer and former member of New Zealand’s legendary ROYAL FAMILY dance crew, for an exclusive pop-up workshop in London! Known for her fierce presence and global performances with Rihanna, J.Lo, and Justin Bieber, Kirsten brings her signature style, precision, and energy straight from the world stage to the studio. Don’t miss your chance to train with a legend! * VENUE DETAIL* Rambert, 99 Upper Ground, London, SE1 9PP. (5-minute walk from Waterloo Station). Workshop will take place in the Anya Linden Studio on Flr 2, with free lockers, changing rooms, and bathroom facilities available on Floor 1. LIMITED SPACES available! *All tickets are non-refundable and non-transferrable to cash or credit. Add to Cart £45.00",
+"address": "KIRSTEN DODGEN MASTERCLASS 19:00 - 20:30 Pop-Up KIRSTEN DODGEN RAMBERT LEVEL: INT/ ADV The amazing KIRSTEN DODGEN is back in London for one night only! Join powerhouse performer and former member of New Zealand’s legendary ROYAL FAMILY dance crew, for an exclusive pop-up workshop in London! Known for her fierce presence and global performances with Rihanna, J.Lo, and Justin Bieber, Kirsten brings her signature style, precision, and energy straight from the world stage to the studio. Don’t miss your chance to train with a legend! * VENUE DETAIL* Rambert, 99 Upper Ground, London, SE1 9PP. (5-minute walk from Waterloo Station). Workshop will take place in the Anya Linden Studio on Flr 2, with free lockers, changing rooms, and bathroom facilities available on Floor 1. LIMITED SPACES available! *All tickets are non-refundable and non-transferrable to cash or credit. Add to Cart £60.00",
 "postcode": "SE1 9PP",
 "nearest_tube": "Waterloo East (National Rail); Southwark (Jubilee); Waterloo (National Rail, Bakerloo, Jubilee, Northern, Waterloo & City); Temple (Circle, District)",
-"price": "£45",
+"price": "£60",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
 "booking_url": "https://arcscheduler.com/calendar.php",
@@ -24568,9 +24530,9 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Oct++4%2C+2026+10%3A00+am&item%5Bmbo_id%5D=740537&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Kids+Lyrical+%26+Tricks+%287-16yrs%29+%C2%A313+Ellen+Munro&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Oct++4%2C+2026+10%3A00+am&item%5Bmbo_id%5D=740537&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Kids+Lyrical+%26+Tricks+%2810-16yrs%29+%C2%A313+Ellen+Munro&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A fun and engaging lyrical dance class for kids, focusing on musicality, expression and building confidence. Open to all levels, this class is perfect for young dancers who want to develop their technique in a supportive and energetic environment. The class will also include optional tricks and acro-based skills, helping students improve strength, flexibility and coordination while keeping the class exciting and varied.",
+"description": "A fun and engaging lyrical dance class focusing on musicality, expression and building confidence. Open to all levels, this class is perfect for young dancers who want to develop their technique in a supportive and energetic environment. The class will also include optional tricks and acro-based skills, helping students improve strength, flexibility and coordination while keeping the class exciting and varied. Aimed at ages 10-16 years although younger intermediate/experienced gymnasts more than welcome to join.",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "Contemporary",
@@ -27386,7 +27348,7 @@
 },
 {
 "school": "The Manor LDN",
-"class_name": "Contemporary fusion",
+"class_name": "Contemporary Lyrical",
 "style_raw": "Contemporary / Lyrical",
 "level_raw": "Int/Adv",
 "date": "2026-10-04",
@@ -27410,7 +27372,7 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "Contemporary"
 ],
@@ -32163,43 +32125,6 @@
 },
 {
 "school": "The Manor LDN",
-"class_name": "HEELS",
-"style_raw": "Heels",
-"level_raw": "Int/Adv",
-"date": "2026-10-07",
-"start_time": "19:00",
-"end_time": "20:30",
-"duration_min": 90,
-"teacher": "Marlie Goddard",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 3",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This is an int/adv heels choreography class. This class will help you improve your heels technique, execution, and musicality. Expect a full-out combo that will make you feel powerful and sexy and put your stamina to the test! Marlie's industry credits include Snoop Dogg, Barbie, Lio Ibiza, Nike, and more.",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Marlie Goddard"
-]
-},
-{
-"school": "The Manor LDN",
 "class_name": "Heel’ography with Beyoncé Sunley",
 "style_raw": "Heels",
 "level_raw": "Int/Adv",
@@ -35614,7 +35539,7 @@
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
+"price": "£14",
 "price_note": "",
 "drop_in_or_course": "Event / pop-up",
 "booking_url": "https://www.themanorldn.com/timetable",
@@ -36831,7 +36756,7 @@
 },
 {
 "school": "The Manor LDN",
-"class_name": "Contemporary fusion",
+"class_name": "Contemporary Lyrical",
 "style_raw": "Contemporary / Lyrical",
 "level_raw": "Int/Adv",
 "date": "2026-10-11",
@@ -36855,7 +36780,7 @@
 "style_group": "Contemporary",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "Contemporary"
 ],
@@ -37140,7 +37065,7 @@
 "duration_min": 90,
 "teacher": "Kate Orrells",
 "teacher_instagram": "https://www.instagram.com/kateeorrells/",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 5",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
