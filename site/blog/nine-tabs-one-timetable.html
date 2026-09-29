@@ -225,7 +225,7 @@ pre .s{color:#F6C177}
 
 <blockquote class="side"><p>I did not want an app. I wanted one page that answers one question: what can I dance tonight, without the FOMO of a song I missed?</p></blockquote>
 
-<p><strong>I want to be honest about the ambition here, because it shapes every decision that follows. This was not a startup idea. It was a personal tool.</strong> No launch plan, no users to please, no one to explain a rough edge to. I was scratching my own itch on a Sunday, and the only test that mattered was whether I would open it on a Friday instead of those nine tabs.</p>
+<p><strong>This was not a startup idea. It was a personal tool.</strong> No launch plan, no users to please, no one to explain a rough edge to. I was scratching my own itch on a Sunday, and the only test that mattered was whether I would open it on a Friday instead of those nine tabs.</p>
 
 <p>Building for an audience of one is wonderfully clarifying. You cut every feature you would not personally use. You also, it turns out, make a few choices you later have to undo, and I will get to those.</p>
 
@@ -240,13 +240,11 @@ pre .s{color:#F6C177}
   <li>Chose the nine schools, because I dance at them and know which ones matter.</li>
   <li>Did the style and level mapping myself, by hand. 361 spellings into thirteen groups, 75 into eight. A machine would have guessed, and guessing wrong in public is how you lose a teacher&rsquo;s trust.</li>
   <li>Made the calls that needed a dancer, not an engineer. An ungraded K-pop class is not unknown difficulty, it is open to everyone, and it needed to be filed that way.</li>
-  <li>Caught the mistakes. A studio was listed with one room at &pound;1,400 a day; it actually has two from &pound;47.50 an hour. The data had come from a listings site instead of the studio&rsquo;s own page, and checking found the same fault in three more entries.</li>
+  <li>Caught the mistakes, including a rule of my own that quietly overwrote the stated level on 45 K-pop classes.</li>
   <li>Said no, repeatedly, to things that worked but were wrong.</li>
 </ul>
 
-<blockquote class="side"><p>The bottleneck was never the code. It was knowing what should exist, and noticing when what came back was not it.</p></blockquote>
-
-<p>So read the code in part three as something I specified, reviewed and argued with, not something I typed. That is a different skill, and I think it is the one worth writing about.</p>
+<p>So the code in part three is something I specified, reviewed and argued with, rather than something I typed.</p>
 
 <div class="part"><b>Part two</b><span>What I built</span></div>
 
@@ -278,8 +276,6 @@ pre .s{color:#F6C177}
 </div>
 
 <p>I sat with two options: hide the difference, or say it plainly. The <a href="/about">about page</a> now names which schools do which, and why.</p>
-
-<blockquote class="side"><p>An aggregator is only ever as deep as the platform underneath it. You can gather fourteen timetables onto one page. You cannot invent a link that does not exist.</p></blockquote>
 
 <h2>The design I liked, and the design that works</h2>
 
@@ -425,7 +421,7 @@ K-pop in London,2026-09-20,BAD,Maria,Instagram @kpopinlondonmin weekly schedule 
 
 <p>Jazz and jazz funk share a word and almost nothing else &mdash; different music, different training, different room. Merge them and you have quietly sent a beginner to the wrong class. Frame up, meanwhile, is not a style of its own sitting in a filter list; it is a way of dancing in heels, and a dancer looking for heels should find it there.</p>
 
-<p>Every one of those calls was a judgement, made by someone who has stood in those rooms. This is the part I would not hand to a tidy-minded stranger, however good their code is. A tool like this should be built by someone who dances, because the errors are invisible to everyone else.</p>
+<p>I made every one of those calls by hand, because I dance at these places. Someone who does not would have merged them, and the page would still have looked perfect.</p>
 
 <p>The names have the same shape of problem, one size smaller. A teacher whose name carries an accent gets written both ways across two schools: two filter entries, half the classes each, and the Instagram link on only one of them.</p>
 
@@ -470,19 +466,17 @@ _DENIED = re.compile(<span class="s">r"(?:not|isn't|is not|no)\s+(?:\w+\s+){0,3}
                      <span class="s">r"(?:suitable|recommended|for)\s+(?:\w+\s+){0,2}absolute"</span>, re.I)</pre>
 </figure>
 
-<p>This is the whole job in one regular expression. The page looked perfect either way. Only a person who had read those ten class descriptions would ever have known.</p>
+<p>The page looked fine either way. Only somebody who had read those ten class descriptions would have known.</p>
 
 <hr>
 
-<h2>What I would tell myself on that Sunday</h2>
+<h2>What the weekend actually cost</h2>
 
-<p>The code was the easy part, and I did not write it. Everything that mattered was judgement: what a label means, whose word to trust, and which of my confident opinions the data was about to take apart.</p>
+<p>An evening of building, and then weeks of checking. Every problem in this post ran without an error: the page was full, nothing crashed, and each one was wrong anyway. That is the ratio I did not expect going in.</p>
 
-<p>Every problem worth writing about here ran perfectly. The page was full, nothing errored, and the damage was invisible until somebody who dances sat down and looked at it properly. That is the argument for building your own tool: not that you can code, but that you can tell when the output is quietly wrong.</p>
+<p>Then I put it out, with no plan at all. One page of notes &mdash; what it is for, who it is for, what it refuses to be, how it should sound &mdash; and nothing else. No launch, no press list.</p>
 
-<p>And then I put it out, which took about as much preparation as this sentence suggests. One page of notes: what it is for, who it is for, what it refuses to be, and how it should sound. No launch, no press list, no plan for what to do if anyone actually turned up.</p>
-
-<blockquote><p>They turned up. That is the next piece.</p></blockquote>
+<p>People turned up anyway. Dancers, teachers, people who run schools, and a subscriber list where there had been nobody. That is the next piece.</p>
   </article>
 <div class="foot">
   <p class="nextup">Coming next: Putting it out: the messages, the first subscribers, and the marketing plan I wrote afterwards</p>
