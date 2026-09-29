@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-29T12:58:27",
+"generated_at": "2026-09-29T13:39:42",
 "classes": [
 {
 "school": "The Manor LDN",
@@ -37,155 +37,6 @@
 ],
 "teachers": [
 "Steph Martis"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Hip Hop",
-"style_raw": "Hip Hop",
-"level_raw": "Beg",
-"date": "2026-09-29",
-"start_time": "13:00",
-"end_time": "14:00",
-"duration_min": 60,
-"teacher": "Diezel Morar",
-"teacher_instagram": "https://www.instagram.com/diezelmorar/",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Sep+29%2C+2026++1%3A00+pm&item%5Bmbo_id%5D=744481&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Hip+Hop+%28Beg%2FInt%29+%C2%A313+Diezel&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Diezel's class will focus on creating a safe space to explore different foundation skills/ techniques within hip hop & work on your performance quality within choreography.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Diezel Morar"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Beginners Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beginner",
-"date": "2026-09-29",
-"start_time": "13:00",
-"end_time": "14:30",
-"duration_min": 90,
-"teacher": "Giovanna Lamboglia",
-"teacher_instagram": "https://www.instagram.com/gioh_lamboglia/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Sep+29%2C+2026++1%3A00+pm&item%5Bmbo_id%5D=93292&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Beginners+Ballet+-+Giovanna+Lamboglia+-+BEG+2++-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION This class is aimed at dancers with little experience in ballet, ballet improvers, and anyone who would like simple exercises to focus on the base and proper placement of the body. The class will give an insight",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Giovanna Lamboglia"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet",
-"style_raw": "Ballet",
-"level_raw": "Pro",
-"date": "2026-09-29",
-"start_time": "13:30",
-"end_time": "15:00",
-"duration_min": 90,
-"teacher": "David Kierce",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Sep+29%2C+2026++1%3A30+pm&item%5Bmbo_id%5D=715732&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+%28Pro%29+%C2%A313+DPK&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "",
-"cancelled": false,
-"level_group": "Pro",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Pro"
-],
-"teachers": [
-"David Kierce"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Theatre Jazz",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Adv/Pro",
-"date": "2026-09-29",
-"start_time": "13:30",
-"end_time": "15:00",
-"duration_min": 90,
-"teacher": "Alex Wright",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Sep+29%2C+2026++1%3A30+pm&item%5Bmbo_id%5D=704913&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Theatre+Jazz+%28Adv%2FPro%29+%C2%A313+Alex+Wright&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Join Alex for an inspiring and fulfilling, advanced-level Jazz class. Come and refine your craft, connect with fellow artists and reignite your passion for dance, all within a safe, collaborative and low pressure space. The class will fuse strong technique, musicality and dynamic choreography in a fast-paced, supportive environment. Each class will begin with an industry style warm up, technical corner combo followed by a contrasting routine. All of which will focus and challenge both technical skill and artistry in equal measure. Alex’s class is designed for professional and pre-professional ",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Musical Theatre",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Musical Theatre",
-"Jazz"
-],
-"level_groups": [
-"Adv/Pro"
-],
-"teachers": [
-"Alex Wright"
 ]
 },
 {
@@ -1571,41 +1422,6 @@
 "teachers": [
 "Zhané Samuels"
 ]
-},
-{
-"school": "Studio 68 London",
-"class_name": "WOMEN'S ONLY CLASS",
-"style_raw": "WOMEN'S ONLY CLASS",
-"level_raw": "Beginner Welcome",
-"date": "2026-09-29",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£10",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/160305/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A real community of women that dance because we love it!! Commercial styles and women power!. No judgement, no racism, no ego! Beginner's welcome!!!",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": []
 },
 {
 "school": "Pineapple Dance Studios",
@@ -27953,41 +27769,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "WOMEN'S ONLY CLASS",
-"style_raw": "WOMEN'S ONLY CLASS",
-"level_raw": "Beginner Welcome",
-"date": "2026-10-06",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£10",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/160305/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A real community of women that dance because we love it!! Commercial styles and women power!. No judgement, no racism, no ego! Beginner's welcome!!!",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": []
-},
-{
 "school": "MVMT (The Manor LDN)",
 "class_name": "Intermediate Commercial",
 "style_raw": "Commercial",
@@ -36890,41 +36671,6 @@
 "teachers": [
 "Dylan"
 ]
-},
-{
-"school": "Studio 68 London",
-"class_name": "WOMEN'S ONLY CLASS",
-"style_raw": "WOMEN'S ONLY CLASS",
-"level_raw": "Beginner Welcome",
-"date": "2026-10-13",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£10",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/160305/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A real community of women that dance because we love it!! Commercial styles and women power!. No judgement, no racism, no ego! Beginner's welcome!!!",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": []
 },
 {
 "school": "ARC Dance Studio",
