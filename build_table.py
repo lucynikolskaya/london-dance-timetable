@@ -28,7 +28,7 @@ def run():
     # if a school's site is down at scrape time, keep its rows from the previous successful run
     previous = json.load(open("data/classes.json"))["classes"] if os.path.exists("data/classes.json") else []
     SCHOOL_KEYS = {"Pineapple": ["Pineapple Dance Studios"], "Danceworks": ["Danceworks"], "The Manor / MVMT": ["The Manor LDN", "MVMT (The Manor LDN)"],
-                   "Base": ["Base Dance Studios"], "Bookwhen schools": ["XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "Lumix (LUM3X)", "Ventures Studio"],
+                   "Base": ["Base Dance Studios"], "Bookwhen schools": ["XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "LUM3X", "Ventures Studio"],
                    "ARC": ["ARC Dance Studio"],
                    "Studio 68": ["Studio 68 London"],
                    "Playground": ["Playground London"]}
@@ -99,7 +99,7 @@ def run():
     grouping.apply(all_rows)
     # unified school order used whenever classes share a date and start time
     SCHOOL_ORDER = ["Pineapple Dance Studios", "Danceworks", "The Manor LDN", "MVMT (The Manor LDN)", "Base Dance Studios",
-                    "XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "Lumix (LUM3X)"]
+                    "XY Studio", "Studio 808", "K-pop in London", "DGC Dance", "LUM3X"]
     rank = {s: i for i, s in enumerate(SCHOOL_ORDER)}
     all_rows.sort(key=lambda r: (r.date, r.start_time, rank.get(r.school, 99), r.class_name))
     os.makedirs("data", exist_ok=True)

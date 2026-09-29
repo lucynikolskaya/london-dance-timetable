@@ -29,7 +29,7 @@ SKIP_STYLES = {"Other", "World & Other", "Not dance"}
 # already shows in its filter.
 SHORT = {"Pineapple Dance Studios": "Pineapple", "The Manor LDN": "The Manor",
          "MVMT (The Manor LDN)": "MVMT", "Base Dance Studios": "Base",
-         "Lumix (LUM3X)": "Lumix", "DGC Dance": "DGC",
+         "DGC Dance": "DGC",
          "Ventures Studio": "Ventures", "ARC Dance Studio": "ARC",
          "Studio 68 London": "Studio 68", "Playground London": "Playground"}
 

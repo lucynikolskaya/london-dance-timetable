@@ -46,7 +46,7 @@ for r in rows:
     m = meta.setdefault(r["school"], {"venues": set(), "src": r["source_url"], "first": r["date"], "last": r["date"], "styles": set()})
     m["venues"].add(r["venue"].split(" – ")[0]); m["last"] = max(m["last"], r["date"]); m["first"] = min(m["first"], r["date"]); m["styles"].add(r["style_raw"])
 platform = {"Pineapple Dance Studios":"Mindbody widget","Danceworks":"Mindbody widget","The Manor LDN":"Lemonbar API","MVMT (The Manor LDN)":"Lemonbar API",
-            "Base Dance Studios":"bsport API","XY Studio":"Bookwhen","Studio 808":"Bookwhen","K-pop in London":"Bookwhen","DGC Dance":"Bookwhen","Lumix (LUM3X)":"Bookwhen"}
+            "Base Dance Studios":"bsport API","XY Studio":"Bookwhen","Studio 808":"Bookwhen","K-pop in London":"Bookwhen","DGC Dance":"Bookwhen","LUM3X":"Bookwhen"}
 s2.append(["School","Booking platform (data source)","Venues seen","Classes in table","First date","Last date","Distinct style labels","Source page"])
 for i in range(1, 9):
     c = s2.cell(row=1, column=i); c.fill = hdr_fill; c.font = hdr_font

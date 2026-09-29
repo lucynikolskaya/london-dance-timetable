@@ -1,155 +1,6 @@
 {
-"generated_at": "2026-09-29T11:35:49",
+"generated_at": "2026-09-29T12:41:07",
 "classes": [
-{
-"school": "The Manor LDN",
-"class_name": "Musical Theatre Jazz",
-"style_raw": "Jazz",
-"level_raw": "Adv/Pro",
-"date": "2026-09-29",
-"start_time": "11:00",
-"end_time": "12:30",
-"duration_min": 90,
-"teacher": "Laura Hills",
-"teacher_instagram": "https://www.instagram.com/__laurahills/",
-"venue": "The Manor LDN – Studio 5",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Laura’s Jazz class is aimed at professional level dancers, or those currently in training. Join Laura to brush up on style, musicality and technique in a relaxed and friendly setting. Laura has created a space to explore Musical Theatre jazz styles throughout the ages, in order for artists to encourage their potential, expression and joy of dance.",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Musical Theatre",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Musical Theatre",
-"Jazz"
-],
-"level_groups": [
-"Adv/Pro"
-],
-"teachers": [
-"Laura Hills"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-09-29",
-"start_time": "12:00",
-"end_time": "13:30",
-"duration_min": 90,
-"teacher": "Anna Du Boisson",
-"teacher_instagram": "https://www.instagram.com/ballet_with_anna_duboisson/",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Sep+29%2C+2026+12%3A00+pm&item%5Bmbo_id%5D=714000&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Classical+Ballet+%28Gen%29+%C2%A313+Anna&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A basic knowledge of ballet is required and a love of dance. The focus of the class is on achieving a sound technique based on musicality. Any age from 12 up is most welcome. Dance with me in the studio or on Zoom with live music by John Sweeny and Nicki Williamson",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anna Du Boisson"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Jazz",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Pro",
-"date": "2026-09-29",
-"start_time": "12:00",
-"end_time": "13:30",
-"duration_min": 90,
-"teacher": "Carolyn Rupp",
-"teacher_instagram": "https://www.instagram.com/carolyn.rupp/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Sep+29%2C+2026+12%3A00+pm&item%5Bmbo_id%5D=729976&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Jazz+%28Pro%29+%C2%A313+Carolyn+Rupp&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Carolyn’s classes are a space for dancers who are keen to play with new ways of moving and make choices that can grow your confidence in being authentically you! The goal of each class is to be curious and to always have fun! Each week Carolyn will take you through a condensed full body warm up and then will focus on learning a piece of choreography designed to encourage dancers to take risks and embody the music.",
-"cancelled": false,
-"level_group": "Pro",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"Pro"
-],
-"teachers": [
-"Carolyn Rupp"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "Circuit",
-"style_raw": "Circuit",
-"level_raw": "All Level",
-"date": "2026-09-29",
-"start_time": "12:05",
-"end_time": "12:35",
-"duration_min": 30,
-"teacher": "Anthony",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166471/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A work through series of stations combining strength and cardio movements. Full body conditioning that keeps you moving and your mind engaged. Station-to-station strength and cardio. Total body conditioning. Led by qualified instructor Anthony. Follow on socials @antz_pt190.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anthony"
-]
-},
 {
 "school": "The Manor LDN",
 "class_name": "Stage Choreography",
@@ -187,41 +38,6 @@
 "teachers": [
 "Steph Martis"
 ]
-},
-{
-"school": "Studio 68 London",
-"class_name": "HIIT",
-"style_raw": "HIIT",
-"level_raw": "All Level",
-"date": "2026-09-29",
-"start_time": "12:40",
-"end_time": "13:10",
-"duration_min": 30,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166472/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-intensity intervals that push your limits and keep your heart rate elevated. Short bursts, full recovery, repeat. Max calorie burn, minimum time. Max effort. Short intervals. Full body results. Led by qualified instructor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
 },
 {
 "school": "Pineapple Dance Studios",
@@ -3135,7 +2951,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "LISA 'SaWaDiKa' - Sophia Choreography",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -3157,12 +2973,13 @@
 "description": "This class contains original choreography. | This class will be part of LUM3X SPOTLIGHT#6: Winter Frost on Sat 5 December! | Terms and Conditions: | We do not offer any refunds or ticket transfers. LUM3X Studio reserves the right to cancel or reschedule classes if necessary, in which case a refund or credit will be provided. | You confirm you are at least 16 years old, and fit to participate. If you have medical conditions, consult a doctor before attending and inform the instructor if necessary. | LUM3X Studio, its instructors, and affiliates are not liable for any injuries, accidents, or los",
 "cancelled": false,
 "level_group": "All Level",
-"style_group": "K-Pop",
+"style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
-"K-Pop"
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
 ],
 "level_groups": [
 "All Level"
@@ -4563,7 +4380,7 @@
 "duration_min": 90,
 "teacher": "Jemima Gillespie",
 "teacher_instagram": "https://www.instagram.com/jemimagillespie_/",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 5",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -6009,7 +5826,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "LE SSERAFIM - 'Easy'",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -6034,7 +5851,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -7579,7 +7396,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "LE SSERAFIM - 'Eve, Psyche & The Bluebeard’s Wife'",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -7604,7 +7421,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -11160,7 +10977,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "KAI - ‘Rover'",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -11185,7 +11002,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -20407,41 +20224,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Step Aerobics",
-"style_raw": "Step Aerobics",
-"level_raw": "All Level",
-"date": "2026-10-04",
-"start_time": "12:05",
-"end_time": "12:35",
-"duration_min": 30,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166469/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A choreographed cardio on the step. Improves coordination, burns calories, and genuinely gets the room going. High energy, low impact on joints. Classic cardio with modern energy. Coordination, rhythm, burn. Led by qualified instructor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
-},
-{
 "school": "Pineapple Dance Studios",
 "class_name": "Commercial",
 "style_raw": "Street Dance/Commercial",
@@ -23690,41 +23472,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "HIIT",
-"style_raw": "HIIT",
-"level_raw": "All Level",
-"date": "2026-10-05",
-"start_time": "12:40",
-"end_time": "13:10",
-"duration_min": 30,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166470/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-intensity intervals that push your limits and keep your heart rate elevated. Short bursts, full recovery, repeat. Max calorie burn, minimum time. Max effort. Short intervals. Full body results. Led by qualified instructor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
-},
-{
 "school": "Danceworks",
 "class_name": "Classical Ballet",
 "style_raw": "Ballet",
@@ -26710,7 +26457,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "Find Your Fundamentals: Training Course",
 "style_raw": "K-Pop",
 "level_raw": "Beg/Int",
@@ -26735,7 +26482,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -27646,43 +27393,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Circuit",
-"style_raw": "Circuit",
-"level_raw": "All Level",
-"date": "2026-10-06",
-"start_time": "12:05",
-"end_time": "12:35",
-"duration_min": 30,
-"teacher": "Anthony",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166471/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A work through series of stations combining strength and cardio movements. Full body conditioning that keeps you moving and your mind engaged. Station-to-station strength and cardio. Total body conditioning. Led by qualified instructor Anthony. Follow on socials @antz_pt190.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anthony"
-]
-},
-{
 "school": "The Manor LDN",
 "class_name": "Stage Choreography",
 "style_raw": "Jazz",
@@ -27719,41 +27429,6 @@
 "teachers": [
 "Steph Martis"
 ]
-},
-{
-"school": "Studio 68 London",
-"class_name": "HIIT",
-"style_raw": "HIIT",
-"level_raw": "All Level",
-"date": "2026-10-06",
-"start_time": "12:40",
-"end_time": "13:10",
-"duration_min": 30,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166472/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-intensity intervals that push your limits and keep your heart rate elevated. Short bursts, full recovery, repeat. Max calorie burn, minimum time. Max effort. Short intervals. Full body results. Led by qualified instructor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
 },
 {
 "school": "The Manor LDN",
@@ -28875,7 +28550,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "NAYEON 'MEEEEEE'",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -28900,7 +28575,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -29959,7 +29634,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "LISA - 'MONEY'",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -29984,7 +29659,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -30669,7 +30344,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "LISA 'SaWaDiKa' - Grace Choreography",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -30691,12 +30366,13 @@
 "description": "This class will contain original choreography! | Terms and Conditions: | We do not offer any refunds or ticket transfers. LUM3X Studio reserves the right to cancel or reschedule classes if necessary, in which case a refund or credit will be provided. | You confirm you are at least 16 years old, and fit to participate. If you have medical conditions, consult a doctor before attending and inform the instructor if necessary. | LUM3X Studio, its instructors, and affiliates are not liable for any injuries, accidents, or lost/stolen property occurring during or around the class. | By booking a class",
 "cancelled": false,
 "level_group": "All Level",
-"style_group": "K-Pop",
+"style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
-"K-Pop"
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
 ],
 "level_groups": [
 "All Level"
@@ -32164,7 +31840,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "ENHYPEN - 'No Doubt'",
 "style_raw": "K-Pop",
 "level_raw": "Intermediate",
@@ -32189,7 +31865,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -34702,41 +34378,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Step Aerobics",
-"style_raw": "Step Aerobics",
-"level_raw": "All Level",
-"date": "2026-10-11",
-"start_time": "12:05",
-"end_time": "12:35",
-"duration_min": 30,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166469/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A choreographed cardio on the step. Improves coordination, burns calories, and genuinely gets the room going. High energy, low impact on joints. Classic cardio with modern energy. Coordination, rhythm, burn. Led by qualified instructor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
-},
-{
 "school": "MVMT (The Manor LDN)",
 "class_name": "Intermediate Heels",
 "style_raw": "Heels",
@@ -35675,41 +35316,6 @@
 "teachers": [
 "Hanz & Laystaa"
 ]
-},
-{
-"school": "Studio 68 London",
-"class_name": "HIIT",
-"style_raw": "HIIT",
-"level_raw": "All Level",
-"date": "2026-10-12",
-"start_time": "12:40",
-"end_time": "13:10",
-"duration_min": 30,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166470/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-intensity intervals that push your limits and keep your heart rate elevated. Short bursts, full recovery, repeat. Max calorie burn, minimum time. Max effort. Short intervals. Full body results. Led by qualified instructor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
 },
 {
 "school": "The Manor LDN",
@@ -36800,7 +36406,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "EXO - ‘Growl'",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -36825,7 +36431,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],
@@ -37135,78 +36741,6 @@
 "teachers": [
 "Jocelyn"
 ]
-},
-{
-"school": "Studio 68 London",
-"class_name": "Circuit",
-"style_raw": "Circuit",
-"level_raw": "All Level",
-"date": "2026-10-13",
-"start_time": "12:05",
-"end_time": "12:35",
-"duration_min": 30,
-"teacher": "Anthony",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166471/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A work through series of stations combining strength and cardio movements. Full body conditioning that keeps you moving and your mind engaged. Station-to-station strength and cardio. Total body conditioning. Led by qualified instructor Anthony. Follow on socials @antz_pt190.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anthony"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "HIIT",
-"style_raw": "HIIT",
-"level_raw": "All Level",
-"date": "2026-10-13",
-"start_time": "12:40",
-"end_time": "13:10",
-"duration_min": 30,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166472/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-intensity intervals that push your limits and keep your heart rate elevated. Short bursts, full recovery, repeat. Max calorie burn, minimum time. Max effort. Short intervals. Full body results. Led by qualified instructor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
 },
 {
 "school": "Base Dance Studios",
@@ -37656,7 +37190,7 @@
 ]
 },
 {
-"school": "Lumix (LUM3X)",
+"school": "LUM3X",
 "class_name": "G-DRAGON - 'HOME SWEET HOME'",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
@@ -37681,7 +37215,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop"
 ],

@@ -185,7 +185,7 @@ SCHOOLS = {
     "studio808": ("Studio 808", rule_808),
     "kpopinlondonmin": ("K-pop in London", rule_kpopinlondon),
     "dgcdance": ("DGC Dance", rule_dgc),
-    "lum3x": ("Lumix (LUM3X)", rule_lumix),
+    "lum3x": ("LUM3X", rule_lumix),
     "ventures-studio": ("Ventures Studio", rule_ventures),
 }
 # (query param, heading text that precedes the teacher buttons, text that ends the block)
