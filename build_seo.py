@@ -219,7 +219,7 @@ def blog_pages():
     if not stamp.exists():
         return []
     posts = json.loads(stamp.read_text(encoding="utf-8"))
-    return [("/blog", "0.6", "weekly")] + [(p["url"], "0.7", "monthly") for p in posts]
+    return [("/blog/", "0.6", "weekly")] + [(p["url"], "0.7", "monthly") for p in posts]
 
 
 def sitemap(extra=()):

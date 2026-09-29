@@ -29,7 +29,7 @@ def tabs(current):
     items = [("/timetable", "All classes timetable", "Classes", ""),
              ("/groups", "Find your dance group", "Groups", ""),
              ("/studios", "Studios for rent", "Studios", ""),
-             ("/blog", "Build diary", "Diary", "blog"),
+             ("/blog/", "Build diary", "Diary", "blog"),
              ("/about", "About", "About", "about")]
     out = []
     for href, full, short, key in items:
@@ -267,7 +267,7 @@ def ld_post(p, url):
                       "url": SITE},
         "mainEntityOfPage": url, "url": url,
         "isPartOf": {"@type": "Blog", "name": "London Dance Timetable build diary",
-                     "url": f"{SITE}/blog"},
+                     "url": f"{SITE}/blog/"},
     }, ensure_ascii=False, separators=(",", ":")) + "</script>")
 
 
@@ -297,7 +297,7 @@ def post_page(p, nxt, coming):
   <div class="kicker">{" ".join(kick)}</div>
   <h1>{_e(p["title"])}</h1>
   {f'<p class="standfirst">{p["standfirst"]}</p>' if p.get("standfirst") else ""}
-  <a class="backlink" href="/blog">&larr; All posts</a>
+  <a class="backlink" href="/blog/">&larr; All posts</a>
 </div></section>
 
 <main class="wrap">
@@ -309,7 +309,7 @@ def post_page(p, nxt, coming):
 
 
 def index_page(posts, coming):
-    url = f"{SITE}/blog"
+    url = f"{SITE}/blog/"
     cards = []
     for p in reversed(posts):                      # newest first
         cards.append(
