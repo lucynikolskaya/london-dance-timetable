@@ -18,7 +18,7 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
 
 <p>Four years of that. In a city with this much dance in it.</p>
 
-<blockquote><p>I did not want an app. I wanted one page that answers one question: what can I dance tonight, without the FOMO of a song I missed?</p></blockquote>
+<blockquote class="side"><p>I did not want an app. I wanted one page that answers one question: what can I dance tonight, without the FOMO of a song I missed?</p></blockquote>
 
 <p><strong>I want to be honest about the ambition here, because it shapes every decision that follows. This was not a startup idea. It was a personal tool.</strong> No launch plan, no users to please, no one to explain a rough edge to. I was scratching my own itch on a Sunday, and the only test that mattered was whether I would open it on a Friday instead of those nine tabs.</p>
 
@@ -39,19 +39,19 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
   <li>Said no, repeatedly, to things that worked but were wrong.</li>
 </ul>
 
-<blockquote><p>The bottleneck was never the code. It was knowing what should exist, and noticing when what came back was not it.</p></blockquote>
+<blockquote class="side"><p>The bottleneck was never the code. It was knowing what should exist, and noticing when what came back was not it.</p></blockquote>
 
 <p>So read the code in part three as something I specified, reviewed and argued with, not something I typed. That is a different skill, and I think it is the one worth writing about.</p>
 
 <div class="part"><b>Part two</b><span>What I built</span></div>
 
-<p class="cta"><a href="/">dancetimetable.com</a><span>Live now. Free, no account, no app.</span></p>
+<p class="cta side"><a href="/">dancetimetable.com</a><span>Live now. Free, no account, no app.</span></p>
 
 <p>One page. Pick a day, and every class runs down it in time order, whichever school it belongs to. Filter by style, level, start time, teacher, nearest station, or how long it takes you to get there.</p>
 
 <p>It opened with the nine schools I dance at. It is now on <strong>fourteen</strong>, and every one of the five was added because somebody asked me to add it &mdash; which is roughly when a personal tool stops being one.</p>
 
-<div class="figs">
+<div class="figs side">
   <div><b>~700</b><span>classes a week</span></div>
   <div><b>14</b><span>London schools</span></div>
   <div><b>420</b><span>teachers named</span></div>
@@ -66,7 +66,7 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
 
 <p>The other four sit on platforms with no public address for a single class. Nothing to guess, nothing hiding in the page. For those, Book opens the school&rsquo;s own timetable and you find it there.</p>
 
-<div class="figs">
+<div class="figs side">
   <div><b>633</b><span>classes open the exact class</span></div>
   <div><b>363</b><span>land on the school&rsquo;s timetable</span></div>
   <div><b>10 of 14</b><span>schools deep-link</span></div>
@@ -74,7 +74,7 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
 
 <p>I sat with two options: hide the difference, or say it plainly. The <a href="/about">about page</a> now names which schools do which, and why.</p>
 
-<blockquote><p>An aggregator is only ever as deep as the platform underneath it. You can gather fourteen timetables onto one page. You cannot invent a link that does not exist.</p></blockquote>
+<blockquote class="side"><p>An aggregator is only ever as deep as the platform underneath it. You can gather fourteen timetables onto one page. You cannot invent a link that does not exist.</p></blockquote>
 
 <h2>The design I liked, and the design that works</h2>
 
@@ -132,11 +132,16 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
 <span class="step">Step 1</span>
 <h2>Four booking systems wearing nine costumes</h2>
 
+<figure class="side diagram">
+  <figcaption>What the fourteen schools actually run on</figcaption>
+  <svg viewBox="0 0 420 282" role="img" aria-label="Fourteen London dance schools sit on six booking feeds: Mindbody three schools, Bookwhen six, Lemonbar two, bsport one, Omnify one, and one studio on its own calendar. All six are read into a single table of about 700 classes a week."><text x="16" y="26" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1.3" fill="#6C6A5E">FOURTEEN SCHOOLS, SIX FEEDS</text><text x="16" y="56" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing=".6" fill="#14140F">MINDBODY</text><circle cx="170" cy="52" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="187" cy="52" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="204" cy="52" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><text x="404" y="56" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" fill="#6C6A5E">3</text><text x="16" y="81" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing=".6" fill="#14140F">BOOKWHEN</text><circle cx="170" cy="77" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="187" cy="77" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="204" cy="77" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="221" cy="77" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="238" cy="77" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="255" cy="77" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><text x="404" y="81" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" fill="#6C6A5E">6</text><text x="16" y="106" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing=".6" fill="#14140F">LEMONBAR</text><circle cx="170" cy="102" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><circle cx="187" cy="102" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><text x="404" y="106" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" fill="#6C6A5E">2</text><text x="16" y="131" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing=".6" fill="#14140F">BSPORT</text><circle cx="170" cy="127" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><text x="404" y="131" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" fill="#6C6A5E">1</text><text x="16" y="156" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing=".6" fill="#14140F">OMNIFY</text><circle cx="170" cy="152" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><text x="404" y="156" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" fill="#6C6A5E">1</text><text x="16" y="181" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" letter-spacing=".6" fill="#14140F">OWN CALENDAR</text><circle cx="170" cy="177" r="5.5" fill="#C8F24E" stroke="#14140F" stroke-width="1"/><text x="404" y="181" text-anchor="end" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11" fill="#6C6A5E">1</text><path d="M16 206 H404" stroke="#DED9C7" stroke-width="1"/><path d="M210 206 v14" stroke="#14140F" stroke-width="1.5"/><path d="M205 215 l5 6 5-6" fill="none" stroke="#14140F" stroke-width="1.5"/><rect x="16" y="228" width="388" height="38" rx="8" fill="#14140F"/><text x="210" y="252" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="11.5" letter-spacing=".8" fill="#C8F24E">ONE TABLE &#183; ~700 CLASSES A WEEK</text></svg>
+</figure>
+
 <p>The first surprise was good news. Almost nobody builds their own booking system. Behind nine very different websites sat four platforms, each with a data feed if you looked at what the page itself was fetching.</p>
 
 <p>Pineapple and Danceworks are Mindbody. The Manor runs on Lemonbar, Base on bsport. The five smaller schools all use Bookwhen. Four scrapers, not nine, in plain Python.</p>
 
-<figure>
+<figure class="side">
   <figcaption>scrapers/ &mdash; the whole import list</figcaption>
 <pre><span class="k">import</span> csv
 <span class="k">import</span> json
@@ -149,6 +154,11 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
 
 <span class="step">Step 2</span>
 <h2>361 ways to say what kind of dance this is</h2>
+
+<figure class="side diagram">
+  <figcaption>One group, six ways of spelling it</figcaption>
+  <svg viewBox="0 0 420 216" role="img" aria-label="Six different spellings of the same style — HEELS, Heels, heelography, HeelsUp, Heels Choreo, HEELS TECH — collapse into one group called Heels. 361 spellings become 13 style groups, and 75 become 8 levels."><rect x="12" y="16" width="396" height="74" rx="9" fill="none" stroke="#DED9C7" stroke-width="1.5" stroke-dasharray="5 4"/><text x="30" y="40" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">HEELS</text><text x="130" y="40" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">Heels</text><text x="214" y="40" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">heel&#8217;ography</text><text x="60" y="68" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">HeelsUp</text><text x="150" y="68" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">Heels Choreo</text><text x="280" y="68" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">HEELS TECH</text><path d="M210 96 v18" stroke="#14140F" stroke-width="1.5"/><path d="M205 108 l5 6 5-6" fill="none" stroke="#14140F" stroke-width="1.5"/><rect x="140" y="124" width="140" height="36" rx="18" fill="#C8F24E" stroke="#14140F" stroke-width="1.5"/><text x="210" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="13" letter-spacing=".6" fill="#14140F">HEELS</text><text x="210" y="185" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#6C6A5E">361 SPELLINGS &#8594; 13 STYLE GROUPS</text><text x="210" y="203" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#6C6A5E">75 &#8594; 8 LEVELS</text></svg>
+</figure>
 
 <p>Every style label the schools use, collected: <strong>361 distinct spellings</strong>. Heels, HEELS, Heel&rsquo;ography, HeelsUp. Levels were worse, 75 spellings for eight rungs on a ladder.</p>
 
