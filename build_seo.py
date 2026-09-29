@@ -215,7 +215,8 @@ Sitemap: {SITE}/sitemap.xml
 
 def sitemap(extra=()):
     today = datetime.date.today().isoformat()
-    entries = list(PAGES) + [(p["url"], "0.6", "daily") for p in extra]
+    # only the pages that exist as files belong in the sitemap
+    entries = list(PAGES) + [(p["url"], "0.6", "daily") for p in extra if p.get("page")]
     body = "\n".join(
         f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod>"
         f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>"
@@ -253,10 +254,12 @@ def run(dicts, n_schools, venues=None):
         facets = build_facets.build(dicts, venues)
         s = idx.read_text(encoding="utf-8")
         idx.write_text(_between(s, "LINKS", "\n" + links_block(facets) + "\n"), encoding="utf-8")
-    built = f"{len(facets)} landing pages {'rebuilt' if rebuild else 'left as they are'}"
+    pages = [p for p in facets if p.get("page")]
+    built = (f"{len(pages)} landing pages {'rebuilt' if rebuild else 'left as they are'}, "
+             f"{len(facets) - len(pages)} more slices linked")
 
     (site / "sitemap.xml").write_text(sitemap(facets), encoding="utf-8")
 
     print(f"seo: {len(ssr_rows)} classes written into index.html, "
           f"{len(ld_rows)} as schema.org Events, {built}, "
-          f"sitemap has {len(PAGES) + len(facets)} urls")
+          f"sitemap has {len(PAGES) + len(pages)} urls")

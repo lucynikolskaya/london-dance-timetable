@@ -1083,7 +1083,7 @@ async function boot(){
   }
   $("#kids").checked=showKids;
   const gen=new Date(DATA.generated_at);
-  const schools=new Set(DATA.classes.map(r=>r.school.replace("MVMT (The Manor LDN)","The Manor LDN"))).size;   // MVMT is The Manor's beginner brand, not a separate school
+  const schools=new Set(DATA.classes.map(r=>r.school)).size;   // as many as the School filter lists, MVMT counted separately because it is listed separately
   $("#meta").textContent=`${DATA.classes.length} classes \u00b7 ${schools} schools \u00b7 updated ${gen.toLocaleDateString("en-GB",{day:"numeric",month:"short"})} ${gen.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"})}`;
   $("#foot").innerHTML=`
     <div class="footbar">
@@ -1227,7 +1227,7 @@ function assistantBoot(){
   const viewerState=()=>{ const parts=[]; for(const f of FACETS){ if(sel[f].size) parts.push(FACET_LABEL[f]+" filter = "+[...sel[f]].map(v=>f==="school"?(SCHOOL_SHORT[v]||v):v).join(", ")); }
     if(travel.times) parts.push(`travel-time filter = within ${travel.minutes} min of ${travel.postcode.toUpperCase()} (venues outside it are hidden unless you highlight them; if a class you recommend is outside, say so)`);
     parts.push("selected day = "+fmtDay(selectedDate)); return parts.join("; "); };
-  const RULES=()=>`You are Dance Buddy, the friendly class-finding assistant on the London Dance Timetable, a page listing drop-in dance classes from 13 London schools. Today is ${fmtDay(today)} (${today}).
+  const RULES=()=>`You are Dance Buddy, the friendly class-finding assistant on the London Dance Timetable, a page listing drop-in dance classes from 14 London schools. Today is ${fmtDay(today)} (${today}).
 Calendar rules (UK): weeks run Monday to Sunday. "This week" = ${fmtDay(thisMon)} to ${fmtDay(thisSun)} (${thisMon} to ${thisSun}). "Next week" = ${fmtDay(nextMon)} to ${fmtDay(nextSun)} (${nextMon} to ${nextSun}). "This weekend" = the coming Saturday and Sunday. When asked about a week, search the whole range with date_from and date_to and list every matching class in it, in date order.
 Coverage: the timetable runs until ${fmtDay(lastListed)}. Pineapple and Danceworks publish only 7 days ahead, other schools 2 to 3 weeks; a class missing beyond a school's horizon is "not published yet", not "not happening" - say so.
 Available style groups: ${options().style_groups.join(", ")}. Level groups from easiest to hardest: ${LEVEL_ORDER.join(", ")}. Schools: ${options().schools.join(", ")}. Days with classes: ${options().days.join("; ")}.

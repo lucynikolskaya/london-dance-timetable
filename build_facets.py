@@ -205,9 +205,16 @@ def build(rows, venues=None):
     urls = []
     for kind, buckets in groups.items():
         for name, rs in buckets.items():
-            if len(rs) < MIN_CLASSES:
-                continue
             sl = slug(SHORT.get(name, name)) if kind == "school" else slug(name)
+            label = SHORT.get(name, name) if kind == "school" else name
+            # Every slice gets a link, because a list of schools missing four of
+            # them looks broken. Only the substantial ones get a page of their
+            # own and a place in the sitemap; the rest are the timetable with
+            # that filter on, which the worker serves from the same address.
+            if len(rs) < MIN_CLASSES:
+                urls.append({"url": f"/{kind}/{sl}", "label": label,
+                             "kind": kind, "page": False})
+                continue
             path = f"{kind}/{sl}.html"
             url = f"{SITE}/{kind}/{sl}"
             schools = len({r["school"] for r in rs})
@@ -235,8 +242,15 @@ def build(rows, venues=None):
             u = _page(template, path=path, title=title, desc=desc,
                       facet=FACET_OF[kind], value=name,
                       ssr=_ssr(rs, heading), ld=_ld(rs, heading, url))
-            label = SHORT.get(name, name) if kind == "school" else name
-            urls.append({"url": u, "label": label, "kind": kind})
+            urls.append({"url": u, "label": label, "kind": kind, "page": True})
+
+    # A slice that has dropped below the threshold since the last build still
+    # has its page on disk, out of the sitemap and slowly going stale.
+    keep = {p["url"] for p in urls if p.get("page")}
+    for kind in FACET_OF:
+        for old_page in pathlib.Path("site", kind).glob("*.html"):
+            if f"/{kind}/{old_page.stem}" not in keep:
+                old_page.unlink()
 
     urls.sort(key=lambda p: p["url"])
     STAMP.write_text(json.dumps({"date": now.date().isoformat(), "pages": urls},
@@ -265,11 +279,11 @@ def existing():
     the sitemap while the files sat on disk.
     """
     known = {p["url"]: p for p in _stamp().get("pages", [])}
-    out = []
+    out = [p for p in known.values() if not p.get("page")]   # the linked-only ones
     for kind in FACET_OF:
         for p in sorted(pathlib.Path("site", kind).glob("*.html")):
             u = f"/{kind}/{p.stem}"
-            out.append(known.get(u) or {"url": u, "kind": kind,
+            out.append(known.get(u) or {"url": u, "kind": kind, "page": True,
                                         "label": p.stem.replace("-", " ").title()})
     out.sort(key=lambda p: p["url"])
     return out
