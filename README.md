@@ -27,6 +27,12 @@ python3 -m http.server 8765 -d site   # then open http://localhost:8765
 ```
 `compute_travel.py` rebuilds `site/travel.json` (slow; only needed when venues change).
 
+## Build diary
+`blog/*.html` holds one source file per post: a `<!--meta -->` block, then the article's
+HTML. `python3 build_blog.py` wraps each one in the site's chrome and writes
+`site/blog/`, plus `posts.json`, which `build_seo.py` reads so the posts reach the sitemap.
+Run it after editing a post; nothing else rebuilds it.
+
 ## Cover-group board
 `site/groups.html` lets anyone post a song they want to learn and film, and anyone else join.
 Contact happens on Instagram, so no accounts and no email addresses are stored.

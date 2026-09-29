@@ -213,10 +213,20 @@ Sitemap: {SITE}/sitemap.xml
 """
 
 
+def blog_pages():
+    """The diary posts, as build_blog.py last wrote them."""
+    stamp = pathlib.Path("site/blog/posts.json")
+    if not stamp.exists():
+        return []
+    posts = json.loads(stamp.read_text(encoding="utf-8"))
+    return [("/blog", "0.6", "weekly")] + [(p["url"], "0.7", "monthly") for p in posts]
+
+
 def sitemap(extra=()):
     today = datetime.date.today().isoformat()
     # only the pages that exist as files belong in the sitemap
-    entries = list(PAGES) + [(p["url"], "0.6", "daily") for p in extra if p.get("page")]
+    entries = (list(PAGES) + blog_pages()
+               + [(p["url"], "0.6", "daily") for p in extra if p.get("page")])
     body = "\n".join(
         f"  <url><loc>{SITE}{p}</loc><lastmod>{today}</lastmod>"
         f"<changefreq>{freq}</changefreq><priority>{pri}</priority></url>"
