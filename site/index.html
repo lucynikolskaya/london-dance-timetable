@@ -115,7 +115,8 @@ button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{ou
 /* ---- filters: a label and a control, like the mockup ---- */
 .filters{display:flex;flex-wrap:wrap;gap:8px;padding-block:4px 12px;align-items:center;
   max-height:260px;transition:max-height .22s ease,opacity .18s ease,padding .22s ease}
-.filters.folded{max-height:0;opacity:0;padding-block:0;overflow:hidden;pointer-events:none}
+.filters.folded,.findrow.folded{max-height:0;opacity:0;margin:0;padding-block:0;overflow:hidden;pointer-events:none}
+.findrow,.filters{transition:max-height .18s ease,opacity .18s ease,margin .18s ease}
 .chip{display:inline-flex;align-items:center;gap:6px;background:var(--chip);border-radius:999px;padding:8px 13px;font-size:13px;font-weight:500;line-height:1;border:1px solid transparent}
 .chip:hover{border-color:var(--line-strong)}
 .chip[aria-expanded="true"],.chip.on{background:var(--chip-on);color:var(--chip-on-ink)}
@@ -1237,7 +1238,7 @@ function renderAll(){ renderDays(); renderChips(); renderPanel(); renderList();
 document.querySelectorAll(".chip[data-facet]").forEach(ch=>ch.addEventListener("click",e=>{
   const f=ch.dataset.facet;
   if(e.target.closest(".x")){ clearFacet(f); return; }
-  openFacet=openFacet===f?null:f; $("#filters").classList.remove("folded"); renderChips(); renderPanel();
+  openFacet=openFacet===f?null:f; document.querySelectorAll(".findrow,#filters").forEach(r=>r.classList.remove("folded")); renderChips(); renderPanel();
 }));
 $("#chip-clear").addEventListener("click",clearAll);
 $("#find").addEventListener("input",e=>{
@@ -1281,15 +1282,18 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&openFacet){openFac
   if(document.fonts&&document.fonts.ready) document.fonts.ready.then(measure);   // the wordmark's face changes its height
 })();
 
-// Filters: on screen while you read, folded away ~2s after you scroll down, back the moment you scroll up.
+// The search box and filters: on screen while you read, folded away shortly
+// after you scroll down, back the moment you scroll up.
 (function(){
-  const top=$(".top"), row=$("#filters"); const barH=()=>$(".topbar").offsetHeight;
+  const top=$(".top"), rows=[$(".findrow"),$("#filters")].filter(Boolean);
+  const row=rows[rows.length-1];                       // the filters decide the state
+  const barH=()=>$(".topbar").offsetHeight;
   let timer=null;
 
   const folded=()=>row.classList.contains("folded");
-  const show=()=>{ clearTimeout(timer); timer=null; row.classList.remove("folded"); };
+  const show=()=>{ clearTimeout(timer); timer=null; rows.forEach(r=>r.classList.remove("folded")); };
   const foldSoon=()=>{ if(timer||folded()) return; timer=setTimeout(()=>{ timer=null;
-    if(window.scrollY>barH()+top.offsetHeight&&!openFacet) row.classList.add("folded"); },2000); };
+    if(window.scrollY>barH()+top.offsetHeight&&!openFacet) rows.forEach(r=>r.classList.add("folded")); },1200); };
 
   // Folding shortens the page, and the browser then nudges the scroll position to
   // match. Reading that nudge as "the reader scrolled up" would unfold the row
