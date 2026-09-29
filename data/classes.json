@@ -1,44 +1,6 @@
 {
-"generated_at": "2026-09-29T01:39:03",
+"generated_at": "2026-09-29T09:34:26",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Beginner Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beg",
-"date": "2026-09-29",
-"start_time": "09:15",
-"end_time": "10:30",
-"duration_min": 75,
-"teacher": "Samantha Amelia",
-"teacher_instagram": "https://www.instagram.com/samanthaamelia/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Sep+29%2C+2026++9%3A15+am&item%5Bmbo_id%5D=718585&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Beginner+Ballet+%C2%A313+Samantha+Amelia&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A welcoming class for adults new to ballet or returning after a break. Learn the basics of posture, movement, and musicality at a gentle, supportive pace. No experience needed! Just come ready to move, stretch, and enjoy the beauty of ballet.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Samantha Amelia"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Theatre Tap",
@@ -2173,8 +2135,8 @@
 "start_time": "18:15",
 "end_time": "19:00",
 "duration_min": 45,
-"teacher": "Claire Street",
-"teacher_instagram": "https://www.instagram.com/_clairestreet/",
+"teacher": "Christina Andrea (cover)",
+"teacher_instagram": "https://www.instagram.com/iamxtinaandrea/",
 "venue": "Pineapple Dance Studios – Studio 1",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -2198,7 +2160,7 @@
 "All Level"
 ],
 "teachers": [
-"Claire Street"
+"Christina Andrea (cover)"
 ]
 },
 {
@@ -2431,8 +2393,8 @@
 "level_raw": "All Level",
 "date": "2026-09-29",
 "start_time": "18:30",
-"end_time": "20:30",
-"duration_min": 120,
+"end_time": "21:00",
+"duration_min": 150,
 "teacher": "Ines",
 "teacher_instagram": "https://www.instagram.com/ines.lin__/",
 "venue": "Fitness4Less Southwark",
@@ -3368,8 +3330,8 @@
 "start_time": "19:30",
 "end_time": "20:30",
 "duration_min": 60,
-"teacher": "Adam Denman",
-"teacher_instagram": "https://www.instagram.com/adamjamesdenman/",
+"teacher": "Mike Denman (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 6",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -3393,7 +3355,7 @@
 "Beg/Int"
 ],
 "teachers": [
-"Adam Denman"
+"Mike Denman (cover)"
 ]
 },
 {
@@ -20190,8 +20152,8 @@
 "start_time": "11:00",
 "end_time": "12:15",
 "duration_min": 75,
-"teacher": "Lucy Jane Adcock",
-"teacher_instagram": "https://www.instagram.com/lucyjaneadcock/",
+"teacher": "Cameron Flynn (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 12",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -20216,7 +20178,7 @@
 "Int/Adv"
 ],
 "teachers": [
-"Lucy Jane Adcock"
+"Cameron Flynn (cover)"
 ]
 },
 {
@@ -20812,43 +20774,6 @@
 ],
 "teachers": [
 "Wallis Pipe"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "House",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg",
-"date": "2026-10-04",
-"start_time": "12:15",
-"end_time": "13:15",
-"duration_min": 60,
-"teacher": "Vi Hiroki",
-"teacher_instagram": "https://www.instagram.com/vihirokinasu/",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Oct++4%2C+2026+12%3A15+pm&item%5Bmbo_id%5D=745968&item%5Bmbo_location_id%5D=2&item%5Bname%5D=House+%28Beg%29+%C2%A312+Vi+Hiroki&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This is a 1-hour class focused on one or two simple but essential foundations of House dance. Each movement will be broken down and explained carefully from the ground up. Class Structure Warm-up, light strength training, and rhythm training – 15 minutes Learning and exploring fundamental techniques and their applications – 15 minutes A simple yet challenging combination using those techniques – 30 minutes",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Vi Hiroki"
 ]
 },
 {
@@ -24659,6 +24584,43 @@
 ]
 },
 {
+"school": "The Manor LDN",
+"class_name": "Neal Piron/Shaun Niles",
+"style_raw": "Street Fusion",
+"level_raw": "Advanced",
+"date": "2026-10-05",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Neal Piron",
+"teacher_instagram": "https://www.instagram.com/nealpiron/",
+"venue": "The Manor LDN – Studio 6",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "A combination of various street styles designed for stage choreography.",
+"cancelled": false,
+"level_group": "Advanced",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Advanced"
+],
+"teachers": [
+"Neal Piron"
+]
+},
+{
 "school": "Base Dance Studios",
 "class_name": "Commercial",
 "style_raw": "Commercial",
@@ -25997,6 +25959,43 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Very Nice - Seventeen",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-05",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-suy0s-20261005183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALL LEVEL] K-POP CLASS | • Open to all levels, from beginner through intermediate to advanced. | • This class focuses on learning K-pop choreography. | • The difficulty of the choreography varies with the song chosen, but our KMDC instructors expertly analyze and break down the movements so that all levels can learn effectively. | • [All Level Class] Choreography segments last approximately 40-50 seconds. | • Gain and internalize professional dance knowledge. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the cl",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "Kids/Teens",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet",
 "style_raw": "Ballet",
@@ -26031,6 +26030,43 @@
 ],
 "teachers": [
 "Carrie Taylor Johnson"
+]
+},
+{
+"school": "Pineapple Dance Studios",
+"class_name": "Commercial",
+"style_raw": "Street Dance/Commercial",
+"level_raw": "Int",
+"date": "2026-10-05",
+"start_time": "19:00",
+"end_time": "20:00",
+"duration_min": 60,
+"teacher": "Oliver Lea",
+"teacher_instagram": "https://www.instagram.com/oliverlea98/",
+"venue": "Pineapple Dance Studios – Studio 9",
+"address": "7 Langley Street, Covent Garden, London",
+"postcode": "WC2H 9JA",
+"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
+"price": "£12",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++7%3A00+pm&item%5Bmbo_id%5D=753593&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+%28Int%29+%C2%A312+Oliver+Lea&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"description": "This class will be a great place for you to grow and learn, as well as being challenged with textures, dynamics, musicality, cleanliness and groove. My classes are always fun no matter how difficult they are, it's very lite hearted and I'm always here to create an environment where everyone feels comfortable!",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Intermediate"
+],
+"teachers": [
+"Oliver Lea"
 ]
 },
 {
@@ -27083,43 +27119,6 @@
 ]
 },
 {
-"school": "Pineapple Dance Studios",
-"class_name": "Heels",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Int",
-"date": "2026-10-05",
-"start_time": "20:00",
-"end_time": "21:00",
-"duration_min": 60,
-"teacher": "Sammi Lee Jayne",
-"teacher_instagram": "https://www.instagram.com/sammileejayne/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++8%3A00+pm&item%5Bmbo_id%5D=743903&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Heels+%28Int+16%2B%29+%C2%A313+Sammi+Lee-Jayne&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "An intermediate commercial heels class focused on confidence, performance and feminine energy. A supportive space to challenge yourself, have fun and leave feeling strong and empowered.",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Sammi Lee Jayne"
-]
-},
-{
 "school": "Danceworks",
 "class_name": "Bachata",
 "style_raw": "World Dance",
@@ -27304,6 +27303,44 @@
 ],
 "teachers": [
 "Beccy Boom"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "S-Class: Dance Break - Stray Kids",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2026-10-05",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Chaerin Kim",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s54x1-20261005200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ROOKIE] K-POP CLASS | Open to beginners and absolute beginners. | This class focuses on enjoying and learning the basics with K-pop choreography. | With short choreography lengths and repetitive practice, we will help you overcome your fear of dancing and enable you to dance. | [Rookie Level Class] Choreography segments last approximately 25-35 seconds. | Gain confidence in dancing and develop your fundamentals. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, please inform the instructor after the sess",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "Kids/Teens",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Chaerin Kim"
 ]
 },
 {
@@ -30443,6 +30480,44 @@
 },
 {
 "school": "The Manor LDN",
+"class_name": "Hip Hop Commercial",
+"style_raw": "Hip Hop",
+"level_raw": "Beg / Int",
+"date": "2026-10-07",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Jamie Mason",
+"teacher_instagram": "https://www.instagram.com/jamiemason__/",
+"venue": "The Manor LDN – Studio 3",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "Improvers",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Jamie Mason"
+]
+},
+{
+"school": "The Manor LDN",
 "class_name": "Pop-Up// Sammi Lee Jayne Commercial Choreography",
 "style_raw": "Choreography",
 "level_raw": "Int/Adv",
@@ -30740,6 +30815,43 @@
 ],
 "teachers": [
 "Yan"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "DNA: Chorus Highlight - BTS",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-07",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "Sylvia Young Theatre School",
+"address": "Sylvia Young Theatre School, 1 Nutford Place, London, W1H 5YZ",
+"postcode": "W1H 5YZ",
+"nearest_tube": "Marble Arch (Central); Edgware Road (Circle Line) (Circle, District, Hammersmith & City); Marylebone (Bakerloo, National Rail)",
+"price": "£18",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sefqx-20261007190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALL LEVEL] K-POP CLASS | • Open to all levels, from beginner through intermediate to advanced. | • This class focuses on learning K-pop choreography. | • The difficulty of the choreography varies with the song chosen, but our KMDC instructors expertly analyze and break down the movements so that all levels can learn effectively. | • [All Level Class] Choreography segments last approximately 40-50 seconds. | • Gain and internalize professional dance knowledge. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the cl",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
 ]
 },
 {
@@ -32313,6 +32425,43 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Hype Boy - NewJeans",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-08",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-smb78-20261008190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALL LEVEL] K-POP CLASS | • Open to all levels, from beginner through intermediate to advanced. | • This class focuses on learning K-pop choreography. | • The difficulty of the choreography varies with the song chosen, but our KMDC instructors expertly analyze and break down the movements so that all levels can learn effectively. | • [All Level Class] Choreography segments last approximately 40-50 seconds. | • Gain and internalize professional dance knowledge. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the cl",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mila Pan"
+]
+},
+{
 "school": "Lumix (LUM3X)",
 "class_name": "ENHYPEN - 'No Doubt'",
 "style_raw": "K-Pop",
@@ -33135,6 +33284,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Sun Kissed - Tuide",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2026-10-09",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-swstw-20261009183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ROOKIE] K-POP CLASS | Open to beginners and absolute beginners. | This class focuses on enjoying and learning the basics with K-pop choreography. | With short choreography lengths and repetitive practice, we will help you overcome your fear of dancing and enable you to dance. | [Rookie Level Class] Choreography segments last approximately 25-35 seconds. | Gain confidence in dancing and develop your fundamentals. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, please inform the instructor after the sess",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Mac Daniel"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "ATEEZ - Ice On My Teeth",
 "style_raw": "K-Pop",
@@ -33504,6 +33691,43 @@
 ],
 "teachers": [
 "Yan"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "Perfect Night - Le Sserafim",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-09",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sigj8-20261009200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALL LEVEL] K-POP CLASS | • Open to all levels, from beginner through intermediate to advanced. | • This class focuses on learning K-pop choreography. | • The difficulty of the choreography varies with the song chosen, but our KMDC instructors expertly analyze and break down the movements so that all levels can learn effectively. | • [All Level Class] Choreography segments last approximately 40-50 seconds. | • Gain and internalize professional dance knowledge. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the cl",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -34066,6 +34290,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Pinky Up: Megan Solo Part - KATSEYE",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-10",
+"start_time": "14:00",
+"end_time": "15:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s9g2d-20261010140000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALLAGE/ROOKIE] K-POP CLASS – All Ages Welcome | The KMDC [ALLAGE/ROOKIE] K-POP CLASS is an all-ages, beginner-focused class open to anyone who wants to start dancing in a supportive and comfortable environment. There is no age restriction. This class is designed to be especially approachable for younger students and complete beginners, while still remaining enjoyable and valuable for adults who are new to dance. Compared to our regular classes, this session places greater emphasis on building confidence, understanding basic movement, and enjoying dance without pressure. Using short chore",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Anastasia Vlasova",
 "style_raw": "Frame Up",
@@ -34326,6 +34588,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Crazy In Love - Beyoncé",
+"style_raw": "K-Pop – Commercial",
+"level_raw": "All Level",
+"date": "2026-10-10",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Maria",
+"teacher_instagram": "https://www.instagram.com/maoa94/",
+"venue": "Gymbox Elephant & Castle",
+"address": "Gymbox Elephant & Castle, 38 New Kent Road, London, SE1 6TJ",
+"postcode": "SE1 6TJ",
+"nearest_tube": "Elephant & Castle (Thameslink, National Rail, Bakerloo, Northern); Borough (Northern)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s0zta-20261010160000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [LYRICAL/COMMERCIAL] CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning the instructor's choreography. | The Lyrical Class employs choreography created based on classical genres (contemporary dance, Korean dance, ballet, jazz, etc.). | The Commercial Class utilizes choreography based on street genres (hip-hop, urban, heels, girls' moves, etc.). | Enhance your skills across various dance genres. | Enjoy dancing to a variety of music beyond K-pop. | All [LYRICAL/COMMERCIAL] classes are focused on improving beginners' dancing skills a",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria"
+]
+},
+{
 "school": "Base Dance Studios",
 "class_name": "Angelique Parvez-MJ Thriller Flashmob 10/10/26",
 "style_raw": "Angelique Parvez-MJ Thriller Flashmob 10/10/26",
@@ -34472,6 +34772,44 @@
 ],
 "teachers": [
 "Caroline Rambor"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "UGH! - BTS",
+"style_raw": "K-Pop – Commercial",
+"level_raw": "All Level",
+"date": "2026-10-10",
+"start_time": "17:30",
+"end_time": "19:30",
+"duration_min": 120,
+"teacher": "Min",
+"teacher_instagram": "",
+"venue": "Gymbox Elephant & Castle",
+"address": "Gymbox Elephant & Castle, 38 New Kent Road, London, SE1 6TJ",
+"postcode": "SE1 6TJ",
+"nearest_tube": "Elephant & Castle (Thameslink, National Rail, Bakerloo, Northern); Borough (Northern)",
+"price": "£18",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sama4-20261010173000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [LYRICAL/COMMERCIAL] CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning the instructor's choreography. | The Lyrical Class employs choreography created based on classical genres (contemporary dance, Korean dance, ballet, jazz, etc.). | The Commercial Class utilizes choreography based on street genres (hip-hop, urban, heels, girls' moves, etc.). | Enhance your skills across various dance genres. | Enjoy dancing to a variety of music beyond K-pop. | All [LYRICAL/COMMERCIAL] classes are focused on improving beginners' dancing skills a",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Min"
 ]
 },
 {
@@ -34844,6 +35182,44 @@
 ],
 "teachers": [
 "Melvin"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "Made My Night - Le Sserafim",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-11",
+"start_time": "14:00",
+"end_time": "15:30",
+"duration_min": 90,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-si5me-20261011140000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALLAGE/ROOKIE] K-POP CLASS – All Ages Welcome | The KMDC [ALLAGE/ROOKIE] K-POP CLASS is an all-ages, beginner-focused class open to anyone who wants to start dancing in a supportive and comfortable environment. There is no age restriction. This class is designed to be especially approachable for younger students and complete beginners, while still remaining enjoyable and valuable for adults who are new to dance. Compared to our regular classes, this session places greater emphasis on building confidence, understanding basic movement, and enjoying dance without pressure. Using short chore",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"All Level"
+],
+"teachers": [
+"Mila Pan"
 ]
 },
 {
@@ -35221,6 +35597,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Posture, Line, Moves",
+"style_raw": "K-Pop – Basic Training: Heels",
+"level_raw": "All Level",
+"date": "2026-10-11",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Course / workshop",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-supdu-20261011160000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC HEELS BASIC TRAINING | Posture · Lines · Balance · Movement | Want to feel more confident and expressive in heels? | In this 1.5-hour class with Maria, you’ll build the foundations that make every step feel stronger and more intentional. We’ll start with posture and balance, then practise weight shifts, walks, clean lines and smooth transitions. Each skill is broken down and repeated, giving you time to understand how the movement works in your body. | This is a technique-focused class, so you won’t need to memorise a long choreography. Instead, you can refine the details, explore your mu",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Heels"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Hip Hop Choreography",
 "style_raw": "Hip Hop",
@@ -35410,6 +35824,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Moonstruck - Enhypen",
+"style_raw": "K-Pop – Lyrical",
+"level_raw": "All Level",
+"date": "2026-10-11",
+"start_time": "18:00",
+"end_time": "20:00",
+"duration_min": 120,
+"teacher": "Min",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£18",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-smzje-20261011180000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [LYRICAL/COMMERCIAL] CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning the instructor's choreography. | The Lyrical Class employs choreography created based on classical genres (contemporary dance, Korean dance, ballet, jazz, etc.). | The Commercial Class utilizes choreography based on street genres (hip-hop, urban, heels, girls' moves, etc.). | Enhance your skills across various dance genres. | Enjoy dancing to a variety of music beyond K-pop. | All [LYRICAL/COMMERCIAL] classes are focused on improving beginners' dancing skills a",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Min"
+]
+},
+{
 "school": "Base Dance Studios",
 "class_name": "Hip Hop",
 "style_raw": "Hip Hop",
@@ -35593,6 +36045,43 @@
 ],
 "teachers": [
 "Orla Barker"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Neal Piron/Shaun Niles",
+"style_raw": "Street Fusion",
+"level_raw": "Advanced",
+"date": "2026-10-12",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Neal Piron",
+"teacher_instagram": "https://www.instagram.com/nealpiron/",
+"venue": "The Manor LDN – Studio 6",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "A combination of various street styles designed for stage choreography.",
+"cancelled": false,
+"level_group": "Advanced",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Advanced"
+],
+"teachers": [
+"Neal Piron"
 ]
 },
 {
