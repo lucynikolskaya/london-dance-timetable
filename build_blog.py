@@ -107,6 +107,7 @@ a{color:inherit}
 .kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#A8A79C;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
 .kicker b{color:var(--bar-ink);font-weight:600}
 .kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--lime);display:inline-block}
+.mast h1.long{font-size:clamp(28px,4.6vw,46px);max-width:26ch}
 .mast h1{font-family:var(--display);font-size:clamp(32px,6.4vw,62px);line-height:.95;letter-spacing:.005em;text-transform:uppercase;margin:14px 0 0;max-width:22ch;text-wrap:balance}
 .mast .standfirst{font-size:clamp(16px,2.1vw,19px);color:#D7D5C8;margin:14px 0 0;max-width:52ch;line-height:1.5}
 .mast .backlink{font-size:13px;color:#A8A79C;text-decoration:none;display:inline-block;margin-top:18px}
@@ -303,6 +304,8 @@ def post_page(p, nxt, coming):
         kick.append(f'<b>{_e(p["chapter"])}</b>')
     kick.append(f'<span>{_e(when(p["date"]))}</span>')
 
+    h1class = "long" if len(p["title"]) > 45 else ""
+
     if nxt:
         nextup = (f'<p class="nextup">Next in the diary: '
                   f'<a href="/blog/{_e(nxt["slug"])}">{_e(nxt["title"])}</a></p>')
@@ -319,7 +322,7 @@ def post_page(p, nxt, coming):
             + f"""
 <section class="mast"><div class="wrap">
   <div class="kicker">{" ".join(kick)}</div>
-  <h1>{_e(p["title"])}</h1>
+  <h1 class="{h1class}">{_e(p["title"])}</h1>
   {f'<p class="standfirst">{p["standfirst"]}</p>' if p.get("standfirst") else ""}
   <a class="backlink" href="/blog/">&larr; All posts</a>
 </div></section>
@@ -370,7 +373,8 @@ def index_page(posts, coming):
 
 # Named here rather than in a post, so every page agrees about what is next.
 COMING = [
-    "Putting it out: the messages, the first subscribers, and the marketing plan I wrote afterwards",
+    "What came back from the community, how the audience started reshaping the product, "
+    "and the marketing plan built on a budget of roughly nothing",
     "Setting it up with AI: letting the chat press the buttons, picking a model, and what it costs to run",
     "How full is a London dance class, actually? What the booking data says, and what I got wrong",
 ]

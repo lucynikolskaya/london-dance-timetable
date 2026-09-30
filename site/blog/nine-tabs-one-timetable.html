@@ -1,6 +1,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Nine tabs, one timetable &mdash; Build diary</title>
+<title>What happens when a product marketer gets tired of a bad customer journey &mdash; Build diary</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -8,14 +8,14 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="London Dance Timetable">
 <meta property="og:url" content="https://dancetimetable.com/blog/nine-tabs-one-timetable">
-<meta property="og:title" content="Nine tabs, one timetable">
-<meta property="og:description" content="Nine browser tabs, six booking systems and 361 ways of spelling a dance style. How the timetable got built, and why the judgement calls could not come from the data.">
+<meta property="og:title" content="What happens when a product marketer gets tired of a bad customer journey">
+<meta property="og:description" content="London has no shortage of dance classes. It has a discovery problem. How the missing layer got built in a weekend, and why the judgement calls could not come from the data.">
 <meta property="og:image" content="https://dancetimetable.com/img/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://dancetimetable.com/blog/nine-tabs-one-timetable">
-<meta name="description" content="Nine browser tabs, six booking systems and 361 ways of spelling a dance style. How the timetable got built, and why the judgement calls could not come from the data.">
+<meta name="description" content="London has no shortage of dance classes. It has a discovery problem. How the missing layer got built in a weekend, and why the judgement calls could not come from the data.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
 <style>
@@ -62,6 +62,7 @@ a{color:inherit}
 .kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#A8A79C;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
 .kicker b{color:var(--bar-ink);font-weight:600}
 .kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--lime);display:inline-block}
+.mast h1.long{font-size:clamp(28px,4.6vw,46px);max-width:26ch}
 .mast h1{font-family:var(--display);font-size:clamp(32px,6.4vw,62px);line-height:.95;letter-spacing:.005em;text-transform:uppercase;margin:14px 0 0;max-width:22ch;text-wrap:balance}
 .mast .standfirst{font-size:clamp(16px,2.1vw,19px);color:#D7D5C8;margin:14px 0 0;max-width:52ch;line-height:1.5}
 .mast .backlink{font-size:13px;color:#A8A79C;text-decoration:none;display:inline-block;margin-top:18px}
@@ -192,7 +193,7 @@ pre .s{color:#F6C177}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Nine tabs, one timetable","description":"Nine browser tabs, six booking systems and 361 ways of spelling a dance style. How the timetable got built, and why the judgement calls could not come from the data.","datePublished":"2026-09-29","dateModified":"2026-09-29","author":{"@type":"Person","name":"Lucy Nikolskaya"},"publisher":{"@type":"Organization","name":"London Dance Timetable","url":"https://dancetimetable.com"},"mainEntityOfPage":"https://dancetimetable.com/blog/nine-tabs-one-timetable","url":"https://dancetimetable.com/blog/nine-tabs-one-timetable","isPartOf":{"@type":"Blog","name":"London Dance Timetable build diary","url":"https://dancetimetable.com/blog/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"What happens when a product marketer gets tired of a bad customer journey","description":"London has no shortage of dance classes. It has a discovery problem. How the missing layer got built in a weekend, and why the judgement calls could not come from the data.","datePublished":"2026-09-29","dateModified":"2026-09-29","author":{"@type":"Person","name":"Lucy Nikolskaya"},"publisher":{"@type":"Organization","name":"London Dance Timetable","url":"https://dancetimetable.com"},"mainEntityOfPage":"https://dancetimetable.com/blog/nine-tabs-one-timetable","url":"https://dancetimetable.com/blog/nine-tabs-one-timetable","isPartOf":{"@type":"Blog","name":"London Dance Timetable build diary","url":"https://dancetimetable.com/blog/"}}</script>
 <header class="topbar"><div class="wrap">
   <a class="wordmark" href="/">London Dance Timetable<i></i></a>
   <nav class="tabs">
@@ -206,8 +207,8 @@ pre .s{color:#F6C177}
 
 <section class="mast"><div class="wrap">
   <div class="kicker"><span class="dot"></span> Build diary <b>Chapter one</b> <span>29 September 2026</span></div>
-  <h1>Nine tabs, one timetable</h1>
-  <p class="standfirst">I wanted to dance one Friday. Nine browser tabs later, I was still on the sofa. By Sunday evening I had the thing I had wanted for four years, built with Claude Code, for exactly one user: me.</p>
+  <h1 class="long">What happens when a product marketer gets tired of a bad customer journey</h1>
+  <p class="standfirst">I spend my working life asking where the friction in a customer journey is. I also dance &mdash; a lot &mdash; so when I realised I had been putting up with a terrible one in my own life for four years, it was hard to unsee.</p>
   <a class="backlink" href="/blog/">&larr; All posts</a>
 </div></section>
 
@@ -217,21 +218,29 @@ pre .s{color:#F6C177}
 
 <p>London has an extraordinary dance scene and an extraordinary community with it: every level, every background, every style. There are the legendary schools &mdash; Pineapple, which you have seen in music videos whether you realised it or not. There are the established ones: Danceworks, Base, The Manor. And there are the smaller projects, many of which started with K-pop and have since grown into several styles. They rent rooms inside the bigger studios and run largely through Instagram.</p>
 
-<p>Here is the London dance problem. Pineapple has a timetable. Danceworks has a different one. The Manor, Base, XY Studio, Studio 808, K-pop in London, DGC and LUM3X are all different again. Some are on Mindbody, some on Bookwhen, some on booking systems I had never heard of. None of them talk to each other.</p>
+<p>London does not have a shortage of dance classes. Quite the opposite. On any evening there are dozens of great hip-hop, commercial, K-pop and other drop-in classes happening across the city.</p>
 
-<p>Every one of them has its own timetable, and none of them talk to each other. So when you want to go to a class, you open nine Instagram pages, apps and tabs.</p>
+<p><strong>The problem is discovery.</strong></p>
 
-<p>I usually gave up. My attention span is a few minutes at most, and I do not have the time to go through nine tabs, shortlist 25 classes and then hunt down 25 teachers&rsquo; accounts to see what they are teaching. With time you settle on your favourites, of course &mdash; but then you miss the great new classes and choreos. I have lost count of the songs I missed because I forgot to check the ninth school&rsquo;s schedule.</p>
+<p>When I decide after work that I want to dance, I usually have a few minutes to choose. But the options are spread across different schools, booking platforms, apps and Instagram accounts. One class starts at 6:30, another at 7:00, another at 8:00 &mdash; and there is no single view where I can compare the evening. Pineapple has a timetable. Danceworks has a different one. The Manor, Base, XY Studio, Studio 808, K-pop in London, DGC and LUM3X are all different again, and none of them talk to each other.</p>
 
-<p>Four years of that. In a city with this much dance in it.</p>
+<p>By the time I have checked the schools I remember, looked up the teachers and worked out what I can still physically get to, the decision window is already closing.</p>
 
-<blockquote class="side"><p>I wanted one page that answers one question: what can I dance tonight?</p></blockquote>
+<p>So most of the time I did what customers do when discovery requires too much effort: I defaulted to what I already knew. I checked the same two or three schools, chose the easiest option to find, or did not go at all. Then later I would discover the class I would actually have chosen sitting on timetable number seven.</p>
 
-<p><strong>It was not a startup idea. It was a personal tool.</strong> No launch plan, no users to please. The only test that mattered was whether I would open it on a Friday instead of those nine tabs. Jumping ahead: I now open it every day, and I have already been to two classes I would normally have missed.</p>
+<p>That happened over and over again for four years.</p>
 
-<p>But being the first user also gave me a very clear idea of what the product should &mdash; and should not &mdash; be. It was not another booking platform, a review site or a marketplace. It was a discovery layer on top of the dance ecosystem that already existed: help someone get from <em>I feel like dancing</em> to <em>I have found the right class</em> as quickly as possible, then get out of the way.</p>
+<blockquote class="side"><p>London did not need more dance classes. It needed a better discovery layer for the ones that already existed.</p></blockquote>
 
-<p>Building for an audience of one is wonderfully clarifying. You cut every feature you would not personally use. You also, it turns out, make a few choices you later have to undo, and I will get to those.</p>
+<p>I wanted one page that answered one question: <em>what can I dance tonight?</em></p>
+
+<p>This was not a startup idea. No launch plan, no users to please. It started as a product for exactly one customer: me.</p>
+
+<p>But being the first customer also gave me a very clear view of the job to be done, the product boundary and what I did not want to build. Not another marketplace. Not another booking platform. Not reviews, profiles or social features. Just the shortest possible path from <em>I feel like dancing</em> to <em>I found the right class</em>.</p>
+
+<p>Jumping ahead: I now open it every day, and I have already been to classes I would normally have missed.</p>
+
+<p>Building for one customer is wonderfully clarifying. You cut every feature you would not personally use. You also, it turns out, make a few choices you later have to undo, and I will get to those.</p>
 
 <h2>Who did what</h2>
 
@@ -269,11 +278,11 @@ pre .s{color:#F6C177}
 
 <p>The product&rsquo;s job is discovery, not intermediation: help someone find the right class, then hand the relationship back to the school.</p>
 
-<h2>The last click I could not fix</h2>
+<h2>Some problems you cannot engineer away</h2>
 
-<p>I wanted Book to open the exact class you chose. It does for ten of the fourteen schools, because Mindbody, Bookwhen and Omnify mint a URL per class.</p>
+<p>There was one product limitation I could not fix. I wanted Book to open the exact class you picked, and it does for ten of the fourteen schools, because Mindbody, Bookwhen and Omnify mint a URL per class.</p>
 
-<p>The other four sit on platforms with no public address for a single class. Nothing to guess, nothing hiding in the page. For those, Book opens the school&rsquo;s own timetable and you find it there.</p>
+<p>The other four sit on booking platforms that do not expose a public URL for an individual class. There is no clever link to reconstruct and nothing hidden in the page: the URL simply does not exist. So for those schools, Book opens the school&rsquo;s own timetable and the dancer finds the class from there.</p>
 
 <div class="figs side">
   <div><b>633</b><span>classes open the exact class</span></div>
@@ -281,7 +290,9 @@ pre .s{color:#F6C177}
   <div><b>10 of 14</b><span>schools deep-link</span></div>
 </div>
 
-<p>I sat with two options: hide the difference, or say it plainly. The <a href="/about">about page</a> now names which schools do which, and why.</p>
+<p>I had two choices: hide the inconsistency or explain it. The <a href="/about">about page</a> says which schools support direct links and which do not.</p>
+
+<p>That decision sounds small, but I think it matters. A good customer experience is not always one in which every constraint disappears. Sometimes it is one in which the limitation is clear enough that the customer never has to wonder whether the product is broken.</p>
 
 <h2>The design I liked, and the design that works</h2>
 
@@ -429,7 +440,11 @@ K-pop in London,2026-09-20,BAD,Maria,Instagram @kpopinlondonmin weekly schedule 
 
 <p>Look at 361 style labels with an engineer&rsquo;s eye and they are all duplicates waiting to be collapsed. About half of them are. The other half are distinctions, and nothing in the data tells you which half a label is in.</p>
 
-<p>Jazz and Jazz Funk share a word and almost nothing else: different music, different training, different room. Frame Up is a style, and it is heels &mdash; so anyone filtering for heels needs to find it there, and the first pass had filed it as its own thing.</p>
+<p><strong>Jazz and Jazz Funk</strong> share a word and almost nothing else: different music, different training, different room. Merge them and the data looks beautifully clean while the customer experience gets worse.</p>
+
+<p><strong>Frame Up</strong> creates the opposite problem. It is a distinct style, but it sits inside the Heels world, so anyone filtering for Heels should find it there. The first pass had filed it separately.</p>
+
+<p><strong>An ungraded K-pop class</strong> is not &ldquo;unknown difficulty&rdquo;. It is generally open to everyone. If I had treated the missing level literally, a beginner using the filters could have hidden exactly the classes they were allowed to attend.</p>
 
 <p>I made every one of those calls by hand, because I dance at these places. Someone who does not would have merged them, and the page would still have looked perfect.</p>
 
@@ -482,16 +497,28 @@ _DENIED = re.compile(<span class="s">r"(?:not|isn't|is not|no)\s+(?:\w+\s+){0,3}
 
 <h2>What the weekend actually cost</h2>
 
-<p>An evening of building, and then weeks of checking. Every problem in this post ran without an error: the page was full, nothing crashed, and each one was wrong anyway. That is the ratio I did not expect going in.</p>
+<p>An evening of building, and then weeks of checking. Every problem in this post ran without an error, and each one was wrong anyway. That is the ratio I did not expect going in.</p>
+
+<ul>
+  <li>A page can load perfectly and still be wrong.</li>
+  <li>A filter can work exactly as designed and still hide the class somebody wanted.</li>
+  <li>A dataset can look clean and still encode the wrong customer logic.</li>
+</ul>
+
+<blockquote class="side"><p>The hardest errors were the ones that did not break anything.</p></blockquote>
 
 <p>Then I shared it, and I did not spend long on the launch. That was deliberate. I know this audience: dance communities run on trust, personal recommendations and people sending each other things they genuinely find useful, and a polished campaign would have felt completely wrong as a starting point.</p>
 
 <p>I did not need awareness for awareness&rsquo;s sake. I needed people to use the tool, feel how much easier it made planning their week, and send it to somebody they danced with. So I started with the community I was already part of: one honest post, a few stories, and direct messages to people I actually knew.</p>
 
-<p>They turned up. Dancers, teachers, people who run schools, and a subscriber list where there had been nobody. That is the next piece.</p>
+<p>They turned up. Dancers. Teachers. People who run schools. And a subscriber list where there had been nobody.</p>
+
+<p>The site started changing almost immediately, because people were asking for things I had never needed when the customer was only me. That is where the project stopped being a build exercise and started becoming a real product-marketing problem.</p>
+
+<p>That is the next piece.</p>
   </article>
 <div class="foot">
-  <p class="nextup">Coming next: Putting it out: the messages, the first subscribers, and the marketing plan I wrote afterwards</p>
+  <p class="nextup">Coming next: What came back from the community, how the audience started reshaping the product, and the marketing plan built on a budget of roughly nothing</p>
   <p>Part of <a href="/">London Dance Timetable</a> &mdash; every drop-in dance class in London on one page,
   free, no account. Written by Lucy Nikolskaya. <a href="/contact">Get in touch</a>.</p>
 </div>
