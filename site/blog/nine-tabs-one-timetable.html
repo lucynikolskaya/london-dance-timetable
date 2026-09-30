@@ -97,7 +97,9 @@ blockquote p{margin:0;max-width:52ch}
 .figs span{display:block;font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.35}
 
 figure{margin:24px 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
 figure figcaption{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+figure img+figcaption,figure:has(img) figcaption{margin:9px 0 0}
 pre{background:var(--code-bg);color:var(--code-ink);border-radius:9px;padding:15px 16px;overflow-x:auto;margin:0;
   font-family:var(--mono);font-size:13px;line-height:1.62;-webkit-overflow-scrolling:touch}
 code{font-family:var(--mono);font-size:.9em}
@@ -294,56 +296,23 @@ pre .s{color:#F6C177}
 
 <p>That decision sounds small, but I think it matters. A good customer experience is not always one in which every constraint disappears. Sometimes it is one in which the limitation is clear enough that the customer never has to wonder whether the product is broken.</p>
 
-<h2>The design I liked, and the design that works</h2>
+<h2>The design I liked, and the one I shipped</h2>
 
-<p>My first version was white, safe, one card per class. I liked it. Then I looked at it on my phone on the way to a class and counted: <strong>three classes per screen.</strong></p>
+<p>I tried a few. The first was white, pink and black, very clean, and I liked it a lot. Then I kept looking at it and seeing <strong>Pineapple</strong>.</p>
 
-<p>The redesign is cream and near-black with a lime accent, one line per class. Same data, same filters, roughly twice as many classes before you scroll.</p>
+<p>That was the problem. The site gathers fourteen schools and belongs to none of them. A palette borrowed from one of them makes a claim I did not want to make, however much I liked the colour &mdash; and the schools whose classes I list deserve a page that is not quietly flying one of their flags.</p>
 
-<div class="ba">
-  <div class="col">
-    <h3>v1 &mdash; white and raspberry</h3>
-    <div class="demo"><div class="v1">
-      <div class="mark">London Dance <i>Timetable</i></div>
-      <div class="days"><span class="d">24</span><span class="d on">25</span><span class="d">26</span><span class="d">27</span></div>
-      <div class="row">
-        <div class="t">10:00</div>
-        <div>
-          <div class="nm">Ballet Cecchetti</div>
-          <div class="sub">Ruth Mair Howard-Jones &middot; Pineapple &ndash; Studio 2</div>
-          <div class="sub">Covent Garden</div>
-        </div>
-        <div class="book">BOOK</div>
-      </div>
-    </div></div>
-  </div>
-  <div class="col">
-    <h3>v2 &mdash; cream, black and lime</h3>
-    <div class="demo"><div class="v2">
-      <div class="bar">London Dance Timetable <i></i></div>
-      <div class="in">
-        <div class="days">
-          <span class="d"><u>THU</u><b>24</b></span>
-          <span class="d on"><u>FRI</u><b>25</b></span>
-          <span class="d"><u>SAT</u><b>26</b></span>
-          <span class="d"><u>SUN</u><b>27</b></span>
-        </div>
-        <div class="row">
-          <div class="t">10:00</div>
-          <div>
-            <div class="nm">Ballet Cecchetti</div>
-            <div class="sub">Ruth Mair Howard-Jones &middot; Beg</div>
-          </div>
-          <div class="price">&pound;11</div>
-          <div class="book">Book &rarr;</div>
-        </div>
-      </div>
-    </div></div>
-  </div>
-</div>
-<p class="cap">Both panels are the real stylesheets, rebuilt small. Same class, same information, half the height.</p>
+<p>So I generated a set of alternatives with AI and picked the one that felt right: cream, near-black, and a lime accent that is not anybody&rsquo;s.</p>
 
-<p>I had designed for the desk I built it at. The version of me who needed this was on a platform at Vauxhall with one hand free.</p>
+<figure>
+  <img src="/img/design-before-after.png" width="2400" height="2000" loading="lazy"
+       alt="The two layouts side by side on a phone, showing the same Thursday morning classes: version one on a white ground with a pink accent, version two on cream with a near-black bar and a lime accent.">
+  <figcaption>The same Thursday morning, the same classes, two looks</figcaption>
+</figure>
+
+<p>I am not precious about it. It is a launch look rather than a final one &mdash; good enough to put the thing out, and with room to grow into a proper rebrand once I know who this is actually for.</p>
+
+<p>The redesign did buy something practical as well. The row lost everything that was not helping you choose, so more of the evening fits on one screen. I had designed the first one for the desk I built it at; the version of me who needed this was on a platform at Vauxhall with one hand free.</p>
 
 <div class="part"><b>Part three</b><span>How it works <i>&mdash; the technical half</i></span></div>
 
@@ -373,10 +342,6 @@ pre .s{color:#F6C177}
 <span class="step">Step 2</span>
 <h2>361 ways to say what kind of dance this is</h2>
 
-<figure class="side diagram">
-  <figcaption>One group, six ways of spelling it</figcaption>
-  <svg viewBox="0 0 420 216" role="img" aria-label="Six different spellings of the same style — HEELS, Heels, heelography, HeelsUp, Heels Choreo, HEELS TECH — collapse into one group called Heels. 361 spellings become 13 style groups, and 75 become 8 levels."><rect x="12" y="16" width="396" height="74" rx="9" fill="none" stroke="#DED9C7" stroke-width="1.5" stroke-dasharray="5 4"/><text x="30" y="40" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">HEELS</text><text x="130" y="40" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">Heels</text><text x="214" y="40" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">heel&#8217;ography</text><text x="60" y="68" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">HeelsUp</text><text x="150" y="68" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">Heels Choreo</text><text x="280" y="68" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="12" fill="#6C6A5E">HEELS TECH</text><path d="M210 96 v18" stroke="#14140F" stroke-width="1.5"/><path d="M205 108 l5 6 5-6" fill="none" stroke="#14140F" stroke-width="1.5"/><rect x="140" y="124" width="140" height="36" rx="18" fill="#C8F24E" stroke="#14140F" stroke-width="1.5"/><text x="210" y="147" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="13" letter-spacing=".6" fill="#14140F">HEELS</text><text x="210" y="185" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#6C6A5E">361 SPELLINGS &#8594; 13 STYLE GROUPS</text><text x="210" y="203" text-anchor="middle" font-family="IBM Plex Mono, ui-monospace, Menlo, monospace" font-size="10.5" letter-spacing="1" fill="#6C6A5E">75 &#8594; 8 LEVELS</text></svg>
-</figure>
 
 <p>Every style label the schools use, collected: <strong>361 distinct spellings</strong>. Heels, HEELS, Heel&rsquo;ography, HeelsUp. Levels were worse, 75 spellings for eight rungs on a ladder.</p>
 
@@ -385,6 +350,12 @@ pre .s{color:#F6C177}
 <blockquote class="side"><p>What looked like a data-cleaning problem was really a customer-language problem.</p></blockquote>
 
 <p>The taxonomy had to reflect how dancers actually think and search, not how neatly a database would prefer to organise them.</p>
+
+<figure>
+  <img src="/img/style-level-groups.png" width="3200" height="2000" loading="lazy"
+       alt="How 361 class labels became 14 style groups and 75 level labels became 9 levels, with real examples of each raw spelling.">
+  <figcaption>Every raw spelling, and the group it ended up in</figcaption>
+</figure>
 
 <figure>
   <figcaption>scrapers/grouping.py &mdash; when the class name tells you nothing</figcaption>

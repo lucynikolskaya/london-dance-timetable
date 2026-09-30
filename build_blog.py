@@ -142,7 +142,9 @@ blockquote p{margin:0;max-width:52ch}
 .figs span{display:block;font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.35}
 
 figure{margin:24px 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
 figure figcaption{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+figure img+figcaption,figure:has(img) figcaption{margin:9px 0 0}
 pre{background:var(--code-bg);color:var(--code-ink);border-radius:9px;padding:15px 16px;overflow-x:auto;margin:0;
   font-family:var(--mono);font-size:13px;line-height:1.62;-webkit-overflow-scrolling:touch}
 code{font-family:var(--mono);font-size:.9em}
