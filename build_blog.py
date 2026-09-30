@@ -194,16 +194,35 @@ pre .s{color:#F6C177}
 .v2 .book{background:#14140F;color:#C8F24E;border-radius:6px;padding:5px 10px;font-size:10.5px;font-weight:700}
 .cap{font-size:13px;color:var(--muted);margin:10px 0 0;max-width:64ch}
 
-/* the index */
-.posts{max-width:820px;padding-block:30px 10px;display:flex;flex-direction:column;gap:2px;background:var(--line);border:1px solid var(--line);margin-block:30px 10px;padding:0}
-.post{background:var(--surface);padding:20px 22px;display:block;text-decoration:none}
-.post:hover{background:#fff}
-.post .when{font-family:var(--mono);font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
-.post h2{font-family:var(--display);font-size:clamp(21px,3vw,28px);text-transform:uppercase;letter-spacing:.01em;line-height:1.06;margin:7px 0 0}
-.post p{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:60ch}
-.post .more{display:inline-block;margin-top:11px;font-size:13px;font-weight:600;border-bottom:2px solid var(--lime)}
-.soon{background:var(--surface);padding:20px 22px;color:var(--muted)}
-.soon ol{margin:10px 0 0;padding-left:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:9px}
+/* the index: a dated archive, newest first */
+.months{margin-block:26px 10px;max-width:880px}
+.month{font-family:var(--mono);font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);
+  border-bottom:2px solid var(--ink);padding-bottom:7px;margin:34px 0 0}
+.month:first-child{margin-top:0}
+.post{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 24px;padding:22px 0;
+  border-bottom:1px solid var(--line);text-decoration:none;align-items:start}
+.post:hover .ttl{color:var(--accent)}
+.post .date{font-family:var(--display);font-size:30px;line-height:.95;text-transform:uppercase;padding-top:2px}
+.post .date u{display:block;text-decoration:none;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
+  color:var(--muted);margin-top:5px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);border:1px solid var(--line-strong);border-radius:999px;padding:3px 10px}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--line-strong);display:inline-block;font-style:normal}
+.tag.diary i{background:var(--accent)}
+.tag.update i{background:var(--lime)}
+.post .ttl{display:block;font-family:var(--display);font-size:clamp(21px,2.8vw,27px);text-transform:uppercase;
+  letter-spacing:.01em;line-height:1.08;margin:9px 0 0;transition:color .15s}
+.post p{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:62ch}
+.post .more{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;border-bottom:2px solid var(--lime)}
+@media (max-width:640px){
+  .post{grid-template-columns:1fr;gap:0}
+  .post .date{font-size:22px;display:flex;align-items:baseline;gap:9px;margin-bottom:9px}
+  .post .date u{margin:0}
+}
+.soon{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);
+  border-radius:0 10px 10px 0;padding:20px 22px;margin-top:34px;max-width:880px;color:var(--muted)}
+.soon b{color:var(--ink);font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase}
+.soon ol{margin:12px 0 0;padding-left:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:9px}
 .soon li{counter-increment:s;display:flex;gap:11px;font-size:15px;line-height:1.5}
 .soon li::before{content:counter(s);font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);
   border:1px solid var(--line-strong);border-radius:50%;width:21px;height:21px;display:grid;place-items:center;flex:0 0 auto;margin-top:3px}
@@ -269,6 +288,7 @@ def read_sources():
             if ":" in line:
                 k, v = line.split(":", 1)
                 meta[k.strip()] = v.strip()
+        meta.setdefault("kind", "Build diary")
         for need in ("slug", "title", "date", "summary"):
             if not meta.get(need):
                 raise SystemExit(f"{f} is missing {need}")
@@ -282,6 +302,13 @@ def read_sources():
 def when(date):
     d = datetime.date.fromisoformat(date)
     return d.strftime("%d %B %Y").lstrip("0")
+
+
+def tag(p):
+    """Build diary chapters and the weekly updates read differently."""
+    weekly = p["kind"].lower().startswith("weekly")
+    label = p["kind"] + (" &middot; " + p["chapter"] if p.get("chapter") else "")
+    return f'<span class="tag {"update" if weekly else "diary"}"><i></i>{label}</span>' 
 
 
 def ld_post(p, url):
@@ -339,21 +366,25 @@ def post_page(p, nxt, coming):
 
 def index_page(posts, coming):
     url = f"{SITE}/blog/"
-    cards = []
+    rows, month = [], None
     for p in reversed(posts):                      # newest first
-        cards.append(
+        d = datetime.date.fromisoformat(p["date"])
+        if d.strftime("%B %Y") != month:
+            month = d.strftime("%B %Y")
+            rows.append(f'<div class="month">{month}</div>')
+        rows.append(
             f'<a class="post" href="/blog/{_e(p["slug"])}">'
-            f'<span class="when">{_e(p.get("chapter") or "Post")} &middot; {_e(when(p["date"]))}</span>'
-            f'<h2>{_e(p["title"])}</h2>'
+            f'<span class="date">{d.day}<u>{d.strftime("%b %Y")}</u></span>'
+            f'<span><span class="tag-row">{tag(p)}</span>'
+            f'<span class="ttl">{_e(p["title"])}</span>'
             f'<p>{_e(p["summary"])}</p>'
-            f'<span class="more">Read it</span></a>')
+            f'<span class="more">Read it</span></span></a>')
     if coming:
         li = "".join(f"<li>{_e(c)}</li>" for c in coming)
-        cards.append('<div class="soon"><b>Still to come</b>'
-                     f'<ol>{li}</ol></div>')
+        rows.append(f'<div class="soon"><b>Still to come</b><ol>{li}</ol></div>')
 
-    summary = ("How London Dance Timetable was built and what happened next: "
-               "the scrapers, the judgement calls, and the mistakes worth writing down.")
+    summary = ("How London Dance Timetable was built and what happens to it next: "
+               "the chapters in full, and a short note every Sunday on what changed that week.")
     return (HEAD.format(title_tag="Build diary", og_type="website",
                         og_title="Build diary", summary=_e(summary),
                         url=url, site=SITE, css=CSS)
@@ -361,13 +392,13 @@ def index_page(posts, coming):
             + f"""
 <section class="mast"><div class="wrap">
   <div class="kicker"><span class="dot"></span> Build diary <span>Written by Lucy Nikolskaya</span></div>
-  <h1>How this thing<br>got built</h1>
+  <h1>How this thing<br>gets built</h1>
   <p class="standfirst">{_e(summary)}</p>
 </div></section>
 
 <main class="wrap">
-  <div class="posts">
-{chr(10).join(cards)}
+  <div class="months">
+{chr(10).join(rows)}
   </div>
 """
             + FOOT.format(nextup="") + "</main>\n")

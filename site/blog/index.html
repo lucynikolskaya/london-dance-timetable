@@ -9,13 +9,13 @@
 <meta property="og:site_name" content="London Dance Timetable">
 <meta property="og:url" content="https://dancetimetable.com/blog/">
 <meta property="og:title" content="Build diary">
-<meta property="og:description" content="How London Dance Timetable was built and what happened next: the scrapers, the judgement calls, and the mistakes worth writing down.">
+<meta property="og:description" content="How London Dance Timetable was built and what happens to it next: the chapters in full, and a short note every Sunday on what changed that week.">
 <meta property="og:image" content="https://dancetimetable.com/img/og-cover.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://dancetimetable.com/blog/">
-<meta name="description" content="How London Dance Timetable was built and what happened next: the scrapers, the judgement calls, and the mistakes worth writing down.">
+<meta name="description" content="How London Dance Timetable was built and what happens to it next: the chapters in full, and a short note every Sunday on what changed that week.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
 <style>
@@ -149,16 +149,35 @@ pre .s{color:#F6C177}
 .v2 .book{background:#14140F;color:#C8F24E;border-radius:6px;padding:5px 10px;font-size:10.5px;font-weight:700}
 .cap{font-size:13px;color:var(--muted);margin:10px 0 0;max-width:64ch}
 
-/* the index */
-.posts{max-width:820px;padding-block:30px 10px;display:flex;flex-direction:column;gap:2px;background:var(--line);border:1px solid var(--line);margin-block:30px 10px;padding:0}
-.post{background:var(--surface);padding:20px 22px;display:block;text-decoration:none}
-.post:hover{background:#fff}
-.post .when{font-family:var(--mono);font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
-.post h2{font-family:var(--display);font-size:clamp(21px,3vw,28px);text-transform:uppercase;letter-spacing:.01em;line-height:1.06;margin:7px 0 0}
-.post p{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:60ch}
-.post .more{display:inline-block;margin-top:11px;font-size:13px;font-weight:600;border-bottom:2px solid var(--lime)}
-.soon{background:var(--surface);padding:20px 22px;color:var(--muted)}
-.soon ol{margin:10px 0 0;padding-left:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:9px}
+/* the index: a dated archive, newest first */
+.months{margin-block:26px 10px;max-width:880px}
+.month{font-family:var(--mono);font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);
+  border-bottom:2px solid var(--ink);padding-bottom:7px;margin:34px 0 0}
+.month:first-child{margin-top:0}
+.post{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 24px;padding:22px 0;
+  border-bottom:1px solid var(--line);text-decoration:none;align-items:start}
+.post:hover .ttl{color:var(--accent)}
+.post .date{font-family:var(--display);font-size:30px;line-height:.95;text-transform:uppercase;padding-top:2px}
+.post .date u{display:block;text-decoration:none;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
+  color:var(--muted);margin-top:5px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);border:1px solid var(--line-strong);border-radius:999px;padding:3px 10px}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--line-strong);display:inline-block;font-style:normal}
+.tag.diary i{background:var(--accent)}
+.tag.update i{background:var(--lime)}
+.post .ttl{display:block;font-family:var(--display);font-size:clamp(21px,2.8vw,27px);text-transform:uppercase;
+  letter-spacing:.01em;line-height:1.08;margin:9px 0 0;transition:color .15s}
+.post p{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:62ch}
+.post .more{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;border-bottom:2px solid var(--lime)}
+@media (max-width:640px){
+  .post{grid-template-columns:1fr;gap:0}
+  .post .date{font-size:22px;display:flex;align-items:baseline;gap:9px;margin-bottom:9px}
+  .post .date u{margin:0}
+}
+.soon{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);
+  border-radius:0 10px 10px 0;padding:20px 22px;margin-top:34px;max-width:880px;color:var(--muted)}
+.soon b{color:var(--ink);font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase}
+.soon ol{margin:12px 0 0;padding-left:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:9px}
 .soon li{counter-increment:s;display:flex;gap:11px;font-size:15px;line-height:1.5}
 .soon li::before{content:counter(s);font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);
   border:1px solid var(--line-strong);border-radius:50%;width:21px;height:21px;display:grid;place-items:center;flex:0 0 auto;margin-top:3px}
@@ -208,13 +227,14 @@ pre .s{color:#F6C177}
 
 <section class="mast"><div class="wrap">
   <div class="kicker"><span class="dot"></span> Build diary <span>Written by Lucy Nikolskaya</span></div>
-  <h1>How this thing<br>got built</h1>
-  <p class="standfirst">How London Dance Timetable was built and what happened next: the scrapers, the judgement calls, and the mistakes worth writing down.</p>
+  <h1>How this thing<br>gets built</h1>
+  <p class="standfirst">How London Dance Timetable was built and what happens to it next: the chapters in full, and a short note every Sunday on what changed that week.</p>
 </div></section>
 
 <main class="wrap">
-  <div class="posts">
-<a class="post" href="/blog/nine-tabs-one-timetable"><span class="when">Chapter one &middot; 29 September 2026</span><h2>What happens when a product marketer gets tired of a bad customer journey</h2><p>London has no shortage of dance classes. It has a discovery problem. How the missing layer got built in a weekend, and why the judgement calls could not come from the data.</p><span class="more">Read it</span></a>
+  <div class="months">
+<div class="month">September 2026</div>
+<a class="post" href="/blog/nine-tabs-one-timetable"><span class="date">29<u>Sep 2026</u></span><span><span class="tag-row"><span class="tag diary"><i></i>Build diary &middot; Chapter one</span></span><span class="ttl">What happens when a product marketer gets tired of a bad customer journey</span><p>London has no shortage of dance classes. It has a discovery problem. How the missing layer got built in a weekend, and why the judgement calls could not come from the data.</p><span class="more">Read it</span></span></a>
 <div class="soon"><b>Still to come</b><ol><li>What came back from the community, how the audience started reshaping the product, and the marketing plan built on a budget of roughly nothing</li><li>Setting it up with AI: letting the chat press the buttons, picking a model, and what it costs to run</li><li>How full is a London dance class, actually? What the booking data says, and what I got wrong</li></ol></div>
   </div>
 <div class="foot">
