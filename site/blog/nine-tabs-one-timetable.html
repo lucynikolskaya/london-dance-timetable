@@ -252,7 +252,7 @@ pre .s{color:#F6C177}
   <li>Decided what the thing should be, and what it should refuse to be. No bookings, no commission, no reviews.</li>
   <li>Chose the nine schools, because I dance at them and know which ones matter.</li>
   <li>Did the style and level mapping myself, by hand. 361 spellings into thirteen groups, 75 into eight. A machine would have guessed, and guessing wrong in public is how you lose a teacher&rsquo;s trust.</li>
-  <li>Made the calls that needed a dancer, not an engineer. An ungraded K-pop class is not unknown difficulty, it is open to everyone, and it needed to be filed that way.</li>
+  <li>Made the calls that needed a dancer, not an engineer. An ungraded K-pop class is not unknown difficulty, it is All Level &mdash; which is a warning, not a welcome.</li>
   <li>Caught the mistakes, including a rule of my own that quietly overwrote the stated level on 45 K-pop classes.</li>
   <li>Said no, repeatedly, to things that worked but were wrong.</li>
 </ul>
@@ -398,10 +398,12 @@ pre .s{color:#F6C177}
     <span class="k">return</span> name_hit <span class="k">or</span> cat_hit <span class="k">or</span> <span class="s">"Other"</span></pre>
 </figure>
 
-<p>My favourite rule came from dancing, not from engineering. K-pop schools mostly do not grade their classes. An ungraded K-pop class is not unknown difficulty, it is genuinely open to everyone, and filing it as unknown would have hidden it from every beginner who filtered. Nobody reading the data could have known that.</p>
+<p>My favourite rule came from dancing, not from engineering. K-pop schools mostly do not grade their classes, and a blank level is not the same as an unknown one. Those classes are <strong>All Level</strong>, which in a K-pop room means something specific: the choreography usually runs harder than a beginner class, anyone may walk in, and nobody is going to slow down for you.</p>
+
+<p>Filing the blank as unknown would have hidden those classes from everyone using the filters. Filing it as beginner would have been a lie. Nobody reading the data could have worked that out.</p>
 
 <figure>
-  <figcaption>scrapers/grouping.py &mdash; why an ungraded K-pop class is open to everyone</figcaption>
+  <figcaption>scrapers/grouping.py &mdash; a blank K-pop level means All Level</figcaption>
 <pre><span class="k">if</span> r.extra[<span class="s">"style_group"</span>] == <span class="s">"K-Pop"</span> <span class="k">and</span> <span class="k">not</span> re.search(
         <span class="s">r"beg|rookie|absolute|foundation|intro"</span>, r.level_raw <span class="k">or</span> <span class="s">""</span>, re.I):
     r.extra[<span class="s">"level_group"</span>] = <span class="s">"All Level"</span></pre>
@@ -444,7 +446,7 @@ K-pop in London,2026-09-20,BAD,Maria,Instagram @kpopinlondonmin weekly schedule 
 
 <p><strong>Frame Up</strong> creates the opposite problem. It is a distinct style, but it sits inside the Heels world, so anyone filtering for Heels should find it there. The first pass had filed it separately.</p>
 
-<p><strong>An ungraded K-pop class</strong> is not &ldquo;unknown difficulty&rdquo;. It is generally open to everyone. If I had treated the missing level literally, a beginner using the filters could have hidden exactly the classes they were allowed to attend.</p>
+<p><strong>An ungraded K-pop class</strong> is not &ldquo;unknown difficulty&rdquo;, it is <strong>All Level</strong> &mdash; and All Level is not the same as easy. The choreography usually runs harder than a beginner class: anyone can walk in, but nobody slows down for you. Treat the missing level literally and the class disappears from the filters; call it beginner and you have misled someone.</p>
 
 <p>I made every one of those calls by hand, because I dance at these places. Someone who does not would have merged them, and the page would still have looked perfect.</p>
 
