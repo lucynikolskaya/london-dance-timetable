@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-09-30T01:40:54",
+"generated_at": "2026-09-30T09:35:34",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -308,7 +308,7 @@
 "start_time": "12:15",
 "end_time": "13:15",
 "duration_min": 60,
-"teacher": "Ellie Beck-Martin (cover)",
+"teacher": "Lila Mercuri (cover)",
 "teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
@@ -333,7 +333,7 @@
 "Beg/Int"
 ],
 "teachers": [
-"Ellie Beck-Martin (cover)"
+"Lila Mercuri (cover)"
 ]
 },
 {
@@ -2482,7 +2482,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Wed.+Sep+30%2C+2026++7%3A00+pm&item%5Bmbo_id%5D=740039&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Lyrical+Jazz+%28All%29+%C2%A313+Sophie+McIntosh&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Lyrical Jazz with Sophie M. offers dancers the chance to improve their technique while enjoying the freedom and creative expression of lyrical dance. The class will consist of a focussed warm up followed by beautiful lyrical choreography in a range of styles. Sophie’s ‘All Levels’ classes are a good challenge for beginner dancers; right in the sweet spot for intermediate dancers; and a chance for advanced dancers to focus on artistry and expression.",
 "cancelled": false,
@@ -4972,8 +4972,8 @@
 "start_time": "15:00",
 "end_time": "16:00",
 "duration_min": 60,
-"teacher": "Becky Izad",
-"teacher_instagram": "",
+"teacher": "Polly Towers (cover)",
+"teacher_instagram": "https://www.instagram.com/polstowers/",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -4997,7 +4997,7 @@
 "All Level"
 ],
 "teachers": [
-"Becky Izad"
+"Polly Towers (cover)"
 ]
 },
 {
@@ -19624,6 +19624,44 @@
 ]
 },
 {
+"school": "The Manor LDN",
+"class_name": "Pop-Up // Class with CJ Johnson",
+"style_raw": "Choreography",
+"level_raw": "Intermediate",
+"date": "2026-10-05",
+"start_time": "12:30",
+"end_time": "14:00",
+"duration_min": 90,
+"teacher": "CJ Johnson",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 4",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£12",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "A choreography class. I want to create a safe space to explore, learn and celebrate each other! Lets Dance!",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Intermediate"
+],
+"teachers": [
+"CJ Johnson"
+]
+},
+{
 "school": "Danceworks",
 "class_name": "Classical Ballet",
 "style_raw": "Ballet",
@@ -30788,6 +30826,44 @@
 ],
 "teachers": [
 "Brina & Weronika"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// Mira Jebari & Holly Palmer Choreography",
+"style_raw": "Choreography",
+"level_raw": "Int/Adv",
+"date": "2026-10-08",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Mira Jebari",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 2",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£15",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "This class brings together two choreographers, Mira Jebari and Holly Palmer, who have worked together over the years.Holly specialises in jazz technique, with a range of expertise in Hip Hop and Commercial dance. Mira and Holly have explored these styles together through choreography sessions and dance programmes developing a shared understanding of movement, musicality and performance.Together, they will bring their individual styles and experience into one dynamic choreography class, based on technique, discipline, performance and lots of fun!",
+"cancelled": false,
+"level_group": "Int/Adv",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Int/Adv"
+],
+"teachers": [
+"Mira Jebari"
 ]
 },
 {
