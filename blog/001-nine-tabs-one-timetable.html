@@ -4,23 +4,27 @@ title: Nine tabs, one timetable
 chapter: Chapter one
 kicker: Build diary
 date: 2026-09-29
-standfirst: I wanted to dance one Friday. Nine browser tabs later I was still on the sofa. By Sunday evening I had the thing I had wanted for four years, built with Claude Code, for exactly one user: me.
-summary: Nine browser tabs, four booking systems and 361 ways of spelling a dance style. How the timetable got built, and which decisions a machine could not have made.
+standfirst: I wanted to dance one Friday. Nine browser tabs later, I was still on the sofa. By Sunday evening I had the thing I had wanted for four years, built with Claude Code, for exactly one user: me.
+summary: Nine browser tabs, six booking systems and 361 ways of spelling a dance style. How the timetable got built, and why the judgement calls could not come from the data.
 -->
 
 <div class="part"><b>Part one</b><span>The problem</span></div>
 
-<p>London has an extraordinary dance scene, and an extraordinary dance community with it. It is huge and it is genuinely mixed: every level, every background, every style. There are the legendary schools &mdash; Pineapple, which you have already seen in music videos whether you realised it or not. There are the other established ones: Danceworks, Base, The Manor, which is among the newest and most modern of them. And there are the smaller projects, most of which started out as K-pop and have since grown into several styles. They rent rooms inside the bigger schools and studios, and they run on Instagram.</p>
+<p>London has an extraordinary dance scene and an extraordinary community with it: every level, every background, every style. There are the legendary schools &mdash; Pineapple, which you have seen in music videos whether you realised it or not. There are the established ones: Danceworks, Base, The Manor. And there are the smaller projects, many of which started with K-pop and have since grown into several styles. They rent rooms inside the bigger studios and run largely through Instagram.</p>
 
 <p>Here is the London dance problem. Pineapple has a timetable. Danceworks has a different one. The Manor, Base, XY Studio, Studio 808, K-pop in London, DGC and LUM3X are all different again. Some are on Mindbody, some on Bookwhen, some on booking systems I had never heard of. None of them talk to each other.</p>
 
-<p>So when you want to go to a dance class, you open nine Instagram pages, apps and tabs. And if you are feeling picky that day and want to know which choreography is actually being taught, there is a second quest waiting for you through the teachers&rsquo; own Instagram accounts. I usually gave up and went with whichever school had the easiest account to read. I have lost count of the times I found out too late that I had missed one of the songs I really wanted to learn, because I simply forgot to check the ninth school&rsquo;s schedule.</p>
+<p>Every one of them has its own timetable, and none of them talk to each other. So when you want to go to a class, you open nine Instagram pages, apps and tabs.</p>
+
+<p>I usually gave up. My attention span is a few minutes at most, and I do not have the time to go through nine tabs, shortlist 25 classes and then hunt down 25 teachers&rsquo; accounts to see what they are teaching. With time you settle on your favourites, of course &mdash; but then you miss the great new classes and choreos. I have lost count of the songs I missed because I forgot to check the ninth school&rsquo;s schedule.</p>
 
 <p>Four years of that. In a city with this much dance in it.</p>
 
-<blockquote class="side"><p>I did not want an app. I wanted one page that answers one question: what can I dance tonight, without the FOMO of a song I missed?</p></blockquote>
+<blockquote class="side"><p>I wanted one page that answers one question: what can I dance tonight?</p></blockquote>
 
-<p><strong>This was not a startup idea. It was a personal tool.</strong> No launch plan, no users to please, no one to explain a rough edge to. I was scratching my own itch on a Sunday, and the only test that mattered was whether I would open it on a Friday instead of those nine tabs.</p>
+<p><strong>It was not a startup idea. It was a personal tool.</strong> No launch plan, no users to please. The only test that mattered was whether I would open it on a Friday instead of those nine tabs. Jumping ahead: I now open it every day, and I have already been to two classes I would normally have missed.</p>
+
+<p>But being the first user also gave me a very clear idea of what the product should &mdash; and should not &mdash; be. It was not another booking platform, a review site or a marketplace. It was a discovery layer on top of the dance ecosystem that already existed: help someone get from <em>I feel like dancing</em> to <em>I have found the right class</em> as quickly as possible, then get out of the way.</p>
 
 <p>Building for an audience of one is wonderfully clarifying. You cut every feature you would not personally use. You also, it turns out, make a few choices you later have to undo, and I will get to those.</p>
 
@@ -47,7 +51,7 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
 
 <p>One page. Pick a day, and every class runs down it in time order, whichever school it belongs to. Filter by style, level, start time, teacher, nearest station, or how long it takes you to get there.</p>
 
-<p>It opened with the nine schools I dance at. It is now on <strong>fourteen</strong>, and every one of the five was added because somebody asked me to add it &mdash; which is roughly when a personal tool stops being one.</p>
+<p>It opened with the nine schools I dance at. It is on <strong>fourteen</strong> now, and all five extra ones went in because the dance community asked for them.</p>
 
 <div class="figs side">
   <div><b>~700</b><span>classes a week</span></div>
@@ -56,7 +60,9 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
   <div><b>2h</b><span>refresh cycle</span></div>
 </div>
 
-<p>Nothing is sold on it. <strong>Book</strong> goes to the school, at the school&rsquo;s own price, no commission.</p>
+<p>Nothing is sold on it. <strong>Book</strong> goes to the school, at the school&rsquo;s own price, no commission, no reviews.</p>
+
+<p>The product&rsquo;s job is discovery, not intermediation: help someone find the right class, then hand the relationship back to the school.</p>
 
 <h2>The last click I could not fix</h2>
 
@@ -158,7 +164,11 @@ summary: Nine browser tabs, four booking systems and 361 ways of spelling a danc
 
 <p>Every style label the schools use, collected: <strong>361 distinct spellings</strong>. Heels, HEELS, Heel&rsquo;ography, HeelsUp. Levels were worse, 75 spellings for eight rungs on a ladder.</p>
 
-<p>I did this mapping myself, row by row, because this is where being wrong is embarrassing in public. A teacher seeing their advanced class filed under beginner is a bad first impression. Rules cover anything new, and anything the rules cannot place is flagged for me rather than guessed.</p>
+<p>I asked Claude to do the first pass at merging them, and it got a lot wrong. Not because it is bad at this, but because the answers are not in the data. So I went through the mapping row by row myself: this is where being wrong is embarrassing in public, and a teacher seeing their advanced class filed under beginner is a bad first impression. Rules cover anything new, and anything the rules cannot place is flagged for me rather than guessed.</p>
+
+<blockquote class="side"><p>What looked like a data-cleaning problem was really a customer-language problem.</p></blockquote>
+
+<p>The taxonomy had to reflect how dancers actually think and search, not how neatly a database would prefer to organise them.</p>
 
 <figure>
   <figcaption>scrapers/grouping.py &mdash; when the class name tells you nothing</figcaption>
@@ -214,7 +224,7 @@ K-pop in London,2026-09-20,BAD,Maria,Instagram @kpopinlondonmin weekly schedule 
 
 <p>Look at 361 style labels with an engineer&rsquo;s eye and they are all duplicates waiting to be collapsed. About half of them are. The other half are distinctions, and nothing in the data tells you which half a label is in.</p>
 
-<p>Jazz and jazz funk share a word and almost nothing else &mdash; different music, different training, different room. Merge them and you have quietly sent a beginner to the wrong class. Frame up, meanwhile, is not a style of its own sitting in a filter list; it is a way of dancing in heels, and a dancer looking for heels should find it there.</p>
+<p>Jazz and Jazz Funk share a word and almost nothing else: different music, different training, different room. Frame Up is a style, and it is heels &mdash; so anyone filtering for heels needs to find it there, and the first pass had filed it as its own thing.</p>
 
 <p>I made every one of those calls by hand, because I dance at these places. Someone who does not would have merged them, and the page would still have looked perfect.</p>
 
@@ -269,6 +279,8 @@ _DENIED = re.compile(<span class="s">r"(?:not|isn't|is not|no)\s+(?:\w+\s+){0,3}
 
 <p>An evening of building, and then weeks of checking. Every problem in this post ran without an error: the page was full, nothing crashed, and each one was wrong anyway. That is the ratio I did not expect going in.</p>
 
-<p>Then I put it out, with no plan at all. One page of notes &mdash; what it is for, who it is for, what it refuses to be, how it should sound &mdash; and nothing else. No launch, no press list.</p>
+<p>Then I shared it, and I did not spend long on the launch. That was deliberate. I know this audience: dance communities run on trust, personal recommendations and people sending each other things they genuinely find useful, and a polished campaign would have felt completely wrong as a starting point.</p>
 
-<p>People turned up anyway. Dancers, teachers, people who run schools, and a subscriber list where there had been nobody. That is the next piece.</p>
+<p>I did not need awareness for awareness&rsquo;s sake. I needed people to use the tool, feel how much easier it made planning their week, and send it to somebody they danced with. So I started with the community I was already part of: one honest post, a few stories, and direct messages to people I actually knew.</p>
+
+<p>They turned up. Dancers, teachers, people who run schools, and a subscriber list where there had been nobody. That is the next piece.</p>
