@@ -1,44 +1,6 @@
 {
-"generated_at": "2026-10-01T01:42:22",
+"generated_at": "2026-10-01T09:36:17",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Beginner Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beg",
-"date": "2026-10-01",
-"start_time": "09:00",
-"end_time": "10:00",
-"duration_min": 60,
-"teacher": "Substitute Teacher (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Thu.+Oct++1%2C+2026++9%3A00+am&item%5Bmbo_id%5D=741770&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Beginner+Ballet+%C2%A313+Samantha+Amelia&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A welcoming class for adults new to ballet or returning after a break. Learn the basics of posture, movement, and musicality at a gentle, supportive pace. No experience needed! Just come ready to move, stretch, and enjoy the beauty of ballet.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Substitute Teacher (cover)"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet for Contemporary Dancers",
@@ -1005,44 +967,6 @@
 ],
 "teachers": [
 "Adela Ramirez"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Choreography",
-"style_raw": "Choreography",
-"level_raw": "All Level",
-"date": "2026-10-01",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Jaron Johnson",
-"teacher_instagram": "https://www.instagram.com/jaronjohnson4/",
-"venue": "The Manor LDN – Studio 1",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Choreography class",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Jaron Johnson"
 ]
 },
 {
@@ -7053,7 +6977,7 @@
 },
 {
 "school": "K-pop in London",
-"class_name": "Gabriela: Daniel Solo Performance - Katseye",
+"class_name": "Gabriela: Daniela Solo Performance - KATSEYE",
 "style_raw": "K-Pop",
 "level_raw": "All Level",
 "date": "2026-10-02",
@@ -10113,7 +10037,7 @@
 },
 {
 "school": "K-pop in London",
-"class_name": "Mi Gentre: Part 2 - J Balvin",
+"class_name": "Mi Gente: Part 2 - J Balvin",
 "style_raw": "K-Pop – Commercial",
 "level_raw": "All Level",
 "date": "2026-10-03",
@@ -14812,8 +14736,8 @@
 },
 {
 "school": "K-pop in London",
-"class_name": "Warriors: Part2 - Imagin Dragon",
-"style_raw": "K-Pop – Lyrical",
+"class_name": "Warriors: Part 2 - Imagine Dragon",
+"style_raw": "K-Pop – Basic + Lyrical",
 "level_raw": "All Level",
 "date": "2026-10-04",
 "start_time": "18:00",
@@ -14836,7 +14760,7 @@
 "style_group": "K-Pop",
 "audience": "",
 "level_review": "",
-"style_review": "",
+"style_review": "new style label",
 "style_groups": [
 "K-Pop",
 "Contemporary"
@@ -31689,6 +31613,43 @@
 },
 {
 "school": "MVMT (The Manor LDN)",
+"class_name": "Beginners Commercial",
+"style_raw": "Commercial",
+"level_raw": "Beginner",
+"date": "2026-10-11",
+"start_time": "13:00",
+"end_time": "14:00",
+"duration_min": 60,
+"teacher": "Alja Ursic Arko",
+"teacher_instagram": "https://www.instagram.com/aljaursicarko/",
+"venue": "The Manor LDN – Studio 3",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£15 (1 MVMT credit)",
+"price_note": "1 MVMT credit = £15 single, from £13.25 in packs",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "This beginner commercial dance class is a fun and accessible introduction to the style. You will be guided through a supportive session focused on building confidence, musicality, and basic performance skills, while learning choreography in a relaxed and encouraging environment. Perfect for those new to commercial dance or looking to develop a strong foundation while enjoying the energy of the style.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Alja Ursic Arko"
+]
+},
+{
+"school": "MVMT (The Manor LDN)",
 "class_name": "Intermediate Heels",
 "style_raw": "Heels",
 "level_raw": "Beg / Int",
@@ -33562,6 +33523,43 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Say My Name - ATEEZ",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-12",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s4odc-20261012190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALL LEVEL] K-POP CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning K-pop choreography. | The difficulty of the choreography varies with the song chosen, but our KMDC instructors expertly analyze and break down the movements so that all levels can learn effectively. | [All Level Class] Choreography segments last approximately 40-50 seconds. | Gain and internalize professional dance knowledge. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, pleas",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -34160,6 +34158,44 @@
 ],
 "teachers": [
 "Laura Hills"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// HOJ Masterclass",
+"style_raw": "Contemporary",
+"level_raw": "Int/Adv",
+"date": "2026-10-13",
+"start_time": "12:00",
+"end_time": "14:00",
+"duration_min": 120,
+"teacher": "House of Jazz Company",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 3",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£20",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "Contemporary Masterclass w/ Kino McHugh",
+"cancelled": false,
+"level_group": "Int/Adv",
+"style_group": "Contemporary",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Contemporary",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Int/Adv"
+],
+"teachers": [
+"House of Jazz Company"
 ]
 },
 {
@@ -35281,6 +35317,44 @@
 ],
 "teachers": [
 "Anthony"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "Dance Texture & Details with Contemporary Choreo",
+"style_raw": "K-Pop – Basic Training: Contemporary",
+"level_raw": "All Level",
+"date": "2026-10-13",
+"start_time": "20:15",
+"end_time": "21:45",
+"duration_min": 90,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Course / workshop",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-slr3t-20261013201500",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "BASIC TRAINING: CONTEMPORARY DANCE TEXTURE & DETAILS | Weight · Flow · Connection · Emotion | What makes the same Contemporary movement feel soft, suspended, grounded or intense? In this Basic Training class, we’ll use a short Contemporary choreography section to explore the texture and details behind each movement. | We’ll break the sequence down, then work on how weight, breath, timing and intention change its quality. Through focused exercises and repetition, you’ll practise connecting movements smoothly, reaching beyond the shape of a step and making your choices feel clear to the audience",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
 ]
 },
 {
@@ -36630,6 +36704,43 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "Gooey: Part 2 - TAEMIN",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-14",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "Sylvia Young Theatre School",
+"address": "Sylvia Young Theatre School, 1 Nutford Place, London, W1H 5YZ",
+"postcode": "W1H 5YZ",
+"nearest_tube": "Marble Arch (Central); Edgware Road (Circle Line) (Circle, District, Hammersmith & City); Marylebone (Bakerloo, National Rail)",
+"price": "£18",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sqo73-20261014190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALL LEVEL] K-POP CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning K-pop choreography. | The difficulty of the choreography varies with the song chosen, but our KMDC instructors expertly analyze and break down the movements so that all levels can learn effectively. | [All Level Class] Choreography segments last approximately 40-50 seconds. | Gain and internalize professional dance knowledge. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, pleas",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -37670,6 +37781,43 @@
 ],
 "teachers": [
 "Andi Vega"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "Serendipity - Jimin",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2026-10-15",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "class passes from £13.00/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s6a0k-20261015190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KMDC [ALL LEVEL] K-POP CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning K-pop choreography. | The difficulty of the choreography varies with the song chosen, but our KMDC instructors expertly analyze and break down the movements so that all levels can learn effectively. | [All Level Class] Choreography segments last approximately 40-50 seconds. | Gain and internalize professional dance knowledge. | At KMDC, we strive to enhance the improvement and enjoyment of all our students. | If you would like a video recording of the class, pleas",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
 ]
 },
 {
