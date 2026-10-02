@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-02T01:40:18",
+"generated_at": "2026-10-02T09:34:57",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -455,8 +455,8 @@
 "start_time": "12:30",
 "end_time": "13:30",
 "duration_min": 60,
-"teacher": "Polly Towers (cover)",
-"teacher_instagram": "https://www.instagram.com/polstowers/",
+"teacher": "Ellie Beck-Martin (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -480,7 +480,7 @@
 "All Level"
 ],
 "teachers": [
-"Polly Towers (cover)"
+"Ellie Beck-Martin (cover)"
 ]
 },
 {
@@ -688,7 +688,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Fri.+Oct++2%2C+2026++1%3A30+pm&item%5Bmbo_id%5D=688450&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Pro+Theatre+Jazz+%28Adv%2FPro%29+%C2%A313+George+Beet+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "BeatswithBeet classes can be found exclusively at Pineapple. George’s class focuses on style, performance and technique. Each class starts with a feel good, high intensity warm up followed by a routine. The world of Musical Theatre involves many different styles which we’ll cover from week to week. Push yourself to new limits in a safe, supportive environment. Please note, this class is aimed at professional/ advanced performers and heels are advised. For more information on George’s style visit @beatswithbeet on Instagram.",
 "cancelled": false,
@@ -7916,7 +7916,7 @@
 "duration_min": 60,
 "teacher": "Kurtis Lee & Polly Towers",
 "teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 6",
+"venue": "Pineapple Dance Studios – Studio 5",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
 "nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
@@ -18183,7 +18183,7 @@
 "duration_min": 90,
 "teacher": "Lowri Jackson",
 "teacher_instagram": "",
-"venue": "The Manor LDN – Studio 2",
+"venue": "The Manor LDN – Studio 5",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -18221,7 +18221,7 @@
 "duration_min": 90,
 "teacher": "Jacqueline Morrison",
 "teacher_instagram": "",
-"venue": "The Manor LDN – Studio 5",
+"venue": "The Manor LDN – Studio 2",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
