@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-02T21:32:47",
+"generated_at": "2026-10-02T23:31:51",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -262,81 +262,6 @@
 ],
 "teachers": [
 "Kirsten Dodgen"
-]
-},
-{
-"school": "Studio 808",
-"class_name": "ADÉLA - 'Nicole Kidman'",
-"style_raw": "Commercial",
-"level_raw": "All Level",
-"date": "2026-10-02",
-"start_time": "20:00",
-"end_time": "22:00",
-"duration_min": 120,
-"teacher": "Yan",
-"teacher_instagram": "https://www.instagram.com/yungyanyin/",
-"venue": "The Manor LDN Dance Studio",
-"address": "The Manor LDN Dance Studio, Unit 5, Clifton House Clifton Terrace, London, N4 3JP",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£17",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/studio808/e/ev-s63wz-20261002200000",
-"source_url": "https://bookwhen.com/studio808",
-"description": "This class is suitable for all levels. | T&C: | We allow ticket transfers to classes of the same price or less. Valid for classes within 2 weeks of the booked class. You can transfer the ticket up to 12 hours before class starts. | We do not offer refunds unless the class has been changed or cancelled. | If you have any questions please DM us on instagram: @studio808.ldn | Level: Beginner, Intermediate | Instructions | Please wear comfortable dance attire and footwear. | Bring sufficient water for the class. | Do not attend the class if you are ill or injured. | Let the instructor know if you ",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Yan"
-]
-},
-{
-"school": "Ventures Studio",
-"class_name": "Doja Cat 'Jealous Type'",
-"style_raw": "Choreography",
-"level_raw": "Intermediate / Advanced",
-"date": "2026-10-02",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Nevin",
-"teacher_instagram": "",
-"venue": "13 Miles Street",
-"address": "13 Miles Street, London, SW8 1RZ",
-"postcode": "SW8 1RZ",
-"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/ventures-studio/e/ev-s9awv-20261002203000",
-"source_url": "https://bookwhen.com/ventures-studio",
-"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Nevin"
 ]
 },
 {
@@ -2399,14 +2324,14 @@
 "start_time": "14:00",
 "end_time": "15:00",
 "duration_min": 60,
-"teacher": "Beccy Boom",
-"teacher_instagram": "https://www.instagram.com/beccy_boom/",
+"teacher": "Abby CM",
+"teacher_instagram": "",
 "venue": "The Manor LDN – Studio 6",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
 "price": "£15 (1 MVMT credit)",
-"price_note": "1 MVMT credit = £15 single, from £13.25 in packs",
+"price_note": "1 MVMT credit = £15 single, from £13.25 in packs (cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
@@ -2425,7 +2350,7 @@
 "Beginner"
 ],
 "teachers": [
-"Beccy Boom"
+"Abby CM"
 ]
 },
 {
