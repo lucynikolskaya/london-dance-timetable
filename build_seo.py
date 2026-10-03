@@ -131,7 +131,7 @@ def ld_events(rows):
             lvl = r.get("level_raw") or r.get("level_group") or ""
             d = (f"{r.get('class_name')}{who} at {r.get('school')}, London"
                  + (f". Level: {lvl}." if lvl else "."))
-        item["description"] = d[:300]
+        item["description"] = d      # already an extract, see build_table.short_description
         if r.get("end_time"):
             item["endDate"] = f'{r["date"]}T{r["end_time"]}:00+01:00'
         if r.get("teacher"):

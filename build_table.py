@@ -116,11 +116,59 @@ def run():
         w = csv.DictWriter(f, fieldnames=list(dicts[0].keys())); w.writeheader(); w.writerows(dicts)
     json.dump({"generated_at": datetime.datetime.now().isoformat(timespec="seconds"), "classes": dicts}, open("data/classes.json", "w"), ensure_ascii=False, indent=0)
     print("\n".join(report)); print("total", len(all_rows))
-    write_site_data(dicts)
+    # data/ keeps the full text, because the level rules read it and it is not
+    # published. Everything below this line ends up on the open web.
+    public = [dict(d, description=short_description(d.get("description"))) for d in dicts]
+    kept = sum(1 for d in public if d["description"])
+    full = sum(1 for d in dicts if len((d.get("description") or "").strip()) >= 40)
+    print(f"descriptions: {kept} extracts published, trimmed from {full} full ones")
+
+    write_site_data(public)
     schools = len({r["school"].replace("MVMT (The Manor LDN)", "The Manor LDN") for r in dicts})
     venues = json.load(open("site/classes.json")).get("venues", {})
-    build_seo.run(dicts, schools, venues)
+    build_seo.run(public, schools, venues)
     return dicts
+
+
+EXTRACT_CHARS = 180
+
+# 93 descriptions open with "Level: Beginners" before the prose starts. The card
+# already shows the level, so spending the extract on it would say nothing twice.
+# Matched against a list of level words rather than "everything up to a capital",
+# so a class actually called "Level up your technique" is left alone.
+_LEVEL_PREFIX = re.compile(
+    r"^levels?\s*[:\u2013-]\s*"
+    r"(?:(?:all|open|general|mixed|absolute|beginners?|improvers?|elementary|intermediate|"
+    r"advanced|professionals?|pro|rookie|foundation|int|adv|beg|gen|levels?|friendly|"
+    r"and|to|or|[/&+,\u2013-])\s*)+", re.I)
+
+
+def short_description(text):
+    """An extract of the school's description, not the whole of it.
+
+    The facts in a timetable — time, price, level, teacher, where it is — are
+    nobody's property. The paragraph a school writes to sell its class is, and
+    republishing it in full is the one real claim anybody could make against
+    this site. So the page carries an opening line and sends the reader to the
+    school for the rest; Book already goes there.
+
+    Returns "" for the short labels some feeds put in the description field,
+    like "Level: Beginners", which are facts repeated and worth nothing here.
+    """
+    t = re.sub(r"\s+", " ", (text or "")).strip()
+    t = _LEVEL_PREFIX.sub("", t)
+    if len(t) < 40:
+        return ""
+    if len(t) <= EXTRACT_CHARS:
+        return t
+    # a whole sentence reads better than a cut one, if there is one to be had
+    end = max(t.rfind(". ", 0, EXTRACT_CHARS + 1),
+              t.rfind("! ", 0, EXTRACT_CHARS + 1),
+              t.rfind("? ", 0, EXTRACT_CHARS + 1))
+    if end >= 90:
+        return t[:end + 1]
+    cut = t.rfind(" ", 0, EXTRACT_CHARS)
+    return t[:cut].rstrip(" ,;:-\u2013\u2014") + "\u2026"
 
 
 def write_site_data(dicts):
