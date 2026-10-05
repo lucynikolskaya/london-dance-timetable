@@ -1,155 +1,6 @@
 {
-"generated_at": "2026-10-05T15:38:35",
+"generated_at": "2026-10-05T17:35:48",
 "classes": [
-{
-"school": "The Manor LDN",
-"class_name": "Jazz Styles",
-"style_raw": "Jazz",
-"level_raw": "Advanced",
-"date": "2026-10-05",
-"start_time": "14:30",
-"end_time": "16:00",
-"duration_min": 90,
-"teacher": "Taylor Walker",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 6",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "(cover teacher)",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This class is aimed at the advanced/pro level but all are welcome. Every class we start with a thorough warm-up and the go into a Routine. Expect to be pushed and your technique, style & musicality tested. ",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"Advanced"
-],
-"teachers": [
-"Taylor Walker"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beginner",
-"date": "2026-10-05",
-"start_time": "16:00",
-"end_time": "17:30",
-"duration_min": 90,
-"teacher": "Dmitri Gruzdev",
-"teacher_instagram": "https://www.instagram.com/dmitrigruzdev/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++4%3A00+pm&item%5Bmbo_id%5D=92717&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Dmitri+Gruzdev+-+BEG+2++-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION The classes are geared to help dancers maintain and further their technique, strengthen the core centre, work on their musicality and speed while at the same time investigate and explore deeper level of their ar",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Dmitri Gruzdev"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Commercial Choreography",
-"style_raw": "Commercial",
-"level_raw": "Int/Adv",
-"date": "2026-10-05",
-"start_time": "16:00",
-"end_time": "17:30",
-"duration_min": 90,
-"teacher": "Carlota Alonso",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 3",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
-"price_note": "(cover teacher)",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "In Orla’s class you will learn choreography within the commercial style focusing strongly on musicality, dynamics, artistry and performance. Orla provides a safe and supportive class environment as she believes that our biggest improvements are made when we can let go and have fun within the movement, without pressure or expectations. This class is designed to be an uplifting space where you can push yourself, train execution and attention to detail, grow as an artist, explore your own personal style and most importantly, have fun! ",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Carlota Alonso"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Neal Piron/Shaun Niles",
-"style_raw": "Street Fusion",
-"level_raw": "Advanced",
-"date": "2026-10-05",
-"start_time": "16:00",
-"end_time": "17:30",
-"duration_min": 90,
-"teacher": "Neal Piron",
-"teacher_instagram": "https://www.instagram.com/nealpiron/",
-"venue": "The Manor LDN – Studio 6",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "A combination of various street styles designed for stage choreography.",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Advanced"
-],
-"teachers": [
-"Neal Piron"
-]
-},
 {
 "school": "Base Dance Studios",
 "class_name": "Commercial",
@@ -188,154 +39,6 @@
 ]
 },
 {
-"school": "Playground London",
-"class_name": "Heels",
-"style_raw": "Heels",
-"level_raw": "INT/ADV",
-"date": "2026-10-05",
-"start_time": "16:00",
-"end_time": "17:30",
-"duration_min": 90,
-"teacher": "Naomi Fetherston",
-"teacher_instagram": "",
-"venue": "Playground London",
-"address": "Manningtree Street, Whitechapel, London",
-"postcode": "E1 1LG",
-"nearest_tube": "Aldgate East (District, Hammersmith & City); Aldgate (Circle, Metropolitan)",
-"price": "£14",
-"price_note": "standard class price from their schedule page",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++4%3A00+pm&item%5Bmbo_id%5D=3568&item%5Bmbo_location_id%5D=1&item%5Bname%5D=HEELS+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://playgroundlondon.dance/schedule",
-"description": "This class is designed for intermediate to advanced dancers and is open to all ages from 15 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Naomi Fetherston"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet",
-"style_raw": "Ballet",
-"level_raw": "Elem/Int",
-"date": "2026-10-05",
-"start_time": "16:30",
-"end_time": "18:00",
-"duration_min": 90,
-"teacher": "Adam Pudney",
-"teacher_instagram": "https://www.instagram.com/adam.pudney/",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++4%3A30+pm&item%5Bmbo_id%5D=716776&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+%28Beg%29+%C2%A313+Adam&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Adam’s Beginners class is designed to give people with limited experience of ballet, or those coming back to it after a break, the opportunity to participate in a fundamental, yet well-rounded ballet class. He provides explanations of basic technique but also aims to give the dancer an experience of all facets of ballet, including simple combinations and preparation for turns and jumps. Although not ideal for absolute beginners, those with any kind of dance or stretching/fitness training experience will find the class challenging yet manageable",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Adam Pudney"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Jazz Technique",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Int/Adv",
-"date": "2026-10-05",
-"start_time": "16:30",
-"end_time": "18:00",
-"duration_min": 90,
-"teacher": "Kat Elward",
-"teacher_instagram": "https://www.instagram.com/kathrynsiandance/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++4%3A30+pm&item%5Bmbo_id%5D=680423&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Jazz+Technique+%28Int%2FAdv%29+%C2%A313+Kat&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A great work out, advanced technical drills and high-energy corner work. Get ready to fly across the room! Achieve the kicks, leaps and turns that will set you apart in your next audition with Kat’s individual feedback and step-by step instruction. Develop your strength, technical understanding and confidence for all genres of dance.",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Kat Elward"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial (Beg)",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg",
-"date": "2026-10-05",
-"start_time": "17:00",
-"end_time": "18:00",
-"duration_min": 60,
-"teacher": "Aleta Thompson",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++5%3A00+pm&item%5Bmbo_id%5D=680213&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+%28Beg%29+%2816yrs%2B%29+%C2%A313+Aleta+Thompson&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Aleta Thompson"
-]
-},
-{
 "school": "The Manor LDN",
 "class_name": "Contemporary Fusion",
 "style_raw": "Contemporary",
@@ -370,80 +73,6 @@
 ],
 "teachers": [
 "Sam Parry"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Kids Commercial",
-"style_raw": "Kids",
-"level_raw": "All",
-"date": "2026-10-05",
-"start_time": "17:30",
-"end_time": "18:30",
-"duration_min": 60,
-"teacher": "Chloe May Jackson",
-"teacher_instagram": "https://www.instagram.com/____chloemay____/",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++5%3A30+pm&item%5Bmbo_id%5D=684880&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Kids+Commercial%2811-15yrs%29+%C2%A314+Chloe&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Mini Mix’s next in Theatre Show will be held on Sunday 24th January 2027. If you are not a regular member of Mini Mix, please do not attend classes 1st January 2027- 24th January 2027 as each class is a rehearsal working towards our show performance. Otherwise Chloe May Looks forward to meeting your Super Star!",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
-"audience": "Kids/Teens",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Chloe May Jackson"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Pointe Technique",
-"style_raw": "Ballet",
-"level_raw": "Beginner",
-"date": "2026-10-05",
-"start_time": "17:30",
-"end_time": "18:30",
-"duration_min": 60,
-"teacher": "Adela Ramirez",
-"teacher_instagram": "https://www.instagram.com/adelanga/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++5%3A30+pm&item%5Bmbo_id%5D=80978&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Pointe+Technique+-+Adela+Ramirez+-+BEG+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION In this class you can expect to do slow and simple barre exercises while wearing pointe shoes. The class is designed to help you get used to wearing the shoes and moving in them comfortably. It will include prec",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Adela Ramirez"
 ]
 },
 {
@@ -1208,7 +837,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3062&item%5Bmbo_location_id%5D=1&item%5Bname%5D=BEG%2FINT+HIPHOP+CHOREOGRAPHY&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "",
 "cancelled": false,
@@ -2334,7 +1963,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-s7ta4-20261005191500",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -5396,7 +5025,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3566&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "",
 "cancelled": false,
@@ -5732,7 +5361,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-si98r-20261006183000",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -7636,7 +7265,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-szhwb-20261006203000",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "NB: This is a Recap class which is aimed at those who’ve attended all the previous classes and already know the choreography. | These classes are more about having the chance to dance the whole song all the way through multiple times. We’ll step through the choreo at a fast pace but we won’t be re-teaching the song from scratch. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "NB: This is a Recap class which is aimed at those who’ve attended all the previous classes and already know the choreography. | These classes are more about having the chance to dance the whole song all the way through multiple times. We’ll step through the choreo at a fast pace but we won’t be re-teaching the song from scratch. | \"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -11035,7 +10664,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-sax31-20261007191500",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -11072,7 +10701,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-s3vuc-20261007191500",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -17942,7 +17571,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-stv48-20261009183000",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -26501,7 +26130,7 @@
 },
 {
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Tinashe 'Nasty'",
 "style_raw": "Choreography",
 "level_raw": "Intermediate",
 "date": "2026-10-11",
@@ -27869,7 +27498,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-sk4co-20261012191500",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -32089,7 +31718,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-s76gz-20261015183000",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -33436,7 +33065,7 @@
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-si1zj-20261016183000",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "K-Pop",
@@ -35565,7 +35194,7 @@
 "drop_in_or_course": "Course / workshop",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-suuf0-20261018150000",
 "source_url": "https://bookwhen.com/dgcdance",
-"description": "This class is part of our DGC instructor development programme and is being taught by an instructor who is completing their training in the DGC class format. As part of their development, the class is offered at a special reduced price of £9. | We'd love for you to share your feedback after class to help us support the instructor's development.",
+"description": "This class is part of our DGC instructor development programme and is being taught by an instructor who is completing their training in the DGC class format. As part of their development, the class is offered at a special reduced price of £9. | We'd love for you to share your feedback after class to help us support the instructor's development. | \"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms | For full booking terms and conditions: | https://www.dgcdance.com/booking-terms",
 "cancelled": false,
 "level_group": "Beginner",
 "style_group": "K-Pop",
