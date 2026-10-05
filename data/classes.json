@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-05T01:43:31",
+"generated_at": "2026-10-05T09:37:32",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -654,7 +654,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct++5%2C+2026++1%3A30+pm&item%5Bmbo_id%5D=680003&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Pro+Theatre+Tap+%28Int%2FAdv%29+%C2%A313+George+Beet+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "George’s class is all about style, performance, building technique and most importantly bringing the good vibes to our Friday. We start with a warm up and will be learning a different, short routine each week. The class accommodates from Intermediate level upwards. There will be options given to accommodate each ability. Visit @BeatswithBeet on Instagram for more class information.",
 "cancelled": false,
@@ -2395,14 +2395,14 @@
 "start_time": "18:30",
 "end_time": "20:30",
 "duration_min": 120,
-"teacher": "Josh Denyer",
-"teacher_instagram": "https://www.instagram.com/joshdenyer/",
+"teacher": "Phoebe Lindenbach",
+"teacher_instagram": "https://www.instagram.com/phoebe_lindenbach/",
 "venue": "The Manor LDN – Studio 1",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
 "price": "£14",
-"price_note": "",
+"price_note": "(cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
@@ -2420,7 +2420,7 @@
 "Adv/Pro"
 ],
 "teachers": [
-"Josh Denyer"
+"Phoebe Lindenbach"
 ]
 },
 {
@@ -12002,7 +12002,7 @@
 "address": "Fitness4Less Southwark, 23-29 Great Suffolk Street, Southwark, London, SE1 0UE",
 "postcode": "SE1 0UE",
 "nearest_tube": "Southwark (Jubilee); Waterloo East (National Rail)",
-"price": "£13.5",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/dgcdance/e/ev-s3vuc-20261007191500",
@@ -14729,7 +14729,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Thu.+Oct++8%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3544&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "This class is designed for intermediate to advanced dancers and is open to all ages from 10 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
 "cancelled": false,
