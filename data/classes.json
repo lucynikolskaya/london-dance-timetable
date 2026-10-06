@@ -1,155 +1,6 @@
 {
-"generated_at": "2026-10-06T13:39:50",
+"generated_at": "2026-10-06T15:35:09",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "All",
-"date": "2026-10-06",
-"start_time": "14:00",
-"end_time": "15:00",
-"duration_min": 60,
-"teacher": "Poppy Radford",
-"teacher_instagram": "https://www.instagram.com/_poppy_radford_/",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++2%3A00+pm&item%5Bmbo_id%5D=721202&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+%2816%2B%2CAll%29+%C2%A313+Poppy+Radford+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Come and join a fun, high-energy class where we train hard, dance full-out, and lift each other up. Each week we’ll focus on pick-up, performance, and musicality while learning fierce, fun, full out commercial choreography that challenges you and builds your confidence. Whether you’re new to class or a regular, this is your space to grow, push yourself, and enjoy the process. Expect a supportive vibe, big energy, and a chance to really perform while having a great time doing what you love. We work hard, dance harder — and always leave feeling better than we came in.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Poppy Radford"
-]
-},
-{
-"school": "Playground London",
-"class_name": "Choreography",
-"style_raw": "Choreography",
-"level_raw": "INT/ADV",
-"date": "2026-10-06",
-"start_time": "14:00",
-"end_time": "15:30",
-"duration_min": 90,
-"teacher": "Emma Beatty",
-"teacher_instagram": "",
-"venue": "Playground London",
-"address": "Manningtree Street, Whitechapel, London",
-"postcode": "E1 1LG",
-"nearest_tube": "Aldgate East (District, Hammersmith & City); Aldgate (Circle, Metropolitan)",
-"price": "£14",
-"price_note": "standard class price from their schedule page",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++2%3A00+pm&item%5Bmbo_id%5D=3540&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://playgroundlondon.dance/schedule",
-"description": "This class is designed for intermediate to advanced dancers and is open to all ages from 10 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Emma Beatty"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Theatre Tap",
-"style_raw": "Tap",
-"level_raw": "Int/Adv",
-"date": "2026-10-06",
-"start_time": "14:30",
-"end_time": "15:30",
-"duration_min": 60,
-"teacher": "Clemence Aimee",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++2%3A30+pm&item%5Bmbo_id%5D=738707&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Theatre+Tap+%28Int%2FAdv%29+%C2%A312+Clemence+Aimee&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Get ready to tap into timeless elegance and joy! Inspired by the seemingly effortless dancing and vibrant personalities seen in classic movie musicals, Clemence's teaching emphasises strong technique as a foundation for freedom of movement and personal expression. In a relaxed and safe learning space, you'll explore the rhythms and styles that evoke the golden age of musicals. Come make some joyful noise!",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Tap",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Tap"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Clemence Aimee"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Advanced/Prof",
-"date": "2026-10-06",
-"start_time": "14:30",
-"end_time": "16:00",
-"duration_min": 90,
-"teacher": "Raymond Chai",
-"teacher_instagram": "https://www.instagram.com/raymondochai/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++2%3A30+pm&item%5Bmbo_id%5D=80448&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Raymond+Chai+-+ADV%2FPRO+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION The professional classes are mainly for dancers of advanced or professional level from age 14 upwards. These classes are geared to help dancers maintain and further their technique, strengthen the core centre, w",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Adv/Pro"
-],
-"teachers": [
-"Raymond Chai"
-]
-},
 {
 "school": "The Manor LDN",
 "class_name": "Jazz Funk",
@@ -185,119 +36,6 @@
 ],
 "teachers": [
 "Drew Shuttleworth"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-10-06",
-"start_time": "15:00",
-"end_time": "16:30",
-"duration_min": 90,
-"teacher": "Josephine Holling",
-"teacher_instagram": "https://www.instagram.com/josephineholling/",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=716307&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+%28Gen%29+%C2%A313+Josephine&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "For this class a basic knowledge of classical ballet is required. The focus of the class is on achieving a better understanding of correct technique, and celebrating the love of dance, through movement and musicality.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Josephine Holling"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "RnB & Afro Hip Hop",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "All",
-"date": "2026-10-06",
-"start_time": "15:00",
-"end_time": "16:00",
-"duration_min": 60,
-"teacher": "Elaine Simpson",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=722869&item%5Bmbo_location_id%5D=2&item%5Bname%5D=RnB+%26+Afro+Hip+Hop+%28All%29+%C2%A313+Elaine&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "RnB & Afro Hip Hop is a welcoming, non-Judgemental safe space, encouraging a good atmosphere of wanting to work hard but have fun. My routines are high energy, heavily focused on Grooves and Hip Hop foundations. I aim to create combos which allows space for you to bring your own individuality #justvibes All | For all ages 12+",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Afro, Dancehall & Twerk",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Elaine Simpson"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Theatre Jazz",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Adv/Pro",
-"date": "2026-10-06",
-"start_time": "15:00",
-"end_time": "16:30",
-"duration_min": 90,
-"teacher": "Gabbie Love",
-"teacher_instagram": "https://www.instagram.com/gabbiewlove/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Oct++6%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=701869&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Theatre+Jazz+%28Adv%2FPro%29+%C2%A313+Gabbie+Love&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This is a space for Adv/Pro dancers and performers to play and grow in their performance and style. Each class with start with a warm up before getting stuck into a Musical Theatre or Jazz style combination, with a new focus and genre each week. Please bring heels and trainers, routine will vary each week.",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Musical Theatre",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Musical Theatre",
-"Jazz"
-],
-"level_groups": [
-"Adv/Pro"
-],
-"teachers": [
-"Gabbie Love"
 ]
 },
 {
@@ -2727,80 +2465,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Brazilian Funk",
-"style_raw": "Brazilian Funk",
-"level_raw": "All Levels",
-"date": "2026-10-06",
-"start_time": "19:30",
-"end_time": "21:00",
-"duration_min": 90,
-"teacher": "Danielle",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166223/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "More than just learning choreography — these weekly classes are designed to help you truly understand Brazilian Funk movement, technique and culture. Each week, we will break down the foundations and technique behind different Funk movements: how to execute each step correctly, how to use and understand your body, coordination, musicality, isolations, footwork and performance. A big focus of the class is learning how to move safely and correctly. I will explain the technique behind each movement to help reduce the risk of injury, and alternative movements or adaptations will always be availabl",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Afro, Dancehall & Twerk"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Danielle"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "CIRCUIT",
-"style_raw": "CIRCUIT",
-"level_raw": "All Level",
-"date": "2026-10-06",
-"start_time": "19:30",
-"end_time": "20:10",
-"duration_min": 40,
-"teacher": "Anthony",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/164877/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-energy full-body workout designed to challenge your strength, endurance, and fitness. Move through a series of exercises targeting different muscle groups, with short breaks to keep your heart rate up. Non-stop movement. Full-body training. Stronger results. Led by qualified instructor Anthony. Follow on socials @antz_pt190.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anthony"
-]
-},
-{
 "school": "Pineapple Dance Studios",
 "class_name": "Lyrical Contemporary Jazz",
 "style_raw": "Jazz/Musical Theatre",
@@ -3061,43 +2725,6 @@
 ],
 "teachers": [
 "Minho Jung"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "Step-Bands & Vibes",
-"style_raw": "Step-Bands & Vibes",
-"level_raw": "All Level",
-"date": "2026-10-06",
-"start_time": "20:15",
-"end_time": "21:00",
-"duration_min": 45,
-"teacher": "Tamara 'TK' Kramer",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/164876/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A lower body and glute-focused workout set to a playlist that makes the reps feel less like reps. Squats, lunges, bridges. Expect to feel it the next day. Lower body and glute-focused to a fire playlist. Feel it tomorrow. Led by qualified instructor Tamara. Follow on socials @iamtamarakramer.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Tamara 'TK' Kramer"
 ]
 },
 {
@@ -5633,43 +5260,6 @@
 ],
 "teachers": [
 "Jaron Lammens"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "Bellydance",
-"style_raw": "Bellydance",
-"level_raw": "All Level",
-"date": "2026-10-07",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "Rosie",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£10",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166462/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A fun, expressive session that explores rhythmic movement and choreography inspired by the captivating world of belly dance. Blending influences from Middle Eastern, Egyptian, and contemporary belly dance styles , these classes focus on hip movements, body isolations, shimmies, and musicality while building confidence, coordination, and self-expression in a welcoming environment.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Bollywood & World",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Bollywood & World"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Rosie"
 ]
 },
 {
@@ -21050,6 +20640,43 @@
 ]
 },
 {
+"school": "ARC Dance Studio",
+"class_name": "TUIDE | GRLS",
+"style_raw": "K-Pop",
+"level_raw": "Int/Gen",
+"date": "2026-10-11",
+"start_time": "14:00",
+"end_time": "16:00",
+"duration_min": 120,
+"teacher": "Sua",
+"teacher_instagram": "",
+"venue": "Arc Studio",
+"address": "6 Aztec Row, 1 Berners Road, London",
+"postcode": "N1 0PW",
+"nearest_tube": "Angel (Northern); Essex Road (National Rail)",
+"price": "£17",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://arcscheduler.com/calendar.php",
+"source_url": "https://arcscheduler.com/calendar.php",
+"description": "",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Intermediate"
+],
+"teachers": [
+"Sua"
+]
+},
+{
 "school": "Pineapple Dance Studios",
 "class_name": "'Strictly' Ballroom & Latin Beginners",
 "style_raw": "World",
@@ -21095,8 +20722,8 @@
 "start_time": "14:15",
 "end_time": "15:15",
 "duration_min": 60,
-"teacher": "Joe Kelland",
-"teacher_instagram": "https://www.instagram.com/joe_kelland/",
+"teacher": "Wallis Pipe (cover)",
+"teacher_instagram": "https://www.instagram.com/wallis_pipe/",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -21120,7 +20747,7 @@
 "All Level"
 ],
 "teachers": [
-"Joe Kelland"
+"Wallis Pipe (cover)"
 ]
 },
 {
@@ -22676,7 +22303,7 @@
 "drop_in_or_course": "Event / pop-up",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
-"description": "Artist Pop Up Class with London's very own Latin Pop Singer Malka. Heels style, All-Levels welcomed! We will be dancing on her new single \"Heard It All Before\"! Come in a heel or barefeet!",
+"description": "Description of Event : Artist Pop Up Class with Britain's Got Talent singer-songwriter HONEY SCOTT. Heels style, All-Levels welcomed! We will be dancing on her new single \"Heard It All Before\"! Come in a heel or barefeet. Class is filmed.",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "Heels",
@@ -26354,43 +25981,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Raggaeton",
-"style_raw": "Raggaeton",
-"level_raw": "All Levels",
-"date": "2026-10-12",
-"start_time": "19:30",
-"end_time": "21:00",
-"duration_min": 90,
-"teacher": "Natalia",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£11",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/136857/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-energy, vibrant session that teaches rhythmic movement and choreography to infectious Latin urban beats. Blending influences from reggae, hip-hop, and various Latin styles , these classes emphasize body isolations, hip movement, and building confidence in a fun, non-judgmental environment.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Natalia"
-]
-},
-{
 "school": "Pineapple Dance Studios",
 "class_name": "Bollywood Vibes",
 "style_raw": "World",
@@ -28191,7 +27781,7 @@
 "school": "XY Studio",
 "class_name": "Commercial/Jazzfunk Choreography",
 "style_raw": "Commercial/Jazzfunk Choreography",
-"level_raw": "INT",
+"level_raw": "BEG/INT",
 "date": "2026-10-13",
 "start_time": "19:00",
 "end_time": "21:00",
@@ -28209,7 +27799,7 @@
 "source_url": "https://bookwhen.com/xystudio",
 "description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
 "cancelled": false,
-"level_group": "Intermediate",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
@@ -28219,7 +27809,7 @@
 "Hip-Hop / Street Styles"
 ],
 "level_groups": [
-"Intermediate"
+"Beg/Int"
 ],
 "teachers": [
 "Siyu"
@@ -28338,80 +27928,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Brazilian Funk",
-"style_raw": "Brazilian Funk",
-"level_raw": "All Levels",
-"date": "2026-10-13",
-"start_time": "19:30",
-"end_time": "21:00",
-"duration_min": 90,
-"teacher": "Danielle",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166223/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "More than just learning choreography — these weekly classes are designed to help you truly understand Brazilian Funk movement, technique and culture. Each week, we will break down the foundations and technique behind different Funk movements: how to execute each step correctly, how to use and understand your body, coordination, musicality, isolations, footwork and performance. A big focus of the class is learning how to move safely and correctly. I will explain the technique behind each movement to help reduce the risk of injury, and alternative movements or adaptations will always be availabl",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Afro, Dancehall & Twerk"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Danielle"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "CIRCUIT",
-"style_raw": "CIRCUIT",
-"level_raw": "All Level",
-"date": "2026-10-13",
-"start_time": "19:30",
-"end_time": "20:10",
-"duration_min": 40,
-"teacher": "Anthony",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/164877/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-energy full-body workout designed to challenge your strength, endurance, and fitness. Move through a series of exercises targeting different muscle groups, with short breaks to keep your heart rate up. Non-stop movement. Full-body training. Stronger results. Led by qualified instructor Anthony. Follow on socials @antz_pt190.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anthony"
-]
-},
-{
 "school": "K-pop in London",
 "class_name": "Dance Texture & Details with Contemporary Choreo",
 "style_raw": "K-Pop – Basic Training: Contemporary",
@@ -28447,43 +27963,6 @@
 ],
 "teachers": [
 "Minho Jung"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "Step-Bands & Vibes",
-"style_raw": "Step-Bands & Vibes",
-"level_raw": "All Level",
-"date": "2026-10-13",
-"start_time": "20:15",
-"end_time": "21:00",
-"duration_min": 45,
-"teacher": "Tamara 'TK' Kramer",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/164876/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A lower body and glute-focused workout set to a playlist that makes the reps feel less like reps. Squats, lunges, bridges. Expect to feel it the next day. Lower body and glute-focused to a fire playlist. Feel it tomorrow. Led by qualified instructor Tamara. Follow on socials @iamtamarakramer.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Tamara 'TK' Kramer"
 ]
 },
 {
@@ -29307,43 +28786,6 @@
 ],
 "teachers": [
 "Sophia"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "Bellydance",
-"style_raw": "Bellydance",
-"level_raw": "All Level",
-"date": "2026-10-14",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "Rosie",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£10",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166462/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A fun, expressive session that explores rhythmic movement and choreography inspired by the captivating world of belly dance. Blending influences from Middle Eastern, Egyptian, and contemporary belly dance styles , these classes focus on hip movements, body isolations, shimmies, and musicality while building confidence, coordination, and self-expression in a welcoming environment.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Bollywood & World",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Bollywood & World"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Rosie"
 ]
 },
 {
@@ -32819,6 +32261,43 @@
 },
 {
 "school": "Base Dance Studios",
+"class_name": "AMAheels (Amapiano with Heels)",
+"style_raw": "AMAheels (Amapiano with Heels)",
+"level_raw": "All Levels Welcome",
+"date": "2026-10-17",
+"start_time": "11:30",
+"end_time": "12:55",
+"duration_min": 85,
+"teacher": "Takkies Dinwiddy",
+"teacher_instagram": "https://www.instagram.com/takkies7/",
+"venue": "Base – James Brown Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Level: All Levels Welcome \r\n\r\nBy Rockingnheels\r\n\r\nTurn up the Amapiano and step into your confidence! AMAheels is a high-energy heels class combining the infectious grooves of Amapiano with confident, feminine movement and feel-good choreography. Whether you’re new to dancing in heels or already love to strut, come ready to move, express yourself and own every step.",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "Heels",
+"audience": "",
+"level_review": "new level label",
+"style_review": "new style label",
+"style_groups": [
+"Heels"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Takkies Dinwiddy"
+]
+},
+{
+"school": "Base Dance Studios",
 "class_name": "Beginners Heels",
 "style_raw": "Heels",
 "level_raw": "Beginners",
@@ -36072,43 +35551,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Raggaeton",
-"style_raw": "Raggaeton",
-"level_raw": "All Levels",
-"date": "2026-10-19",
-"start_time": "19:30",
-"end_time": "21:00",
-"duration_min": 90,
-"teacher": "Natalia",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£11",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/136857/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-energy, vibrant session that teaches rhythmic movement and choreography to infectious Latin urban beats. Blending influences from reggae, hip-hop, and various Latin styles , these classes emphasize body isolations, hip movement, and building confidence in a fun, non-judgmental environment.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Natalia"
-]
-},
-{
 "school": "MVMT (The Manor LDN)",
 "class_name": "Commercial Dancehall",
 "style_raw": "Dancehall",
@@ -36859,80 +36301,6 @@
 ]
 },
 {
-"school": "Studio 68 London",
-"class_name": "Brazilian Funk",
-"style_raw": "Brazilian Funk",
-"level_raw": "All Levels",
-"date": "2026-10-20",
-"start_time": "19:30",
-"end_time": "21:00",
-"duration_min": 90,
-"teacher": "Danielle",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/166223/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "More than just learning choreography — these weekly classes are designed to help you truly understand Brazilian Funk movement, technique and culture. Each week, we will break down the foundations and technique behind different Funk movements: how to execute each step correctly, how to use and understand your body, coordination, musicality, isolations, footwork and performance. A big focus of the class is learning how to move safely and correctly. I will explain the technique behind each movement to help reduce the risk of injury, and alternative movements or adaptations will always be availabl",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Afro, Dancehall & Twerk"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Danielle"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "CIRCUIT",
-"style_raw": "CIRCUIT",
-"level_raw": "All Level",
-"date": "2026-10-20",
-"start_time": "19:30",
-"end_time": "20:10",
-"duration_min": 40,
-"teacher": "Anthony",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/164877/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A high-energy full-body workout designed to challenge your strength, endurance, and fitness. Move through a series of exercises targeting different muscle groups, with short breaks to keep your heart rate up. Non-stop movement. Full-body training. Stronger results. Led by qualified instructor Anthony. Follow on socials @antz_pt190.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anthony"
-]
-},
-{
 "school": "K-pop in London",
 "class_name": "How To Make Your Movement Express Emotion",
 "style_raw": "K-Pop – Basic Training",
@@ -36967,43 +36335,6 @@
 ],
 "teachers": [
 "Minho Jung"
-]
-},
-{
-"school": "Studio 68 London",
-"class_name": "Step-Bands & Vibes",
-"style_raw": "Step-Bands & Vibes",
-"level_raw": "All Level",
-"date": "2026-10-20",
-"start_time": "20:15",
-"end_time": "21:00",
-"duration_min": 45,
-"teacher": "Tamara 'TK' Kramer",
-"teacher_instagram": "",
-"venue": "Studio 68",
-"address": "68 Ewer Street, London",
-"postcode": "SE1 0BS",
-"nearest_tube": "Southwark (Jubilee); Borough (Northern)",
-"price": "£9",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://studio68london.getomnify.com/checkout/164876/?type=class&timezone=Europe%2FLondon&widget_key=",
-"source_url": "https://studio68london.getomnify.com/home?b=t&",
-"description": "A lower body and glute-focused workout set to a playlist that makes the reps feel less like reps. Squats, lunges, bridges. Expect to feel it the next day. Lower body and glute-focused to a fire playlist. Feel it tomorrow. Led by qualified instructor Tamara. Follow on socials @iamtamarakramer.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Tamara 'TK' Kramer"
 ]
 },
 {
