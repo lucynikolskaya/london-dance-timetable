@@ -196,6 +196,7 @@ def robots():
 User-agent: *
 Allow: /
 Disallow: /api/
+Disallow: /stats
 
 # One filter in the address is a page worth finding: /style/heels, /level/beginner,
 # /school/pineapple. Combining them is useful to a person and worth a link they

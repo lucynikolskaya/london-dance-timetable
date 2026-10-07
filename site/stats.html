@@ -1,0 +1,187 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Traffic</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#14140F">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Private traffic counters.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&display=swap">
+<style>
+/* Same single-theme light palette as the timetable. */
+:root{color-scheme:light;
+  --bg:#F2EFE4; --surface:#FBF9F2; --ink:#14140F; --muted:#6C6A5E; --line:#DED9C7; --line-strong:#C3BDA8;
+  --bar:#141410; --bar-ink:#F6F4EA;
+  --lime:#C8F24E; --lime-ink:#14140F;
+  --accent:#D8215C;
+  --chip:#E7E3D4; --chip-on:#14140F; --chip-on-ink:#F6F4EA;
+  --book:#14140F; --book-ink:#C8F24E;
+  --display:"Anton","Arial Narrow",Impact,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip;max-width:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1260px;margin:0 auto;padding-inline:20px}
+@media (max-width:560px){.wrap{padding-inline:16px}}
+
+.topbar{position:sticky;top:0;z-index:30;background:var(--bar);color:var(--bar-ink);padding-top:env(safe-area-inset-top,0px)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
+.wordmark{font-family:var(--display);font-size:23px;letter-spacing:.015em;text-transform:uppercase;text-decoration:none;line-height:1;display:inline-flex;align-items:center;gap:7px;padding-block:12px}
+.wordmark i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:inline-block;font-style:normal}
+.tabs{display:flex;gap:22px;align-items:center;padding-bottom:2px}
+.tabs a{font-size:13.5px;font-weight:500;text-decoration:none;color:#A8A79C;white-space:nowrap;padding-block:12px;border-bottom:2.5px solid transparent;transition:color .15s}
+.tabs a:hover{color:var(--bar-ink)}
+.tabs a[aria-current]{color:var(--bar-ink);border-bottom-color:var(--lime)}
+.tabs a{display:inline-flex;align-items:center;gap:6px}
+.tabs .hrt{width:14px;height:14px;fill:currentColor;flex:0 0 auto}
+.tabs a[aria-current] .hrt{fill:var(--lime)}
+.tabs .short{display:none}
+@media (max-width:700px){.tabs .full{display:none}.tabs .short{display:inline}}
+
+
+@media (max-width:560px){
+  .topbar .wrap{min-height:0;padding-block:4px}
+  .wordmark{font-size:19px;padding-block:9px}
+  /* three tabs do not fit a phone's width, so the row scrolls sideways */
+  .tabs{gap:18px;width:100%;border-top:1px solid #2A2A22;overflow-x:auto;scrollbar-width:none;
+    margin-inline:-16px;padding-inline:16px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
+}
+.hero{--shift:2%;position:relative;background:var(--bar);color:var(--bar-ink);overflow:hidden;isolation:isolate}
+.hero img{position:absolute;top:0;bottom:0;left:var(--shift);width:100%;height:100%;object-fit:cover;object-position:50% 46%;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(100deg,var(--bar) 0%,var(--bar) 30%,rgba(20,20,16,.82) 45%,rgba(20,20,16,.30) 66%,rgba(20,20,16,.05) 100%)}
+.hero .wrap{position:relative;padding-block:clamp(18px,3.1vw,38px)}
+.hero h1{font-family:var(--display);font-size:clamp(30px,5.2vw,56px);line-height:.96;letter-spacing:.005em;text-transform:uppercase;margin:0;max-width:11ch;text-wrap:balance}
+.hero p{margin:8px 0 0;font-size:clamp(14px,1.5vw,17px);color:#D7D5C8;max-width:34ch}
+/* On a phone the photo costs a screenful, but this heading is the page's title,
+   so the words stay and only the picture goes. */
+@media (max-width:700px){
+  .hero{overflow:visible}
+  .hero img{display:none}
+  .hero::after{display:none}
+  .hero .wrap{padding-block:16px 18px}
+  .hero h1{font-size:26px;max-width:none}
+  .hero p{margin-top:5px;font-size:13.5px;max-width:none}
+}
+.prose{padding-block:28px 10px}
+.prose h2{font-family:var(--display);font-size:clamp(20px,2.7vw,26px);text-transform:uppercase;letter-spacing:.02em;margin:34px 0 10px;line-height:1.1}
+.prose h2:first-child{margin-top:0}
+.prose p{margin:0 0 16px;max-width:66ch;line-height:1.6}
+.prose a{color:var(--ink)}
+.prose a:hover{color:var(--accent)}
+.prose ul{margin:0 0 16px;padding:0;list-style:none;display:flex;flex-direction:column;gap:9px;max-width:66ch}
+.prose li{display:block;position:relative;padding-left:19px;line-height:1.55}
+.prose li::before{content:"";position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+.prose li b{font-weight:600}
+.lead{font-size:clamp(17px,2.2vw,19px);color:var(--muted);max-width:60ch;line-height:1.55}
+.panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:10px;padding:16px 18px;margin:22px 0;max-width:66ch}
+.panel p{margin:0 0 10px}
+.panel p:last-child{margin:0}
+.panel b{font-weight:600}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+@media (min-width:560px){.facts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:980px){.facts{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.facts div{background:var(--surface);padding:13px 14px}
+.facts b{display:block;font-family:var(--display);font-size:clamp(22px,4vw,26px);line-height:1;font-variant-numeric:tabular-nums}
+.facts span{display:block;font-size:12.5px;color:var(--muted);margin-top:4px}
+.foot{padding-block:24px 60px;font-size:12.5px;color:var(--muted);line-height:1.6;max-width:70ch;border-top:1px solid var(--line);margin-top:34px}
+.foot a{color:var(--ink)}
+.sitelinks{margin-top:14px;font-size:13px}
+.sitelinks a{color:var(--ink);text-underline-offset:3px}
+.sitelinks a:hover{color:var(--accent)}
+.sitelinks span{color:var(--muted);margin-inline:4px}
+
+
+.panelk{max-width:560px;margin:26px 0}
+.panelk input{font:inherit;padding:10px 12px;border:1px solid var(--line-strong);border-radius:8px;width:100%;background:var(--surface)}
+.panelk button{margin-top:10px;background:var(--bar);color:var(--bar-ink);border:0;border-radius:8px;padding:10px 18px;font-weight:600}
+table.tr{border-collapse:collapse;width:100%;max-width:760px;margin:22px 0;font-variant-numeric:tabular-nums}
+table.tr th,table.tr td{text-align:right;padding:9px 12px;border-bottom:1px solid var(--line)}
+table.tr th:first-child,table.tr td:first-child{text-align:left}
+table.tr thead th{font-family:var(--display);font-size:13px;text-transform:uppercase;letter-spacing:.06em;border-bottom:2px solid var(--ink)}
+table.tr tbody tr:hover{background:var(--surface)}
+td.hum{font-weight:700}
+.bars{display:flex;gap:2px;align-items:flex-end;height:34px}
+.bars i{flex:1;background:var(--lime);border:1px solid var(--line-strong);border-bottom:0;min-height:1px;font-style:normal}
+.note2{font-size:13.5px;color:var(--muted);max-width:66ch;line-height:1.6}
+.big2{font-family:var(--display);font-size:clamp(30px,6vw,48px);line-height:1}
+</style>
+
+<header class="topbar"><div class="wrap">
+  <a class="wordmark" href="/">London Dance Timetable<i></i></a>
+  <nav class="tabs"><a href="/">Back to the timetable</a></nav>
+</div></header>
+
+<main class="wrap">
+  <div class="prose">
+    <h2 style="margin-top:26px">Traffic</h2>
+    <p class="note2">Counted by the site itself, not by Cloudflare. <b>Readers</b> is the number of
+    times a browser fetched the timetable data, which only happens when somebody actually opens the
+    page and runs it. <b>Pages</b> is everything served, and <b>self-declared bots</b> are the
+    requests whose user agent says it is a crawler. Nobody is identified: there is no IP, no cookie
+    and no id behind any of these numbers, only totals per hour.</p>
+
+    <div class="panelk" id="ask" hidden>
+      <label for="k">Admin key</label>
+      <input id="k" type="password" autocomplete="off" placeholder="paste the key">
+      <button id="go" type="button">Show me</button>
+      <p class="note2" id="err" style="color:var(--accent)"></p>
+    </div>
+
+    <div id="out"></div>
+  </div>
+</main>
+
+<script>
+const KEY = (() => {
+  const q = new URLSearchParams(location.search).get("admin");
+  try {
+    if (q) { localStorage.setItem("ldt.adminkey", q); history.replaceState(null, "", location.pathname); return q; }
+    return localStorage.getItem("ldt.adminkey") || "";
+  } catch { return q || ""; }
+})();
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const out = document.getElementById("out"), ask = document.getElementById("ask");
+
+function render(days) {
+  if (!days.length) { out.innerHTML = "<p class='note2'>Nothing counted yet. The counter started today \u2014 give it an hour.</p>"; return; }
+  days.sort((a, b) => b.day.localeCompare(a.day));
+  const tot = days.reduce((a, d) => a + d.app, 0);
+  let h = `<p class="big2">${tot.toLocaleString()}</p><p class="note2">reader sessions since counting began</p>`;
+  h += `<table class="tr"><thead><tr><th>Day</th><th>Readers</th><th>Pages</th><th>Self-declared bots</th><th>By hour (readers)</th></tr></thead><tbody>`;
+  for (const d of days) {
+    const hrs = Array.from({length: 24}, (_, i) => (d.hours[i] || {}).app || 0);
+    const peak = Math.max(1, ...hrs);
+    const bars = hrs.map(n => `<i style="height:${Math.round(n / peak * 100)}%" title="${n}"></i>`).join("");
+    h += `<tr><td>${esc(d.day)}</td><td class="hum">${d.app.toLocaleString()}</td><td>${d.views.toLocaleString()}</td><td>${d.bot.toLocaleString()}</td><td><div class="bars">${bars}</div></td></tr>`;
+  }
+  out.innerHTML = h + "</tbody></table>";
+}
+
+async function load(key) {
+  const r = await fetch("/api/stats", { headers: { "x-admin-key": key } });
+  if (r.status === 403) { ask.hidden = false; document.getElementById("err").textContent = key ? "That key was not accepted." : ""; return; }
+  if (!r.ok) { out.innerHTML = "<p class='note2'>Could not read the counters just now.</p>"; return; }
+  ask.hidden = true;
+  render((await r.json()).days || []);
+}
+
+document.getElementById("go").addEventListener("click", () => {
+  const k = document.getElementById("k").value.trim();
+  if (!k) return;
+  try { localStorage.setItem("ldt.adminkey", k); } catch {}
+  load(k);
+});
+
+load(KEY);
+</script>
