@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-07T01:45:13",
+"generated_at": "2026-10-07T09:36:50",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -1548,7 +1548,7 @@
 "price": "£95",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Bclass_schedule_id%5D=17567&item%5Binfo%5D=Wed.+Oct++7%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=744941&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Introduction+to+Commercial+6wk+Course+%C2%A395+Christina+Andrea&item%5Btype%5D=Enrollment&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Have you always wanted to dance like they do in the music videos but been too scared to step inside a commercial class? Then this course is for you.. Led by Christina Andrea. You will be taken through an introduction to all things commercial dance in a fun, supportive and nurturing atmosphere. The course will take you through a warm up, will break down movement style and will get you working on a routine that you will be able to repeat over a few weeks to help to retain and develop your practice. It will also focus on performance and staging, all the things you would expect to get you ready to",
 "cancelled": false,
@@ -17953,7 +17953,7 @@
 "school": "XY Studio",
 "class_name": "Choreography \"Jae Stephens - Attaboy!\"",
 "style_raw": "Choreography",
-"level_raw": "INT",
+"level_raw": "BEG/INT",
 "date": "2026-10-11",
 "start_time": "15:30",
 "end_time": "17:00",
@@ -17971,7 +17971,7 @@
 "source_url": "https://bookwhen.com/xystudio",
 "description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
 "cancelled": false,
-"level_group": "Intermediate",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
@@ -17981,7 +17981,7 @@
 "Hip-Hop / Street Styles"
 ],
 "level_groups": [
-"Intermediate"
+"Beg/Int"
 ],
 "teachers": [
 "Sabina"
