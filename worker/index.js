@@ -334,9 +334,77 @@ async function listMessages(request, env) {
 
 const FILTER_PATH = /^\/(style|level|school|type|teacher|near|near-me)(\/|$)/;
 
+/* ---- how busy the site is ---------------------------------------------
+   Deliberately not analytics in the usual sense. Nothing identifies a person:
+   no IP, no hash of an IP, no cookie, no id. Three counters per hour, and that
+   is the whole of it, so "I collect nothing" on the about page stays true.
+
+   The useful one is "app". classes.json is not linked from anywhere; the page
+   fetches it with JavaScript on every load, so a crawler that only reads HTML
+   never asks for it. Pages served against classes.json fetched is therefore a
+   fair read on how much of the traffic is actually somebody looking. */
+
+const BOT_UA = /bot|crawl|spider|slurp|facebookexternalhit|embedly|preview|monitor|uptime|headless|python-requests|curl|wget|scrapy|axios|go-http|java\/|okhttp/i;
+const NOT_A_PAGE = /\.(?:json|png|jpe?g|webp|svg|ico|css|js|txt|xml|woff2?|map)$/i;
+
+function londonParts(d = new Date()) {
+  const f = new Intl.DateTimeFormat("en-CA", {
+    timeZone: "Europe/London", year: "numeric", month: "2-digit",
+    day: "2-digit", hour: "2-digit", hour12: false,
+  }).formatToParts(d).reduce((a, p) => (a[p.type] = p.value, a), {});
+  return { day: `${f.year}-${f.month}-${f.day}`, hour: Number(f.hour) % 24 };
+}
+
+/** Which counter, if any, this request belongs in. */
+function metricFor(url, ua) {
+  if (url.pathname.startsWith("/api/")) return null;
+  if (url.pathname === "/classes.json") return "app";
+  if (NOT_A_PAGE.test(url.pathname)) return null;      // a logo is not a visit
+  return BOT_UA.test(ua) ? "bot" : "views";
+}
+
+async function countHit(env, url, ua) {
+  const metric = metricFor(url, ua);
+  if (!metric || !env.DB) return;
+  const { day, hour } = londonParts();
+  try {
+    await env.DB.prepare(
+      `INSERT INTO traffic (day, hour, metric, n) VALUES (?1, ?2, ?3, 1)
+       ON CONFLICT(day, hour, metric) DO UPDATE SET n = n + 1`
+    ).bind(day, hour, metric).run();
+  } catch (e) {
+    // The table is created by schema.sql; if it is not there yet, make it and
+    // let the next request do the counting. Never fail a page over a counter.
+    try {
+      await env.DB.prepare(
+        `CREATE TABLE IF NOT EXISTS traffic (day TEXT NOT NULL, hour INTEGER NOT NULL,
+         metric TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, hour, metric))`
+      ).run();
+    } catch (e2) { /* nothing here is worth breaking the site for */ }
+  }
+}
+
+async function listTraffic(request, env) {
+  if (!env.ADMIN_KEY || request.headers.get("x-admin-key") !== env.ADMIN_KEY)
+    return bad("Not for you.", 403);
+  const { results } = await env.DB.prepare(
+    `SELECT day, hour, metric, n FROM traffic ORDER BY day DESC, hour DESC LIMIT 2000`
+  ).all();
+  const byDay = {};
+  for (const r of results) {
+    const d = (byDay[r.day] ||= { day: r.day, views: 0, app: 0, bot: 0, hours: {} });
+    d[r.metric] = (d[r.metric] || 0) + r.n;
+    (d.hours[r.hour] ||= { views: 0, app: 0, bot: 0 })[r.metric] += r.n;
+  }
+  return json({ days: Object.values(byDay) });
+}
+
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
+
+    // counted after the response goes out, so it costs the reader nothing
+    ctx && ctx.waitUntil && ctx.waitUntil(countHit(env, url, request.headers.get("user-agent") || ""));
 
     // The timetable gets an address of its own, like every other tab, while the
     // bare domain keeps serving it for anyone who just types the name.
@@ -366,6 +434,11 @@ export default {
         if (method === "POST") return await postMessage(request, env);
         if (method === "GET") return await listMessages(request, env);
         return bad("Method not allowed.", 405);
+      }
+
+      if (url.pathname === "/api/stats") {
+        if (method !== "GET") return bad("Method not allowed.", 405);
+        return await listTraffic(request, env);
       }
 
       if (url.pathname === "/api/buddy") {

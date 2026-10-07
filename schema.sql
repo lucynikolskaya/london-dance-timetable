@@ -52,3 +52,17 @@ CREATE TABLE IF NOT EXISTS messages (
   handled    INTEGER NOT NULL DEFAULT 0
 );
 CREATE INDEX IF NOT EXISTS idx_messages_new ON messages(handled, created_at DESC);
+
+-- How busy the site is, counted without knowing anything about anybody.
+-- Only totals: no IP, no hash of an IP, no cookie, no identifier of any kind,
+-- so the promise on the about page stays true. "views" is pages served,
+-- "app" is fetches of classes.json, which only a browser running the page's
+-- JavaScript asks for, so it is the closest honest measure of real readers.
+-- "bot" is requests whose user agent names itself a crawler.
+CREATE TABLE IF NOT EXISTS traffic (
+  day    TEXT NOT NULL,              -- YYYY-MM-DD, Europe/London
+  hour   INTEGER NOT NULL,           -- 0-23, Europe/London
+  metric TEXT NOT NULL,              -- views | app | bot
+  n      INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, hour, metric)
+);
