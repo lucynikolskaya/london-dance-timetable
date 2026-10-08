@@ -171,6 +171,11 @@ function render(days) {
 async function load(key) {
   const r = await fetch("/api/stats", { headers: { "x-admin-key": key } });
   if (r.status === 403) { ask.hidden = false; document.getElementById("err").textContent = key ? "That key was not accepted." : ""; return; }
+  if (r.status === 503) {
+    const b = await r.json().catch(() => ({}));
+    out.innerHTML = "<p class='note2'>" + esc(b.error || "The counters are not switched on.") + "</p>";
+    return;
+  }
   if (!r.ok) { out.innerHTML = "<p class='note2'>Could not read the counters just now.</p>"; return; }
   ask.hidden = true;
   render((await r.json()).days || []);

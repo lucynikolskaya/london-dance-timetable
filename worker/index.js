@@ -24,6 +24,20 @@ const newId = () => crypto.randomUUID().slice(0, 8);
 const newToken = () => crypto.randomUUID().replace(/-/g, "");
 const nowISO = () => new Date().toISOString();
 
+/** Tells the two failures apart: no key configured at all, or the wrong key.
+    Worth separating, because "not for you" sent Lucy hunting for a key that was
+    never there. It admits only whether the site has an admin key, which is not
+    a secret, and never anything about the key itself. */
+function adminGate(request, env) {
+  if (!env.ADMIN_KEY)
+    return json({ error: "No admin key is set on this Worker. Add ADMIN_KEY as a Secret in "
+                       + "Cloudflare under Settings \u2192 Variables and Secrets.",
+                  code: "no_admin_key" }, 503);
+  if (request.headers.get("x-admin-key") !== env.ADMIN_KEY)
+    return bad("Not for you.", 403);
+  return null;
+}
+
 const LEVELS = ["Beginner", "Beg/Int", "Intermediate", "Any level"];
 const KINDS = ["cover", "group"];
 
@@ -323,8 +337,8 @@ async function postMessage(request, env) {
 }
 
 async function listMessages(request, env) {
-  if (!env.ADMIN_KEY || request.headers.get("x-admin-key") !== env.ADMIN_KEY)
-    return bad("Not for you.", 403);
+  const no = adminGate(request, env);
+  if (no) return no;
   const { results } = await env.DB.prepare(
     `SELECT id, name, email, subject, body, created_at, handled
        FROM messages ORDER BY created_at DESC LIMIT 200`
@@ -385,8 +399,8 @@ async function countHit(env, url, ua) {
 }
 
 async function listTraffic(request, env) {
-  if (!env.ADMIN_KEY || request.headers.get("x-admin-key") !== env.ADMIN_KEY)
-    return bad("Not for you.", 403);
+  const no = adminGate(request, env);
+  if (no) return no;
   const { results } = await env.DB.prepare(
     `SELECT day, hour, metric, n FROM traffic ORDER BY day DESC, hour DESC LIMIT 2000`
   ).all();
