@@ -1,0 +1,292 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Two weeks in, five schools later &mdash; Build diary</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#14140F">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="London Dance Timetable">
+<meta property="og:url" content="https://dancetimetable.com/blog/first-two-weeks">
+<meta property="og:title" content="Two weeks in, five schools later">
+<meta property="og:description" content="A fortnight after launch: five new schools, a search box, a level for genuine beginners, and the finding that London dance classes run about 43% booked.">
+<meta property="og:image" content="https://dancetimetable.com/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://dancetimetable.com/blog/first-two-weeks">
+<meta name="description" content="A fortnight after launch: five new schools, a search box, a level for genuine beginners, and the finding that London dance classes run about 43% booked.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow+Condensed:wght@500;600;700&family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap">
+<style>
+/* The timetable's palette, set for reading rather than scanning. */
+:root{color-scheme:light;
+  --bg:#F2EFE4; --surface:#FBF9F2; --ink:#14140F; --muted:#6C6A5E; --line:#DED9C7; --line-strong:#C3BDA8;
+  --bar:#141410; --bar-ink:#F6F4EA;
+  --lime:#C8F24E; --lime-ink:#14140F; --accent:#D8215C;
+  --code-bg:#17170F; --code-ink:#E8E6D8; --code-dim:#8E8C7C;
+  --display:"Anton","Arial Narrow",Impact,sans-serif;
+  --cond:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+html,body{overflow-x:clip;max-width:100%}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.62;margin:0;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1260px;margin:0 auto;padding-inline:20px}
+@media (max-width:560px){.wrap{padding-inline:16px}body{font-size:16px}}
+
+/* top bar, identical to every other tab */
+.topbar{position:sticky;top:0;z-index:30;background:var(--bar);color:var(--bar-ink);padding-top:env(safe-area-inset-top,0px)}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;flex-wrap:wrap}
+.wordmark{font-family:var(--display);font-size:23px;letter-spacing:.015em;text-transform:uppercase;text-decoration:none;line-height:1;display:inline-flex;align-items:center;gap:7px;padding-block:12px}
+.wordmark i{width:9px;height:9px;border-radius:50%;background:var(--lime);display:inline-block;font-style:normal}
+.tabs{display:flex;gap:22px;align-items:center;padding-bottom:2px}
+.tabs a{font-size:13.5px;font-weight:500;text-decoration:none;color:#A8A79C;white-space:nowrap;padding-block:12px;border-bottom:2.5px solid transparent;transition:color .15s}
+.tabs a:hover{color:var(--bar-ink)}
+.tabs a[aria-current]{color:var(--bar-ink);border-bottom-color:var(--lime)}
+.tabs .short{display:none}
+@media (max-width:700px){.tabs .full{display:none}.tabs .short{display:inline}}
+@media (max-width:560px){
+  .topbar .wrap{min-height:0;padding-block:4px}
+  .wordmark{font-size:19px;padding-block:9px}
+  .tabs{gap:18px;width:100%;border-top:1px solid #2A2A22;overflow-x:auto;scrollbar-width:none;
+    margin-inline:-16px;padding-inline:16px}
+  .tabs::-webkit-scrollbar{display:none}
+  .tabs a{font-size:12.5px;padding-block:9px;flex:0 0 auto}
+}
+
+/* masthead */
+.mast{background:var(--bar);color:var(--bar-ink);padding-block:clamp(20px,3.4vw,44px)}
+.kicker{font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#A8A79C;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.kicker b{color:var(--bar-ink);font-weight:600}
+.kicker .dot{width:6px;height:6px;border-radius:50%;background:var(--lime);display:inline-block}
+.mast h1.long{font-size:clamp(28px,4.6vw,46px);max-width:26ch}
+.mast h1{font-family:var(--display);font-size:clamp(32px,6.4vw,62px);line-height:.95;letter-spacing:.005em;text-transform:uppercase;margin:14px 0 0;max-width:22ch;text-wrap:balance}
+.mast .standfirst{font-size:clamp(16px,2.1vw,19px);color:#D7D5C8;margin:14px 0 0;max-width:52ch;line-height:1.5}
+.mast .backlink{font-size:13px;color:#A8A79C;text-decoration:none;display:inline-block;margin-top:18px}
+.mast .backlink:hover{color:var(--lime)}
+
+/* the article itself, on a narrow measure */
+.article{max-width:730px;padding-block:34px 10px}
+.article > p{margin:0 0 20px;max-width:64ch}
+.article h2{font-family:var(--display);font-size:clamp(22px,3.3vw,30px);text-transform:uppercase;letter-spacing:.01em;line-height:1.08;margin:44px 0 8px;text-wrap:balance}
+.article h3{font-family:var(--body);font-weight:600;font-size:17px;margin:26px 0 6px}
+.article ul,.article ol{margin:0 0 20px;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;max-width:64ch}
+.article li{position:relative;padding-left:20px;line-height:1.55}
+.article li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:50%;background:var(--lime)}
+strong{font-weight:600}
+em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 62%);padding-inline:2px}
+.article a{color:var(--ink);text-underline-offset:3px}
+.article a:hover{color:var(--accent)}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+
+.part{border-top:2px solid var(--ink);margin:56px 0 28px;padding-top:16px}
+.part b{display:block;font-family:var(--mono);font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.part span{display:block;font-family:var(--display);font-size:clamp(26px,4.4vw,38px);text-transform:uppercase;letter-spacing:.01em;line-height:1.02;margin-top:6px}
+.part i{font-style:normal;color:var(--muted)}
+.step{font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);display:inline-block;border-bottom:2px solid var(--lime);padding-bottom:3px;margin-top:6px}
+
+blockquote{margin:30px 0;padding:2px 0 2px 18px;border-left:3px solid var(--lime);font-size:clamp(18px,2.5vw,21px);line-height:1.45}
+blockquote p{margin:0;max-width:52ch}
+
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:2px;background:var(--line);border:1px solid var(--line);margin:28px 0 34px}
+.figs > div{background:var(--surface);padding:14px 14px 12px}
+.figs b{display:block;font-family:var(--display);font-size:clamp(24px,3.4vw,30px);line-height:1;font-variant-numeric:tabular-nums}
+.figs span{display:block;font-size:12.5px;color:var(--muted);margin-top:5px;line-height:1.35}
+
+figure{margin:24px 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}
+figure figcaption{font-family:var(--mono);font-size:11.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);margin-bottom:7px}
+figure img+figcaption,figure:has(img) figcaption{margin:9px 0 0}
+pre{background:var(--code-bg);color:var(--code-ink);border-radius:9px;padding:15px 16px;overflow-x:auto;margin:0;
+  font-family:var(--mono);font-size:13px;line-height:1.62;-webkit-overflow-scrolling:touch}
+code{font-family:var(--mono);font-size:.9em}
+p code,li code{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:.86em}
+pre .c{color:var(--code-dim)}
+pre .k{color:var(--lime)}
+pre .s{color:#F6C177}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:0 10px 10px 0;padding:16px 18px;margin:26px 0;max-width:64ch}
+.panel p:last-child{margin:0}
+.cta{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:26px 0;padding:16px 18px;
+  background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);border-radius:0 10px 10px 0;max-width:64ch}
+.cta a{font-family:var(--display);font-size:clamp(22px,3.2vw,28px);text-transform:uppercase;letter-spacing:.01em;text-decoration:none;border-bottom:2px solid var(--lime)}
+.cta span{font-size:13.5px;color:var(--muted)}
+
+/* before / after, rebuilt from the two stylesheets */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px}
+@media (max-width:640px){.ba{grid-template-columns:1fr}}
+.ba .col h3{font-family:var(--mono);font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);margin:0 0 8px;font-weight:600}
+.demo{border:1px solid var(--line-strong);border-radius:10px;overflow:hidden}
+.v1{background:#F6F6F3;color:#161616;font-size:12px;padding:11px 12px 13px}
+.v1 .mark{font-family:var(--display);font-size:15px;text-transform:uppercase}
+.v1 .mark i{font-style:normal;color:#D8215C}
+.v1 .days{display:flex;gap:7px;margin:10px 0 11px}
+.v1 .d{width:29px;height:29px;border-radius:50%;border:1.5px solid #C9C9C2;display:grid;place-items:center;font-family:var(--cond);font-size:14px}
+.v1 .d.on{background:#161616;color:#fff;border-color:#161616}
+.v1 .row{border-top:1px solid #E2E2DC;padding-top:9px;display:flex;gap:10px}
+.v1 .t{font-family:var(--display);font-size:15px;line-height:1}
+.v1 .nm{font-weight:700;font-size:12.5px}
+.v1 .sub{color:#6E6E68;font-size:11px;margin-top:2px}
+.v1 .book{margin-left:auto;background:#161616;color:#fff;border-radius:5px;padding:5px 9px;font-size:10.5px;font-weight:700;align-self:flex-start}
+.v2{background:#F2EFE4;color:#14140F;font-size:12px}
+.v2 .bar{background:#141410;color:#F6F4EA;padding:9px 12px;font-family:var(--display);font-size:15px;text-transform:uppercase;display:flex;align-items:center;gap:6px}
+.v2 .bar i{width:6px;height:6px;border-radius:50%;background:#C8F24E;display:inline-block}
+.v2 .in{padding:11px 12px 13px}
+.v2 .days{display:flex;gap:6px;margin-bottom:11px}
+.v2 .d{background:#FBF9F2;border:1px solid #DED9C7;border-radius:7px;padding:5px 8px;min-width:44px}
+.v2 .d u{display:block;text-decoration:none;font-size:9px;letter-spacing:.08em;color:#6C6A5E}
+.v2 .d b{display:block;font-family:var(--display);font-size:16px;line-height:1}
+.v2 .d.on{background:#14140F;border-color:#14140F}
+.v2 .d.on u,.v2 .d.on b{color:#C8F24E}
+.v2 .row{border-top:1.5px solid #14140F;padding-top:9px;display:flex;align-items:center;gap:10px}
+.v2 .t{font-family:var(--cond);font-weight:600;font-size:13px}
+.v2 .nm{font-weight:700;font-size:12.5px}
+.v2 .sub{color:#6C6A5E;font-size:11px}
+.v2 .price{margin-left:auto;font-family:var(--cond);font-weight:600;font-size:13px}
+.v2 .book{background:#14140F;color:#C8F24E;border-radius:6px;padding:5px 10px;font-size:10.5px;font-weight:700}
+.cap{font-size:13px;color:var(--muted);margin:10px 0 0;max-width:64ch}
+
+/* the index: a dated archive, newest first */
+.months{margin-block:26px 10px;max-width:880px}
+.month{font-family:var(--mono);font-size:12px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);
+  border-bottom:2px solid var(--ink);padding-bottom:7px;margin:34px 0 0}
+.month:first-child{margin-top:0}
+.post{display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 24px;padding:22px 0;
+  border-bottom:1px solid var(--line);text-decoration:none;align-items:start}
+.post:hover .ttl{color:var(--accent)}
+.post .date{font-family:var(--display);font-size:30px;line-height:.95;text-transform:uppercase;padding-top:2px}
+.post .date u{display:block;text-decoration:none;font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;
+  color:var(--muted);margin-top:5px}
+.tag{display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11px;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--muted);border:1px solid var(--line-strong);border-radius:999px;padding:3px 10px}
+.tag i{width:6px;height:6px;border-radius:50%;background:var(--line-strong);display:inline-block;font-style:normal}
+.tag.diary i{background:var(--accent)}
+.tag.update i{background:var(--lime)}
+.post .ttl{display:block;font-family:var(--display);font-size:clamp(21px,2.8vw,27px);text-transform:uppercase;
+  letter-spacing:.01em;line-height:1.08;margin:9px 0 0;transition:color .15s}
+.post p{margin:8px 0 0;color:var(--muted);font-size:15px;line-height:1.5;max-width:62ch}
+.post .more{display:inline-block;margin-top:10px;font-size:13px;font-weight:600;border-bottom:2px solid var(--lime)}
+@media (max-width:640px){
+  .post{grid-template-columns:1fr;gap:0}
+  .post .date{font-size:22px;display:flex;align-items:baseline;gap:9px;margin-bottom:9px}
+  .post .date u{margin:0}
+}
+.soon{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--lime);
+  border-radius:0 10px 10px 0;padding:20px 22px;margin-top:34px;max-width:880px;color:var(--muted)}
+.soon b{color:var(--ink);font-family:var(--mono);font-size:11.5px;letter-spacing:.13em;text-transform:uppercase}
+.soon ol{margin:12px 0 0;padding-left:0;list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:9px}
+.soon li{counter-increment:s;display:flex;gap:11px;font-size:15px;line-height:1.5}
+.soon li::before{content:counter(s);font-family:var(--mono);font-size:11px;font-weight:600;color:var(--muted);
+  border:1px solid var(--line-strong);border-radius:50%;width:21px;height:21px;display:grid;place-items:center;flex:0 0 auto;margin-top:3px}
+
+/* foot */
+.foot{padding-block:24px 60px;font-size:13px;color:var(--muted);line-height:1.6;max-width:70ch;border-top:1px solid var(--line);margin-top:40px}
+.foot a{color:var(--ink);text-underline-offset:3px}
+.foot a:hover{color:var(--accent)}
+.foot .nextup{font-size:15px;color:var(--ink);margin:0 0 14px}
+
+/* ---- wide screens: a reading column and a margin -------------------------
+   Below this width the page is one column in source order, which is what a
+   phone wants. Above it the prose keeps its measure and anything marked
+   .side moves into the margin beside it, so the right half carries the
+   diagrams, the numbers and the pull quotes instead of nothing. */
+@media (min-width:1160px){
+  .mast .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,430px);column-gap:56px;align-items:end}
+  .mast .kicker{grid-column:1/-1}
+  .mast h1{grid-column:1;margin-bottom:0;max-width:none}
+  .mast .standfirst{grid-column:2;margin:0 0 6px;max-width:none}
+  .mast .backlink{grid-column:1/-1;margin-top:20px}
+
+  .article{max-width:1150px;display:flow-root}
+  .article > p,.article > h2,.article > h3,.article > ul,.article > ol,.article > .step{max-width:635px}
+  .article > .part,.article > hr,.article > figure,.article > .ba,.article > .cap{clear:both}
+  .article > .side{float:right;clear:right;width:455px;margin:5px 0 30px 60px;max-width:455px}
+  .article > .figs.side{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:8px}
+  .article > blockquote.side{margin-top:8px}
+  .article > figure.side pre{font-size:12.5px}
+}
+
+/* a schematic in the margin, drawn rather than screenshotted */
+.diagram svg{display:block;width:100%;height:auto;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"Two weeks in, five schools later","description":"A fortnight after launch: five new schools, a search box, a level for genuine beginners, and the finding that London dance classes run about 43% booked.","datePublished":"2026-10-08","dateModified":"2026-10-08","author":{"@type":"Person","name":"Lucy Nikolskaya"},"publisher":{"@type":"Organization","name":"London Dance Timetable","url":"https://dancetimetable.com"},"mainEntityOfPage":"https://dancetimetable.com/blog/first-two-weeks","url":"https://dancetimetable.com/blog/first-two-weeks","isPartOf":{"@type":"Blog","name":"London Dance Timetable build diary","url":"https://dancetimetable.com/blog/"}}</script>
+<header class="topbar"><div class="wrap">
+  <a class="wordmark" href="/">London Dance Timetable<i></i></a>
+  <nav class="tabs">
+    <a href="/timetable"><span class="full">All classes timetable</span><span class="short">Classes</span></a>
+    <a href="/groups"><span class="full">Find your dance group</span><span class="short">Groups</span></a>
+    <a href="/studios"><span class="full">Studios for rent</span><span class="short">Studios</span></a>
+    <a href="/blog/" aria-current="page"><span class="full">Build diary</span><span class="short">Diary</span></a>
+    <a href="/about"><span class="full">About</span><span class="short">About</span></a>
+  </nav>
+</div></header>
+
+<section class="mast"><div class="wrap">
+  <div class="kicker"><span class="dot"></span> Build diary <span>8 October 2026</span></div>
+  <h1 class="">Two weeks in, five schools later</h1>
+  <p class="standfirst">The site went up a fortnight ago with nine schools on it. It has fourteen now, every one of them added because somebody asked. Here is what changed, what I got wrong, and the one number I did not expect.</p>
+  <a class="backlink" href="/blog/">&larr; All posts</a>
+</div></section>
+
+<main class="wrap">
+  <article class="article">
+<p>dancetimetable.com went live on 24 September. Two weeks later it carries <strong>979 classes</strong>, about <strong>680 a week</strong>, from fourteen schools instead of nine.</p>
+
+<div class="figs side">
+  <div><b>14</b><span>schools, from 9</span></div>
+  <div><b>~680</b><span>classes a week</span></div>
+  <div><b>425</b><span>teachers named</span></div>
+  <div><b>66</b><span>changes shipped</span></div>
+</div>
+
+<h2>Five schools, all of them asked for</h2>
+
+<p>Studio 68, Playground London, Ventures Studio, ARC and MVMT. Not one of them was on a plan. Every single one arrived as a message from somebody saying their school was missing, which is a much better way to decide what to build than my own guesses about who matters.</p>
+
+<p>Two of them needed a scraper that did not exist yet. Studio 68 books through Omnify, and ARC runs a calendar they appear to have built themselves. So the four booking systems I wrote about became six.</p>
+
+<h2>What else changed</h2>
+
+<ul>
+  <li><strong>A search box.</strong> Type a teacher, a style or a school. It turns out people look for a person far more often than I expected.</li>
+  <li><strong>Absolute Beginner is now its own level.</strong> &ldquo;Beginner&rdquo; in a London studio often means &ldquo;you have done this before, just not much&rdquo;. A genuine first-timer needs to know which classes are actually for them, and schools rarely have a field for it &mdash; they write it in the description.</li>
+  <li><strong>The filters live in the address now.</strong> Pick heels and the page becomes /style/heels, so you can send somebody a link to exactly what you were looking at.</li>
+  <li><strong>The timetable reads without JavaScript</strong>, which is how search engines and the crawlers behind AI answers see it. Before that they got a blank page.</li>
+  <li><strong>A phone shows nearly twice as many classes.</strong> A row was 193 pixels and the Book button owned a whole line of it; it sits beside the price now.</li>
+</ul>
+
+<h2>The number I did not expect</h2>
+
+<p>Three of the fourteen schools publish how many places are left on a class, so for ten days I recorded every class every hour. That is 689 classes whose final booking count I actually saw.</p>
+
+<blockquote class="side"><p>11,245 places booked out of 26,158. London dance classes run about <strong>43% full</strong>.</p></blockquote>
+
+<p>I had assumed something close to the opposite. Everyone I dance with talks about classes selling out, and I have stood in a full room often enough to believe it. A few classes do sell out. Most run a little under half.</p>
+
+<p>Walk-ins at the door are on top of this, so the real rooms are fuller than the bookings say &mdash; but not twice as full. I am still working out what it means, and it is the subject of its own post.</p>
+
+<h2>What I got wrong</h2>
+
+<p>A rule I wrote filed every ungraded K-pop class as All Level. Sensible, except it also overwrote <strong>45 classes whose school had stated a level</strong>. The school's own word has to come first; my rule only gets to fill a silence.</p>
+
+<p>And the site was reprinting up to 600 characters of each school's own class description &mdash; 839 classes, median 443 characters. Those are not facts, they are the paragraph a school wrote to sell its class, and it belongs to the school. The page now carries one opening line and a link through to them.</p>
+
+<h2>What I still do not know</h2>
+
+<p>How many people have used it. Cloudflare reports about 1,800 visitors a week, but that number counts every bot that reaches the server, and I invited all of them: a 53-page sitemap, server-rendered pages and an open robots.txt. A flat floor of ten &ldquo;visitors&rdquo; an hour through the night is not London dancers.</p>
+
+<p>So the site now counts for itself: pages served, and separately the fetches of the timetable data that only happen when a real browser opens the page. No IP, no cookie, no identifier of any kind. I will have an honest number next week.</p>
+
+<p>Next: writing to the schools.</p>
+  </article>
+<div class="foot">
+  <p class="nextup">Coming next: What came back from the community, how the audience started reshaping the product, and the marketing plan built on a budget of roughly nothing</p>
+  <p>Part of <a href="/">London Dance Timetable</a> &mdash; every drop-in dance class in London on one page,
+  free, no account. Written by Lucy Nikolskaya. <a href="/contact">Get in touch</a>.</p>
+</div>
+</main>
