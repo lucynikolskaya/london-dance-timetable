@@ -45,8 +45,23 @@ Contact happens on Instagram, so no accounts and no email addresses are stored.
 | `/api/projects/:id` | DELETE | the poster, or the site owner |
 
 The poster keeps a token in their own browser, which is what lets them remove their project.
-Set the `ADMIN_KEY` variable on the Worker to get a Remove button on every project:
-visit `/groups?admin=THEKEY` once and the key is stored and wiped from the address bar.
+
+## The admin key
+One secret, `ADMIN_KEY`, set on the Worker in the Cloudflare dashboard under
+**Settings → Variables and Secrets**. Cloudflare secrets are write-only: once saved the value
+cannot be read back, only overwritten, so keep a copy somewhere you control. It unlocks three
+things, each by visiting the page once with `?admin=THEKEY`, which stores the key in that
+browser and wipes it from the address bar:
+
+| Page | What it unlocks |
+|---|---|
+| `/groups` | a Remove button on every cover-group project |
+| `/contact` | the messages people have left |
+| `/stats` | the traffic counters |
+
+Changing the key takes effect immediately, with no redeploy. The only side effect is that the
+Dance Buddy rate limiter uses it to salt its visitor hashes, so the per-visitor hourly and daily
+counters start from zero again.
 
 If the D1 binding is ever missing, the endpoints answer 503 with `code: "no_db"` and the page
 says the board is being set up, rather than breaking.
