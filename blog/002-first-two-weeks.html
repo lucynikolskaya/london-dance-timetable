@@ -1,13 +1,24 @@
 <!--meta
 slug: first-two-weeks
-title: Two weeks in, five schools later
+title: What shipped in the first fortnight
 kind: Weekly update
 date: 2026-10-08
-standfirst: The site went up a fortnight ago with nine schools on it. It has fourteen now, every one of them added because somebody asked. Here is what changed, what I got wrong, and the one number I did not expect.
-summary: A fortnight after launch: five new schools, a search box, a level for genuine beginners, and the finding that London dance classes run about 43% booked.
+standfirst: The site went up two weeks ago with nine schools on it. Then people started writing, and most of this list exists because they did.
+summary: Two weeks after launch: five new schools, a search box, a level for genuine beginners, and the finding that London dance classes run about 43% booked.
 -->
 
-<p>dancetimetable.com went live on 24 September. Two weeks later it carries <strong>979 classes</strong>, about <strong>680 a week</strong>, from fourteen schools instead of nine.</p>
+<p>I put it out with a page of notes and no plan. What came back was messages from dancers, teachers and people who run schools, and the same request over and over: <em>my school isn't on here</em>.</p>
+
+<p>So most of this list is not what I thought the site needed. It is what people asked for.</p>
+
+<h2>Added</h2>
+
+<ul>
+  <li><strong>Five schools.</strong> Studio 68, Playground London, Ventures Studio, ARC and MVMT. Every one of them because somebody asked.</li>
+  <li><strong>A search box.</strong> Type a teacher, a style or a school and the list narrows as you type.</li>
+  <li><strong>Absolute Beginner, as its own level.</strong> &ldquo;Beginner&rdquo; in a London studio often means &ldquo;you have done this before, just not much&rdquo;. First-timers need to know which classes are for them, and schools write that in the description rather than the level.</li>
+  <li><strong>Filters in the address.</strong> Pick heels and the page becomes /style/heels, so you can send somebody exactly what you were looking at.</li>
+</ul>
 
 <div class="figs side">
   <div><b>14</b><span>schools, from 9</span></div>
@@ -16,42 +27,24 @@ summary: A fortnight after launch: five new schools, a search box, a level for g
   <div><b>66</b><span>changes shipped</span></div>
 </div>
 
-<h2>Five schools, all of them asked for</h2>
-
-<p>Studio 68, Playground London, Ventures Studio, ARC and MVMT. Not one of them was on a plan. Every single one arrived as a message from somebody saying their school was missing, which is a much better way to decide what to build than my own guesses about who matters.</p>
-
-<p>Two of them needed a scraper that did not exist yet. Studio 68 books through Omnify, and ARC runs a calendar they appear to have built themselves. So the four booking systems I wrote about became six.</p>
-
-<h2>What else changed</h2>
+<h2>Fixed</h2>
 
 <ul>
-  <li><strong>A search box.</strong> Type a teacher, a style or a school. It turns out people look for a person far more often than I expected.</li>
-  <li><strong>Absolute Beginner is now its own level.</strong> &ldquo;Beginner&rdquo; in a London studio often means &ldquo;you have done this before, just not much&rdquo;. A genuine first-timer needs to know which classes are actually for them, and schools rarely have a field for it &mdash; they write it in the description.</li>
-  <li><strong>The filters live in the address now.</strong> Pick heels and the page becomes /style/heels, so you can send somebody a link to exactly what you were looking at.</li>
-  <li><strong>The timetable reads without JavaScript</strong>, which is how search engines and the crawlers behind AI answers see it. Before that they got a blank page.</li>
-  <li><strong>A phone shows nearly twice as many classes.</strong> A row was 193 pixels and the Book button owned a whole line of it; it sits beside the price now.</li>
+  <li><strong>A rule of mine was overruling the schools.</strong> Ungraded K-pop classes get filed as All Level, which is right. Except mine also overwrote <strong>45 classes where the school had stated a level</strong>. The school's word comes first now; my rule only fills a silence.</li>
+  <li><strong>Class descriptions are quoted, not reprinted.</strong> The site was carrying up to 600 characters of each school's own copy. Those are not facts, they are the paragraph a school wrote to sell its class. One line now, then a link to them.</li>
+  <li><strong>A phone shows nearly twice as many classes.</strong> A row was 193 pixels and the Book button owned a whole line of it.</li>
 </ul>
 
-<h2>The number I did not expect</h2>
+<h2>One number worth having</h2>
 
-<p>Three of the fourteen schools publish how many places are left on a class, so for ten days I recorded every class every hour. That is 689 classes whose final booking count I actually saw.</p>
+<p>Three of the fourteen schools publish how many places are left, so for eleven days I recorded every class every hour. 689 classes, watched to their start.</p>
 
-<blockquote class="side"><p>11,245 places booked out of 26,158. London dance classes run about <strong>43% full</strong>.</p></blockquote>
+<blockquote class="side"><p>11,245 places booked out of 26,158. About <strong>43% full</strong>.</p></blockquote>
 
-<p>I had assumed something close to the opposite. Everyone I dance with talks about classes selling out, and I have stood in a full room often enough to believe it. A few classes do sell out. Most run a little under half.</p>
+<p>Everyone I dance with talks about classes selling out. A few do. Most run a little under half. Walk-ins are on top of that, and by how much I cannot say, because a booking system is the one place that cannot see them.</p>
 
-<p>Walk-ins at the door are on top of this, so the real rooms are fuller than the bookings say &mdash; but not twice as full. I am still working out what it means, and it is the subject of its own post.</p>
+<p>That one is getting its own post.</p>
 
-<h2>What I got wrong</h2>
+<h2>Next</h2>
 
-<p>A rule I wrote filed every ungraded K-pop class as All Level. Sensible, except it also overwrote <strong>45 classes whose school had stated a level</strong>. The school's own word has to come first; my rule only gets to fill a silence.</p>
-
-<p>And the site was reprinting up to 600 characters of each school's own class description &mdash; 839 classes, median 443 characters. Those are not facts, they are the paragraph a school wrote to sell its class, and it belongs to the school. The page now carries one opening line and a link through to them.</p>
-
-<h2>What I still do not know</h2>
-
-<p>How many people have used it. Cloudflare reports about 1,800 visitors a week, but that number counts every bot that reaches the server, and I invited all of them: a 53-page sitemap, server-rendered pages and an open robots.txt. A flat floor of ten &ldquo;visitors&rdquo; an hour through the night is not London dancers.</p>
-
-<p>So the site now counts for itself: pages served, and separately the fetches of the timetable data that only happen when a real browser opens the page. No IP, no cookie, no identifier of any kind. I will have an honest number next week.</p>
-
-<p>Next: writing to the schools.</p>
+<p>Writing to the fourteen schools, smallest first.</p>
