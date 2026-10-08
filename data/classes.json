@@ -1,44 +1,6 @@
 {
-"generated_at": "2026-10-08T01:44:29",
+"generated_at": "2026-10-08T09:37:11",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Beginner Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beg",
-"date": "2026-10-08",
-"start_time": "09:00",
-"end_time": "10:00",
-"duration_min": 60,
-"teacher": "Amelia Hancock (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Thu.+Oct++8%2C+2026++9%3A00+am&item%5Bmbo_id%5D=741771&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Beginner+Ballet+%C2%A313+Samantha+Amelia&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A welcoming class for adults new to ballet or returning after a break. Learn the basics of posture, movement, and musicality at a gentle, supportive pace. No experience needed! Just come ready to move, stretch, and enjoy the beauty of ballet.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Amelia Hancock (cover)"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet for Contemporary Dancers",
@@ -2821,7 +2783,7 @@
 "price": "£13.50",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Thu.+Oct++8%2C+2026++7%3A15+pm&item%5Bmbo_id%5D=743561&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+Bollywood+%28All%29+%C2%A313.50+Aaron%2FTeam+BollyCo&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Commercial Bollywood is a performance and choreography based class combining commercial dance styles with modern Bollywood songs and South Asian chart hits! This class is set at a general level making it accessible for all types of dancers, from beginners to pro’s.",
 "cancelled": false,
@@ -2897,7 +2859,7 @@
 "price": "£95",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Bclass_schedule_id%5D=17577&item%5Binfo%5D=Thu.+Oct++8%2C+2026++7%3A15+pm&item%5Bmbo_id%5D=744965&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Introduction+to+%27Strictly%27+Solo+Latin+6wk+Course+%C2%A395+Eddie+Slattery&item%5Btype%5D=Enrollment&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Discover the passion and precision of Latin dance in this structured 6-week course. You’ll learn a new style each week - Jive, Cha Cha, Rumba, Paso Doble, and Samba, before wrapping up with a comprehensive recap in Week 6. Designed for beginners and dance enthusiasts alike, this course builds confidence, coordination, and rhythm in a supportive, fun environment. No partner or prior experience is needed — just bring your enthusiasm and get ready to dance! Courses can be cancelled up to 48hrs before the start, the credit is non refundable but can be used towards other classes. Missed sessions ar",
 "cancelled": false,
@@ -8815,14 +8777,14 @@
 "start_time": "13:00",
 "end_time": "14:00",
 "duration_min": 60,
-"teacher": "Melly Cardell",
-"teacher_instagram": "https://www.instagram.com/mellycardell/",
+"teacher": "Beccy Boom",
+"teacher_instagram": "https://www.instagram.com/beccy_boom/",
 "venue": "The Manor LDN – Studio 5",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
 "price": "£15 (1 MVMT credit)",
-"price_note": "1 MVMT credit = £15 single, from £13.25 in packs",
+"price_note": "1 MVMT credit = £15 single, from £13.25 in packs (cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
@@ -8840,7 +8802,7 @@
 "Beginner"
 ],
 "teachers": [
-"Melly Cardell"
+"Beccy Boom"
 ]
 },
 {
@@ -10754,14 +10716,14 @@
 "start_time": "17:30",
 "end_time": "19:00",
 "duration_min": 90,
-"teacher": "Jana Bednarova",
-"teacher_instagram": "https://www.instagram.com/janabednarovaa/",
+"teacher": "Bianca Cheung",
+"teacher_instagram": "",
 "venue": "The Manor LDN – Studio 4",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
 "price": "£13",
-"price_note": "",
+"price_note": "(cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
@@ -10779,7 +10741,7 @@
 "Int/Adv"
 ],
 "teachers": [
-"Jana Bednarova"
+"Bianca Cheung"
 ]
 },
 {
@@ -16459,6 +16421,44 @@
 ],
 "teachers": [
 "Adam Maclean"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// Johnny x Manny: The Collab",
+"style_raw": "AfroFusion",
+"level_raw": "All Level",
+"date": "2026-10-12",
+"start_time": "17:30",
+"end_time": "19:00",
+"duration_min": 90,
+"teacher": "Johnny",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 4",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "For the first time, Johnny & Manny are joining forces to bring you 90 minutes of straight unfiltered vibe & training with an exclusive extended mix of Victony’s “Slick” and Egypt’s “In The Morning”, produced by the one and only JADEDBTZ - who will also be spinning tracks during the session.\r\n\r\nThis is not one to be missed! The level is OPEN, so all levels are welcome in the space where we will be delving into the world of Afro movement. There’s something there for everyone!",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "Afro, Dancehall & Twerk",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Afro, Dancehall & Twerk",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Johnny"
 ]
 },
 {
