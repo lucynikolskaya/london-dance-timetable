@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-08T21:36:24",
+"generated_at": "2026-10-08T23:33:58",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -375,156 +375,6 @@
 ]
 },
 {
-"school": "The Manor LDN",
-"class_name": "Beginner/Intermediate Heels class",
-"style_raw": "Heels",
-"level_raw": "Beg / Int",
-"date": "2026-10-08",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Brina & Weronika",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 6",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This class is perfect for anyone who is just starting with Heels classes or anyone who already has some experience in Heels. In this class we will focus on heels technique, choreography and making you feel comfortable in heels.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Brina & Weronika"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Pop-Up// Mira Jebari & Holly Palmer Choreography",
-"style_raw": "Choreography",
-"level_raw": "Int/Adv",
-"date": "2026-10-08",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Mira Jebari",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 2",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This class brings together two choreographers, Mira Jebari and Holly Palmer, who have worked together over the years.Holly specialises in jazz technique, with a range of expertise in Hip Hop and Commercial dance. Mira and Holly have explored these styles together through choreography sessions and dance programmes developing a shared understanding of movement, musicality and performance.Together, they will bring their individual styles and experience into one dynamic choreography class, based on technique, discipline, performance and lots of fun!",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Mira Jebari"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Smooth Choreography",
-"style_raw": "Jazz Funk",
-"level_raw": "Advanced",
-"date": "2026-10-08",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Ian Harris",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 5",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "(cover teacher)",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Smooth Choreography inspired by Jazz-Funk/Commercial styles. This class is a safe space for every student to train cleanliness and strength, to understand musicality, dynamics and textures and to become their own individual artist. You’ll always leave feeling uplifted and reminded of why you love dance in the first place.",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Advanced"
-],
-"teachers": [
-"Ian Harris"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Vogue Fem 101 with Alizé",
-"style_raw": "Vogue",
-"level_raw": "Intermediate",
-"date": "2026-10-08",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Alizé",
-"teacher_instagram": "https://www.instagram.com/traplineblings/",
-"venue": "The Manor LDN – Studio 3",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Vogue Fem 101 w/ Alizé Intermediate and Ballroom Beginner Friendly",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Alizé"
-]
-},
-{
 "school": "Base Dance Studios",
 "class_name": "Heels",
 "style_raw": "Heels",
@@ -597,43 +447,6 @@
 ],
 "teachers": [
 "Natalia Delmastro"
-]
-},
-{
-"school": "XY Studio",
-"class_name": "Commercial/Jazzfunk \"Britney Spears - Gimme More\"",
-"style_raw": "Commercial/Jazzfunk",
-"level_raw": "Beginners",
-"date": "2026-10-08",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Bebe",
-"teacher_instagram": "https://www.instagram.com/bebe_ning1101/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£14",
-"price_note": "class passes from £11.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-s6cld-20261008203000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Bebe"
 ]
 },
 {
@@ -1203,8 +1016,8 @@
 "start_time": "13:00",
 "end_time": "14:30",
 "duration_min": 90,
-"teacher": "Giovanna Lamboglia",
-"teacher_instagram": "https://www.instagram.com/gioh_lamboglia/",
+"teacher": "Vivian Magalhaes (they/them) (cover)",
+"teacher_instagram": "",
 "venue": "Danceworks – Studio 2",
 "address": "16 Balderton Street, Mayfair, London",
 "postcode": "W1K 6TN",
@@ -1228,7 +1041,8 @@
 "Int/Adv"
 ],
 "teachers": [
-"Giovanna Lamboglia"
+"Vivian Magalhaes (they",
+"them) (cover)"
 ]
 },
 {
