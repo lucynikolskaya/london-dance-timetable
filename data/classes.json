@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-09T01:46:50",
+"generated_at": "2026-10-09T09:36:44",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -198,7 +198,7 @@
 "duration_min": 60,
 "teacher": "Balli Logan",
 "teacher_instagram": "https://www.instagram.com/de_ballilogann/",
-"venue": "Pineapple Dance Studios – Studio 5",
+"venue": "Pineapple Dance Studios – Studio 7",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
 "nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
@@ -1849,7 +1849,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Fri.+Oct++9%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3534&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "",
 "cancelled": false,
@@ -8634,7 +8634,7 @@
 "price": "£12",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Oct+11%2C+2026++1%3A00+pm&item%5Bmbo_id%5D=748914&item%5Bmbo_location_id%5D=2&item%5Bname%5D=%27SPORTSCAR%27+TATE+MCRAE+SPECIAL+%C2%A312+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "This special workshop explores Tate McRae’s commercial style in her song 'Sports Car'. Dancers will push their performance quality through dynamic choreography that’s grounded in authenticity and power!! Join us for an exclusive dance workshop at the iconic and original Pineapple Dance Studios inspired by the style and raw emotion of chart-topping artist and dancer Tate McRae. Known for her powerful choreography and expressive movement, this high-energy session blends contemporary, commercial, and lyrical dance into one unforgettable experience. Led by Pineapple's professional choreographers w",
 "cancelled": false,
@@ -11243,7 +11243,7 @@
 "start_time": "10:00",
 "end_time": "11:00",
 "duration_min": 60,
-"teacher": "Connor Hughes",
+"teacher": "Jordan Oliver (cover)",
 "teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
@@ -11268,7 +11268,7 @@
 "Intermediate"
 ],
 "teachers": [
-"Connor Hughes"
+"Jordan Oliver (cover)"
 ]
 },
 {
@@ -12785,7 +12785,7 @@
 "drop_in_or_course": "Event / pop-up",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
-"description": "For the first time, Johnny & Manny are joining forces to bring you 90 minutes of straight unfiltered vibe & training with an exclusive extended mix of Victony’s “Slick” and Egypt’s “In The Morning”, produced by the one and only JADEDBTZ - who will also be spinning tracks during the session.\r\n\r\nThis is not one to be missed! The level is OPEN, so all levels are welcome in the space where we will be delving into the world of Afro movement. There’s something there for everyone!",
+"description": "For the first time, Johnny & Manny are joining forces to bring you 90 minutes of straight unfiltered vibe & training with an exclusive extended mix of Victony’s “Slick” and Egypt’s “In The Morning”, produced by the one and only JADEDBTZ. This is not one to be missed! The level is OPEN, so all levels are welcome in the space where we will be delving into the world of Afro movement. There’s something there for everyone!",
 "cancelled": false,
 "level_group": "All Level",
 "style_group": "Afro, Dancehall & Twerk",
@@ -19571,14 +19571,14 @@
 "start_time": "20:30",
 "end_time": "22:00",
 "duration_min": 90,
-"teacher": "Joshua Pilmore",
-"teacher_instagram": "https://www.instagram.com/joshuabasspilmore/",
+"teacher": "Lowri Jackson",
+"teacher_instagram": "",
 "venue": "The Manor LDN – Studio 6",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
 "price": "£14",
-"price_note": "",
+"price_note": "(cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
@@ -19596,7 +19596,7 @@
 "Intermediate"
 ],
 "teachers": [
-"Joshua Pilmore"
+"Lowri Jackson"
 ]
 },
 {
