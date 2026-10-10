@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-10T21:31:30",
+"generated_at": "2026-10-10T23:31:25",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -371,44 +371,6 @@
 ],
 "teachers": [
 "Angelique Parvez"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Pop-Up// Champagne Part 4. A Dancehall Partner Experience",
-"style_raw": "Dancehall",
-"level_raw": "All Level",
-"date": "2026-10-10",
-"start_time": "18:30",
-"end_time": "22:00",
-"duration_min": 210,
-"teacher": "Shelaine Prince",
-"teacher_instagram": "https://www.instagram.com/shelaineprince/",
-"venue": "The Manor LDN – Studio 5",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£20",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "🍾 CHAMPAGNE: A Dancehall Partner Experience – Part 4 💙\r\n\r\nBack by popular demand, CHAMPAGNE returns to Manor London\r\n for Part 4 of the immersive Dancehall Partner Experience series.\r\n\r\nContinuing the journey from Part 3, participants will revisit\r\n and expand on the Balcony choreography while exploring the love language of ❤️‍🔥 Quality Time ❤️‍🔥 through connection, trust, movement and presence.\r\n\r\nExpect guided partner work, sensual Dancehall movement,\r\n professional dancers, a welcoming social atmosphere, a DJ and plenty of opportunities to connect both on and off the dance floor.\r\n\r\nGuests ",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Afro, Dancehall & Twerk",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Shelaine Prince"
 ]
 },
 {
