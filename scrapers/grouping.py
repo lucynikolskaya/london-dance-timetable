@@ -4,6 +4,15 @@ Locked decisions live in data/level_groups.csv and data/style_groups.csv; keywor
 import csv, os, re
 from .common import DATA_DIR
 
+# Waacking is its own thing, out of the LA funk clubs rather than hip-hop, and it
+# gets spelled four ways in the wild: waacking, whacking, wacking, waaking. There
+# is a fifth, "waking", which is also an ordinary English word, so it only counts
+# when nobody is waking up: a "Waking Up Flow" is a yoga class.
+#
+# The same pattern appears in two rules on purpose. Waacking earns its own filter
+# entry, and it still belongs under street styles, so a class lands in both.
+WAACK = r"waack|waak|whackin|\bwhack\b|wackin|\bwack\b|\bwaking\b(?!\s*up)"
+
 RULES = [
     (r"k[- ]?pop", "K-Pop"),
     (r"heels?\b|heel[’']ography|heelsup", "Heels"),
@@ -15,7 +24,8 @@ RULES = [
     (r"\bjazz\b(?!\s*funk)|jazz styles|jazz technique|jazz fusion|jazz pop", "Jazz"),
     (r"jazz\s*funk|jazzfunk", "Jazz Funk / Commercial"),
     (r"bolly|bhangra|semi.?classical|south asian|capoeira|belly ?dance", "Bollywood & World"),
-    (r"vogu|waack|popping|poppin|locking|breaking|krump|waving|shuffl|house\b|frame up|old ?way|new way|street|battle|80s/90s|foundation", "Hip-Hop / Street Styles"),
+    (WAACK, "Waacking"),
+    (WAACK + r"|vogu|popping|poppin|locking|breaking|krump|waving|shuffl|house\b|frame up|old ?way|new way|street|battle|80s/90s|foundation", "Hip-Hop / Street Styles"),
     (r"michael jackson|\bmj\b", "Jazz Funk / Commercial"),
     (r"afro|amapiano|dancehall|azonto|twerk|kuduro|baile funk|brazilian funk|waistline|whin(?:e|ing)", "Afro, Dancehall & Twerk"),
     (r"salsa|bachata|regg?aeton|raggaeton|latin|ballroom|tango|samba|strictly|line danc|kizomba|zouk", "Latin & Ballroom"),
