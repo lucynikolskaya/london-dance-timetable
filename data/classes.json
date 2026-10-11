@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-11T19:36:59",
+"generated_at": "2026-10-11T21:32:46",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -228,44 +228,6 @@
 ]
 },
 {
-"school": "K-pop in London",
-"class_name": "Moonstruck - Enhypen",
-"style_raw": "K-Pop – Lyrical",
-"level_raw": "All Level",
-"date": "2026-10-11",
-"start_time": "18:00",
-"end_time": "20:00",
-"duration_min": 120,
-"teacher": "Min",
-"teacher_instagram": "",
-"venue": "The Castle Centre",
-"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
-"postcode": "SE1 6FG",
-"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
-"price": "£18",
-"price_note": "class passes from £13.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-smzje-20261011180000",
-"source_url": "https://bookwhen.com/kpopinlondonmin",
-"description": "KMDC [LYRICAL/COMMERCIAL] CLASS | Open to all levels, from beginner through intermediate to advanced. | This class focuses on learning the instructor's choreography. | The Lyrical Class employs choreography created based on classical genres (contemporary dance, Korean dance, ballet, jazz, etc.). | The Commercial Class utilizes choreography based on street genres (hip-hop, urban, heels, girls' moves, etc.). | Enhance your skills across various dance genres. | Enjoy dancing to a variety of music beyond K-pop. | All [LYRICAL/COMMERCIAL] classes are focused on improving beginners' dancing skills a",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"K-Pop",
-"Contemporary"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Min"
-]
-},
-{
 "school": "Base Dance Studios",
 "class_name": "Hip Hop",
 "style_raw": "Hip Hop",
@@ -300,44 +262,6 @@
 ],
 "teachers": [
 "Monami Miwa"
-]
-},
-{
-"school": "Ventures Studio",
-"class_name": "Choreography class",
-"style_raw": "Choreography",
-"level_raw": "Intermediate",
-"date": "2026-10-11",
-"start_time": "19:00",
-"end_time": "20:30",
-"duration_min": 90,
-"teacher": "Bianca",
-"teacher_instagram": "https://www.instagram.com/bianca__cheung/",
-"venue": "13 Miles Street",
-"address": "13 Miles Street, London, SW8 1RZ",
-"postcode": "SW8 1RZ",
-"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/ventures-studio/e/ev-sshlq-20261011190000",
-"source_url": "https://bookwhen.com/ventures-studio",
-"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Bianca"
 ]
 },
 {
