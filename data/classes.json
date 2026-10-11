@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-11T21:32:46",
+"generated_at": "2026-10-11T23:33:07",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -1215,7 +1215,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct+12%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=679899&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Pro+Theatre+Jazz+%28Adv%2FPro%29+%C2%A313+George+Beet+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "BeatswithBeet classes can be found exclusively at Pineapple. George’s class focuses on style, performance and technique. Each class starts with a feel good, high intensity warm up followed by a routine. The world of Musical Theatre involves many different styles which we’ll cover from week to week. Push yourself to new limits in a safe, supportive environment. Please note, this class is aimed at professional/ advanced performers and heels are advised. For more information on George’s style visit @beatswithbeet on Instagram.",
 "cancelled": false,
@@ -18193,7 +18193,7 @@
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
-"level_raw": "Beginners / Intermediate",
+"level_raw": "Intermediate",
 "date": "2026-10-16",
 "start_time": "17:30",
 "end_time": "19:00",
@@ -18211,7 +18211,7 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Beg/Int",
+"level_group": "Intermediate",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
@@ -18221,7 +18221,7 @@
 "Hip-Hop / Street Styles"
 ],
 "level_groups": [
-"Beg/Int"
+"Intermediate"
 ],
 "teachers": [
 "Diezel"
