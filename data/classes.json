@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-11T17:33:26",
+"generated_at": "2026-10-11T19:36:59",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -190,157 +190,6 @@
 ]
 },
 {
-"school": "The Manor LDN",
-"class_name": "Hip Hop Choreography",
-"style_raw": "Hip Hop",
-"level_raw": "All Level",
-"date": "2026-10-11",
-"start_time": "16:30",
-"end_time": "18:00",
-"duration_min": 90,
-"teacher": "Luci Hong",
-"teacher_instagram": "https://www.instagram.com/lh_71639/",
-"venue": "The Manor LDN – Studio 2",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
-"price_note": "(cover teacher)",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This choreography-based class blends Hip Hop with influences from Jazz Funk, House, and other street styles, with a focus on musicality, movement texture, dynamics, and performance quality. Designed to help dancers refine their execution, expand their movement vocabulary, and develop a more confident and authentic style of movement.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Luci Hong"
-]
-},
-{
-"school": "XY Studio",
-"class_name": "Commercial/Jazzfunk \"Rihanna - Let Me\"",
-"style_raw": "Commercial/Jazzfunk",
-"level_raw": "INT",
-"date": "2026-10-11",
-"start_time": "17:00",
-"end_time": "19:00",
-"duration_min": 120,
-"teacher": "Bebe",
-"teacher_instagram": "https://www.instagram.com/bebe_ning1101/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£18",
-"price_note": "class passes from £11.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-swkvq-20261011170000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class. | Bebe Choreo Leak It | Bebe Choreo Leak it.mov | (43.1 MB)",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Bebe"
-]
-},
-{
-"school": "Ventures Studio",
-"class_name": "Tinashe 'Nasty'",
-"style_raw": "Choreography",
-"level_raw": "Intermediate",
-"date": "2026-10-11",
-"start_time": "17:00",
-"end_time": "18:30",
-"duration_min": 90,
-"teacher": "Itsmia",
-"teacher_instagram": "https://www.instagram.com/itsmia_bestmiaever/",
-"venue": "13 Miles Street",
-"address": "13 Miles Street, London, SW8 1RZ",
-"postcode": "SW8 1RZ",
-"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/ventures-studio/e/ev-stisa-20261011170000",
-"source_url": "https://bookwhen.com/ventures-studio",
-"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Itsmia"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Commercial Choreography",
-"style_raw": "Commercial",
-"level_raw": "Int/Adv",
-"date": "2026-10-11",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Kate Orrells",
-"teacher_instagram": "https://www.instagram.com/kateeorrells/",
-"venue": "The Manor LDN – Studio 5",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Commercial inspired choreography. Choreography will be full-out, high energy and good vibes. A space free of judgement and pressure.",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Kate Orrells"
-]
-},
-{
 "school": "Base Dance Studios",
 "class_name": "Commercial Choreography",
 "style_raw": "Commercial Choreography",
@@ -379,44 +228,6 @@
 ]
 },
 {
-"school": "The Manor LDN",
-"class_name": "Pop-Up//  Artist Heels Class : Marianne Move x HONEY SCOTT",
-"style_raw": "Heels",
-"level_raw": "All Level",
-"date": "2026-10-11",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "Marianne Move",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Description of Event : Artist Pop Up Class with Britain's Got Talent singer-songwriter HONEY SCOTT. Heels style, All-Levels welcomed! We will be dancing on her new single \"Heard It All Before\"! Come in a heel or barefeet. Class is filmed.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Heels",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Marianne Move"
-]
-},
-{
 "school": "K-pop in London",
 "class_name": "Moonstruck - Enhypen",
 "style_raw": "K-Pop – Lyrical",
@@ -431,7 +242,7 @@
 "address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
 "postcode": "SE1 6FG",
 "nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
-"price": "Pass only (from £13.00/class)",
+"price": "£18",
 "price_note": "class passes from £13.00/class",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-smzje-20261011180000",
