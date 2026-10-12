@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-12T01:47:28",
+"generated_at": "2026-10-12T09:41:07",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -606,7 +606,7 @@
 "start_time": "13:30",
 "end_time": "14:30",
 "duration_min": 60,
-"teacher": "Zoe Slatter",
+"teacher": "Zoë Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 5",
 "address": "7 Langley Street, Covent Garden, London",
@@ -631,7 +631,7 @@
 "Intermediate"
 ],
 "teachers": [
-"Zoe Slatter"
+"Zoë Slatter"
 ]
 },
 {
@@ -868,7 +868,7 @@
 "start_time": "14:45",
 "end_time": "16:00",
 "duration_min": 75,
-"teacher": "Zoe Slatter",
+"teacher": "Zoë Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
@@ -894,7 +894,7 @@
 "Beg/Int"
 ],
 "teachers": [
-"Zoe Slatter"
+"Zoë Slatter"
 ]
 },
 {
@@ -7815,14 +7815,14 @@
 "start_time": "19:30",
 "end_time": "20:30",
 "duration_min": 60,
-"teacher": "Tarek Khwiss",
-"teacher_instagram": "https://www.instagram.com/tarekkhwiss/",
+"teacher": "Zoë Slatter",
+"teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "The Manor LDN – Studio 6",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
 "price": "£15 (1 MVMT credit)",
-"price_note": "1 MVMT credit = £15 single, from £13.25 in packs",
+"price_note": "1 MVMT credit = £15 single, from £13.25 in packs (cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
@@ -7840,7 +7840,7 @@
 "Beginner"
 ],
 "teachers": [
-"Tarek Khwiss"
+"Zoë Slatter"
 ]
 },
 {
@@ -11518,7 +11518,7 @@
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
 "nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/ventures-studio/e/ev-sb6vh-20261014190000",
@@ -17974,7 +17974,7 @@
 "start_time": "18:00",
 "end_time": "19:00",
 "duration_min": 60,
-"teacher": "Zoe Slatter",
+"teacher": "Zoë Slatter",
 "teacher_instagram": "https://www.instagram.com/zoeslatter/",
 "venue": "Pineapple Dance Studios – Studio 12",
 "address": "7 Langley Street, Covent Garden, London",
@@ -17999,7 +17999,7 @@
 "Intermediate"
 ],
 "teachers": [
-"Zoe Slatter"
+"Zoë Slatter"
 ]
 },
 {
@@ -27284,7 +27284,7 @@
 "Int/Adv"
 ],
 "teachers": [
-"Zoe Slatter",
+"Zoë Slatter",
 "Martina Fornaro"
 ]
 },
@@ -36743,7 +36743,7 @@
 "Int/Adv"
 ],
 "teachers": [
-"Zoe Slatter",
+"Zoë Slatter",
 "Martina Fornaro"
 ]
 },
