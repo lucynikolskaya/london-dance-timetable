@@ -8,7 +8,14 @@
   // else (that is, /api/*) reaches the Worker above.
   "assets": {
     "directory": "./site",
-    "binding": "ASSETS"
+    "binding": "ASSETS",
+
+    // Without this, a request that matches a file in site/ is served by the
+    // asset layer and the Worker never runs. That is faster, and it is why the
+    // traffic counter read zero for classes.json: the one request that proves a
+    // real browser opened the page was the one request the Worker never saw.
+    // The Worker hands everything it does not own straight to env.ASSETS.
+    "run_worker_first": true
   },
 
   "d1_databases": [
