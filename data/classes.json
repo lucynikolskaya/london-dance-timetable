@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-12T21:36:44",
+"generated_at": "2026-10-12T23:34:02",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -338,155 +338,6 @@
 ]
 },
 {
-"school": "The Manor LDN",
-"class_name": "Choreography class",
-"style_raw": "Hip Hop",
-"level_raw": "Int/Adv",
-"date": "2026-10-12",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Kieron Simms",
-"teacher_instagram": "https://www.instagram.com/kieronsimms_/",
-"venue": "The Manor LDN – Studio 3",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Here for vibes, fun and pushing boundaries in choreography ",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Kieron Simms"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Commercial Performance - Beg/Int",
-"style_raw": "Commercial",
-"level_raw": "Beg / Int",
-"date": "2026-10-12",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Randall Watson",
-"teacher_instagram": "https://www.instagram.com/randallwatson_/",
-"venue": "The Manor LDN – Studio 6",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Learn a commercial inspired combo at a beg/int pace to develop performance skills and improve movement technique but, ultimately have fun!",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Randall Watson"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Commercial Stage",
-"style_raw": "Commercial",
-"level_raw": "Int/Adv",
-"date": "2026-10-12",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Danni Cash",
-"teacher_instagram": "https://www.instagram.com/dannicash_/",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "A Energising and FULL OUT commercial class for Dancers who are professionals, aspiring pro or want to level up their training. This class will keep you training to be ready to be on dance jobs,  live performances and on stage. Being a Dancer in this industry is can be hard to navigate and this class will inspire you to keep working hard for your dreams. With Commercial style Choreography and lots of motivation Danni will share all her insights to working as professional no matter how long it takes. Come have some Fun :) ",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Danni Cash"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "HeelsUp with Elisa Bei",
-"style_raw": "Heels",
-"level_raw": "Int/Adv",
-"date": "2026-10-12",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Elisa Bei",
-"teacher_instagram": "https://www.instagram.com/heels_upp/",
-"venue": "The Manor LDN – Studio 5",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Our HeelsUp classes aim to create a safe environment to express yourself, grow, and enjoy dancing within a supportive and judgment-free community. Designed for intermediate and advanced dancers, this class focuses on refining technique, mastering grooves, enhancing musicality, boosting confidence, and getting you camera-ready. If you're looking to feel empowered and sexy in your heels while elevating your dance skills, this class is for you!",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Elisa Bei"
-]
-},
-{
 "school": "Base Dance Studios",
 "class_name": "Shuffle & Shapes",
 "style_raw": "Shuffle & Shapes",
@@ -522,82 +373,6 @@
 ],
 "teachers": [
 "Natalie Ford"
-]
-},
-{
-"school": "XY Studio",
-"class_name": "Commercial Choreography \"ADELA - Nicole Kidman\"",
-"style_raw": "Choreography",
-"level_raw": "BEG/INT",
-"date": "2026-10-12",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Jocelyn",
-"teacher_instagram": "https://www.instagram.com/boomdiggidy_/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£14",
-"price_note": "class passes from £11.00/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-sw8h5-20261012203000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Jocelyn"
-]
-},
-{
-"school": "Ventures Studio",
-"class_name": "Adéla 'Ain't In La'",
-"style_raw": "Choreography",
-"level_raw": "Beginners / Intermediate",
-"date": "2026-10-12",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Shanise",
-"teacher_instagram": "",
-"venue": "13 Miles Street",
-"address": "13 Miles Street, London, SW8 1RZ",
-"postcode": "SW8 1RZ",
-"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/ventures-studio/e/ev-s95ld-20261012203000",
-"source_url": "https://bookwhen.com/ventures-studio",
-"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Shanise"
 ]
 },
 {
@@ -24902,9 +24677,9 @@
 },
 {
 "school": "Studio 808",
-"class_name": "Adéla - 'Boys'",
-"style_raw": "Commercial",
-"level_raw": "All Level",
+"class_name": "KATSEYE, LE SSERAFIM, ILLIT - 'ICONIC BY MISTAKE'",
+"style_raw": "Kpop",
+"level_raw": "Beginner",
 "date": "2026-10-19",
 "start_time": "18:00",
 "end_time": "19:30",
@@ -24922,16 +24697,16 @@
 "source_url": "https://bookwhen.com/studio808",
 "description": "This class is suitable for all levels. | T&C: | We allow ticket transfers to classes of the same price or less. Valid for classes within 2 weeks of the booked class. You can transfer the ticket up to 12 hours before class starts. | We do not offer refunds unless the class has been changed or cancelled. | If you have any questions please DM us on instagram: @studio808.ldn | Instructions | Please wear comfortable dance attire and footwear. | Bring sufficient water for the class. | Do not attend the class if you are ill or injured. | Let the instructor know if you feel unwell during the class.",
 "cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
+"level_group": "Beginner",
+"style_group": "K-Pop",
 "audience": "",
 "level_review": "",
 "style_review": "",
 "style_groups": [
-"Jazz Funk / Commercial"
+"K-Pop"
 ],
 "level_groups": [
-"All Level"
+"Beginner"
 ],
 "teachers": []
 },
@@ -26902,7 +26677,7 @@
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
 "nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/ventures-studio/e/ev-segap-20261020190000",
