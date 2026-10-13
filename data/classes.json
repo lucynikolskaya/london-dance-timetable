@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-13T21:51:46",
+"generated_at": "2026-10-13T23:46:24",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -301,80 +301,6 @@
 ]
 },
 {
-"school": "The Manor LDN",
-"class_name": "Anastasia Vlasova",
-"style_raw": "Frame Up",
-"level_raw": "All Level",
-"date": "2026-10-13",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Anastasia Frame Up",
-"teacher_instagram": "https://www.instagram.com/frameup_uk/",
-"venue": "The Manor LDN – Studio 2",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£21",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "FRAME UP is a choreography-based heels class focused on confidence, musicality, technique, and performance. The class combines strong feminine movement, floorwork, lines, and detailed choreography in a supportive environment, helping dancers develop both their technique and individual style.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Anastasia Frame Up"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Heels",
-"style_raw": "Heels",
-"level_raw": "Advanced",
-"date": "2026-10-13",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Brina Brecelj",
-"teacher_instagram": "https://www.instagram.com/brinabrecelj/",
-"venue": "The Manor LDN – Studio 1",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "I am always aspiring to bring something new and challenging to every class while making sure everyone uses the right heel technique, feels confident, and brings out all their strongest attributes. You’ll never know what to expect, because I am always combining different dance styles in my choreographies. Nevertheless, I always make sure my classes are filled with positive energy and that I am - as Justin Timberlake would say - “bringing sexy back”. ",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Advanced"
-],
-"teachers": [
-"Brina Brecelj"
-]
-},
-{
 "school": "Base Dance Studios",
 "class_name": "Afro Dance",
 "style_raw": "Afro Dance",
@@ -447,44 +373,6 @@
 ],
 "teachers": [
 "Diva Miyake-Mugler"
-]
-},
-{
-"school": "Ventures Studio",
-"class_name": "Adéla 'Nicole Kidman'",
-"style_raw": "Choreography",
-"level_raw": "Beginners / Intermediate",
-"date": "2026-10-13",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Jeremy",
-"teacher_instagram": "",
-"venue": "13 Miles Street",
-"address": "13 Miles Street, London, SW8 1RZ",
-"postcode": "SW8 1RZ",
-"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/ventures-studio/e/ev-s0qku-20261013203000",
-"source_url": "https://bookwhen.com/ventures-studio",
-"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Jeremy"
 ]
 },
 {
@@ -758,8 +646,8 @@
 "start_time": "12:00",
 "end_time": "13:30",
 "duration_min": 90,
-"teacher": "Anna Du Boisson",
-"teacher_instagram": "https://www.instagram.com/ballet_with_anna_duboisson/",
+"teacher": "Mavin Khoo (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 11",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -783,7 +671,7 @@
 "All Level"
 ],
 "teachers": [
-"Anna Du Boisson"
+"Mavin Khoo (cover)"
 ]
 },
 {
@@ -2443,7 +2331,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Wed.+Oct+14%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3559&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "This class is designed for intermediate to advanced dancers and is open to all ages from 10 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
 "cancelled": false,
@@ -18851,9 +18739,9 @@
 },
 {
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Tyla, Wizkid 'Dynamite (Tyla Remix)'",
 "style_raw": "Choreography",
-"level_raw": "Intermediate",
+"level_raw": "Beginners / Intermediate",
 "date": "2026-10-18",
 "start_time": "15:00",
 "end_time": "16:30",
@@ -18871,7 +18759,7 @@
 "source_url": "https://bookwhen.com/ventures-studio",
 "description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
 "cancelled": false,
-"level_group": "Intermediate",
+"level_group": "Beg/Int",
 "style_group": "Jazz Funk / Commercial",
 "audience": "",
 "level_review": "",
@@ -18881,7 +18769,7 @@
 "Hip-Hop / Street Styles"
 ],
 "level_groups": [
-"Intermediate"
+"Beg/Int"
 ],
 "teachers": [
 "Arisa"
@@ -29167,6 +29055,44 @@
 ],
 "teachers": [
 "Bebe"
+]
+},
+{
+"school": "Ventures Studio",
+"class_name": "Drake 'Child's Play'",
+"style_raw": "Choreography",
+"level_raw": "Beginners / Intermediate",
+"date": "2026-10-22",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Shanise",
+"teacher_instagram": "",
+"venue": "13 Miles Street",
+"address": "13 Miles Street, London, SW8 1RZ",
+"postcode": "SW8 1RZ",
+"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
+"price": "£15",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/ventures-studio/e/ev-suzag-20261022203000",
+"source_url": "https://bookwhen.com/ventures-studio",
+"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Shanise"
 ]
 },
 {
