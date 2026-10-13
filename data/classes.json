@@ -1,44 +1,6 @@
 {
-"generated_at": "2026-10-13T01:48:52",
+"generated_at": "2026-10-13T09:40:35",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Beginner Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beg",
-"date": "2026-10-13",
-"start_time": "09:15",
-"end_time": "10:30",
-"duration_min": 75,
-"teacher": "Samantha Amelia",
-"teacher_instagram": "https://www.instagram.com/samanthaamelia/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Oct+13%2C+2026++9%3A15+am&item%5Bmbo_id%5D=718587&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Beginner+Ballet+%C2%A313+Samantha+Amelia&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A welcoming class for adults new to ballet or returning after a break. Learn the basics of posture, movement, and musicality at a gentle, supportive pace. No experience needed! Just come ready to move, stretch, and enjoy the beauty of ballet.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Samantha Amelia"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Theatre Tap",
@@ -3045,7 +3007,7 @@
 "price": "£13.50",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Oct+13%2C+2026++7%3A15+pm&item%5Bmbo_id%5D=655401&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Bollywood+%28All%29+%C2%A313.50+Nileeka&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Your weekly fix of high energy dance, vibrant music and pure FUN! If you like your Bollywood ‘fresh-out-the-box’, then this class teaches you the hand gestures, facial expressions and a range of choreo straight from the movies. Due to high demand this classes free cancellation window closes 12hrs before the start time of the class",
 "cancelled": false,
@@ -4079,7 +4041,7 @@
 "start_time": "20:30",
 "end_time": "22:00",
 "duration_min": 90,
-"teacher": "Anais",
+"teacher": "Thalia",
 "teacher_instagram": "",
 "venue": "Arc Studio",
 "address": "6 Aztec Row, 1 Berners Road, London",
@@ -4105,7 +4067,7 @@
 "Int/Adv"
 ],
 "teachers": [
-"Anais"
+"Thalia"
 ]
 },
 {
@@ -6026,7 +5988,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Wed.+Oct+14%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3559&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "This class is designed for intermediate to advanced dancers and is open to all ages from 10 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
 "cancelled": false,
@@ -29870,6 +29832,44 @@
 ],
 "teachers": [
 "Annenicole Manole"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// Daria Pop Choreography",
+"style_raw": "Choreography",
+"level_raw": "Adv/Pro",
+"date": "2026-10-21",
+"start_time": "17:00",
+"end_time": "19:00",
+"duration_min": 120,
+"teacher": "Daria Pop",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 1",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£22",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "",
+"cancelled": false,
+"level_group": "Adv/Pro",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Adv/Pro"
+],
+"teachers": [
+"Daria Pop"
 ]
 },
 {
