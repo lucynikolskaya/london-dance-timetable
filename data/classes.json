@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-14T02:00:20",
+"generated_at": "2026-10-14T09:52:38",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -7443,7 +7443,7 @@
 "duration_min": 75,
 "teacher": "Brooke (Fiya House)",
 "teacher_instagram": "",
-"venue": "Pineapple Dance Studios",
+"venue": "Pineapple Dance Studios – Studio 9",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
 "nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
@@ -15528,44 +15528,6 @@
 ]
 },
 {
-"school": "ARC Dance Studio",
-"class_name": "ALYX STEELE | WORKSHOP + INDUSTRY Q&A (Early Bird)",
-"style_raw": "K-Pop",
-"level_raw": "Gen/Int",
-"date": "2026-10-17",
-"start_time": "18:30",
-"end_time": "20:30",
-"duration_min": 120,
-"teacher": "Alyx Steele",
-"teacher_instagram": "",
-"venue": "Arc Studio",
-"address": "6 Aztec Row, 1 Berners Road, London",
-"postcode": "N1 0PW",
-"nearest_tube": "Angel (Northern); Essex Road (National Rail)",
-"price": "£25",
-"price_note": "",
-"drop_in_or_course": "Course / workshop",
-"booking_url": "https://arcscheduler.com/calendar.php",
-"source_url": "https://arcscheduler.com/calendar.php",
-"description": "",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "new level label",
-"style_review": "new style label",
-"style_groups": [
-"K-Pop",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Alyx Steele"
-]
-},
-{
 "school": "Pineapple Dance Studios",
 "class_name": "Introduction to Pointe 6wk Course",
 "style_raw": "Ballet",
@@ -19148,7 +19110,7 @@
 },
 {
 "school": "Pineapple Dance Studios",
-"class_name": "everyBODY Contemporary Ballet",
+"class_name": "Contemporary Ballet everyBODY",
 "style_raw": "Ballet",
 "level_raw": "Int/Adv",
 "date": "2026-10-18",
@@ -19164,7 +19126,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Oct+18%2C+2026++4%3A45+pm&item%5Bmbo_id%5D=751130&item%5Bmbo_location_id%5D=2&item%5Bname%5D=everyBODY+Contemporary+Ballet+%28Int%2FAdv%29+%C2%A313+Stephen+Quildan&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sun.+Oct+18%2C+2026++4%3A45+pm&item%5Bmbo_id%5D=751130&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Contemporary+Ballet+everyBODY+%28Int%2FAdv%29+%C2%A313+Stephen+Quildan&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Step into a space where classical precision meets dynamic contemporary flow alongside inclusive practice. Taught by former Rambert, Nosim & English National Ballet dancer Stephen Quildan, this class bridges the gap between traditional technique and contemporary movement expression. You will work through a focused barre designed to build alignment, core strength, and fluid articulation, before moving into expansive center work and allegro work that challenge your spatial awareness, athleticism, and musicality, culminating in a choreographic phrase. Stephen’s approach centers on organic weight p",
 "cancelled": false,
@@ -26595,7 +26557,7 @@
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
+"price": "£14",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
@@ -36561,43 +36523,6 @@
 ],
 "teachers": [
 "Jamie Mason"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Commercial",
-"style_raw": "Commercial",
-"level_raw": "Advanced",
-"date": "2026-10-27",
-"start_time": "19:00",
-"end_time": "20:30",
-"duration_min": 90,
-"teacher": "Joshua Pilmore",
-"teacher_instagram": "https://www.instagram.com/joshuabasspilmore/",
-"venue": "The Manor LDN – Studio 1",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Joshua’s full out style of commercial focuses on stage performance and power, paired with a strong focus on performance and characterisation ",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Advanced"
-],
-"teachers": [
-"Joshua Pilmore"
 ]
 },
 {
