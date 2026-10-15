@@ -1,44 +1,6 @@
 {
-"generated_at": "2026-10-15T01:57:32",
+"generated_at": "2026-10-15T09:52:54",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Beginner Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beg",
-"date": "2026-10-15",
-"start_time": "09:00",
-"end_time": "10:00",
-"duration_min": 60,
-"teacher": "Samantha Amelia",
-"teacher_instagram": "https://www.instagram.com/samanthaamelia/",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Thu.+Oct+15%2C+2026++9%3A00+am&item%5Bmbo_id%5D=741772&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Beginner+Ballet+%C2%A313+Samantha+Amelia&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A welcoming class for adults new to ballet or returning after a break. Learn the basics of posture, movement, and musicality at a gentle, supportive pace. No experience needed! Just come ready to move, stretch, and enjoy the beauty of ballet.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Samantha Amelia"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet for Contemporary Dancers",
@@ -1699,7 +1661,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Thu.+Oct+15%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3636&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "",
 "cancelled": false,
@@ -15769,7 +15731,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct+19%2C+2026+11%3A00+am&item%5Bmbo_id%5D=743669&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Industry+Jazz+%28Adv%29+%C2%A313+Stacey+Monahan&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Stacey Monahan is a professional choreographer based in London. With a focus on effervescence, style & expression, her classes will allow participants to explore a multitude of different jazz styles inspired by the iconic innovations of the Hollywood Musical era. Expect intricacy & vivacity with an exclusive insight into the Golden Age Movement.",
 "cancelled": false,
@@ -18589,43 +18551,6 @@
 },
 {
 "school": "Base Dance Studios",
-"class_name": "Jazz",
-"style_raw": "Jazz",
-"level_raw": "Int/Adv",
-"date": "2026-10-19",
-"start_time": "19:00",
-"end_time": "20:25",
-"duration_min": 85,
-"teacher": "Nicola Mac",
-"teacher_instagram": "https://www.instagram.com/nicolamacx/",
-"venue": "Base – Astaire Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: Int/Adv\r\n \r\nJazz with a twist! The aim is to explore the joys of Jazz technique through feel-good choreography, emphasising the power that movement and music can bring.",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Nicola Mac"
-]
-},
-{
-"school": "Base Dance Studios",
 "class_name": "Not Just Hip Hop",
 "style_raw": "Not Just Hip Hop",
 "level_raw": "Open/All",
@@ -18663,7 +18588,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Beginners K-POP “SOYEON - I’m gonna TOESA”",
+"class_name": "Beginners K-POP “ A2O LITE - NEON”",
 "style_raw": "K-POP",
 "level_raw": "BEG",
 "date": "2026-10-19",
@@ -31735,6 +31660,44 @@
 "teachers": []
 },
 {
+"school": "The Manor LDN",
+"class_name": "Pop-Up// CHOREOGRAPHY LOUIS DONOVAN",
+"style_raw": "Choreography",
+"level_raw": "Intermediate",
+"date": "2026-10-24",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Louis Donovan",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 5",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£10",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "Class will be a Hiphop Contemporary fusion open to levels of intermediate dancers or higher.",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Intermediate"
+],
+"teachers": [
+"Louis Donovan"
+]
+},
+{
 "school": "MVMT (The Manor LDN)",
 "class_name": "Barre",
 "style_raw": "Barre",
@@ -33004,6 +32967,44 @@
 ],
 "teachers": [
 "Rachel Raye"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// HOJ Pop-Up Class w/ Sarah Juliet Shaw",
+"style_raw": "Theatre Jazz",
+"level_raw": "Adv/Pro",
+"date": "2026-10-26",
+"start_time": "15:30",
+"end_time": "17:30",
+"duration_min": 120,
+"teacher": "House of Jazz Company",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 2",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£20",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "Theatre Jazz Masterclass w/ NYC's Sarah Juliet Shaw",
+"cancelled": false,
+"level_group": "Adv/Pro",
+"style_group": "Musical Theatre",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Musical Theatre",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Adv/Pro"
+],
+"teachers": [
+"House of Jazz Company"
 ]
 },
 {
