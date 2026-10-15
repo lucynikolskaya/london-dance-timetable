@@ -1,117 +1,6 @@
 {
-"generated_at": "2026-10-15T14:02:11",
+"generated_at": "2026-10-15T15:50:05",
 "classes": [
-{
-"school": "The Manor LDN",
-"class_name": "Professional Jazz Styles",
-"style_raw": "Jazz Styles",
-"level_raw": "Adv/Pro",
-"date": "2026-10-15",
-"start_time": "12:45",
-"end_time": "14:30",
-"duration_min": 105,
-"teacher": "Natalie Bennyworth",
-"teacher_instagram": "https://www.instagram.com/nattyjbenny/",
-"venue": "The Manor LDN – Studio 1",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Natalie’s class with start with a strengthening and conditioning warm up. You will then learn original choreography which will vary in style each week, working on technique, stamina, musicality and performance. To see what the routine style is each week check out @nattyjbenny on Instagram. Bring your heels.",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"Adv/Pro"
-],
-"teachers": [
-"Natalie Bennyworth"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Jazz Technique",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Int/Adv",
-"date": "2026-10-15",
-"start_time": "14:30",
-"end_time": "16:00",
-"duration_min": 90,
-"teacher": "Kat Elward",
-"teacher_instagram": "https://www.instagram.com/kathrynsiandance/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Thu.+Oct+15%2C+2026++2%3A30+pm&item%5Bmbo_id%5D=685983&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Jazz+Technique+%28Int%2FAdv%29+%C2%A313+Kat&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A great work out, advanced technical drills and high-energy corner work. Get ready to fly across the room! Achieve the kicks, leaps and turns that will set you apart in your next audition with Kat’s individual feedback and step-by step instruction. Develop your strength, technical understanding and confidence for all genres of dance.",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Kat Elward"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Intermediate",
-"date": "2026-10-15",
-"start_time": "14:30",
-"end_time": "16:00",
-"duration_min": 90,
-"teacher": "Adela Ramirez",
-"teacher_instagram": "https://www.instagram.com/adelanga/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Thu.+Oct+15%2C+2026++2%3A30+pm&item%5Bmbo_id%5D=77799&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Adela+Ramirez+-+INT+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION In this class, there will be a flow of manageable but challenging exercises with a fun approach, designed to improve coordination, strength, flexibility, style, and musicality. Minimum age: 10",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Adela Ramirez"
-]
-},
 {
 "school": "The Manor LDN",
 "class_name": "Jazz Fusion",
@@ -147,80 +36,6 @@
 ],
 "teachers": [
 "Alfie Kennedy"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-10-15",
-"start_time": "15:00",
-"end_time": "16:30",
-"duration_min": 90,
-"teacher": "David Kierce",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Thu.+Oct+15%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=662164&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+%28Gen%29+%C2%A313+DPK+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"David Kierce"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "All",
-"date": "2026-10-15",
-"start_time": "15:00",
-"end_time": "16:00",
-"duration_min": 60,
-"teacher": "Becky Izad",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Thu.+Oct+15%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=729708&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+%28Int%29+%C2%A312+Becky+Izad&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Becky’s Commercial class is a high-energy space rooted in strong hip hop foundations with a bold, sassy edge. Expect dynamic choreography focused on groove, musicality, and performance, pushing you to move with confidence and intention. With an empowering and supportive atmosphere, dancers are encouraged to take risks, trust themselves, and leave feeling strong, expressive, and unapologetically confident.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Becky Izad"
 ]
 },
 {
@@ -19832,14 +19647,14 @@
 "start_time": "12:30",
 "end_time": "14:10",
 "duration_min": 100,
-"teacher": "Steph Martis",
-"teacher_instagram": "https://www.instagram.com/stephaniejhmartis/",
+"teacher": "India Thornton",
+"teacher_instagram": "",
 "venue": "The Manor LDN – Studio 5",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
 "price": "£13",
-"price_note": "",
+"price_note": "(cover teacher)",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://www.themanorldn.com/timetable",
 "source_url": "https://www.themanorldn.com/timetable",
@@ -19858,7 +19673,7 @@
 "Adv/Pro"
 ],
 "teachers": [
-"Steph Martis"
+"India Thornton"
 ]
 },
 {
@@ -29161,6 +28976,44 @@
 },
 {
 "school": "Base Dance Studios",
+"class_name": "Locking Choreography",
+"style_raw": "Locking Choreography",
+"level_raw": "Beginner/Intermediate",
+"date": "2026-10-22",
+"start_time": "20:30",
+"end_time": "21:45",
+"duration_min": 75,
+"teacher": "Cathy Tse",
+"teacher_instagram": "",
+"venue": "Base – James Brown Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Level: Beginner/Intermediate",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Cathy Tse"
+]
+},
+{
+"school": "Base Dance Studios",
 "class_name": "Reggaeton Choreography",
 "style_raw": "Reggaeton Choreography",
 "level_raw": "All",
@@ -30986,6 +30839,43 @@
 ],
 "teachers": [
 "Beyoncé Sunley"
+]
+},
+{
+"school": "Studio 808",
+"class_name": "Hip Hop Foundations",
+"style_raw": "Hip Hop",
+"level_raw": "Beginner",
+"date": "2026-10-24",
+"start_time": "15:00",
+"end_time": "16:30",
+"duration_min": 90,
+"teacher": "Moh",
+"teacher_instagram": "https://www.instagram.com/mohcjon3z/",
+"venue": "Lift",
+"address": "Lift, 45 White Lion Street, London, N1 9PW",
+"postcode": "N1 9PW",
+"nearest_tube": "Angel (Northern); King's Cross (Thameslink, National Rail)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/studio808/e/ev-s82vq-20261024150000",
+"source_url": "https://bookwhen.com/studio808",
+"description": "This class is suitable for all levels. | T&C: | We allow ticket transfers to classes of the same price or less. Valid for classes within 2 weeks of the booked class. You can transfer the ticket up to 12 hours before class starts. | We do not offer refunds unless the class has been changed or cancelled. | If you have any questions please DM us on instagram: @studio808.ldn | Level: Beginner, Intermediate | Instructions | Please wear comfortable dance attire and footwear. | Bring sufficient water for the class. | Do not attend the class if you are ill or injured. | Let the instructor know if you ",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Moh"
 ]
 },
 {
@@ -38063,6 +37953,44 @@
 ],
 "teachers": [
 "Yasmine Habib"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "Locking Choreography",
+"style_raw": "Locking Choreography",
+"level_raw": "Beginner/Intermediate",
+"date": "2026-10-29",
+"start_time": "20:30",
+"end_time": "21:45",
+"duration_min": 75,
+"teacher": "Cathy Tse",
+"teacher_instagram": "",
+"venue": "Base – James Brown Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Level: Beginner/Intermediate",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Hip-Hop / Street Styles",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Cathy Tse"
 ]
 },
 {
