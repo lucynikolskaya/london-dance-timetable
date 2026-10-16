@@ -1,43 +1,6 @@
 {
-"generated_at": "2026-10-16T01:57:35",
+"generated_at": "2026-10-16T09:51:29",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet Cecchetti",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-10-16",
-"start_time": "09:45",
-"end_time": "11:00",
-"duration_min": 75,
-"teacher": "Ruth Mair Howard-Jones",
-"teacher_instagram": "https://www.instagram.com/thejonesballet/",
-"venue": "Pineapple Dance Studios – Studio 7",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Fri.+Oct+16%2C+2026++9%3A45+am&item%5Bmbo_id%5D=754738&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+Cecchetti+%28Gen%29+%C2%A312+Ruth+Mair+Howard-Jones&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Join Ruth Mair for a focused Cecchetti Ballet General Level class, suitable for dancers with some previous ballet knowledge. Following the class format as led by Kim Mendez, the session focuses on developing strong, safe and efficient technique through detailed individual corrections and personalised guidance. This class is designed to help you: • Improve and refine your ballet technique • Develop strength, control, alignment and coordination • Gain a clearer understanding of your individual corrections • Build confidence and improve movement quality • Support a safe return to dance following ",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Ruth Mair Howard-Jones"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Tap",
@@ -346,7 +309,7 @@
 "duration_min": 90,
 "teacher": "Amélie Pollock",
 "teacher_instagram": "",
-"venue": "The Manor LDN – Studio 6",
+"venue": "The Manor LDN – Studio 1",
 "address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
 "postcode": "N4 3JP",
 "nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
@@ -381,8 +344,8 @@
 "start_time": "12:00",
 "end_time": "13:30",
 "duration_min": 90,
-"teacher": "Anna Du Boisson",
-"teacher_instagram": "https://www.instagram.com/ballet_with_anna_duboisson/",
+"teacher": "David Kierce (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 11",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -406,7 +369,7 @@
 "All Level"
 ],
 "teachers": [
-"Anna Du Boisson"
+"David Kierce (cover)"
 ]
 },
 {
@@ -5950,7 +5913,7 @@
 "price": "£12",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sat.+Oct+17%2C+2026++3%3A00+pm&item%5Bmbo_id%5D=748916&item%5Bmbo_location_id%5D=2&item%5Bname%5D=COMMERCIAL+SPECIAL%3A+BRITNEY+%C2%A312+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Ready to strut, spin, and slay like the one and only Britney Spears? Whether you're a beginner looking to try something new or a seasoned dancer wanting to sharpen your performance skills, this class is designed for everyone. You'll learn choreography inspired by Britney's most legendary music videos and stage performances—think sharp moves, dramatic poses, and undeniable star power. Expect a full-body workout, confidence-boosting routines, and a feel-good vibe that will leave you smiling (and sweating!). No pressure, no judgment—just good energy and killer music, all at the world-famous Pinea",
 "cancelled": false,
@@ -10902,7 +10865,7 @@
 "start_time": "16:00",
 "end_time": "17:25",
 "duration_min": 85,
-"teacher": "Ellie-Georgia Carder",
+"teacher": "Lucy Bichener",
 "teacher_instagram": "",
 "venue": "Base – Astaire Studio",
 "address": "4 Tinworth Street, Vauxhall, London",
@@ -10927,7 +10890,7 @@
 "Int/Adv"
 ],
 "teachers": [
-"Ellie-Georgia Carder"
+"Lucy Bichener"
 ]
 },
 {
@@ -14829,7 +14792,7 @@
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
 "nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/ventures-studio/e/ev-szwnl-20261019190000",
@@ -24187,43 +24150,6 @@
 ],
 "teachers": [
 "Beyoncé Sunley"
-]
-},
-{
-"school": "Base Dance Studios",
-"class_name": "K-POP",
-"style_raw": "K-POP",
-"level_raw": "All Levels",
-"date": "2026-10-21",
-"start_time": "20:30",
-"end_time": "21:55",
-"duration_min": 85,
-"teacher": "Fi Kim",
-"teacher_instagram": "",
-"venue": "Base – Jackson Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level:All Levels\r\n\r\nFi is a Korean-Australian dancer who has been training and performing across London in Hip-Hop, Commercial, Heels, and K-Pop for over five years. Expect a high-energy, feel-good session learning viral dance challenges and iconic choreography to your favorite K-Pop tracks. Absolutely everyone is invited—no prior dance experience required. The vibe is supportive, fun, and stress-relieving, giving you the space to build confidence, push for personal growth, and have a blast letting loose on the floor.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"K-Pop"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Fi Kim"
 ]
 },
 {
