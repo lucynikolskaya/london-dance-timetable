@@ -372,9 +372,12 @@ function londonParts(d = new Date()) {
 /** Which counter, if any, this request belongs in. */
 function metricFor(url, ua) {
   if (url.pathname.startsWith("/api/")) return null;
-  if (url.pathname === "/classes.json") return "app";
+  // Googlebot renders pages, so it asks for classes.json like a browser does.
+  // Anything that names itself a crawler counts as one wherever it turns up.
+  const bot = BOT_UA.test(ua);
+  if (url.pathname === "/classes.json") return bot ? "bot" : "app";
   if (NOT_A_PAGE.test(url.pathname)) return null;      // a logo is not a visit
-  return BOT_UA.test(ua) ? "bot" : "views";
+  return bot ? "bot" : "views";
 }
 
 async function countHit(env, url, ua) {

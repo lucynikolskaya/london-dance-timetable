@@ -169,7 +169,16 @@ function render(days) {
 }
 
 async function load(key) {
-  const r = await fetch("/api/stats", { headers: { "x-admin-key": key } });
+  // The key lives in this browser only, so a phone or a second laptop starts
+  // without one. Ask for it up front rather than after a pointless 403.
+  if (!key) { ask.hidden = false; return; }
+  let r;
+  try {
+    r = await fetch("/api/stats", { headers: { "x-admin-key": key } });
+  } catch {
+    out.innerHTML = "<p class='note2'>Could not reach the counters. Check the connection and reload.</p>";
+    return;
+  }
   if (r.status === 403) { ask.hidden = false; document.getElementById("err").textContent = key ? "That key was not accepted." : ""; return; }
   if (r.status === 503) {
     const b = await r.json().catch(() => ({}));
