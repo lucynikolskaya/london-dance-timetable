@@ -1,82 +1,6 @@
 {
-"generated_at": "2026-10-17T01:59:30",
+"generated_at": "2026-10-17T09:46:31",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet Conditioning & Strength",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-10-17",
-"start_time": "09:00",
-"end_time": "10:00",
-"duration_min": 60,
-"teacher": "Ruth Mair Howard-Jones",
-"teacher_instagram": "https://www.instagram.com/thejonesballet/",
-"venue": "Pineapple Dance Studios – Studio 10",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sat.+Oct+17%2C+2026++9%3A00+am&item%5Bmbo_id%5D=694989&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+Conditioning+%26+Strength+%28Gen%29+%C2%A313+Ruth+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Based on Russian and European methods this class is proven to enhance your technique (its tough) so not for the feint hearted but if you want higher legs, stronger core and faster turns join (different focus weekly). Suitable for 14 yrs + (unless assessed first) Exercises adapted to individual Please bring a conditioning band. This class will be streamed online for the students who cannot make it to the studio. If you prefer not to be on camera please let the teacher now at the beginning of the class",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Ballet",
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Ruth Mair Howard-Jones"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Ballet for Absolute Beginners",
-"style_raw": "Ballet",
-"level_raw": "Beginner",
-"date": "2026-10-17",
-"start_time": "09:00",
-"end_time": "10:30",
-"duration_min": 90,
-"teacher": "Zac Clark",
-"teacher_instagram": "",
-"venue": "Danceworks – Studio 1",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Sat.+Oct+17%2C+2026++9%3A00+am&item%5Bmbo_id%5D=97879&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Ballet+for+Absolute+Beginners+-+Zac+Clark+-+BEG+-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "This class is perfect for complete beginners or anyone with limited ballet experience who wants to build a strong foundation. You will learn the five basic ballet positions of the arms and feet, along with correct posture, alignment, and technique. Classes begin with simple exercises at the barre before progressing to centre work as your confidence grows. Throughout the course, you will develop an understanding of ballet technique and terminology in a supportive environment, helping you build confidence while enjoying the journey of learning this elegant art form.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Zac Clark"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet Based Stretch & Dance",
@@ -95,7 +19,7 @@
 "price": "£14",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sat.+Oct+17%2C+2026+10%3A00+am&item%5Bmbo_id%5D=754685&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+Based+Stretch+%26+Dance+%28All%29+%C2%A314&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sat.+Oct+17%2C+2026+10%3A00+am&item%5Bmbo_id%5D=754685&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+Based+Stretch+%26+Dance+%28All%29+%C2%A314+Tamara&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "This fun and friendly class welcomes participants of all ages and abilities. It provides a mixture of dance based exercises designed to improve strength, flexibility, balance and posture, all to the accompaniment of live music! The class is structured around barre, centre, floor work and rounded off with fun dance moves and combinations of different genre.",
 "cancelled": false,
@@ -1363,7 +1287,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Sat.+Oct+17%2C+2026+12%3A15+pm&item%5Bmbo_id%5D=712329&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Musical+Theatre+Dance+%28All%29+%C2%A313+George+Beet+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Each class entails a full body warm up and a routine that will work on style, performance and technique. This is a supportive space where we aim to leave inhibitions at the door and walk away feeling great and inspired from one another. Heels/ show shoes are encouraged but not necessary. Note: filming is optional for training purposes and George accommodates both filmed and non filmed groups at the end of class. You do not have to dance with any cameras out. Let's dance! Check out @BeatswithBeet on Instagram for an insight into George's work.",
 "cancelled": false,
