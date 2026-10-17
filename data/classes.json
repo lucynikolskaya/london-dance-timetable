@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-17T19:45:45",
+"generated_at": "2026-10-17T21:43:02",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -4798,7 +4798,7 @@
 "price": "£13",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
+"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Mon.+Oct+19%2C+2026+11%3A00+am&item%5Bmbo_id%5D=743669&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Industry+Jazz+%28Adv%29+%C2%A313+Stacey+Monahan&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Stacey Monahan is a professional choreographer based in London. With a focus on effervescence, style & expression, her classes will allow participants to explore a multitude of different jazz styles inspired by the iconic innovations of the Hollywood Musical era. Expect intricacy & vivacity with an exclusive insight into the Golden Age Movement.",
 "cancelled": false,
@@ -15029,7 +15029,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Wed.+Oct+21%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3637&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "This class is designed for intermediate to advanced dancers and is open to all ages from 10 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
 "cancelled": false,
@@ -16114,7 +16114,7 @@
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
 "nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/ventures-studio/e/ev-s8qz6-20261021190000",
