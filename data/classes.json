@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-17T21:43:02",
+"generated_at": "2026-10-17T23:41:03",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -25203,6 +25203,43 @@
 ],
 "teachers": [
 "Maria Acosta"
+]
+},
+{
+"school": "ARC Dance Studio",
+"class_name": "CORTIS | FASHION",
+"style_raw": "K-Pop",
+"level_raw": "Int/Gen",
+"date": "2026-10-24",
+"start_time": "14:00",
+"end_time": "16:00",
+"duration_min": 120,
+"teacher": "Matz",
+"teacher_instagram": "",
+"venue": "Arc Studio",
+"address": "6 Aztec Row, 1 Berners Road, London",
+"postcode": "N1 0PW",
+"nearest_tube": "Angel (Northern); Essex Road (National Rail)",
+"price": "£17",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://arcscheduler.com/calendar.php",
+"source_url": "https://arcscheduler.com/calendar.php",
+"description": "",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Intermediate"
+],
+"teachers": [
+"Matz"
 ]
 },
 {
