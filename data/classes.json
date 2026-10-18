@@ -1,43 +1,6 @@
 {
-"generated_at": "2026-10-18T01:59:06",
+"generated_at": "2026-10-18T09:46:16",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Introduction to Pointe 6wk Course",
-"style_raw": "Ballet",
-"level_raw": "Beg/Elem",
-"date": "2026-10-18",
-"start_time": "09:45",
-"end_time": "11:00",
-"duration_min": 75,
-"teacher": "Ruth Mair Howard-Jones",
-"teacher_instagram": "https://www.instagram.com/thejonesballet/",
-"venue": "Pineapple Dance Studios – Studio 9",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£119",
-"price_note": "",
-"drop_in_or_course": "Course / workshop",
-"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Intro to Pointe Course with Ruth Mair Howard-Jones is a beginner friendly introduction to pointework . This 6 week course is perfect for beginners on pointe looking to make their first steps on pointe, dancers returning from injury, or non-classical dancers wishing to perfect their pointe technique. It’s always exciting wearing pointe shoes and through this short but impactful course you will increase in strength, technique and artistry as well as make friends with similar interest and have fun! You will explore how to choose the best pointe shoes for you and Ruth will take you through pointe ",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Ruth Mair Howard-Jones"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet",
@@ -1392,7 +1355,7 @@
 "duration_min": 75,
 "teacher": "Lucy Jane Adcock",
 "teacher_instagram": "https://www.instagram.com/lucyjaneadcock/",
-"venue": "Pineapple Dance Studios – Studio 1",
+"venue": "Pineapple Dance Studios – Studio 79",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
 "nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
@@ -22309,8 +22272,8 @@
 "start_time": "18:00",
 "end_time": "19:00",
 "duration_min": 60,
-"teacher": "Maisie Hall",
-"teacher_instagram": "https://www.instagram.com/maisie_hall_/",
+"teacher": "TBC Danceworks (cover)",
+"teacher_instagram": "",
 "venue": "Danceworks – Studio 9",
 "address": "16 Balderton Street, Mayfair, London",
 "postcode": "W1K 6TN",
@@ -22335,7 +22298,7 @@
 "Beginner"
 ],
 "teachers": [
-"Maisie Hall"
+"TBC Danceworks (cover)"
 ]
 },
 {
@@ -31224,6 +31187,44 @@
 ],
 "teachers": [
 "Amélie Pollock"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// George Fairbrother Choreography",
+"style_raw": "Choreography",
+"level_raw": "Advanced",
+"date": "2026-10-27",
+"start_time": "16:30",
+"end_time": "18:00",
+"duration_min": 90,
+"teacher": "George Fairbrother",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 4",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "",
+"cancelled": false,
+"level_group": "Advanced",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Advanced"
+],
+"teachers": [
+"George Fairbrother"
 ]
 },
 {
