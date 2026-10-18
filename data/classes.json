@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-18T19:48:48",
+"generated_at": "2026-10-18T21:43:02",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -336,45 +336,6 @@
 ],
 "teachers": [
 "Monami Miwa"
-]
-},
-{
-"school": "Ventures Studio",
-"class_name": "Hip Hop & Afro Choreography Class",
-"style_raw": "Hip-Hop",
-"level_raw": "Beginners / Intermediate",
-"date": "2026-10-18",
-"start_time": "19:00",
-"end_time": "20:30",
-"duration_min": 90,
-"teacher": "Hanz & Laystaa",
-"teacher_instagram": "",
-"venue": "13 Miles Street",
-"address": "13 Miles Street, London, SW8 1RZ",
-"postcode": "SW8 1RZ",
-"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/ventures-studio/e/ev-s8y0f-20261018190000",
-"source_url": "https://bookwhen.com/ventures-studio",
-"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Afro, Dancehall & Twerk",
-"Hip-Hop / Street Styles",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Hanz & Laystaa"
 ]
 },
 {
@@ -1478,7 +1439,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Mon.+Oct+19%2C+2026++4%3A00+pm&item%5Bmbo_id%5D=3641&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
+"booking_url": "https://playgroundlondon.dance/schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "",
 "cancelled": false,
@@ -7638,7 +7599,7 @@
 "address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
 "postcode": "WC1V 6HZ",
 "nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£15",
+"price": "Pass only (from £11.00/class)",
 "price_note": "class passes from £11.00/class",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/xystudio/e/ev-sxnub-20261020190000",
