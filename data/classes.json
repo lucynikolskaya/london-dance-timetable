@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-21T00:13:14",
+"generated_at": "2026-10-21T05:55:23",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -1921,7 +1921,7 @@
 "price": "£14",
 "price_note": "standard class price from their schedule page",
 "drop_in_or_course": "Drop-in",
-"booking_url": "https://playgroundlondon.dance/schedule",
+"booking_url": "https://cart.mindbodyonline.com/sites/116113/cart/add_booking?item%5Binfo%5D=Wed.+Oct+21%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=3637&item%5Bmbo_location_id%5D=1&item%5Bname%5D=CHOREOGRAPHY+%28INT%2FADV%29&item%5Btype%5D=Class&theme=none&widget_type=schedule",
 "source_url": "https://playgroundlondon.dance/schedule",
 "description": "This class is designed for intermediate to advanced dancers and is open to all ages from 10 years and up. Sign Up now to secure your spot! For PLAYGROUND LONDON Class Updates; Please Frequently Check Our Instagram (@theplaygroundlondon) for the latest updates as a substitute teacher often occurs & our schedule is subject to change or visit our Website https://playgroundlondon.dance Any questions please email us: info@playgroundlondon.dance",
 "cancelled": false,
@@ -10954,7 +10954,7 @@
 "address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
 "postcode": "WC1V 6HZ",
 "nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£15",
+"price": "Pass only (from £11.00/class)",
 "price_note": "class passes from £11.00/class",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/xystudio/e/ev-ssao3-20261023193000",
@@ -35074,6 +35074,43 @@
 ],
 "teachers": [
 "Lada Kasynets"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Jazz Styles",
+"style_raw": "Jazz",
+"level_raw": "Adv/Pro",
+"date": "2026-11-02",
+"start_time": "17:30",
+"end_time": "19:00",
+"duration_min": 90,
+"teacher": "Adam Maclean",
+"teacher_instagram": "",
+"venue": "The Manor LDN – Studio 2",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£13",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "With a focus on choreography and performance, this class is designed for the advance/professional Jazz Dancer who wants to improve their pick up speed and artistic dynamics through stylised routines. We will start with a cardio warm up, strengthening and stretch before learning original material to be performed at the end of the session.",
+"cancelled": false,
+"level_group": "Adv/Pro",
+"style_group": "Jazz",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz"
+],
+"level_groups": [
+"Adv/Pro"
+],
+"teachers": [
+"Adam Maclean"
 ]
 },
 {
