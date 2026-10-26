@@ -13,7 +13,7 @@ sees, which is the line that separates progressive enhancement from cloaking.
 
 It also writes robots.txt and sitemap.xml, which the site did not have.
 """
-import datetime, html, json, pathlib, re
+import collections, datetime, html, json, pathlib, re, statistics
 
 import build_facets
 
@@ -148,7 +148,7 @@ def ld_events(rows):
     return ev
 
 
-def ld_block(rows, n_classes, n_schools):
+def ld_block(rows, n_classes, n_schools, qa=None):
     site = {
         "@context": "https://schema.org",
         "@graph": [
@@ -161,11 +161,129 @@ def ld_block(rows, n_classes, n_schools):
              "numberOfItems": len(rows),
              "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": e}
                                  for i, e in enumerate(ld_events(rows))]},
-        ],
+        ] + ([faq_ld(qa)] if qa else []),
     }
     return ('<script type="application/ld+json">'
             + json.dumps(site, ensure_ascii=False, separators=(",", ":"))
             + "</script>")
+
+
+# ---- answers -----------------------------------------------------------
+# An assistant asked "where can I take a dance class in London tonight" quotes
+# whoever states the answer plainly. The timetable knows all of it and said
+# none of it: it was a table, and a table answers nothing on its own.
+#
+# Every figure below is counted from the data at build time, so the page cannot
+# drift into saying something that stopped being true three weeks ago.
+
+def _prices(rows):
+    out = []
+    for r in rows:
+        m = re.search(r"[\d.]+", r.get("price") or "")
+        if m:
+            out.append(float(m.group()))
+    return sorted(out)
+
+
+def _schools_with_stations(rows, venues):
+    """Each school and the station you would get off at, for the ones that say."""
+    key = lambda p: re.sub(r"\s+", "", p or "").upper()
+    seen, out = set(), []
+    for r in sorted(rows, key=lambda r: r["school"]):
+        name = r["school"]
+        if name in seen:
+            continue
+        sts = (venues.get(key(r.get("postcode")), {}) or {}).get("stations") or []
+        st = sts[0]["name"] if sts and isinstance(sts[0], dict) else (sts[0] if sts else "")
+        seen.add(name)
+        out.append((name, st))
+    return out
+
+
+def answers(rows, all_rows, n_schools, venues):
+    """Six questions a person actually types, answered from the data."""
+    ps = _prices(all_rows)
+    med = int(statistics.median(ps)) if ps else 0
+    lo, hi = (int(statistics.quantiles(ps, n=4)[0]), int(statistics.quantiles(ps, n=4)[2])) if len(ps) > 3 else (0, 0)
+    per_day = collections.Counter(r["date"] for r in all_rows)
+    whole = [n for _, n in sorted(per_day.items())[1:8]]
+    a_week = round(sum(whole) / max(1, len(whole)) * 7 / 10) * 10 if whole else 0
+
+    styles = collections.Counter(g for r in all_rows for g in (r.get("style_groups") or []))
+    top = [g for g, _ in styles.most_common(6)]
+    abs_beg = [r for r in all_rows if "Absolute Beginner" in (r.get("level_groups") or [])]
+    abs_schools = len({r["school"] for r in abs_beg})
+    dropin = sum(1 for r in all_rows if r.get("drop_in_or_course") == "Drop-in")
+    times = sorted({r["start_time"] for r in all_rows})
+    schools = _schools_with_stations(all_rows, venues)
+    named = ", ".join(f"{n} ({s})" if s else n for n, s in schools)
+    # The site's own school count folds MVMT into The Manor; this list does not,
+    # so a sentence that names them has to count the names it is about to say.
+    n_schools = len(schools)
+
+    return [
+        ("Where can I find drop-in dance classes in London?",
+         f"This page lists every drop-in class from {n_schools} London dance schools in one timetable, "
+         f"about {a_week} classes a week, read from each school's own booking page and refreshed every "
+         f"two hours. The schools are {named}."),
+
+        ("What dance classes are on in London today?",
+         f"Pick a day at the top of the page and every class from all {n_schools} schools runs down it in "
+         f"time order. Classes start from {times[0]} in the morning to {times[-1]} in the evening, and the "
+         f"timetable reaches about two weeks ahead, as far as each school has published."),
+
+        ("How much is a drop-in dance class in London?",
+         f"The typical class is \u00a3{med}. Most sit between \u00a3{lo} and \u00a3{hi}; courses, workshops and "
+         f"guest-artist classes cost more. Every price shown is the school's own, and nothing is sold here, "
+         f"so booking goes straight to the school at that price with no commission."),
+
+        ("Which London dance classes are suitable for a complete beginner?",
+         f"There are {len(abs_beg)} classes marked Absolute Beginner across {abs_schools} schools right now, "
+         "filtered under that level. The distinction matters: in a London studio \u201cBeginner\u201d often "
+         "means you have danced before but not much, while Absolute Beginner means no experience is assumed."),
+
+        ("What dance styles can you learn in London?",
+         f"The timetable covers {len(styles)} style groups, the busiest being {', '.join(top[:-1])} and {top[-1]}. "
+         "Each school's own wording is kept next to the group, so a class called Heel'ography still says that."),
+
+        ("Do you need to book a London dance class in advance?",
+         f"Most do not require it: {dropin} of the {len(all_rows)} classes listed are drop-in, so you can book "
+         "on the day, and schools usually open bookings about a week ahead. Booking happens on the school's own "
+         "site, not here."),
+    ]
+
+
+def answers_block(qa):
+    out = ['<h2>Dance classes in London, answered</h2>']
+    for q, a in qa:
+        out.append(f"<h3>{_e(q)}</h3><p>{a}</p>")
+    return "\n".join(out)
+
+
+def faq_ld(qa):
+    return {"@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q,
+         "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}}
+        for q, a in qa]}
+
+
+def llms_txt(qa, n_classes, n_schools):
+    """A plain-text brief for the assistants that read one.
+
+    Nothing here is hidden from a person: it is the same answers the page shows,
+    in the form a model can swallow whole."""
+    lines = [f"# London Dance Timetable", "",
+             f"> {n_classes} drop-in dance classes from {n_schools} London dance schools in one "
+             "timetable, read from each school's own booking page and refreshed every two hours. "
+             "Non-commercial: nothing is sold, booking goes to the school at the school's price.", "",
+             f"Site: {SITE}/", "## Answers", ""]
+    for q, a in qa:
+        lines += [f"### {q}", re.sub(r"<[^>]+>", "", a), ""]
+    lines += ["## Pages", f"- {SITE}/ the full timetable",
+              f"- {SITE}/about how it is built and what it refuses to do",
+              f"- {SITE}/blog/ the build diary",
+              f"- {SITE}/sitemap.xml every style, level, school and station page", ""]
+    return "\n".join(lines)
 
 
 def links_block(urls):
@@ -197,6 +315,9 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /stats
+
+# A plain-text brief of the same answers the page shows, for the assistants
+# that look for one: https://dancetimetable.com/llms.txt
 
 # One filter in the address is a page worth finding: /style/heels, /level/beginner,
 # /school/pineapple. Combining them is useful to a person and worth a link they
@@ -244,11 +365,15 @@ def run(dicts, n_schools, venues=None):
     ssr_rows = _upcoming(dicts, SSR_DAYS)
     ld_rows = ssr_rows[:LD_EVENTS]
 
+    qa = answers(ssr_rows, dicts, n_schools, venues or {})
+
     idx = site / "index.html"
     s = idx.read_text(encoding="utf-8")
     s = _between(s, "SSR", "\n" + ssr_list(ssr_rows[:SSR_MAX], len(ssr_rows)) + "\n")
-    s = _between(s, "LD", "\n" + ld_block(ld_rows, len(dicts), n_schools) + "\n")
+    s = _between(s, "FAQ", "\n" + answers_block(qa) + "\n")
+    s = _between(s, "LD", "\n" + ld_block(ld_rows, len(dicts), n_schools, qa) + "\n")
     idx.write_text(s, encoding="utf-8")
+    (site / "llms.txt").write_text(llms_txt(qa, len(dicts), n_schools), encoding="utf-8")
 
     # The landing pages are rebuilt once a day; the rest of the time the ones
     # already on disk are simply listed in the sitemap again.

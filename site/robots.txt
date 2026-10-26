@@ -5,6 +5,9 @@ Allow: /
 Disallow: /api/
 Disallow: /stats
 
+# A plain-text brief of the same answers the page shows, for the assistants
+# that look for one: https://dancetimetable.com/llms.txt
+
 # One filter in the address is a page worth finding: /style/heels, /level/beginner,
 # /school/pineapple. Combining them is useful to a person and worth a link they
 # can send, but there are tens of thousands of combinations and every one is a
