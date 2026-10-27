@@ -383,6 +383,15 @@ def run(dicts, n_schools, venues=None):
     s = idx.read_text(encoding="utf-8")
     idx.write_text(_between(s, "LINKS", "\n" + links_block(facets) + "\n"), encoding="utf-8")
 
+    # The school count sits in the homepage description too, and it was typed in
+    # by hand: it still said 14 after Studio 68 stopped publishing.
+    desc = (f"Drop-in dance classes across London, all in one timetable. Pick your class "
+            f"from {n_schools} schools and every style, by level, time, teacher or nearest station.")
+    s = idx.read_text(encoding="utf-8")
+    s = re.sub(r'<meta name="description" content="[^"]*">',
+               f'<meta name="description" content="{_e(desc)}">', s, count=1)
+    idx.write_text(s, encoding="utf-8")
+
     (site / "robots.txt").write_text(robots(), encoding="utf-8")
     # Built last, from an index.html that already carries the links, so every
     # landing page cross-links to all the others.

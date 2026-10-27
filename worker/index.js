@@ -346,6 +346,8 @@ async function listMessages(request, env) {
   return json({ messages: results });
 }
 
+const CANONICAL_HOST = "dancetimetable.com";
+
 const FILTER_PATH = /^\/(style|level|school|type|teacher|near|near-me)(\/|$)/;
 
 /* ---- how busy the site is ---------------------------------------------
@@ -419,6 +421,18 @@ async function listTraffic(request, env) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+
+    // One page, one address. http://, www. and http://www. all answered 200
+    // with the same content, so Google held several copies of the site and
+    // split the signals between them; it started showing /about for queries
+    // the front page should win. Everything now lands on the canonical host
+    // over https, permanently, before anything else runs.
+    if (url.hostname !== CANONICAL_HOST || url.protocol !== "https:") {
+      url.hostname = CANONICAL_HOST;
+      url.protocol = "https:";
+      url.port = "";
+      return Response.redirect(url.toString(), 301);
+    }
 
     // counted after the response goes out, so it costs the reader nothing
     ctx && ctx.waitUntil && ctx.waitUntil(countHit(env, url, request.headers.get("user-agent") || ""));
