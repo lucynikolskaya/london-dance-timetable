@@ -112,6 +112,7 @@ def run():
         d["teachers"] = r.extra.get("teachers", [r.teacher] if r.teacher else [])
     review = [d for d in dicts if d["level_review"] or d["style_review"]]
     print(f"needs review: {len(review)} rows with labels not in the locked mappings")
+    warn_about_vanished_schools(dicts)
     with open("data/classes.csv", "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(dicts[0].keys())); w.writeheader(); w.writerows(dicts)
     json.dump({"generated_at": datetime.datetime.now().isoformat(timespec="seconds"), "classes": dicts}, open("data/classes.json", "w"), ensure_ascii=False, indent=0)
@@ -169,6 +170,43 @@ def short_description(text):
         return t[:end + 1]
     cut = t.rfind(" ", 0, EXTRACT_CHARS)
     return t[:cut].rstrip(" ,;:-\u2013\u2014") + "\u2026"
+
+
+def warn_about_vanished_schools(dicts):
+    """Say out loud when a school stops turning up.
+
+    A scraper that breaks is loud: it raises, and the run keeps the previous
+    rows. A school that quietly publishes nothing is silent, and the only sign
+    is a number in the header going down by one. Studio 68 left that way and
+    nobody noticed for a fortnight.
+    """
+    stamp = os.path.join("data", "school_counts.json")
+    now = collections.Counter(r["school"] for r in dicts)
+    was = {}
+    if os.path.exists(stamp):
+        try:
+            was = json.load(open(stamp))
+        except (json.JSONDecodeError, OSError):
+            was = {}
+
+    gone = sorted(s for s, n in was.items() if n and not now.get(s))
+    back = sorted(s for s in now if was.get(s) == 0)
+    thin = sorted(s for s, n in now.items()
+                  if was.get(s, 0) >= 10 and 0 < n <= was[s] // 4)
+
+    for s in gone:
+        print(f"!! {s} has no classes at all this run (had {was[s]}). "
+              "Check whether the school stopped publishing or the feed moved.")
+    for s in thin:
+        print(f"!  {s} is down to {now[s]} classes from {was[s]}.")
+    for s in back:
+        print(f"   {s} is publishing again: {now[s]} classes.")
+
+    # A school that has gone quiet stays in the stamp at zero, so that coming
+    # back is something the next run can see rather than a silent reappearance.
+    keep = {s: now.get(s, 0) for s in set(was) | set(now)}
+    json.dump(keep, open(stamp, "w"), indent=0, sort_keys=True)
+    return gone
 
 
 def write_site_data(dicts):
