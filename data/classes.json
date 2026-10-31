@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-10-31T20:01:38",
+"generated_at": "2026-10-31T23:26:35",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -333,82 +333,6 @@
 ],
 "teachers": [
 "Sujin"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Pop-Up// REGGAETON WORKSHOP-HALLOWEEN EDITION with Antigoni Gkrizi",
-"style_raw": "Reggaeton",
-"level_raw": "All Level",
-"date": "2026-10-31",
-"start_time": "18:30",
-"end_time": "20:30",
-"duration_min": 120,
-"teacher": "Guest Faculty",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 3",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£25",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "REGGAETON WORKSHOP-HALLOWEEN EDITION 👻🔥\r\nReggaeton Choreography Workshop & Halloween Freestyle Challenge\r\n\r\nCostumes: Encouraged, but not mandatory\r\n\r\nEvent Concept\r\n\r\nUrban Tropical – Halloween Edition is a fun, social Reggaeton dance event combining a full choreography workshop with a Halloween-themed freestyle challenge.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Latin & Ballroom",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Guest Faculty"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Pop-Up// Halloween LIT BABES with Olya Kazmirchuk",
-"style_raw": "Heels",
-"level_raw": "All Level",
-"date": "2026-10-31",
-"start_time": "19:00",
-"end_time": "20:30",
-"duration_min": 90,
-"teacher": "Olya Kazmirchuk",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£16",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "HALLOWEEN DANCE CLASSChannel your inner Gaga or Beyoncé this Halloween! Join us for a dance class set to “Telephone”, bringing bold choreography, fierce energy and plenty of attitude.Come ready to dance, express yourself and bring your pop-star fantasy to life. A Halloween-inspired look is welcome!25 OCT • 7 PMBook your spot and let’s make it a night to remember.🖤",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Heels",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Olya Kazmirchuk"
 ]
 },
 {
