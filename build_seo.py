@@ -230,7 +230,7 @@ def answers(rows, all_rows, n_schools, venues):
         ("What dance classes are on in London today?",
          f"Pick a day at the top of the page and every class from all {n_schools} schools runs down it in "
          f"time order. Classes start from {times[0]} in the morning to {times[-1]} in the evening, and the "
-         f"timetable reaches about two weeks ahead, as far as each school has published."),
+         f"timetable reaches about four weeks ahead, as far as each school has published."),
 
         ("How much is a drop-in dance class in London?",
          f"The typical class is \u00a3{med}. Most sit between \u00a3{lo} and \u00a3{hi}; courses, workshops and "

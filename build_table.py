@@ -4,7 +4,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from scrapers import common, mindbody, lemonbar, bsport, bookwhen, arc, omnify, grouping
 import build_seo
 
-DAYS = int(os.environ.get("DAYS", 14))
+# Four weeks. Measured 1 Nov: Base and The Manor publish 41 days out, XY 30,
+# K-pop in London and Ventures 28, LUM3X 23. A fortnight was cutting off more
+# than half of what the schools had already announced, and LUM3X posted a week
+# of classes to Instagram that the site could not show. The payload is fine:
+# classes.json compresses to about 77KB on the wire, not the 900KB on disk.
+DAYS = int(os.environ.get("DAYS", 28))
 
 def run():
     all_rows, report = [], []

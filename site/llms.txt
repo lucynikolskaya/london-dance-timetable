@@ -1,27 +1,27 @@
 # London Dance Timetable
 
-> 920 drop-in dance classes from 13 London dance schools in one timetable, read from each school's own booking page and refreshed every two hours. Non-commercial: nothing is sold, booking goes to the school at the school's price.
+> 1359 drop-in dance classes from 13 London dance schools in one timetable, read from each school's own booking page and refreshed every two hours. Non-commercial: nothing is sold, booking goes to the school at the school's price.
 
 Site: https://dancetimetable.com/
 ## Answers
 
 ### Where can I find drop-in dance classes in London?
-This page lists every drop-in class from 13 London dance schools in one timetable, about 700 classes a week, read from each school's own booking page and refreshed every two hours. The schools are ARC Dance Studio (Angel), Base Dance Studios (Vauxhall), DGC Dance (Southwark), Danceworks (Bond Street), K-pop in London (Marble Arch), LUM3X (St Pancras International), MVMT (The Manor LDN) (Finsbury Park), Pineapple Dance Studios (Covent Garden), Playground London (Aldgate East), Studio 808 (Vauxhall), The Manor LDN (Finsbury Park), Ventures Studio (Nine Elms), XY Studio (Chancery Lane).
+This page lists every drop-in class from 14 London dance schools in one timetable, about 670 classes a week, read from each school's own booking page and refreshed every two hours. The schools are ARC Dance Studio (Angel), Base Dance Studios (Vauxhall), DGC Dance (Old Street), Danceworks (Bond Street), K-pop in London (Baker Street), LUM3X (Holborn), MVMT (The Manor LDN) (Finsbury Park), Pineapple Dance Studios (Covent Garden), Playground London (Aldgate East), Studio 68 London (Southwark), Studio 808 (Vauxhall), The Manor LDN (Finsbury Park), Ventures Studio (Nine Elms), XY Studio (Chancery Lane).
 
 ### What dance classes are on in London today?
-Pick a day at the top of the page and every class from all 13 schools runs down it in time order. Classes start from 09:00 in the morning to 20:30 in the evening, and the timetable reaches about two weeks ahead, as far as each school has published.
+Pick a day at the top of the page and every class from all 14 schools runs down it in time order. Classes start from 09:00 in the morning to 20:30 in the evening, and the timetable reaches about four weeks ahead, as far as each school has published.
 
 ### How much is a drop-in dance class in London?
 The typical class is £13. Most sit between £12 and £14; courses, workshops and guest-artist classes cost more. Every price shown is the school's own, and nothing is sold here, so booking goes straight to the school at that price with no commission.
 
 ### Which London dance classes are suitable for a complete beginner?
-There are 43 classes marked Absolute Beginner across 7 schools right now, filtered under that level. The distinction matters: in a London studio “Beginner” often means you have danced before but not much, while Absolute Beginner means no experience is assumed.
+There are 66 classes marked Absolute Beginner across 7 schools right now, filtered under that level. The distinction matters: in a London studio “Beginner” often means you have danced before but not much, while Absolute Beginner means no experience is assumed.
 
 ### What dance styles can you learn in London?
-The timetable covers 17 style groups, the busiest being Jazz Funk / Commercial, Hip-Hop / Street Styles, Ballet, Heels, Contemporary and Jazz. Each school's own wording is kept next to the group, so a class called Heel'ography still says that.
+The timetable covers 17 style groups, the busiest being Jazz Funk / Commercial, Hip-Hop / Street Styles, Heels, Jazz, Contemporary and Ballet. Each school's own wording is kept next to the group, so a class called Heel'ography still says that.
 
 ### Do you need to book a London dance class in advance?
-Most do not require it: 863 of the 920 classes listed are drop-in, so you can book on the day, and schools usually open bookings about a week ahead. Booking happens on the school's own site, not here.
+Most do not require it: 1317 of the 1359 classes listed are drop-in, so you can book on the day, and schools usually open bookings about a week ahead. Booking happens on the school's own site, not here.
 
 ## Pages
 - https://dancetimetable.com/ the full timetable
