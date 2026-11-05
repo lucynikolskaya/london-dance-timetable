@@ -293803,3 +293803,534 @@ observed_at,school,class_id,start_local,class_name,teacher,room,capacity,booked
 2026-11-04T21:12:33+00:00,Base Dance Studios,44130278,2026-11-12 21:30,Cathy Tse & Tyler Boyd-Meredith - Locking Choreography,,,30,0
 2026-11-04T21:12:33+00:00,Base Dance Studios,41158031,2026-11-12 21:30,Jayla James- Heels,,,30,0
 2026-11-04T21:12:33+00:00,Base Dance Studios,34489791,2026-11-12 21:30,Natalia Delmastro - Reggaeton Choreography,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,692341,2026-11-09 6:00 pm,Barre & Stretch (Gen/Int) £11 Alex T,,,22,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,667168,2026-11-07 11:45 am,Beginners Commercial £11 Marky J,,,30,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,733512,2026-11-11 6:15 pm,Beginners Commercial £11 Marky J,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,672811,2026-11-11 6:25 pm,Brazilian Samba (Open Level) £11 Liani,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,651764,2026-11-08 11:15 am,Zumba (All) £11 Bima,,,32,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,660395,2026-11-11 7:15 pm,Zumba (All) £11 Bima,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,662786,2026-11-05 6:00 pm,Commercial HipHop Fusion (All) £11 Melody,,,30,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,694577,2026-11-06 6:30 pm,Brazilian Samba (All) £11 Liani,,,38,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,668008,2026-11-07 4:15 pm,Capoeira (All) £11 Ponciano,,,22,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,666619,2026-11-07 10:00 am,HIIT the Dancefloor (All 16+) £11 Chloe,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724415,2026-11-09 6:30 pm,HIIT the Dancefloor (All 16+) £11 Chloe,,,23,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,654624,2026-11-10 6:00 pm,Contemporary Lyrical (Adv) £11 Ella,,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,740888,2026-11-06 6:30 pm,General Pointe Work with Strength £11 (Gen/Rehab/Int) Ruth,,,20,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,679063,2026-11-09 12:30 pm,Musical Theatre Dance(Int) £11 AmberRose,,,24,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,738393,2026-11-11 2:30 pm,Jazz (All) £11 Alex T,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,702790,2026-11-10 7:30 pm,Heels Choreography (Beg/Int 18+) £11 Ella Gilling,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,702894,2026-11-05 2:00 pm,Commercial (Beg/Int +12yrs) £11 Ella Gilling,,,28,9
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,747661,2026-11-10 8:30 pm,House (Beg) £11 Mia Wu,,,22,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755887,2026-11-09 12:30 pm,Commercial Choreography (Int 16+) £11 Isabella Wallace,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,654573,2026-11-10 6:15 pm,Dance Cardio (All) £10 Claire,,,43,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,738078,2026-11-08 3:30 pm,Shuffle (Beg) £10 Natalia,,,17,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,753209,2026-11-08 5:15 pm,Shuffle (Int) £10 Natalia Ford,,,24,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,693285,2026-11-09 6:00 pm,Jazz (All) £12 Karen,,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,658629,2026-11-11 6:00 pm,Contemporary (12+Gen) £12 Maria,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,664018,2026-11-08 4:30 pm,Improvers Ballet £12 Hannah,,,44,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,694369,2026-11-06 6:00 pm,Musical Theatre Dance (Gen) £12 Phil,,,35,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,752271,2026-11-07 4:30 pm,Commercial Funk Jazz (Int) £12 Antonio,,,22,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,664123,2026-11-08 11:30 am,Contemporary (Beg/Gen) £12 Maria,,,40,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,698668,2026-11-07 11:00 am,Jazz Tap Dance (Int) £12 Derek,,,25,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,665741,2026-11-08 2:15 pm,'Strictly' Ballroom & Latin Beginners £12 Alice,,,20,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,736719,2026-11-05 6:15 pm,Lyrical/Contemporary (Int/Adv) £12 Madeleine & Friends,,,35,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,668973,2026-11-07 3:00 pm,Theatre Tap (Int) £12 George Beet,,,30,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,730469,2026-11-09 7:00 pm,Theatre Tap (Int) £12 George Beet,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,672173,2026-11-05 6:05 pm,House Foundations (Beg) £12 Ani,,,45,10
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,740649,2026-11-09 6:00 pm,"Theatre Tap (AdvBeg,16+) £12 George Beet",,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755873,2026-11-06 7:15 pm,Contemporary Floorwork (Int/Adv) £12 FluidFlow,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,726202,2026-11-08 1:15 pm,Commercial Hip Hop (Int/Adv) £12 Kurtis Lee,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,678013,2026-11-09 11:00 am,Dance for Actors/Singers (All) £12 Danny & Blythe,,,45,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,682320,2026-11-10 4:30 pm,Contemporary Lyrical (All) £12 Ella,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751537,2026-11-05 7:15 pm,Hip Hop Choreo (Beg) £12 Tiger,,,28,11
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,696774,2026-11-08 5:00 pm,Heels Dance (Int) £12 Tanya,,,15,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,735762,2026-11-06 11:00 am,Hot Girl Commercial (All) £12 Balli Logan,,,28,15
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,701765,2026-11-09 10:00 am,Hot Girl Commercial (All) £12 Balli Logan,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,702519,2026-11-06 7:00 pm,Contemporary (Int/Open) £12 Phoebe,,,35,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,738712,2026-11-10 2:30 pm,Theatre Tap (Int/Adv) £12 Clemence Aimee,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,707862,2026-11-08 2:15 pm,Commercial Fusion (All) £12 Joe Kelland,,,30,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,721799,2026-11-07 5:30 pm,Contemporary (Int/Adv) £12 Ruth,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,711091,2026-11-05 6:00 pm,Beginner Heels Choreography £12 Maxy,,,35,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,711301,2026-11-05 8:30 pm,Heels (All) £12 Maxy,,,30,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,711196,2026-11-10 8:30 pm,Heels (All) £12 Maxy,,,50,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,743213,2026-11-06 12:30 pm,Commercial (All/16+) £12 Oliver Lea,,,28,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,718057,2026-11-05 5:00 pm,Commercial Hip Hop (All 15+) £12 Polly,,,28,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,719012,2026-11-11 10:00 am,"Dance Warm Up, Stretch & Technique(All) £12 Rowan Hicks",,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,720893,2026-11-07 10:00 am,Technique & Conditioning (All)£12 Karen,,,28,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,720998,2026-11-07 11:00 am,Jazz (Gen) £12 Karen,,,30,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,721103,2026-11-07 12:45 pm,Jazz (Beg) £12 Karen,,,30,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755176,2026-11-08 12:15 pm,Old School Hip Hop (All) £12 Kurtis & Polly,,,28,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724039,2026-11-10 7:30 pm,Tap (Adv Beg/Int) £12 Adam Denman,,,22,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724632,2026-11-06 11:30 am,Theatre Tap (Int/Adv) £12 George Beet,,,40,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724736,2026-11-06 11:00 am,Improvers' Contemporary (Beg/Pre-Int) £12 Peter,,,24,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728211,2026-11-06 1:00 pm,Contemporary Jazz Fusion (Int/Adv) £12 Becky,,,17,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755389,2026-11-09 4:00 pm,Contemporary Jazz Fusion (Int/Adv) £12 Becky,,,22,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,726102,2026-11-05 4:00 pm,All Levels Stretch (inc PNF) £12 Rolfe Klement,,,20,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,727051,2026-11-06 10:00 am,Tap (Beg) £12 Amy Ireland,,,28,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,729711,2026-11-05 3:00 pm,Commercial (Int) £12 Becky Izad,,,30,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,750819,2026-11-08 3:00 pm,Afro Vibez (All) £12 Fumy Opeyemi,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,732932,2026-11-07 6:00 pm,BollyFusion (All) £12 Divya Nebel,,,24,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,735261,2026-11-09 3:30 pm,Commercial Fusion (Beg) £12 Joe Kelland,,,25,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,735657,2026-11-06 8:00 pm,Soul Hip Hop (Beg/Int) £12 Moririn,,,32,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,744607,2026-11-10 11:00 am,Audition Ready Class  (Beg/All) £12 Pearce Barron,,,30,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,741491,2026-11-11 5:00 pm,Soul Hip Hop (Int/Adv) £12 Moririn,,,24,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,743110,2026-11-09 8:30 pm,Latin Foundations (Beg/Int) £12 Nic Matei,,,24,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,745644,2026-11-05 10:00 am,Ballet for Contemporary Dancers (Gen/Pro 16+) £12 Julian Nichols,,,30,21
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748326,2026-11-11 7:15 pm,80s/90s Dance! (Beg) £12 Anthony King,,,18,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748395,2026-11-05 7:00 pm,Michael Jackson Style (Beg) £12 Anthony King,,,25,10
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749981,2026-11-10 6:30 pm,Pop Commercial (Beg/Int) £12 Sassy Lil-J,,,22,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,750189,2026-11-07 4:00 pm,Pop Commercial (Beg/All) £12 Sassy Lil-J,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751606,2026-11-06 7:30 pm,Hip Hop (Beg) £12 Tiger,,,28,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,753272,2026-11-07 12:00 pm,Tap Tech & Style (Keen Beg/Elem) £12 Derek,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,753769,2026-11-08 11:15 am,Locking Foundations (Beg) £12 Tyler Boyd-Meredith,,,25,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,753873,2026-11-05 7:30 pm,Heels Improvers £12 (18+) Varvara Perri,,,20,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754146,2026-11-09 4:30 pm,Hip Hop/Street Dance Choreography (Int) £12 Brandon Pohlhammer,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754741,2026-11-06 9:45 am,Ballet Cecchetti (Gen) £12 Ruth Mair Howard-Jones,,,20,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754909,2026-11-10 12:00 pm,"Contemporary: Weight, Flow & Risk (Gen/Int) £12 Kirill Burlov",,,20,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,756485,2026-11-08 12:30 pm,Popping (Gen/All) £12 Sam Samurai,,,20,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,740150,2026-11-09 7:15 pm,Tango (Beg) Argentine £13 Pablo Rodriguez,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,699853,2026-11-08 12:30 pm,Commercial Jazz (Gen) £13 Fleur,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,654312,2026-11-10 6:00 pm,Commercial Jazz (Gen) £13 Fleur,,,38,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,655301,2026-11-10 7:00 pm,Commercial Jazz (Gen) £13 Fleur,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,654729,2026-11-10 6:00 pm,House (Beg/Int) £13 Ani,,,36,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,652285,2026-11-08 1:30 pm,Commercial Jazz (Beg) £13 Fleur,,,40,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,677381,2026-11-09 6:00 pm,Commercial Jazz (Beg) £13 Fleur,,,42,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,654833,2026-11-10 6:00 pm,Musical Theatre Dance (Gen) £13 Phil,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,655145,2026-11-10 6:30 pm,Ballet (Gen) £13 Raymond,,,50,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,695310,2026-11-09 8:30 pm,Belly Dance (All) £13 Leilah,,,52,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,695206,2026-11-09 8:30 pm,Vogue Fem (Beg) £13 Karteer,,,30,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,660162,2026-11-11 7:15 pm,Tap (Int/Adv) £13 Avalon,,,20,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,662578,2026-11-05 6:00 pm,Burlesque (All) £13 House of Burlesque,,,35,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,712226,2026-11-08 4:15 pm,Burlesque (All) £13 House of Burlesque,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,662890,2026-11-05 6:00 pm,Commercial Jazz (Elem/Int) £13 Fleur,,,40,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,666928,2026-11-05 6:30 pm,Tap (Int) £13 Adele,,,20,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,694992,2026-11-07 9:00 am,Ballet Conditioning & Strength (Gen) £13 Ruth,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,694265,2026-11-06 6:00 pm,Hip Hop Foundations (Beg/Int) £13 Ani,,,39,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,725652,2026-11-08 10:00 am,Ballet (Gen) £13 Amber,,,50,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,667378,2026-11-07 12:30 pm,Locking (Int) £13 Jimmy,,,45,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,660701,2026-11-11 8:15 pm,Popping Basics (Beg) £13 Jutsu,,,24,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,746261,2026-11-07 4:45 pm,Pointe Work (Beg/Int +12yrs) £13 Franziska,,,28,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,709047,2026-11-08 2:45 pm,Holistic Ballet (Beg) £13 w/Franziska,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,709151,2026-11-08 4:15 pm,Holistic Ballet (Int/Adv) £13 Franziska,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,744277,2026-11-10 7:15 pm,Breaking Basics (Beg) £13 Kwan,,,18,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,698914,2026-11-11 8:15 pm,Contemporary (All) £13 Julia,,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,651568,2026-11-08 11:15 am,Commercial (Int/Adv 16+) £13 Chloe,,,26,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,662167,2026-11-05 3:00 pm,Ballet (Gen) £13 DPK,,,42,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,730582,2026-11-09 6:15 pm,Heels (Int) £13 Jenny,,,20,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,750294,2026-11-09 6:00 pm,Contemporary (All) £13 Lucy,,,20,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,737809,2026-11-07 2:00 pm,Popping Foundation & Basics (Beg/Int) £13 Jutsu,,,30,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,669288,2026-11-08 1:30 pm,Hip Hop/Choreography (Beg) £13 Calvin,,,24,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,738505,2026-11-07 4:30 pm,Commercial Pop/RnB (Int 16+) £13 Aleta,,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,655868,2026-11-10 8:00 pm,Lyrical Jazz (Gen/Int) £13 Ellie & Sheila,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,676628,2026-11-11 8:00 pm,Theatre Jazz  (Int/Adv) £13 George Beet,,,55,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,678223,2026-11-09 10:00 am,The Tap Fix (Int) £13 Connor,,,25,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742894,2026-11-10 8:15 pm,Bolly Street (All) £13 Cally,,,26,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748819,2026-11-09 6:00 pm,Lyrical Jazz (All) £13 Sophie McIntosh,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,740045,2026-11-11 7:00 pm,Lyrical Jazz (All) £13 Sophie McIntosh,,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,658858,2026-11-11 6:00 pm,Waving Foundation & Basics (Beg/Gen) £13 Jutsu,,,20,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,698248,2026-11-07 10:30 am,Commercial/Hip Hop Choreography (Beg/Int)£13 Jaron,,,43,8
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,698353,2026-11-07 11:30 am,Commercial/Hip Hop Choreography (Int/Adv) £13 Jaron,,,45,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,745325,2026-11-07 4:30 pm,Beginners Heels £13 Yuliia,,,40,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,746041,2026-11-08 12:30 pm,Absolute Beginners Jazz Funk / Commercial £13 Laura,,,25,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,730322,2026-11-06 7:30 pm,Commercial (All) £13 Jahna Lucero,,,35,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,722874,2026-11-10 3:00 pm,RnB & Afro Hip Hop (All) £13 Elaine,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,704795,2026-11-11 11:15 am,Beginner Tap (Abs Beg/Adv Beg) £13 Beaux,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,726518,2026-11-09 7:15 pm,Line Dancing (All) £13 TheCountryRoses,,,40,7
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,699628,2026-11-08 10:00 am,Contemporary/Floorwork (Int) £13 Manon Servage,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,678538,2026-11-09 12:00 pm,Jazz (Adv) £13 Katrina Lopes,,,37,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,680008,2026-11-09 1:30 pm,Pro Theatre Tap (Int/Adv) £13 George Beet,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,688455,2026-11-06 1:30 pm,Pro Theatre Jazz (Adv/Pro) £13 George Beet,,,46,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,679903,2026-11-09 3:00 pm,Pro Theatre Jazz (Adv/Pro) £13 George Beet,,,45,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,680218,2026-11-09 5:00 pm,Commercial (Beg) (16yrs+) £13 Aleta Thompson,,,32,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,680428,2026-11-09 4:30 pm,Jazz Technique (Int/Adv) £13 Kat,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,685095,2026-11-11 4:45 pm,"Commercial (All,12+) £13 Alisha",,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,685986,2026-11-05 2:30 pm,Jazz Technique (Int/Adv) £13 Kat,,,45,11
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,746637,2026-11-10 6:15 pm,Commercial (All 16+) £13 Sophie,,,43,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,688140,2026-11-06 12:30 pm,Commercial Jazz (Gen) £13 Fleur,,,35,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,692445,2026-11-09 7:00 pm,Heels (All/16+) £13 Wallis Pipe,,,30,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,692648,2026-11-08 12:15 pm,Commercial (All 16+) £13 Wallis Pipe,,,35,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,693806,2026-11-09 6:00 pm,Commercial (Beg16+) £13 Wallis Pipe,,,55,7
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724524,2026-11-10 7:15 pm,Commercial with Hip Hop Elements (All 16+) £13 Wallis,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,697547,2026-11-11 7:00 pm,Locking (All) £13 Mr. Ben,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,737475,2026-11-07 3:00 pm,Commercial & Jazz Funk(Beg/Int) £13 YaoYao & Luci,,,42,7
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,701874,2026-11-10 3:00 pm,Pro Jazz Styles £13 Gabbie Love,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,702415,2026-11-07 3:30 pm,Contemporary (Adv) £13 Phoebe,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,703209,2026-11-05 4:30 pm,Contemporary/Lyrical (Adv) £13 Ella Gilling,,,40,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,704684,2026-11-06 5:30 pm,Heels Choreography (Beg/Int) £13 Jahna,,,25,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,704919,2026-11-10 1:30 pm,Jazz Technique & Performance (Adv/Pro) £13 Alex Wright,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,705497,2026-11-10 4:00 pm,Commercial (Beg 12+) £13 Alisha Thompson,,,32,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,706194,2026-11-09 8:15 pm,Line Dancing (Imp/Int) £13 The Country Roses,,,35,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,727156,2026-11-06 2:00 pm,Yoga for Dancers (All) £13 Ani & Yuki,,,24,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,706951,2026-11-08 12:15 pm,Yoga for Dancers (All) £13 Ani & Yuki,,,20,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,707549,2026-11-10 7:30 pm,Commercial/Jazz Funk (Beg/Int) £13 Sisco,,,50,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,709963,2026-11-09 1:30 pm,Commercial (Int) £13 Zoe,,,26,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,710431,2026-11-09 2:45 pm,Heels Technique and Choreography (Beg/Int) £13 Zoe Slatter,,,26,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,721207,2026-11-10 2:00 pm,"Commercial (16+,All) £13 Poppy Radford",,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,710667,2026-11-11 8:30 pm,"Commercial (16+,All) £13 Poppy Radford",,,24,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,752153,2026-11-08 4:15 pm,Waacking 101 (Beg) £13 Kerri,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,710988,2026-11-07 5:30 pm,Ballet (Int/Adv) £13 Dmitri,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,712332,2026-11-07 12:15 pm,Musical Theatre Dance (All) £13 George Beet,,,55,52
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,712823,2026-11-07 5:00 pm,Lyrical/Contemporary (Beg/All) £13 Madeleine,,,40,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,714215,2026-11-05 12:00 pm,Classical Ballet (Gen) £13 Anna,,,55,9
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,714425,2026-11-06 12:00 pm,Classical Ballet (Gen) £13 Anna,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,713902,2026-11-09 12:00 pm,Classical Ballet (Gen) £13 Anna,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,714006,2026-11-10 12:00 pm,Classical Ballet (Gen) £13 Anna,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,714111,2026-11-11 12:00 pm,Classical Ballet (Gen) £13 Anna,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,714791,2026-11-06 3:00 pm,Ballet (Gen/Int) £13 Ian,,,45,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,714687,2026-11-09 3:00 pm,Ballet (Gen/Int) £13 Ian,,,45,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,714897,2026-11-11 3:00 pm,Ballet (Gen/Int) £13 Ian,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,717463,2026-11-11 10:15 am,Absolute Beginners Ballet £13 DPK,,,50,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,715423,2026-11-06 1:30 pm,Ballet (Pro) £13 DPK,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,715738,2026-11-10 1:30 pm,Ballet (Pro) £13 DPK,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,716312,2026-11-10 3:00 pm,Ballet (Gen) £13 Josephine,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,716468,2026-11-06 10:15 am,Classical Ballet (Adv/Pro) £13 Josephine Holling,,,40,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,716573,2026-11-09 11:45 am,Pointe & Ballet (Gen) £13 Diana,,,19,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,716677,2026-11-09 1:30 pm,Ballet (Int) £13 Amber,,,50,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,716781,2026-11-09 4:30 pm,Ballet (Beg) £13 Adam,,,45,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,716939,2026-11-11 4:30 pm,Ballet (Adv/Pro) £13 Adam,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,741775,2026-11-05 9:00 am,Beginner Ballet £13 Samantha Amelia,,,40,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,718591,2026-11-10 9:15 am,Beginner Ballet £13 Samantha Amelia,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,722336,2026-11-06 6:00 pm,Commercial (Int) £13 Zoe Slatter,,,35,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,722560,2026-11-05 8:15 pm,Popping £13 (All) Brooke (Fiya House),,,35,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724837,2026-11-06 6:00 pm,Latin Ballroom (Int) £13 Tarja,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724942,2026-11-06 7:30 pm,Latin Ballroom (Beg) £13 Tarja,,,27,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,723719,2026-11-10 6:15 pm,Latin Ballroom (Beg) £13 Tarja,,,26,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,723833,2026-11-10 5:30 pm,K-Pop (Beg) £13 Luci,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,723937,2026-11-07 6:00 pm,K-Pop (Int) £13 Luci,,,28,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,724305,2026-11-05 8:00 pm,Theatre Jazz (All) £13 Adam Denman,,,30,22
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,745430,2026-11-07 5:30 pm,Commercial Choreography(All) £13 Stephanie Arthur,,,40,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,725325,2026-11-07 5:00 pm,K-Pop (All) £13 Luci,,,28,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,726946,2026-11-06 12:00 pm,Tap Technique (Beg) £13 Amy Ireland,,,24,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728106,2026-11-06 7:00 pm,K-Pop (All) £13 Tyler Avery,,,24,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728421,2026-11-09 6:15 pm,Hip Hop (Beg) £13 John Graham,,,55,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728526,2026-11-11 6:00 pm,Hip Hop (Beg) £13 John Graham,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728631,2026-11-09 7:15 pm,Hip Hop & Choreo (Int) £13 John Graham,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728970,2026-11-11 7:00 pm,Hip Hop & Choreo (Int) £13 John Graham,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728736,2026-11-09 7:00 pm,Ballet (Gen) £13 Carrie,,,45,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,729238,2026-11-06 6:10 pm,80's Aerobics Workout (All) £13 Synthetics,,,40,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,729343,2026-11-07 1:00 pm,80's Aerobics Workout (All) £13 Synthetics,,,25,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,729467,2026-11-11 7:15 pm,House (All) £13 Marko,,,31,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,729572,2026-11-07 2:00 pm,House (Int) £13 Marko,,,55,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,729982,2026-11-10 12:00 pm,Jazz (Pro) £13 Carolyn Rupp,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,730959,2026-11-07 6:00 pm,Ballet (Beg) £13 Sophie Elizabeth,,,40,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,732051,2026-11-09 7:00 pm,Commercial (Int) £13 Lizzie,,,40,7
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,731275,2026-11-08 11:00 am,Musical Theatre Jazz (Int/Adv) £13 Lucy Jane Adcock,,,35,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,731335,2026-11-08 4:00 pm,K-Pop (All) £13 Hsing Ya,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751810,2026-11-05 6:15 pm,Commercial (Int) £13 Charlie Downs,,,24,17
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,731893,2026-11-11 3:45 pm,Commercial (Int/16+) £13 Poppy Radford,,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,733090,2026-11-05 7:30 pm,Ballet (Gen/Int) £13 Christina,,,45,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,733747,2026-11-09 8:30 pm,Afro Fusion (Intro/Beg) £13 Suki Rabbit,,,24,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,746160,2026-11-06 8:00 pm,Heels (Beg) £13 Tink,,,20,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,735374,2026-11-07 1:00 pm,Hip Hop Foundations (Beg/Int) £13 Yaoyao,,,28,8
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,735479,2026-11-09 10:20 am,Ballet (Int) £13 Denzil,,,50,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,735532,2026-11-10 10:20 am,Ballet (Int) £13 Denzil,,,50,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748036,2026-11-06 10:00 am,Theatre Jazz (Adv/Pro) £13 Jaye Elster,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,738286,2026-11-09 8:30 pm,Theatre Jazz (All/Int) £13 Carolyn Rupp,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,747376,2026-11-05 8:30 pm,Ensemble Singing (Gen) £13 Anto Buckley,,,25,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,739686,2026-11-09 2:30 pm,Street & Afro (Beg/Int) £13 Dennis Anin Badu,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754847,2026-11-08 3:15 pm,Hip Hop Foundations (Beg 13+) £13 Leah Chen,,,24,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,744711,2026-11-10 10:30 am,Theatre Jazz (Pro) £13 Adam Denman,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751081,2026-11-10 10:00 am,Theatre Tap (Adv Beg/Int) £13 Mike Denman,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,741707,2026-11-05 7:00 pm,Salsa for Beginners £13 Jorge & Elena,,,30,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742244,2026-11-06 6:30 pm,Commercial Latin (All) £13 Natalie,,,25,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742035,2026-11-11 7:00 pm,Commercial Latin (All) £13 Natalie,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742454,2026-11-06 7:30 pm,Sexy RnB (All 16+) £13 Natalie,,,45,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742350,2026-11-11 8:00 pm,Sexy RnB (All 16+) £13 Natalie,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742570,2026-11-05 8:30 pm,Waacking (Beg/All) £13 London Waacking Movement,,,17,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,743803,2026-11-07 2:00 pm,Cheer Dance (16+/All) £13 Skylar Cheerleaders,,,38,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742673,2026-11-11 6:00 pm,Cheer Dance (16+/All) £13 Skylar Cheerleaders,,,38,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,742780,2026-11-06 3:00 pm,Contemporary (Int) £13 Charlotte Sigrist,,,20,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,743672,2026-11-09 11:00 am,Industry Jazz (Adv) £13 Stacey Monahan,,,25,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,743725,2026-11-09 1:30 pm,Industry Jazz (Adv/Pro) £13 Stacey Monahan,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,744160,2026-11-11 4:00 pm,Jazz Funk (Int/Adv) £13 Megan Lea,,,18,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751350,2026-11-11 4:45 pm,Street Fusion (Int/Adv) £13 Neal Piron / Shaun Niles,,,40,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748714,2026-11-11 6:15 pm,Beginner Jazz Funk (16+/Beg/Int) £13 Neal Piron / Shaun Niles,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,745201,2026-11-10 8:30 pm,Pro Jazz (Pro/Adv) £13 Jack Palmer,,,48,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,747159,2026-11-05 7:30 pm,Commercial (Beg 16+) £13 Sophie,,,45,7
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,746951,2026-11-10 8:15 pm,Commercial (Beg 16+) £13 Sophie,,,43,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,747274,2026-11-11 8:15 pm,K Pop (Beg) £13 Sabina Kim,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755285,2026-11-09 10:30 am,Classical Ballet (Beg) £13 Benjamin Ella,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748929,2026-11-05 10:15 am,Ballet (Beg) £13 Christina,,,50,12
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749083,2026-11-10 7:15 pm,Latin Dance (All) £13 Marina,,,36,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749188,2026-11-10 8:30 pm,Reggaeton (All 16+) £13 Marina,,,60,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749502,2026-11-05 7:15 pm,Reggaeton (Beg 16+) £13 Marina,,,62,19
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749608,2026-11-11 8:30 pm,Reggaeton (Beg 16+) £13 Marina,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749712,2026-11-05 8:30 pm,Reggaeton (Int 16+) £13 Marina,,,50,8
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751133,2026-11-08 4:45 pm,Contemporary Ballet everyBODY (Int/Adv) £13 Stephen Quildan,,,30,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751943,2026-11-11 1:30 pm,Ballet (Adv/Pro) £13 Raymond,,,41,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,752047,2026-11-05 1:30 pm,Ballet (Pro) £13 Raymond,,,40,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,752519,2026-11-11 1:30 pm,Commercial Performance (16+ Beg/Int) £13 Vincent,,,26,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,752933,2026-11-10 3:30 pm,Allegro and Power Conditioning for Dancers (All) £13 Denise Tan,,,22,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754372,2026-11-10 5:00 pm,Commercial Edge (All) £13 Christina Andrea,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754478,2026-11-11 7:30 pm,Commercial Edge (All) £13 Christina Andrea,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754963,2026-11-06 5:00 pm,House (Beg/Gen) £13 Calvin,,,25,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755068,2026-11-08 2:30 pm,House (Beg/Gen) £13 Calvin,,,22,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755451,2026-11-11 7:30 pm,Improvers Ballet £13 Hannah,,,43,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755555,2026-11-05 6:00 pm,Ballet Beginners £13 Hannah,,,46,12
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755660,2026-11-06 6:05 pm,Ballet Beginners £13 Hannah,,,45,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,755764,2026-11-11 3:00 pm,Latin Project (Int/Adv) £13 Daniel Power,,,24,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,756150,2026-11-09 7:30 pm,Commercial (Beg 16+) £13 Aleta Thompson,,,30,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,692977,2026-11-07 11:15 am,Kids Ballet (3-6yrs) £10 Ruth,,,15,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,657957,2026-11-07 10:00 am,Children's Ballet (+8yrs) £15 Ruth,,,15,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,738610,2026-11-07 10:45 am,Lyrical Contemporary (Int 12+) £15 Maria,,,40,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,741881,2026-11-10 8:30 pm,Hip Hop (All) £15 Kieran Lai,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,756258,2026-11-09 3:00 pm,Tracing Movement Life: Combo (Pro) £15 Stuart Winter,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748147,2026-11-11 8:15 pm,Not Just Hip Hop (All) £15 Arben Giga,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748535,2026-11-07 3:30 pm,Tumbling for Dancers  £15 Adam,,,35,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748466,2026-11-10 8:00 pm,Tumbling for Dancers  £15 Adam,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,752203,2026-11-07 12:00 pm,Contemporary (Int/Adv) £15 Xavier Logan,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,667483,2026-11-07 5:45 pm,Hip Hop Foundation (Beg) £14 Stefan,,,30,7
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,685828,2026-11-05 1:00 pm,Musical Theatre Jazz (Adv/Pro) £14 Laura Hills,,,45,24
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,699284,2026-11-08 1:30 pm,Afro Vibez (Beg) £14 Fumy Opeyemi,,,26,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,709661,2026-11-08 1:45 pm,Lyrical Jazz (Gen/Int) £14 Ellie & Sheila,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,711686,2026-11-09 8:10 pm,Pro Jazz £14 George Beet,,,45,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,713260,2026-11-09 8:00 pm,Bollywood Vibes (Beg) £14 DK,,,30,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,747765,2026-11-06 3:00 pm,Pro Jazz £14 Xavier Pellin,,,45,6
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,747878,2026-11-10 4:30 pm,Theatre Jazz (Int/Adv) £14 JJ,,,40,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,747982,2026-11-05 11:30 am,Broadway Jazz (Adv/Pro) £14 JJ,,,45,20
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749398,2026-11-07 2:00 pm,Ballet (Gen/Int) £14 Carrie Taylor Johnson,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,749875,2026-11-07 12:30 pm,Ballet (Gen) £14 Joshua,,,50,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,750400,2026-11-07 1:45 pm,Improvers Ballet £14 Adam,,,50,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,750505,2026-11-07 10:45 am,Ballet (Gen) £14 Amber,,,55,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,750716,2026-11-08 11:15 am,Ballet for All (Beg/Gen) £14 Amber,,,55,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751202,2026-11-09 8:30 pm,Heels (Beg) £14 Eleni Koutis,,,25,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751271,2026-11-11 6:15 pm,Ballet (Beg) £14 Adam,,,46,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751675,2026-11-09 7:00 pm,Theatre Jazz (All) £14 Sophie McIntosh,,,55,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751743,2026-11-11 8:00 pm,Theatre Jazz (All) £14 Sophie McIntosh,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,753704,2026-11-09 4:30 pm,Ballet (Pro) £14 Tiffany Hedman,,,45,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754688,2026-11-07 10:00 am,Ballet Based Stretch & Dance (All) £14 Tamara,,,30,3
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,728316,2026-11-07 3:00 pm,Hip Hop & Choreography (Int 14+) £16 John Graham,,,55,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,753601,2026-11-10 4:30 pm,Flamenco (Beg) £16 Nuria Garcia,,,25,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,663378,2026-11-07 11:00 am,Kids Commercial/Street REHEARSAL Class (5-10yrs) £13 Chloe,,,30,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748256,2026-11-08 10:00 am,Kids Commercial/Street REHEARSAL Class (5-10yrs) £13 Chloe,,,35,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,692543,2026-11-08 11:00 am,Kids TikTok Dance (7-12yrs) £13 Wallis Pipe,,,28,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,711407,2026-11-08 10:00 am,Hip-Hop (11-16yrs) £13 Wallis,,,30,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,718381,2026-11-07 12:00 pm,Kids' K-Pop (5-8yrs) £13 Hsing Ya,,,25,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,718486,2026-11-07 1:00 pm,Kids' K-Pop (9-13yrs) £13 Hsing Ya,,,25,4
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,746422,2026-11-06 4:30 pm,Teens Contemporary Lyrical (13-17yrs) £13 Becky Izad,,,28,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,732983,2026-11-08 11:15 am,Teens Commercial Hip Hop (13-17yrs) £13 Polly & Kurtis,,,30,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,748609,2026-11-11 6:00 pm,Teens Commercial (All 13-17yrs) £13 Poppy Radford,,,25,0
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,740542,2026-11-08 10:00 am,Kids Lyrical & Tricks (10-16yrs) £13 Ellen Munro,,,18,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751419,2026-11-06 5:30 pm,Teens Commercial/Street (13-17yrs) £13 Chloe May Jackson,,,25,1
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,655405,2026-11-10 7:15 pm,Bollywood (All) £13.50 Nileeka,,,55,5
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,743565,2026-11-05 7:15 pm,Commercial Bollywood (All) £13.50 Aaron/Team BollyCo,,,35,12
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,752424,2026-11-06 8:00 pm,Introduction to Reggaeton 4wk Course £65 (16+),,,28,15
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,751492,2026-11-08 1:30 pm,CHICAGO MUSICAL THEATRE WORKSHOP (All) £15,,,45,19
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754358,2026-11-08 3:00 pm,'NICOLE KIDMAN' (ADELA) COMMERCIAL SPECIAL £12,,,45,40
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,684885,2026-11-09 5:30 pm,Kids Commercial(11-15yrs) £14 Chloe,,,28,2
+2026-11-05T02:09:02+00:00,Pineapple Dance Studios,754247,2026-11-08 3:00 pm,Ballet & Tap Pop-Up! (Int/Adv/Pro) £20 Anna & Hannah,,,50,26
+2026-11-05T02:09:02+00:00,The Manor LDN,51336,2026-11-05 16:00,Contemporary,Cover - Courtney Sutherland,Studio 6,40,7
+2026-11-05T02:09:02+00:00,The Manor LDN,54404,2026-11-05 19:00,Eryn’s Improvers,Eryn Bates,Studio 6,45,12
+2026-11-05T02:09:02+00:00,The Manor LDN,42124,2026-11-05 19:00,Heels Choreography,Weronika Wiktoria,Studio 5,50,8
+2026-11-05T02:09:02+00:00,The Manor LDN,42177,2026-11-05 20:30,Smooth Choreography,Eryn Bates,Studio 5,60,10
+2026-11-05T02:09:02+00:00,The Manor LDN,54466,2026-11-05 19:00,Choreography,Dan Park,Studio 3,25,4
+2026-11-05T02:09:02+00:00,The Manor LDN,42283,2026-11-05 20:30,Beginner/Intermediate Heels class,Brina & Weronika,Studio 6,45,22
+2026-11-05T02:09:02+00:00,The Manor LDN,51427,2026-11-05 17:30,Commercial Choreography,Poppy Olivia,Studio 5,55,48
+2026-11-05T02:09:02+00:00,The Manor LDN,54580,2026-11-05 19:30,Intermediate Heels,Danielle Murdock,Studio 4,32,6
+2026-11-05T02:09:02+00:00,The Manor LDN,54796,2026-11-05 16:00,Commercial/Jazz Funk,Cover - Charlie Balloqui,Studio 5,55,8
+2026-11-05T02:09:02+00:00,The Manor LDN,41538,2026-11-05 17:30,Choreography,Jaron Johnson,Studio 1,100,6
+2026-11-05T02:09:02+00:00,The Manor LDN,41591,2026-11-05 19:00,Choreography,Rowan Chambers,Studio 1,100,24
+2026-11-05T02:09:02+00:00,The Manor LDN,41699,2026-11-05 17:30,Commercial,Christina Andrea,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,41753,2026-11-05 20:30,Vogue Fem 101 with Alizé,Alizé,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,50088,2026-11-05 17:30,Contemporary,Samara Tong,Studio 2,33,2
+2026-11-05T02:09:02+00:00,The Manor LDN,53080,2026-11-05 14:30,Jazz Fusion,Cover - Jack Palmer,Studio 6,40,40
+2026-11-05T02:09:02+00:00,The Manor LDN,61604,2026-11-05 18:30,Intermediate Commercial,Melly Cardell,Studio 4,30,4
+2026-11-05T02:09:02+00:00,The Manor LDN,61670,2026-11-05 19:30,Beginners Commercial,Melly Cardell,Studio 2,35,13
+2026-11-05T02:09:02+00:00,The Manor LDN,41432,2026-11-05 12:45,Professional Jazz Styles,Cover - Madison Mclaren,Studio 5,45,9
+2026-11-05T02:09:02+00:00,The Manor LDN,63243,2026-11-05 20:30,Pop-Up// Denzil Sampson Choreography ,Denzil Sampson,Studio 2,36,12
+2026-11-05T02:09:02+00:00,The Manor LDN,62566,2026-11-06 19:00,Choreography class ,Kieron Simms,Studio 3,25,2
+2026-11-05T02:09:02+00:00,The Manor LDN,42336,2026-11-06 11:30,Jazz,Amélie Pollock,Studio 6,45,32
+2026-11-05T02:09:02+00:00,The Manor LDN,42440,2026-11-06 18:00,Kpop All Levels with Studio 808,Studio 808,Studio 6,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,42544,2026-11-06 18:30,Heels Choreography & Technique,Yuliia Palaida,Studio 5,50,8
+2026-11-05T02:09:02+00:00,The Manor LDN,42752,2026-11-06 19:00,Beginners Old Way Vogue,Gadget Louboutin,Studio 2,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,54619,2026-11-06 19:00,Intermediate Heels,Tarek Khwiss,Studio 4,32,2
+2026-11-05T02:09:02+00:00,The Manor LDN,42492,2026-11-06 19:30,Kpop All Levels with Studio 808,Studio 808,Studio 6,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,54097,2026-11-06 18:00,Beginners Commercial ,Tarek Khwiss,Studio 4,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,63037,2026-11-06 20:00,Pop-Up// In Her Zone Heels with Kissy Iyla,Kissy Iyla,Studio 5,60,12
+2026-11-05T02:09:02+00:00,The Manor LDN,61786,2026-11-06 13:00,JAZZ,Luca Dinardo,Studio 6,35,5
+2026-11-05T02:09:02+00:00,The Manor LDN,43340,2026-11-07 11:00,Beginners Contemporary,George Butler,Studio 6,40,2
+2026-11-05T02:09:02+00:00,The Manor LDN,43392,2026-11-07 12:00,Beginners Heels,Beyoncé Sunley,Studio 2,30,2
+2026-11-05T02:09:02+00:00,The Manor LDN,43444,2026-11-07 13:00,Beginners Commercial,Melly Cardell,Studio 3,25,6
+2026-11-05T02:09:02+00:00,The Manor LDN,48155,2026-11-07 13:00,Heel’ography with Beyoncé Sunley,Beyoncé Sunley,Studio 2,36,7
+2026-11-05T02:09:02+00:00,The Manor LDN,43496,2026-11-07 14:00,Commercial RnB Vibes,Beccy Boom,Studio 3,45,3
+2026-11-05T02:09:02+00:00,The Manor LDN,54639,2026-11-07 15:00,Intermediate Heels,Beyoncé Sunley,Studio 2,45,4
+2026-11-05T02:09:02+00:00,The Manor LDN,43808,2026-11-07 16:00,Choreography,Ezzy Nzewi,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,63332,2026-11-07 16:00,Pop-Up// The Tellers Company ,Taylor Walker,Studio 2,25,8
+2026-11-05T02:09:02+00:00,The Manor LDN,62698,2026-11-07 13:00,Pop-Up// HEELS WITH V,Varvara Perri,Studio 4,32,2
+2026-11-05T02:09:02+00:00,The Manor LDN,54838,2026-11-07 17:30,High Heels ,Caroline Rambor,Studio 2,35,1
+2026-11-05T02:09:02+00:00,The Manor LDN,63197,2026-11-07 19:00,Pop-Up// Workshop by Radig Badalov,Radig Badalov,Studio 4,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,52455,2026-11-07 17:30,CONTEMPORARY FUSION,Jana Bednarova,Studio 6,32,2
+2026-11-05T02:09:02+00:00,The Manor LDN,53046,2026-11-07 11:30,Madeleine Waters - MovesLikeWaters,Madeleine Waters,Studio 4,32,1
+2026-11-05T02:09:02+00:00,The Manor LDN,53855,2026-11-07 14:30,Anastasia Vlasova,Anastasia Frame Up,Studio 4,32,2
+2026-11-05T02:09:02+00:00,The Manor LDN,63203,2026-11-07 18:00,Pop-Up// Layla Kao Choreography,Guest Faculty,Studio 5,45,33
+2026-11-05T02:09:02+00:00,The Manor LDN,62297,2026-11-07 10:00,Manor Academy Kids - Commercial ,Jamie Mason,Studio 3,25,2
+2026-11-05T02:09:02+00:00,The Manor LDN,62305,2026-11-07 11:00,Manor Academy Kids - Commercial ,Jamie Mason,Studio 3,24,2
+2026-11-05T02:09:02+00:00,The Manor LDN,54667,2026-11-08 13:00,Intermediate Heels,Kamilla Halid,Studio 4,30,1
+2026-11-05T02:09:02+00:00,The Manor LDN,51600,2026-11-08 16:00,Heels,Zoe Slatter / Martina Fornaro,Studio 4,32,2
+2026-11-05T02:09:02+00:00,The Manor LDN,62704,2026-11-08 13:00,Pop-Up// Contemporary with Téa Ryan,Téa Ryan,Studio 2,36,3
+2026-11-05T02:09:02+00:00,The Manor LDN,62774,2026-11-08 16:00,Contemporary Lyrical ,Samantha Elmer,Studio 6,40,9
+2026-11-05T02:09:02+00:00,The Manor LDN,44117,2026-11-08 10:00,Barre,Chani Bell,Studio 6,40,3
+2026-11-05T02:09:02+00:00,The Manor LDN,44169,2026-11-08 11:00,Lengthen And Strengthen ,Chani Bell,Studio 4,45,2
+2026-11-05T02:09:02+00:00,The Manor LDN,44326,2026-11-08 12:00,Beginners Commercial Jazz,Chani Bell,Studio 4,45,1
+2026-11-05T02:09:02+00:00,The Manor LDN,44430,2026-11-08 17:30,Commercial Choreography,Kate Orrells,Studio 6,45,6
+2026-11-05T02:09:02+00:00,The Manor LDN,44690,2026-11-08 16:00,Dancehall ,Margarida Peneda,Studio 3,27,4
+2026-11-05T02:09:02+00:00,The Manor LDN,51190,2026-11-08 14:30,HeelsUp with Elisa Bei,Cover - Cover - Marlie Goddard,Studio 4,33,2
+2026-11-05T02:09:02+00:00,The Manor LDN,57620,2026-11-08 14:30,Commercial & Jazzfunk,Yao Yao,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,61501,2026-11-08 15:00,I.AM.HER Heels ,Li Li Hodge,Studio 2,36,10
+2026-11-05T02:09:02+00:00,The Manor LDN,61965,2026-11-08 16:30,Hip Hop Choreography,Yao Yao,Studio 2,35,1
+2026-11-05T02:09:02+00:00,The Manor LDN,62453,2026-11-08 13:00,Beginners Commercial,Alja Ursic Arko,Studio 3,25,6
+2026-11-05T02:09:02+00:00,The Manor LDN,37489,2026-11-09 17:00,Contemporary Fusion,Sam Parry,Studio 1,100,0
+2026-11-05T02:09:02+00:00,The Manor LDN,37541,2026-11-09 19:00,Contemporary ,Cover - Phoebe Lindenbach,Studio 1,100,0
+2026-11-05T02:09:02+00:00,The Manor LDN,37749,2026-11-09 20:00,Commercial Dancehall,Beccy Boom,Studio 2,44,1
+2026-11-05T02:09:02+00:00,The Manor LDN,48947,2026-11-09 19:00,Smooth Choreography Int/Adv,Alja Ursic Arko,Studio 3,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,38036,2026-11-09 19:00,Sisco Gomez,Sisco Gomez,Studio 4,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,38467,2026-11-09 20:30,HeelsUp with Elisa Bei,Elisa Bei,Studio 5,55,0
+2026-11-05T02:09:02+00:00,The Manor LDN,38571,2026-11-09 18:30,Beginners Heels,Danielle Murdock,Studio 6,40,2
+2026-11-05T02:09:02+00:00,The Manor LDN,38623,2026-11-09 19:30,Beginners Commercial,Danielle Murdock,Studio 6,45,4
+2026-11-05T02:09:02+00:00,The Manor LDN,39975,2026-11-09 14:30,Jazz Styles,Jared Hageman,Studio 6,35,6
+2026-11-05T02:09:02+00:00,The Manor LDN,54817,2026-11-09 17:30,Commercial / Jazz Funk Choreography,Amie Mills,Studio 5,55,4
+2026-11-05T02:09:02+00:00,The Manor LDN,62715,2026-11-09 19:00,Choreography,Alex Chambers,Studio 5,55,2
+2026-11-05T02:09:02+00:00,The Manor LDN,49499,2026-11-09 17:30,Beginners Commercial,Ysé Beal,Studio 6,35,1
+2026-11-05T02:09:02+00:00,The Manor LDN,46099,2026-11-09 17:30,Heels Choreography ,Lada Kasynets,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,62903,2026-11-09 20:30,Commercial Stage  ,Danni Cash,Studio 4,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,52068,2026-11-09 16:00,Commercial Choreography,Orla Barker,Studio 3,25,2
+2026-11-05T02:09:02+00:00,The Manor LDN,53640,2026-11-09 20:30,Commercial Performance - Beg/Int,Randall Watson,Studio 6,45,0
+2026-11-05T02:09:02+00:00,The Manor LDN,63052,2026-11-09 17:30,Jazz Styles,Adam Maclean,Studio 4,30,0
+2026-11-05T02:09:02+00:00,The Manor LDN,62127,2026-11-09 19:00,Beginners Hip Hop,Anastasiia Artiushok,Studio 2,35,0
+2026-11-05T02:09:02+00:00,The Manor LDN,62333,2026-11-09 16:00,Neal Piron/Shaun Niles,Neal Piron,Studio 6,45,0
+2026-11-05T02:09:02+00:00,The Manor LDN,62527,2026-11-10 20:30,Commercial Choreography,Freddie Conway,Studio 4,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,63262,2026-11-10 20:30,Anastasia Vlasova,Anastasia Frame Up,Studio 2,35,0
+2026-11-05T02:09:02+00:00,The Manor LDN,54559,2026-11-10 18:30,Intermediate Commercial,Melly Cardell,Studio 6,45,0
+2026-11-05T02:09:02+00:00,The Manor LDN,51485,2026-11-10 20:30,JBP IMPROVERS COMMERCIAL,Joshua Pilmore,Studio 6,35,1
+2026-11-05T02:09:02+00:00,The Manor LDN,38883,2026-11-10 14:30,Jazz Funk,Drew Shuttleworth,Studio 6,45,3
+2026-11-05T02:09:02+00:00,The Manor LDN,38987,2026-11-10 17:30,Heels,Jenny Stones,Studio 5,50,2
+2026-11-05T02:09:02+00:00,The Manor LDN,39039,2026-11-10 19:00,Jazz Fusion,Weronika Wiktoria,Studio 5,65,0
+2026-11-05T02:09:02+00:00,The Manor LDN,39455,2026-11-10 17:30,Experimental,Hannah Arbury,Studio 2,35,0
+2026-11-05T02:09:02+00:00,The Manor LDN,63327,2026-11-10 20:30,Pop-Up// Lorenzo Pryce Choreography,Lorenzo Pryce,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,39611,2026-11-10 20:30,Heels,Brina Brecelj,Studio 1,90,2
+2026-11-05T02:09:02+00:00,The Manor LDN,39715,2026-11-10 17:30,Beginners Hip Hop,Jamie Mason,Studio 6,45,1
+2026-11-05T02:09:02+00:00,The Manor LDN,39819,2026-11-10 19:30,Beginners Heels,Tarek Khwiss,Studio 6,44,1
+2026-11-05T02:09:02+00:00,The Manor LDN,40043,2026-11-10 16:00,Jazz Styles,Jared Hageman,Studio 5,44,1
+2026-11-05T02:09:02+00:00,The Manor LDN,53525,2026-11-10 11:00,Musical Theatre Jazz,Laura Hills,Studio 5,50,1
+2026-11-05T02:09:02+00:00,The Manor LDN,55028,2026-11-10 19:00,Choreography,Jamie Mason,Studio 4,32,1
+2026-11-05T02:09:02+00:00,The Manor LDN,45908,2026-11-10 20:30,Beginners Commercial,Melly Cardell,Studio 5,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,46662,2026-11-10 12:30,Stage Choreography,Steph Martis,Studio 5,35,2
+2026-11-05T02:09:02+00:00,The Manor LDN,47154,2026-11-10 18:00,Beginners Contemporary,George Butler,Studio 4,30,2
+2026-11-05T02:09:02+00:00,The Manor LDN,50959,2026-11-10 19:00,Smooth Choreography Beg/Int,Alja Ursic Arko,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,62935,2026-11-10 19:00,Commercial,Joshua Pilmore,Studio 1,85,2
+2026-11-05T02:09:02+00:00,The Manor LDN,53777,2026-11-10 19:00,Heels Choreography,Lowri Jackson,Studio 2,36,21
+2026-11-05T02:09:02+00:00,The Manor LDN,61351,2026-11-10 17:30,Pop-Up// Simon Larrezet Choreography,Simon Larrezet,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,61382,2026-11-10 16:00,Choreography,Diezel Morar,Studio 6,45,3
+2026-11-05T02:09:02+00:00,The Manor LDN,48834,2026-11-11 12:30,Jazz,Cover - Chani Bell,Studio 6,35,1
+2026-11-05T02:09:02+00:00,The Manor LDN,54491,2026-11-11 18:30,Beginners Commercial,Garry Lee,Studio 2,35,0
+2026-11-05T02:09:02+00:00,The Manor LDN,49078,2026-11-11 20:30,Beginners Floor Technique in Heels,Beyoncé Sunley,Studio 4,30,0
+2026-11-05T02:09:02+00:00,The Manor LDN,52229,2026-11-11 19:00,Heel’ography with Beyoncé Sunley,Beyoncé Sunley,Studio 6,45,1
+2026-11-05T02:09:02+00:00,The Manor LDN,54740,2026-11-11 16:00,Commercial choreography ,Jack Goldsmith,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,40266,2026-11-11 11:00,Lucy Jane Adcock Musical Theatre Jazz,Lucy Jane Adcock,Studio 6,35,1
+2026-11-05T02:09:02+00:00,The Manor LDN,40371,2026-11-11 14:00,Jazz,Jemima Gillespie,Studio 6,40,0
+2026-11-05T02:09:02+00:00,The Manor LDN,40839,2026-11-11 19:00,Zaniah Fae Choreography,Zaniah Fae,Studio 5,55,0
+2026-11-05T02:09:02+00:00,The Manor LDN,49358,2026-11-11 20:30,Heels with Eleni,Eleni Koutis,Studio 5,50,0
+2026-11-05T02:09:02+00:00,The Manor LDN,45562,2026-11-11 19:30,Dance With Demss; Beginners Afro class ,Demss Dakotaa,Studio 2,30,0
+2026-11-05T02:09:02+00:00,The Manor LDN,52812,2026-11-11 15:30,All Levels Jazz ,Carolyn Rupp,Studio 6,45,2
+2026-11-05T02:09:02+00:00,The Manor LDN,52860,2026-11-11 17:30,Choreography,Jordan Melchor,Studio 3,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,54272,2026-11-11 19:00,Contemporary Fusion,Ljay Halliday,Studio 4,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,63112,2026-11-11 20:30,Pop-Up// Jordan JFunk Choreography,Jordan JFunk,Studio 2,36,1
+2026-11-05T02:09:02+00:00,The Manor LDN,63137,2026-11-11 19:00,Hip Hop Commercial,Jamie Mason,Studio 3,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,63217,2026-11-11 17:30,Pop-up//Latin for Stage,Guest Faculty,Studio 4,32,6
+2026-11-05T02:09:02+00:00,The Manor LDN,61199,2026-11-11 20:30,Feminine choreography,Shona Wilson,Studio 6,45,0
+2026-11-05T02:09:02+00:00,The Manor LDN,61234,2026-11-11 17:30,Contemporary,Cover - Jacqueline Morrison,Studio 6,32,1
+2026-11-05T02:09:02+00:00,The Manor LDN,63229,2026-11-11 20:00,Pop-Up// DANCEHALL TECHNIQUE (Workshop with Olivia Beckford & Amber Rae),Amber Rae,Studio 1,90,33
+2026-11-05T02:09:02+00:00,The Manor LDN,62062,2026-11-11 20:30,New Way Vogue,Sattva Ninja,Studio 3,25,1
+2026-11-05T02:09:02+00:00,The Manor LDN,54405,2026-11-12 19:00,Eryn’s Improvers,Eryn Bates,Studio 6,45,0
+2026-11-05T02:09:02+00:00,The Manor LDN,51337,2026-11-12 16:00,Contemporary,Cover - Joshua Williams,Studio 6,40,0
+2026-11-05T02:09:02+00:00,The Manor LDN,42125,2026-11-12 19:00,Heels Choreography,Weronika Wiktoria,Studio 5,50,0
+2026-11-05T02:09:02+00:00,The Manor LDN,42178,2026-11-12 20:30,Smooth Choreography,Eryn Bates,Studio 5,60,0
+2026-11-05T02:09:02+00:00,The Manor LDN,54467,2026-11-12 19:00,Choreography,Dan Park,Studio 3,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,42284,2026-11-12 20:30,Beginner/Intermediate Heels class,Brina & Weronika,Studio 6,45,0
+2026-11-05T02:09:02+00:00,The Manor LDN,51428,2026-11-12 17:30,Commercial Choreography,Poppy Olivia,Studio 5,55,0
+2026-11-05T02:09:02+00:00,The Manor LDN,54581,2026-11-12 19:30,Intermediate Heels,Danielle Murdock,Studio 4,32,0
+2026-11-05T02:09:02+00:00,The Manor LDN,54797,2026-11-12 16:00,Commercial/Jazz Funk,Morrie Harris,Studio 5,55,0
+2026-11-05T02:09:02+00:00,The Manor LDN,41433,2026-11-12 12:45,Professional Jazz Styles,Cover - Madison Mclaren,Studio 5,45,0
+2026-11-05T02:09:02+00:00,The Manor LDN,41539,2026-11-12 17:30,Choreography,Jaron Johnson,Studio 1,100,0
+2026-11-05T02:09:02+00:00,The Manor LDN,41592,2026-11-12 19:00,Choreography,Rowan Chambers,Studio 1,100,0
+2026-11-05T02:09:02+00:00,The Manor LDN,41700,2026-11-12 17:30,Commercial,Christina Andrea,Studio 3,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,41754,2026-11-12 20:30,Vogue Fem 101 with Alizé,Alizé,Studio 3,25,0
+2026-11-05T02:09:02+00:00,The Manor LDN,50089,2026-11-12 17:30,Contemporary,Samara Tong,Studio 2,33,0
+2026-11-05T02:09:02+00:00,The Manor LDN,53081,2026-11-12 14:30,Jazz Fusion,Alfie Kennedy,Studio 6,40,0
+2026-11-05T02:09:02+00:00,The Manor LDN,63213,2026-11-12 20:30,Pop-Up// Lola Beckers Choreography,Lola Beckers,Studio 1,100,64
+2026-11-05T02:09:02+00:00,The Manor LDN,61605,2026-11-12 18:30,Intermediate Commercial,Melly Cardell,Studio 4,30,0
+2026-11-05T02:09:02+00:00,The Manor LDN,61671,2026-11-12 19:30,Beginners Commercial,Melly Cardell,Studio 2,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,43863457,2026-11-05 18:30,Isabella Wallace - Commercial Choreography,,,35,2
+2026-11-05T02:09:02+00:00,Base Dance Studios,43348572,2026-11-05 18:30,Denise Tan - Contemporary,,,30,2
+2026-11-05T02:09:02+00:00,Base Dance Studios,13011044,2026-11-05 18:30,Sisco Gomez - Performance Technique,,,55,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,31922365,2026-11-05 19:00,Gaia Frucco - Hip Hop,,,30,7
+2026-11-05T02:09:02+00:00,Base Dance Studios,30499185,2026-11-05 20:00,Hana & Ro - Bachata,,,30,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,27903841,2026-11-05 20:00,Klaudia Karwan - Twerk,,,35,2
+2026-11-05T02:09:02+00:00,Base Dance Studios,27904118,2026-11-05 20:00,Louis Lewinson - Hip Hop,,,30,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,13027151,2026-11-05 20:00,John Graham & Marko Stamenkovic - Choreography,,,55,2
+2026-11-05T02:09:02+00:00,Base Dance Studios,27903994,2026-11-05 20:00,Wallis Pipe - Commercial,,,75,2
+2026-11-05T02:09:02+00:00,Base Dance Studios,44130277,2026-11-05 21:30,Cathy Tse & Tyler Boyd-Meredith - Locking Choreography,,,30,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,41158030,2026-11-05 21:30,Jayla James- Heels,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,34489790,2026-11-05 21:30,Natalia Delmastro - Reggaeton Choreography,,,55,3
+2026-11-05T02:09:02+00:00,Base Dance Studios,22968220,2026-11-06 17:00,Amie Mills - Commercial Choreography,,,55,14
+2026-11-05T02:09:02+00:00,Base Dance Studios,41244525,2026-11-06 18:30,Alex Codd - Jazz Styles,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,13154756,2026-11-06 18:30,Jaron Johnson - Choreography,,,75,3
+2026-11-05T02:09:02+00:00,Base Dance Studios,25759973,2026-11-06 20:00,Yse & Luke - Hip Hop Fusion,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,13155955,2026-11-07 11:00,Takkies - Amapiano,,,55,5
+2026-11-05T02:09:02+00:00,Base Dance Studios,13156236,2026-11-07 12:30,Yan Yin Yung - Contemporary,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,43817606,2026-11-07 12:30,AMAheels (Amapiano with Heels),,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,13156083,2026-11-07 12:30,Heel & Feels (Chilly K) - 18+ Beginners Heels,,,55,5
+2026-11-05T02:09:02+00:00,Base Dance Studios,13156728,2026-11-07 14:00,Unapologetic - Commercial Choreography,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,37271052,2026-11-07 15:30,Alejandro Villalobos - Latin Flow,,,35,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,42845208,2026-11-08 12:30,Carla Ritmo Otaku - Dance Fitness Class,,,30,3
+2026-11-05T02:09:02+00:00,Base Dance Studios,21905855,2026-11-08 12:30,Jaron Johnson - Beginners Choreography,,,75,15
+2026-11-05T02:09:02+00:00,Base Dance Studios,13159441,2026-11-08 14:00,Jaron Johnson - Choreography,,,75,8
+2026-11-05T02:09:02+00:00,Base Dance Studios,44418443,2026-11-08 14:30,Eleni Koutis - Contemporary Fusion,,,55,3
+2026-11-05T02:09:02+00:00,Base Dance Studios,41470976,2026-11-08 17:00,Ellie-Georgia- Commercial,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,44813662,2026-11-08 17:00,Lisi Gutierrez - Cuban Salsa Ladies Styling,,,30,2
+2026-11-05T02:09:02+00:00,Base Dance Studios,41265947,2026-11-08 18:30,Fi Kim- Commercial Choreography,,,30,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,42244428,2026-11-08 20:00,Monami Miwa - Hip Hop,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,33442746,2026-11-09 17:00,Randall Watson - Commercial,,,75,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,39494676,2026-11-09 19:00,Petrelle Dias - Heels,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,37154304,2026-11-09 19:00,Jutsu - Waving Foundation & Basics,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,12693484,2026-11-09 20:00,Nicola Mac - Jazz,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,37671801,2026-11-09 20:00,Doug Da Silva - Not Just Hip Hop,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,36347182,2026-11-09 20:00,Jeremy Lee - Commercial Choreography,,,75,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,43392364,2026-11-09 20:00,Poppy Tremlett - Improvers Choreography,,,55,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,12693675,2026-11-09 20:30,Ignition Dance - Dancehall (Female Only),,,35,3
+2026-11-05T02:09:02+00:00,Base Dance Studios,34220212,2026-11-09 21:30,Natalia Ford - Shuffle & Shapes,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,37672254,2026-11-10 18:30,Elaine Simpson - Just Vibes Hip Hop & RnB,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,12708378,2026-11-10 19:00,Marky J - Beginners Commercial,,,25,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,27903700,2026-11-10 20:00,Dhyey Kotak - Bollywood Fusion,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,38056144,2026-11-10 20:00,Olha Temna - Commercial Choreo,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,12708593,2026-11-10 20:00,Shawn Aimey - Popping,,,55,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,12708805,2026-11-10 21:30,HomeBros - Afro Dance,,,55,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,12708911,2026-11-10 21:30,Diva - Oldway Performance,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,42131826,2026-11-11 18:30,Georgia Cameron - Heels Foundation and Choreography,,,75,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,44504806,2026-11-11 18:30,Chloe Jackson - Commercial,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,12962459,2026-11-11 19:00,Kane Foley - Commercial Pop,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,25563240,2026-11-11 19:00,Yao Yao & Luci Hong - Commercial & Jazz Funk,,,30,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,39773898,2026-11-11 20:00,Yuichiro - Hip Hop Commercial,,,75,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,39175783,2026-11-11 20:00,Atul Bajaj - Bollywood Fusion Funk,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,35370876,2026-11-11 20:00,Luci Hong - Jazz Funk/Commercial (Absolute Beginners),,,30,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,41039568,2026-11-11 20:00,Hip Hop Foundations (Beg),,,30,1
+2026-11-05T02:09:02+00:00,Base Dance Studios,41459175,2026-11-11 21:00,Yao Yao- Hip Hop Choreography,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,44259500,2026-11-11 21:30,Nonoka Yurugi- Hip Hop,,,55,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,41265089,2026-11-11 21:30,Fi Kim- K-POP,,,75,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,36178836,2026-11-11 21:30,Jordan James Douglas - Krump,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,43348573,2026-11-12 18:30,Denise Tan - Contemporary,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,43863458,2026-11-12 18:30,Isabella Wallace - Commercial Choreography,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,13011045,2026-11-12 18:30,Sisco Gomez - Performance Technique,,,55,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,31922366,2026-11-12 19:00,Gaia Frucco - Hip Hop,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,30499186,2026-11-12 20:00,Hana & Ro - Bachata,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,27903842,2026-11-12 20:00,Klaudia Karwan - Twerk,,,35,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,27903995,2026-11-12 20:00,Wallis Pipe - Commercial,,,75,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,27904119,2026-11-12 20:00,Louis Lewinson - Hip Hop,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,13027152,2026-11-12 20:00,John Graham & Marko Stamenkovic - Choreography,,,55,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,44130278,2026-11-12 21:30,Cathy Tse & Tyler Boyd-Meredith - Locking Choreography,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,41158031,2026-11-12 21:30,Jayla James- Heels,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,34489791,2026-11-12 21:30,Natalia Delmastro - Reggaeton Choreography,,,55,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,22968221,2026-11-13 17:00,Amie Mills - Commercial Choreography,,,55,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,41244526,2026-11-13 18:30,Alex Codd - Jazz Styles,,,30,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,13154757,2026-11-13 18:30,Jaron Johnson - Choreography,,,75,0
+2026-11-05T02:09:02+00:00,Base Dance Studios,25759974,2026-11-13 20:00,Yse & Luke - Hip Hop Fusion,,,35,0
