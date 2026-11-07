@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-11-07T20:16:11",
+"generated_at": "2026-11-07T23:41:31",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -259,44 +259,6 @@
 ],
 "teachers": [
 "Edy Song"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "Pop-Up// Workshop by Radig Badalov",
-"style_raw": "Dancehall",
-"level_raw": "Intermediate",
-"date": "2026-11-07",
-"start_time": "19:00",
-"end_time": "20:30",
-"duration_min": 90,
-"teacher": "Radig Badalov",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£18",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "PARTY & CHOREOGRAPHY: BRING THE CLUB TO THE STUDIO🔥 Get ready for a high-energy experience filled with music, movement and pure party vibes! We're bringing the club to the studio for a session where we dance,  sweat, challenge ourselves and most importantly, have fun!  WHAT TO EXPECT🔥 Warm-Up & Dancehall Foundations We'll kick things off with an energetic warm-up using authentic Dancehall steps. Build on your foundations and get into the groove before we turn up the heat.  We bring up the energy and learn an exciting open-style choreography packed with musicality, flow and flavor. Get ready to",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Afro, Dancehall & Twerk",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Radig Badalov"
 ]
 },
 {
@@ -11632,7 +11594,7 @@
 "address": "13 Miles Street, London, SW8 1RZ",
 "postcode": "SW8 1RZ",
 "nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
-"price": "",
+"price": "£15",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/ventures-studio/e/ev-sxwpc-20261110190000",
@@ -12042,7 +12004,7 @@
 "address": "Pancras Square Leisure, 5 Pancras Square, London, N1C 4AG",
 "postcode": "N1C 4AG",
 "nearest_tube": "St Pancras International (National Rail, Thameslink); King's Cross (Thameslink, National Rail); King's Cross St. Pancras (Circle, Hammersmith & City, Metropolitan, Northern, Piccadilly, Victoria)",
-"price": "£15",
+"price": "",
 "price_note": "",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/lum3x/e/ev-sfcjx-20261110193000",
