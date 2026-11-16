@@ -17,6 +17,7 @@ They are rebuilt once a day. A landing page a few hours behind costs nothing,
 while rewriting thirty files nine times a day would bloat the repository.
 """
 import collections, datetime, html, json, pathlib, re
+from zoneinfo import ZoneInfo
 
 SITE = "https://dancetimetable.com"
 MIN_CLASSES = 12
@@ -105,7 +106,7 @@ def _ld(rows, name, url):
     ev = []
     for r in rows[:40]:
         item = {"@type": "Event", "name": r.get("class_name") or name,
-                "startDate": f'{r["date"]}T{r["start_time"]}:00+01:00',
+                "startDate": london_iso(r["date"], r["start_time"]),
                 "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
                 "eventStatus": "https://schema.org/EventScheduled",
                 "image": f"{SITE}/img/og-cover.jpg",
@@ -116,7 +117,7 @@ def _ld(rows, name, url):
                                          "addressLocality": "London", "addressCountry": "GB"}},
                 "organizer": {"@type": "Organization", "name": r.get("school")}}
         if r.get("end_time"):
-            item["endDate"] = f'{r["date"]}T{r["end_time"]}:00+01:00'
+            item["endDate"] = london_iso(r["date"], r["end_time"])
         d = re.sub(r"\s+", " ", (r.get("description") or "")).strip()
         if len(d) < 40:
             who = f" with {r['teacher']}" if r.get("teacher") else ""
@@ -142,7 +143,19 @@ def _ld(rows, name, url):
             + json.dumps(doc, ensure_ascii=False, separators=(",", ":")) + "</script>")
 
 
-def _page(template, *, path, title, desc, facet, value, ssr, ld):
+LONDON = ZoneInfo("Europe/London")
+
+
+def london_iso(date, hhmm):
+    """A class time with the offset London actually has on that day.
+
+    The offset was written out as +01:00, which is right from late March to late
+    October and an hour wrong for the rest of the year: after the clocks went
+    back, every event in the markup started an hour early.
+    """
+    return datetime.datetime.fromisoformat(f"{date}T{hhmm}:00").replace(tzinfo=LONDON).isoformat()
+
+def _page(template, *, path, title, desc, facet, value, ssr, ld, heading):
     url = f"{SITE}/{path[:-5]}"
     s = template
     s = re.sub(r"<title>.*?</title>", f"<title>{_e(title)}</title>", s, count=1, flags=re.S)
@@ -150,6 +163,11 @@ def _page(template, *, path, title, desc, facet, value, ssr, ld):
                f'<meta name="description" content="{_e(desc)}">', s, count=1)
     s = re.sub(r'<link rel="canonical" href="[^"]*">',
                f'<link rel="canonical" href="{_e(url)}">', s, count=1)
+    # All of these pages used to say "Find your dance class", the front page's
+    # heading, under forty-five different titles.
+    s, n = re.subn(r"<h1>.*?</h1>", f'<h1 class="long">{_e(heading)}</h1>', s, count=1, flags=re.S)
+    if n != 1:
+        raise SystemExit("index.html has no <h1> for the landing pages to replace")
     s = re.sub(r'<meta property="og:title" content="[^"]*">',
                f'<meta property="og:title" content="{_e(title)}">', s, count=1)
     s = re.sub(r'<meta property="og:description" content="[^"]*">',
@@ -240,7 +258,7 @@ def build(rows, venues=None):
                         f"over the next {DAYS} days, {price} a class.")
                 heading = f"{name} dance classes in London"
             u = _page(template, path=path, title=title, desc=desc,
-                      facet=FACET_OF[kind], value=name,
+                      facet=FACET_OF[kind], value=name, heading=heading,
                       ssr=_ssr(rs, heading), ld=_ld(rs, heading, url))
             urls.append({"url": u, "label": label, "kind": kind, "page": True})
 

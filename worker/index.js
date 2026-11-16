@@ -449,7 +449,14 @@ export default {
     if (FILTER_PATH.test(url.pathname)) {
       const hit = await env.ASSETS.fetch(request);
       if (hit.status !== 404) return hit;
-      return env.ASSETS.fetch(new Request(new URL("/", url), request));
+      // No page was built for this address: a combination of filters, a slice
+      // too thin to earn one, or a slug that never existed. A person still gets
+      // the timetable, which reads the filters off the path. A crawler is told
+      // not to index it, or /style/anything-at-all is a copy of the front page.
+      const app = await env.ASSETS.fetch(new Request(new URL("/", url), request));
+      const out = new Response(app.body, app);
+      out.headers.set("X-Robots-Tag", "noindex, follow");
+      return out;
     }
 
     // Everything that is not the cover-group API is a file in site/.

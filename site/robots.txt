@@ -17,7 +17,7 @@ Disallow: /level/*/
 Disallow: /school/*/
 Disallow: /type/
 Disallow: /teacher/
-Disallow: /near/
+Disallow: /near/*/
 Disallow: /near-me
 
 Sitemap: https://dancetimetable.com/sitemap.xml

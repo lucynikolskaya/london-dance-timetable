@@ -101,7 +101,7 @@ def ld_events(rows):
     """schema.org Events, so a search engine can show times and prices."""
     ev = []
     for r in rows:
-        start = f'{r["date"]}T{r["start_time"]}:00+01:00'
+        start = build_facets.london_iso(r["date"], r["start_time"])
         item = {
             "@type": "Event",
             "name": r.get("class_name") or "Dance class",
@@ -133,7 +133,7 @@ def ld_events(rows):
                  + (f". Level: {lvl}." if lvl else "."))
         item["description"] = d      # already an extract, see build_table.short_description
         if r.get("end_time"):
-            item["endDate"] = f'{r["date"]}T{r["end_time"]}:00+01:00'
+            item["endDate"] = build_facets.london_iso(r["date"], r["end_time"])
         if r.get("teacher"):
             item["performer"] = {"@type": "Person", "name": r["teacher"]}
         if r.get("booking_url"):
@@ -328,7 +328,7 @@ Disallow: /level/*/
 Disallow: /school/*/
 Disallow: /type/
 Disallow: /teacher/
-Disallow: /near/
+Disallow: /near/*/
 Disallow: /near-me
 
 Sitemap: {SITE}/sitemap.xml

@@ -39,7 +39,9 @@ def tabs(current):
     return "\n    ".join(out)
 
 
-HEAD = """<meta charset="utf-8">
+HEAD = """<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title_tag}</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
