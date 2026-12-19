@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-19T18:34:29",
+"generated_at": "2026-12-19T23:06:01",
 "classes": [
 {
 "school": "Base Dance Studios",
@@ -259,80 +259,6 @@
 ],
 "teachers": [
 "Veronika Borova"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "CONTEMPORARY FUSION",
-"style_raw": "Contemporary Fusion",
-"level_raw": "Int/Adv",
-"date": "2026-12-19",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Rainy Wu",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "(cover teacher)",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Jane's contemporary fusion blends the foundations of contemporary and flow with street dance style. Elements of smooth movement and power technique, and how to use them combined. Using detailed musicality to drive the intention behind the movement. You will work on improvisation in a safe environment and learn how to use different parts of your body to initiate and lead a movement, such as exploring how to express through dance. ",
-"cancelled": false,
-"level_group": "Int/Adv",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Contemporary"
-],
-"level_groups": [
-"Int/Adv"
-],
-"teachers": [
-"Rainy Wu"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "High Heels",
-"style_raw": "Heels",
-"level_raw": "Intermediate",
-"date": "2026-12-19",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Caroline Rambor",
-"teacher_instagram": "https://www.instagram.com/rambor_caroline/",
-"venue": "The Manor LDN – Studio 2",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "This class is a safe space to explore sensuality, confidence, and personal growth. I love bringing different styles into my Heels classes, keeping each experience fresh, fun, and inspiring.\r\nMy classes combine choreography, technique, performance, and attitude, while encouraging everyone to challenge themselves and grow. It’s a place to connect, share, and enjoy the journey together.",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Caroline Rambor"
 ]
 },
 {
