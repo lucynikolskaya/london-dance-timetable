@@ -1,266 +1,6 @@
 {
-"generated_at": "2026-12-19T23:06:01",
+"generated_at": "2026-12-20T05:09:26",
 "classes": [
-{
-"school": "Base Dance Studios",
-"class_name": "Amapiano",
-"style_raw": "Amapiano",
-"level_raw": "All",
-"date": "2026-12-19",
-"start_time": "10:00",
-"end_time": "11:25",
-"duration_min": 85,
-"teacher": "Takkies Dinwiddy",
-"teacher_instagram": "https://www.instagram.com/takkies7/",
-"venue": "Base – Timberlake Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: All",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Afro, Dancehall & Twerk"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Takkies Dinwiddy"
-]
-},
-{
-"school": "Base Dance Studios",
-"class_name": "18+ Beginners Heels",
-"style_raw": "18+  Heels",
-"level_raw": "Beginners",
-"date": "2026-12-19",
-"start_time": "11:30",
-"end_time": "12:55",
-"duration_min": 85,
-"teacher": "Heels & Feels (Faculty)",
-"teacher_instagram": "https://www.instagram.com/heelsandfeelsuk/",
-"venue": "Base – Jackson Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: Beginners\r\n\r\nGet your weekly fix of heels technique which is a great entry class if you just want to learn the basics and get comfortable in your heels. We will focus on something different each week, including lines, how to walk, head whips, balance, and of course all the confidence to get you living and strutting away with a short routine to end the session. All the support, all the hype and all the feels with Heels & Feels instructors on rotation.\r\nFor more classes please follow @cherellejay @heelsandfeelsuk !",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Heels & Feels (Faculty)"
-]
-},
-{
-"school": "Base Dance Studios",
-"class_name": "AMAheels (Amapiano with Heels)",
-"style_raw": "AMAheels (Amapiano with Heels)",
-"level_raw": "All Levels Welcome",
-"date": "2026-12-19",
-"start_time": "11:30",
-"end_time": "12:55",
-"duration_min": 85,
-"teacher": "Takkies Dinwiddy",
-"teacher_instagram": "https://www.instagram.com/takkies7/",
-"venue": "Base – James Brown Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: All Levels Welcome \r\n\r\nBy Rockingnheels\r\n\r\nTurn up the Amapiano and step into your confidence! AMAheels is a high-energy heels class combining the infectious grooves of Amapiano with confident, feminine movement and feel-good choreography. Whether you’re new to dancing in heels or already love to strut, come ready to move, express yourself and own every step.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Heels",
-"audience": "",
-"level_review": "new level label",
-"style_review": "new style label",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Takkies Dinwiddy"
-]
-},
-{
-"school": "Base Dance Studios",
-"class_name": "Contemporary",
-"style_raw": "Contemporary",
-"level_raw": "All",
-"date": "2026-12-19",
-"start_time": "11:30",
-"end_time": "12:55",
-"duration_min": 85,
-"teacher": "Yung Yan Yin",
-"teacher_instagram": "https://www.instagram.com/yungyanyin/",
-"venue": "Base – Britney Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: All\r\n \r\nTrained in hip hop, jazz, commercial, ballet, and contemporary, Yan incorporates various dance styles into her classes with lyrical expression and huge emphasis on musicality. Her classes aim to focus on both physical and emotional expressions, as well as providing a safe creative space for dancers. Suitable for all levels.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Contemporary"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Yung Yan Yin"
-]
-},
-{
-"school": "Base Dance Studios",
-"class_name": "Commercial Choreography",
-"style_raw": "Commercial Choreography",
-"level_raw": "All/Intermediate",
-"date": "2026-12-19",
-"start_time": "13:00",
-"end_time": "14:25",
-"duration_min": 85,
-"teacher": "Unapologetic",
-"teacher_instagram": "https://www.instagram.com/unapologetic.uk/",
-"venue": "Base – Britney Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: All/Intermediate\r\n\r\n“Unapologetic created by queer creative duo Kimberley Collins (she/her) and MJ McGibbon (they/them). \r\n\r\nBringing years of industry experience between them, their combined credits span some of the biggest names and stages in the world, including Madonna, Kesha, Dua Lipa, Kim Petras, Robbie Williams, Sean Paul, Becky Hill, Billy Porter, George Shelley, and others alongside The MTV EMAs, The BRIT Awards, The Royal Variety Performance, Pride in London, and work across TV, film and theatre.\r\n\r\nBut Unapologetic is about more than credits.\r\n\r\nIt’s about creating space.\r\n\r\n",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Unapologetic"
-]
-},
-{
-"school": "Base Dance Studios",
-"class_name": "Latin Flow",
-"style_raw": "Latin Flow",
-"level_raw": "All",
-"date": "2026-12-19",
-"start_time": "14:30",
-"end_time": "15:55",
-"duration_min": 85,
-"teacher": "Alejandro Villalobos",
-"teacher_instagram": "https://www.instagram.com/alexx.vf/",
-"venue": "Base – Britney Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "Level: All\r\n\r\nIn this class, we'll dive into texture, dynamics, grooves, and fluidity, challenging both technique and artistry through latin influences. We'll move between choreography and exploration, focusing on musical interpretation, performance, and finding new ways to connect with the body. My goal is to create an environment where you can train, create, and push your movement while developing your own voice and flow. Come ready to sweat, explore, and move with intention.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Alejandro Villalobos"
-]
-},
-{
-"school": "Base Dance Studios",
-"class_name": "Dancehall",
-"style_raw": "Dancehall",
-"level_raw": "OPEN LEVEL",
-"date": "2026-12-19",
-"start_time": "16:00",
-"end_time": "16:55",
-"duration_min": 55,
-"teacher": "Veronika Borova",
-"teacher_instagram": "",
-"venue": "Base – Britney Studio",
-"address": "4 Tinworth Street, Vauxhall, London",
-"postcode": "SE11 5EJ",
-"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
-"price": "£12–15 (1 Base credit)",
-"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.basedancestudios.com/book-your-class",
-"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
-"description": "LEVEL: OPEN LEVEL \r\n\r\nA Dancehall class focused on developing your individual style, musicality, freestyle, creativity and confidence. We will explore different Dancehall movements, foundations and techniques while learning to express ourselves through the music. Open to everyone, whether you’re new to Dancehall or already have experience.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Afro, Dancehall & Twerk",
-"audience": "",
-"level_review": "new level label",
-"style_review": "new style label",
-"style_groups": [
-"Afro, Dancehall & Twerk"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Veronika Borova"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Ballet",
@@ -13615,6 +13355,43 @@
 "teachers": []
 },
 {
+"school": "The Manor LDN",
+"class_name": "Madeleine Waters - MovesLikeWaters",
+"style_raw": "Contemporary Jazz",
+"level_raw": "Int/Adv",
+"date": "2027-01-02",
+"start_time": "11:30",
+"end_time": "13:00",
+"duration_min": 90,
+"teacher": "Madeleine Waters",
+"teacher_instagram": "https://www.instagram.com/moveslikewaters/",
+"venue": "The Manor LDN – Studio 4",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "Class starts with a full warm up that focuses on movement foundations and sets us up for the routine ahead. We’ll work through any challenging technical elements in the choreography before learning a routine with influences from both jazz and contemporary styles. Once a month, there is a filming class where everyone has the opportunity to perform on camera.",
+"cancelled": false,
+"level_group": "Int/Adv",
+"style_group": "Contemporary",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Contemporary"
+],
+"level_groups": [
+"Int/Adv"
+],
+"teachers": [
+"Madeleine Waters"
+]
+},
+{
 "school": "Base Dance Studios",
 "class_name": "AMAheels (Amapiano with Heels)",
 "style_raw": "AMAheels (Amapiano with Heels)",
@@ -13652,6 +13429,43 @@
 ]
 },
 {
+"school": "The Manor LDN",
+"class_name": "Heel’ography with Beyoncé Sunley",
+"style_raw": "Heels",
+"level_raw": "Int/Adv",
+"date": "2027-01-02",
+"start_time": "13:00",
+"end_time": "14:30",
+"duration_min": 90,
+"teacher": "Beyoncé Sunley",
+"teacher_instagram": "https://www.instagram.com/beyonce_sunley/",
+"venue": "The Manor LDN – Studio 2",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£14",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "By blending elements from various dance styles into heels, each week offers a fresh and exciting challenge to push yourself out of your comfort zone and feel sexy! This class is designed to enhance your confidence in both technique and performance while ensuring you have fun in a safe and supportive environment.",
+"cancelled": false,
+"level_group": "Int/Adv",
+"style_group": "Heels",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Heels"
+],
+"level_groups": [
+"Int/Adv"
+],
+"teachers": [
+"Beyoncé Sunley"
+]
+},
+{
 "school": "XY Studio",
 "class_name": "K-Pop",
 "style_raw": "K-Pop",
@@ -13686,6 +13500,44 @@
 ],
 "teachers": [
 "Tia"
+]
+},
+{
+"school": "The Manor LDN",
+"class_name": "Pop-Up// Heel'ography with Beyoncé Sunley.",
+"style_raw": "Heels",
+"level_raw": "Beg / Int",
+"date": "2027-01-02",
+"start_time": "15:00",
+"end_time": "16:30",
+"duration_min": 90,
+"teacher": "Beyoncé Sunley",
+"teacher_instagram": "https://www.instagram.com/beyonce_sunley/",
+"venue": "The Manor LDN – Studio 2",
+"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
+"postcode": "N4 3JP",
+"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
+"price": "£15",
+"price_note": "",
+"drop_in_or_course": "Event / pop-up",
+"booking_url": "https://www.themanorldn.com/timetable",
+"source_url": "https://www.themanorldn.com/timetable",
+"description": "Join Beyoncé Sunley for a Beginner/Intermediate Heel'ography pop-up, designed to challenge you in heels whilst building confidence in a supportive environment.\r\nPerfect for dancers looking to build on their foundations, challenge themselves and develop their individual style.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Heels",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Heels",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Beyoncé Sunley"
 ]
 },
 {
@@ -13758,6 +13610,115 @@
 "Beg/Int"
 ],
 "teachers": []
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "Beginners",
+"date": "2027-01-03",
+"start_time": "14:00",
+"end_time": "15:30",
+"duration_min": 90,
+"teacher": "",
+"teacher_instagram": "",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sy96b-20270103140000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": []
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-03",
+"start_time": "15:30",
+"end_time": "17:00",
+"duration_min": 90,
+"teacher": "Lia",
+"teacher_instagram": "https://www.instagram.com/lia_ooyvyoo/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sh9v0-20270103153000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Lia"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-03",
+"start_time": "17:00",
+"end_time": "19:00",
+"duration_min": 120,
+"teacher": "Bebe",
+"teacher_instagram": "https://www.instagram.com/bebe_ning1101/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-slduh-20270103170000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class. | Bebe Choreo Leak It | Bebe Choreo Leak it.mov | (43.1 MB)",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Bebe"
+]
 }
 ]
 }
