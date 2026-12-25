@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-25T02:37:57",
+"generated_at": "2026-12-25T15:46:20",
 "classes": [
 {
 "school": "XY Studio",
@@ -13150,6 +13150,43 @@
 ],
 "teachers": [
 "Samradnyee"
+]
+},
+{
+"school": "DGC Dance",
+"class_name": "LE SSERAFIM - CRAZY",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-07",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Rosa",
+"teacher_instagram": "https://www.instagram.com/rosaburrr/",
+"venue": "Gym Nation Vauxhall",
+"address": "Gym Nation Vauxhall, Arch 59, Goding Street, London, SE11 5AW",
+"postcode": "SE11 5AW",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/dgcdance/e/ev-spcly-20270107190000",
+"source_url": "https://bookwhen.com/dgcdance",
+"description": "\"Highlight\" classes cover a specific section of the song e.g. pre-chorus & chorus; | \"Full song\" classes teach the full song choreography over a few weeks. | Booking Terms & Conditions | Up to 24 hours before your class, you can transfer your booking to other classes (of the same value or less) or class credit to use in future. | Bookings are non-refundable. | For full bookings terms and conditions: | https://www.dgcdance.com/booking-terms-and-conditions/",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Rosa"
 ]
 },
 {
