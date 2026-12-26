@@ -1,5 +1,5 @@
 {
-"generated_at": "2026-12-26T20:10:42",
+"generated_at": "2026-12-26T23:42:40",
 "classes": [
 {
 "school": "Danceworks",
@@ -8080,41 +8080,6 @@
 "teachers": [
 "Eliska Bouzkova"
 ]
-},
-{
-"school": "XY Studio",
-"class_name": "Promotional event - General",
-"style_raw": "Promotional event - General",
-"level_raw": "General",
-"date": "2027-01-01",
-"start_time": "10:00",
-"end_time": "11:00",
-"duration_min": 60,
-"teacher": "",
-"teacher_instagram": "",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-sbt6h-20270101100000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Other",
-"audience": "",
-"level_review": "new level label",
-"style_review": "new style label",
-"style_groups": [
-"Other"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": []
 },
 {
 "school": "The Manor LDN",
