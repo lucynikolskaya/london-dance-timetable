@@ -1,118 +1,6 @@
 {
-"generated_at": "2026-12-26T14:56:18",
+"generated_at": "2026-12-26T20:10:42",
 "classes": [
-{
-"school": "XY Studio",
-"class_name": "K-Pop “aespa - Kiss n Tell\" with Zhuzhu covering Tia",
-"style_raw": "K-Pop",
-"level_raw": "BEG/INT",
-"date": "2026-12-26",
-"start_time": "14:00",
-"end_time": "15:30",
-"duration_min": 90,
-"teacher": "Zhuzhu",
-"teacher_instagram": "https://www.instagram.com/fatanting/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£14",
-"price_note": "class passes from £10.68/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-sqa0l-20261226140000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"K-Pop"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Zhuzhu"
-]
-},
-{
-"school": "XY Studio",
-"class_name": "Commercial/Jazzfunk “Vinida Weng - 25°C” with Lia covering Melvin",
-"style_raw": "Commercial/Jazzfunk",
-"level_raw": "BEG/INT",
-"date": "2026-12-26",
-"start_time": "15:30",
-"end_time": "17:00",
-"duration_min": 90,
-"teacher": "Lia",
-"teacher_instagram": "https://www.instagram.com/lia_ooyvyoo/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£14",
-"price_note": "class passes from £10.68/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-svlto-20261226153000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Lia"
-]
-},
-{
-"school": "XY Studio",
-"class_name": "Commercial Choreography “LISA - Moonlit Floor”",
-"style_raw": "Choreography",
-"level_raw": "BEG/INT",
-"date": "2026-12-26",
-"start_time": "17:00",
-"end_time": "18:30",
-"duration_min": 90,
-"teacher": "Ririka",
-"teacher_instagram": "https://www.instagram.com/ririkainoue/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£14",
-"price_note": "class passes from £10.68/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-sn1xm-20261226170000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Ririka"
-]
-},
 {
 "school": "Danceworks",
 "class_name": "Classical Ballet",
@@ -722,7 +610,7 @@
 "address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
 "postcode": "WC1V 6HZ",
 "nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£14",
+"price": "Pass only (from £10.68/class)",
 "price_note": "class passes from £10.68/class",
 "drop_in_or_course": "Drop-in",
 "booking_url": "https://bookwhen.com/xystudio/e/ev-sw6yn-20261227140000",
@@ -1415,7 +1303,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Beginners K-pop with Zhuzhu covering Tia",
+"class_name": "Beginners K-pop \"TWICE - Feel Special\" with Zhuzhu covering Tia",
 "style_raw": "K-pop",
 "level_raw": "Beginners",
 "date": "2026-12-28",
@@ -3203,7 +3091,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Commercial/Jazzfunk",
+"class_name": "Commercial/Jazzfunk \"Tate McRae - Miss possessive\"",
 "style_raw": "Commercial/Jazzfunk",
 "level_raw": "Beginners",
 "date": "2026-12-29",
@@ -3647,7 +3535,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Commercial/Jazzfunk",
+"class_name": "Commercial/Jazzfunk \"Rihanna - We Found Love\"",
 "style_raw": "Commercial/Jazzfunk",
 "level_raw": "BEG/INT",
 "date": "2026-12-29",
@@ -8342,7 +8230,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "K-Pop",
+"class_name": "K-Pop \"ITZY - That's a No No\"",
 "style_raw": "K-Pop",
 "level_raw": "BEG/INT",
 "date": "2027-01-02",
@@ -8417,15 +8305,15 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Commercial/Jazzfunk",
+"class_name": "Commercial/Jazzfunk “ADELA - Nicole Kidman”",
 "style_raw": "Commercial/Jazzfunk",
 "level_raw": "BEG/INT",
 "date": "2027-01-02",
 "start_time": "15:30",
 "end_time": "17:00",
 "duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
+"teacher": "Lia",
+"teacher_instagram": "https://www.instagram.com/lia_ooyvyoo/",
 "venue": "XY STUDIO",
 "address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
 "postcode": "WC1V 6HZ",
@@ -8448,19 +8336,21 @@
 "level_groups": [
 "Beg/Int"
 ],
-"teachers": []
+"teachers": [
+"Lia"
+]
 },
 {
 "school": "XY Studio",
-"class_name": "Choreography",
+"class_name": "Hiphop Choreography \"FLO, Missy Elliott - Fly Girl\"",
 "style_raw": "Choreography",
 "level_raw": "BEG/INT",
 "date": "2027-01-02",
 "start_time": "17:00",
 "end_time": "18:30",
 "duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
+"teacher": "Minmin",
+"teacher_instagram": "https://www.instagram.com/minmin_yyyy/",
 "venue": "XY STUDIO",
 "address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
 "postcode": "WC1V 6HZ",
@@ -8484,19 +8374,21 @@
 "level_groups": [
 "Beg/Int"
 ],
-"teachers": []
+"teachers": [
+"Minmin"
+]
 },
 {
 "school": "XY Studio",
-"class_name": "Commercial/Jazzfunk",
-"style_raw": "Commercial/Jazzfunk",
-"level_raw": "Beginners",
+"class_name": "K-POP \"LE SSERAFIM - Perfect Night\"",
+"style_raw": "K-POP",
+"level_raw": "BEG/INT",
 "date": "2027-01-03",
 "start_time": "14:00",
 "end_time": "15:30",
 "duration_min": 90,
-"teacher": "",
-"teacher_instagram": "",
+"teacher": "Tia",
+"teacher_instagram": "https://www.instagram.com/tia_yty/",
 "venue": "XY STUDIO",
 "address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
 "postcode": "WC1V 6HZ",
@@ -8508,18 +8400,20 @@
 "source_url": "https://bookwhen.com/xystudio",
 "description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
 "cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
+"level_group": "Beg/Int",
+"style_group": "K-Pop",
 "audience": "",
 "level_review": "",
 "style_review": "",
 "style_groups": [
-"Jazz Funk / Commercial"
+"K-Pop"
 ],
 "level_groups": [
-"Beginner"
+"Beg/Int"
 ],
-"teachers": []
+"teachers": [
+"Tia"
+]
 },
 {
 "school": "The Manor LDN",
@@ -8560,7 +8454,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Commercial/Jazzfunk",
+"class_name": "Commercial/Jazzfunk \"Dua Lipa - Levitating\"",
 "style_raw": "Commercial/Jazzfunk",
 "level_raw": "BEG/INT",
 "date": "2027-01-03",
@@ -8671,7 +8565,7 @@
 },
 {
 "school": "XY Studio",
-"class_name": "Commercial/Jazzfunk",
+"class_name": "Commercial/Jazzfunk \"Beyonce - Crazy In Love\"",
 "style_raw": "Commercial/Jazzfunk",
 "level_raw": "BEG/INT",
 "date": "2027-01-03",
