@@ -1,1458 +1,6 @@
 {
-"generated_at": "2026-12-29T16:35:26",
+"generated_at": "2026-12-29T23:43:30",
 "classes": [
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial Edge",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Int",
-"date": "2026-12-29",
-"start_time": "17:00",
-"end_time": "18:00",
-"duration_min": 60,
-"teacher": "Christina Andrea",
-"teacher_instagram": "https://www.instagram.com/iamxtinaandrea/",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++5%3A00+pm&item%5Bmbo_id%5D=754379&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+Edge+%28All%29+%C2%A313+Christina+Andrea&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "With over 15 years in the dance industry as a choreographer, teacher and dancer, Christina’s class is aimed to help all levels improve their dance skills, have fun and learn the freshest commercial styles in an open and inclusive space.",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Christina Andrea"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "K-Pop",
-"style_raw": "World",
-"level_raw": "Beg",
-"date": "2026-12-29",
-"start_time": "17:30",
-"end_time": "18:30",
-"duration_min": 60,
-"teacher": "Jolie Tsoi (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++5%3A30+pm&item%5Bmbo_id%5D=723840&item%5Bmbo_location_id%5D=2&item%5Bname%5D=K-Pop+%28Beg%29+%C2%A313+Luci&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Get ready to dance to a fun mix of K-pop hits—both fresh releases and fan favourites from boy and girl groups! We’ll kick off each class with a 10-minute focus on key foundations to help you build confidence and get the most out of the choreography. Each move and connection will be broken down clearly, so whether you’re new or experienced, you’ll leave the class having learned something new—and had a great time doing it! This is an adult class.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"K-Pop"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Jolie Tsoi (cover)"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beginner",
-"date": "2026-12-29",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Dmitri Gruzdev (cover)",
-"teacher_instagram": "https://www.instagram.com/dmitrigruzdev/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++5%3A30+pm&item%5Bmbo_id%5D=75735&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Christina+Mittelmaier+-+BEG+-+%C2%A314&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Christina’s varied experience as a dancer, teacher, and coach plays a major part in her teaching, making her classes particularly dynamic and inspiring. While artistic expression is the main feature in her appro",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Dmitri Gruzdev (cover)"
-]
-},
-{
-"school": "The Manor LDN",
-"class_name": "KIKE GRANERO / Choreography",
-"style_raw": "Choreography",
-"level_raw": "Advanced",
-"date": "2026-12-29",
-"start_time": "17:30",
-"end_time": "19:00",
-"duration_min": 90,
-"teacher": "Guest Faculty",
-"teacher_instagram": "",
-"venue": "The Manor LDN – Studio 4",
-"address": "1st Floor, Unit 5, Clifton House, Clifton Terrace, Finsbury Park, London",
-"postcode": "N4 3JP",
-"nearest_tube": "Finsbury Park (Piccadilly, Victoria, Thameslink, National Rail); Arsenal (Piccadilly)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Event / pop-up",
-"booking_url": "https://www.themanorldn.com/timetable",
-"source_url": "https://www.themanorldn.com/timetable",
-"description": "Hey! Come dance with me! I’ll be teaching a choreography to an Alternative R&B track. Let’s get into the groove, feel the music and move together.",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "new style label",
-"style_groups": [
-"Jazz Funk / Commercial",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Advanced"
-],
-"teachers": [
-"Guest Faculty"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Contemporary Lyrical",
-"style_raw": "Contemporary",
-"level_raw": "Adv",
-"date": "2026-12-29",
-"start_time": "18:00",
-"end_time": "19:15",
-"duration_min": 75,
-"teacher": "Ella Gilling",
-"teacher_instagram": "https://www.instagram.com/ellajgilling/",
-"venue": "Pineapple Dance Studios – Studio 12",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£11",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=654631&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Contemporary+Lyrical+%28Adv%29+%C2%A311+Ella&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This will be a place to challenge yourself in a safe, no pressured environment. We will test our technique, musicality and dynamics whilst being in a fun, non-judgemental creative space. Let's get dancing.",
-"cancelled": false,
-"level_group": "Advanced",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Contemporary"
-],
-"level_groups": [
-"Advanced"
-],
-"teachers": [
-"Ella Gilling"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "House",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg/Int",
-"date": "2026-12-29",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "Isabelle De Cointe (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=654736&item%5Bmbo_location_id%5D=2&item%5Bname%5D=House+%28Beg%2FInt%29+%C2%A313+Ani+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "In this class we will explore and work on House foundations and variations. These will be put together in a fun choreo to end the class with. It is a supportive environment where I encourage working together and helping one another whether you are a more experienced dancer or someone new to this class. Good challenge for beginners (with some exposure to House or other dance styles) and suitable for intermediate dancers. ABSOLUTE BEGINNERS, please try my beginners class on Thursdays to start with.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beg/Int"
-],
-"teachers": [
-"Isabelle De Cointe (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Musical Theatre Dance",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Gen",
-"date": "2026-12-29",
-"start_time": "18:00",
-"end_time": "19:30",
-"duration_min": 90,
-"teacher": "Georgina Hendry (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 7",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=654840&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Musical+Theatre+Dance+%28Gen%29+%C2%A313+Phil+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A fun and lively Musical Theatre Dance class. We start with a technical warm-up to prepare the body. This includes joint mobilization, plies, tendus, adage, stretching, floor work, and abdominal strengthening. We then move across the floor with kicks, turns, and leaps. The final part of the class is dedicated to learning and dancing the combination. This is usually a track from a musical or inspired by musical theatre techniques. All levels are welcome. This is a very safe class for people who would like to extend their dance knowledge in a supportive and encouraging environment.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Musical Theatre",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Musical Theatre"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Georgina Hendry (cover)"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Commercial Contemporary",
-"style_raw": "Contemporary & Jazz",
-"level_raw": "Beginner",
-"date": "2026-12-29",
-"start_time": "18:00",
-"end_time": "19:00",
-"duration_min": 60,
-"teacher": "Manon Servage (cover)",
-"teacher_instagram": "https://www.instagram.com/manon_srvg/",
-"venue": "Danceworks – Studio 6",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=93593&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Commercial+Contemporary++-+Chani+Bell+-+BEG+-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes, 48 hours for masterclasses. For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Chani's class provides an uplifting space to explore the joy of movement and build confidence in your body’s potential. Each session begins with a full warm-up, followed by a contemporary phrase incorporating elem",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Contemporary",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Manon Servage (cover)"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Hip Hop / Urban Dance",
-"style_raw": "Street & Commercial",
-"level_raw": "Beginner",
-"date": "2026-12-29",
-"start_time": "18:00",
-"end_time": "19:00",
-"duration_min": 60,
-"teacher": "BMDGDY Teacher",
-"teacher_instagram": "",
-"venue": "Danceworks – Studio 1",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A00+pm&item%5Bmbo_id%5D=93401&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Hip+Hop+%2F+Urban+Dance+-+Boomdiggidy+-+BEG+-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Whether it’s your first ever dance class, or you already have some experience, Boomdiggidy will help you grow and reach your goals. With an emphasis on musicality, quality of movement and performance they’ll mot",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"BMDGDY Teacher"
-]
-},
-{
-"school": "XY Studio",
-"class_name": "Commercial/Jazzfunk \"Tate McRae - Miss possessive\"",
-"style_raw": "Commercial/Jazzfunk",
-"level_raw": "Beginners",
-"date": "2026-12-29",
-"start_time": "18:00",
-"end_time": "19:00",
-"duration_min": 60,
-"teacher": "Siyu",
-"teacher_instagram": "https://www.instagram.com/siyu.lu0106/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£12",
-"price_note": "class passes from £10.68/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-s37os-20261229180000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Siyu"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "18:15",
-"end_time": "19:15",
-"duration_min": 60,
-"teacher": "Charlotte Sigrist (cover)",
-"teacher_instagram": "https://www.instagram.com/charlottesigrist/",
-"venue": "Pineapple Dance Studios – Studio 9",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A15+pm&item%5Bmbo_id%5D=746644&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+%28All+16%2B%29+%C2%A313+Sophie&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Charlotte Sigrist (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Dance Cardio",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "18:15",
-"end_time": "19:00",
-"duration_min": 45,
-"teacher": "Claire Street",
-"teacher_instagram": "https://www.instagram.com/_clairestreet/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£10",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A15+pm&item%5Bmbo_id%5D=654580&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Dance+Cardio+%28All%29+%C2%A310+Claire&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Dance Cardio with Claire is a full out and fabulous 45 minutes of high intensity cardio and fat burn - whilst dancing the entire time! We'll be feeling the burn whilst dancing along to all your favourite pop tunes old and new, this is a full body workout with the aim of the game being to SWEAT and SMILE! This is open to everyone of all ages and abilities, it's intended to take the 'work' out of 'WORKOUT'! My classes are a judgement free, no pressure environment and I guarantee you'll leave feeling euphoric",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Claire Street"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Latin Ballroom",
-"style_raw": "World",
-"level_raw": "Beg",
-"date": "2026-12-29",
-"start_time": "18:15",
-"end_time": "19:15",
-"duration_min": 60,
-"teacher": "Chloe Blackshaw (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 10",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A15+pm&item%5Bmbo_id%5D=723726&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Latin+Ballroom+%28Beg%29+%C2%A313+Tarja+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Step into the world of Latin Ballroom dance. Through this class you will learn a series of mini-Latin routines and be introduced to the fundamentals of the Cha Cha, Samba, Rumba, Paso Doble and Jive. No partners are required; open to beginners or improvers. Latin heels encouraged but not essential (Sneakers , socks and jazz shoes are welcome). See you on the dance floor!",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Chloe Blackshaw (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Ballet",
-"style_raw": "Ballet",
-"level_raw": "Gen",
-"date": "2026-12-29",
-"start_time": "18:30",
-"end_time": "20:00",
-"duration_min": 90,
-"teacher": "Raymond Chai",
-"teacher_instagram": "https://www.instagram.com/raymondochai/",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A30+pm&item%5Bmbo_id%5D=655152&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Ballet+%28Gen%29+%C2%A313+Raymond&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This class will be streamed online for the students who cannot make it to the studio. If you prefer not to be on camera please let the teacher now at the beginning of the class",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Raymond Chai"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Heels",
-"style_raw": "Heels",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "18:30",
-"end_time": "19:30",
-"duration_min": 60,
-"teacher": "Poppy Radford",
-"teacher_instagram": "https://www.instagram.com/_poppy_radford_/",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A30+pm&item%5Bmbo_id%5D=757853&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Heels+%28All+16%2B%29+%C2%A313+Poppy+Radford&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Poppy’s Heels is a fun, feel-good class full of sexy, feminine choreography. A welcoming, judgement-free space to express yourself, embrace your sass and build confidence whilst having fun in your heels. Come as you are, leave feeling empowered and fabulous! Open to All Levels. 16+ years",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Poppy Radford"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Pop Commercial",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg/Int",
-"date": "2026-12-29",
-"start_time": "18:30",
-"end_time": "19:30",
-"duration_min": 60,
-"teacher": "Sassy Lil-J",
-"teacher_instagram": "https://www.instagram.com/liljpineapple/",
-"venue": "Pineapple Dance Studios – Studio 6",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++6%3A30+pm&item%5Bmbo_id%5D=749988&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Pop+Commercial+%28Beg%2FInt%29+%C2%A312+Sassy+Lil-J&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Fun, upbeat commercial choreography with a pop/r&b twist - Cheeky. Fierce. Fun. Classy Energetic choreography inspired by your favourite pop and R&B artists, combining Commercial, Jazz and Pop with lots of feel-good energy and personality. Cheeky with a touch of playful suggestive moves at times, but always in a fun, classy and confident way. We learn in trainers - regulars (16+) who know the routine can add heels at the end if they want to, but only to the slower tunes ;-) note this is not a heels class.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Sassy Lil-J"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Bhangra in The Dark",
-"style_raw": "World Dance",
-"level_raw": "General",
-"date": "2026-12-29",
-"start_time": "18:30",
-"end_time": "19:30",
-"duration_min": 60,
-"teacher": "Jas Aulakh",
-"teacher_instagram": "https://www.instagram.com/jasaulakhbhangra/",
-"venue": "Danceworks",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.danceworks.com/london/classes/timetable/",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Join Jas every Tuesday evening for an exhilarating Bhangra class in the Dark! Jas will be teaching a fun Bhangra routine every single week to the latest Punjabi songs, as we turn the lights off and start the neo",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Bollywood & World",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Bollywood & World"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Jas Aulakh"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Bachata",
-"style_raw": "World Dance",
-"level_raw": "Improver",
-"date": "2026-12-29",
-"start_time": "19:00",
-"end_time": "20:00",
-"duration_min": 60,
-"teacher": "Edgars Menikis",
-"teacher_instagram": "https://www.instagram.com/happiness_through_sound/",
-"venue": "Danceworks",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.danceworks.com/london/classes/timetable/",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Bachata is one of the most popular Latin dance styles and is often danced in salsa social dance venues. Similar to Salsa, it is upbeat, sensual, and full of exciting turns and hip action. In this fun and casual ",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Edgars Menikis"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Hip Hop / Urban Dance",
-"style_raw": "Street & Commercial",
-"level_raw": "General",
-"date": "2026-12-29",
-"start_time": "19:00",
-"end_time": "20:00",
-"duration_min": 60,
-"teacher": "BMDGDY Teacher",
-"teacher_instagram": "",
-"venue": "Danceworks – Studio 1",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A00+pm&item%5Bmbo_id%5D=93497&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Hip+Hop+%2F+Urban+Dance+-+Boomdiggidy+-+GEN+-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Whether it’s your first ever dance class, or you already have some experience, Boomdiggidy will help you grow and reach your goals. With an emphasis on musicality, quality of movement and performance they’ll mot",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"BMDGDY Teacher"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Jazz",
-"style_raw": "Contemporary & Jazz",
-"level_raw": "General",
-"date": "2026-12-29",
-"start_time": "19:00",
-"end_time": "20:00",
-"duration_min": 60,
-"teacher": "Stuart Thomas",
-"teacher_instagram": "",
-"venue": "Danceworks – Studio 3",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A00+pm&item%5Bmbo_id%5D=69547&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Jazz+-+Stuart+Thomas+-+GEN+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . Class Description Join this fun and inclusive jazz class with Stuart Thomas, open to all levels. Build strong jazz technique, rhythm, and musicality while learning dynamic combinations in a supportive, high-energy environment.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Stuart Thomas"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Kpop Basics",
-"style_raw": "Street & Commercial",
-"level_raw": "Beginner",
-"date": "2026-12-29",
-"start_time": "19:00",
-"end_time": "20:00",
-"duration_min": 60,
-"teacher": "Suyoung Park",
-"teacher_instagram": "https://www.instagram.com/teaching_kpop/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A00+pm&item%5Bmbo_id%5D=90590&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Kpop+Basics+-+Suyoung+Park+-+BEG+-+%C2%A312&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION Learn K-POP choreography through focusing on the basics. This class is all about listening carefully to student needs and immediately helping them understand the movements. The aim of the class is to give you fo",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "K-Pop",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"K-Pop"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Suyoung Park"
-]
-},
-{
-"school": "XY Studio",
-"class_name": "Commercial/Jazzfunk \"Rihanna - We Found Love\"",
-"style_raw": "Commercial/Jazzfunk",
-"level_raw": "BEG/INT",
-"date": "2026-12-29",
-"start_time": "19:00",
-"end_time": "21:00",
-"duration_min": 120,
-"teacher": "Siyu",
-"teacher_instagram": "https://www.instagram.com/siyu.lu0106/",
-"venue": "XY STUDIO",
-"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
-"postcode": "WC1V 6HZ",
-"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
-"price": "£18",
-"price_note": "class passes from £10.68/class",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://bookwhen.com/xystudio/e/ev-s437v-20261229190000",
-"source_url": "https://bookwhen.com/xystudio",
-"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Siyu"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Breaking Basics",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg",
-"date": "2026-12-29",
-"start_time": "19:15",
-"end_time": "20:15",
-"duration_min": 60,
-"teacher": "Kwan Chan",
-"teacher_instagram": "https://www.instagram.com/kwankitchan/",
-"venue": "Pineapple Dance Studios – Studio 10",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A15+pm&item%5Bmbo_id%5D=744284&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Breaking+Basics+%28Beg%29+%C2%A313+Kwan&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Do you want to learn how to break? Whether you're a complete novice or have a few basic moves under your belt, this class will teach you the fundamental steps, techniques, and foundational skills of breaking, such as toprock, footwork, and freezes, and power. The instructor, Kwan Chan, is an experienced and passionate instructor who has been breaking for over 16 years and has trained and competed around the world. He will guide you through each move, providing step-by-step instructions and demonstrations. You'll also learn about the history and culture of breaking, fostering a deeper connectio",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Kwan Chan"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial with Hip Hop Elements",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "19:15",
-"end_time": "20:15",
-"duration_min": 60,
-"teacher": "Polly Towers (cover)",
-"teacher_instagram": "https://www.instagram.com/polstowers/",
-"venue": "Pineapple Dance Studios – Studio 9",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A15+pm&item%5Bmbo_id%5D=724531&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+with+Hip+Hop+Elements+%28All+16%2B%29+%C2%A313+Wallis&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Wallis will be teaching a mix of commercial and hiphop in her class. Her class will focus on clean movements,gaining better pick up & confidence whilst of course having fun. Her choreography will definitely make you sweat!",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Polly Towers (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Latin Dance",
-"style_raw": "World",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "19:15",
-"end_time": "20:15",
-"duration_min": 60,
-"teacher": "Eleni Koutis (cover)",
-"teacher_instagram": "https://www.instagram.com/elevatewitheleni/",
-"venue": "Pineapple Dance Studios – Studio 12",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A15+pm&item%5Bmbo_id%5D=749090&item%5Bmbo_location_id%5D=2&item%5Bname%5D=+Latin+Dance+%28All%29+%C2%A313+Marina&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Let's have fun, exercise, connect with others and uplift ourselves by dancing to latin music following a solo choreography! The class is open to everyone who wants to learn the basics of different latin rhythms (salsa, bachata, merengue, cumbia, reggaeton, etc) and loosen up in a non-competitive space that we create all together - join me and feel the vibe!",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Eleni Koutis (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Heels Choreography",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg/Int",
-"date": "2026-12-29",
-"start_time": "19:30",
-"end_time": "20:30",
-"duration_min": 60,
-"teacher": "Ella Gilling",
-"teacher_instagram": "https://www.instagram.com/ellajgilling/",
-"venue": "Pineapple Dance Studios – Studio 5",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£11",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A30+pm&item%5Bmbo_id%5D=702797&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Heels+Choreography+%28Beg%2FInt+18%2B%29+%C2%A311+Ella+Gilling&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "This class is welcome for Beginners & anyone wanting to learn a routine and feel confident whilst dancing. I will incorporate body confidence during class and make you feel the best you can. Remember everyone is different and its my job to make you leave class and feel fabulous, we don't only learn moves but this is also for your confidence in your whole body and skin. Hopefully boosting your self belief and knowing that we are all incredible humans. 18+ years",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels",
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Ella Gilling"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Tap",
-"style_raw": "Tap",
-"level_raw": "Beg/Int",
-"date": "2026-12-29",
-"start_time": "19:30",
-"end_time": "20:30",
-"duration_min": 60,
-"teacher": "Ronalee Galhena (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 6",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A30+pm&item%5Bmbo_id%5D=724046&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Tap+%28Adv+Beg%2FInt%29+%C2%A312+Adam+Denman&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "",
-"cancelled": false,
-"level_group": "Beg/Int",
-"style_group": "Tap",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Tap"
-],
-"level_groups": [
-"Beg/Int"
-],
-"teachers": [
-"Ronalee Galhena (cover)"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Heels",
-"style_raw": "Street & Commercial",
-"level_raw": "Beginner",
-"date": "2026-12-29",
-"start_time": "19:30",
-"end_time": "20:30",
-"duration_min": 60,
-"teacher": "Maisie Hall (cover)",
-"teacher_instagram": "https://www.instagram.com/maisie_hall_/",
-"venue": "Danceworks – Studio 6",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£14",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++7%3A30+pm&item%5Bmbo_id%5D=86606&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Heels+-+Chani+Bell+-+BEG+-+%C2%A314&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes, 48 hours for masterclasses. For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION This class is all about having fun and building confidence! Each session starts with a full warm-up, focusing on body alignment, isolations, flexibility, and strength. From there, we dive into choreography that co",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Maisie Hall (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Lyrical Jazz",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Gen/Int",
-"date": "2026-12-29",
-"start_time": "20:00",
-"end_time": "21:30",
-"duration_min": 90,
-"teacher": "Ellie Stephenson & Sheila Sangster",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 79",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A00+pm&item%5Bmbo_id%5D=655875&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Lyrical+Jazz+%28Gen%2FInt%29+%C2%A313+Ellie+%26+Sheila&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Ellie & Sheila's classes are aimed at those who have had some training in ballet, jazz, musical theatre, or contemporary dance. They welcome all ages and create a non-competitive, warm, and welcoming environment for learning and improving, returning to dance after a time away, or simply wanting to retain fitness and dance skills between shows. The warm-up is very thorough, incorporating stretches, technique work, and floor exercises for core strengthening and flexibility. The routine choreography is lyrical, drawing on Ellie & Sheila's combined jazz, ballet, musical theatre, and contemporary i",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Contemporary",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Contemporary",
-"Jazz"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Ellie Stephenson",
-"Sheila Sangster"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Tumbling for Dancers",
-"style_raw": "Fitness",
-"level_raw": "Gen",
-"date": "2026-12-29",
-"start_time": "20:00",
-"end_time": "21:30",
-"duration_min": 90,
-"teacher": "Adam Pudney",
-"teacher_instagram": "https://www.instagram.com/adam.pudney/",
-"venue": "Pineapple Dance Studios – Studio 11",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A00+pm&item%5Bmbo_id%5D=748473&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Tumbling+for+Dancers++%C2%A315+Adam+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Adam’s “Tumbling For Dancers” classes are unique and exclusive to Pineapple. The classes aim to teach acrobatic skills specifically used by dancers on stage and in the studio, i.e. non-apparatus gymnastic skills such as forward and backward walkovers and handsprings (or “flips”), aerial cartwheels, somersaults etc. Tumbling for dancers is aimed at mature teenagers and adults, and is ideal for vocational students who wish to demonstrate acrobatic tricks which will put them at an advantage in most auditions for the professional dance market. The class is taught on tumbling/crash mats and SAFETY ",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Fitness & Conditioning",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Fitness & Conditioning"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Adam Pudney"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "Classical Ballet",
-"style_raw": "Ballet",
-"level_raw": "Beginner",
-"date": "2026-12-29",
-"start_time": "20:00",
-"end_time": "21:30",
-"duration_min": 90,
-"teacher": "Richard Bermange",
-"teacher_instagram": "https://www.instagram.com/richardbermange/",
-"venue": "Danceworks – Studio 2",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/96024/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A00+pm&item%5Bmbo_id%5D=96303&item%5Bmbo_location_id%5D=1&item%5Bname%5D=Classical+Ballet+-+Richard+Bermange+-+BEG+1+-+%C2%A313&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Ballet",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Ballet"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Richard Bermange"
-]
-},
-{
-"school": "Danceworks",
-"class_name": "LA Salsa",
-"style_raw": "World Dance",
-"level_raw": "Improver",
-"date": "2026-12-29",
-"start_time": "20:00",
-"end_time": "21:00",
-"duration_min": 60,
-"teacher": "Edgars Menikis",
-"teacher_instagram": "https://www.instagram.com/happiness_through_sound/",
-"venue": "Danceworks",
-"address": "16 Balderton Street, Mayfair, London",
-"postcode": "W1K 6TN",
-"nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://www.danceworks.com/london/classes/timetable/",
-"source_url": "https://www.danceworks.com/london/classes/timetable/",
-"description": "Classes are bookable 7 days in advance. Concessions and packages are available. Please note if you have to cancel your booking for any reason, our cancellation policy is 24 hours for open classes , 48 hours for masterclasses . For our terms and conditions click here . If you have any questions or technical issues call 020 7629 6183 or email membership@danceworks.com . CLASS DESCRIPTION LA-style salsa is danced in a line where dancers break on the first beat of the music (on 1) rather than on 2. Many dancers find this timing more intuitive. LA-style is a fantastic starting point for those with ",
-"cancelled": false,
-"level_group": "Intermediate",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"Intermediate"
-],
-"teachers": [
-"Edgars Menikis"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Bolly Street",
-"style_raw": "World",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "20:15",
-"end_time": "21:45",
-"duration_min": 90,
-"teacher": "Cally Ferns",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 10",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A15+pm&item%5Bmbo_id%5D=742901&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Bolly+Street+%28All%29+%C2%A313+Cally+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Come and experience the blend of Bollywood with street style elements. The class emphasis on foundation and technique which involves 4 aspects FEEL, LEARN, GROW & ENJOY. So come and share a VIBE, with diversity of street style into Bollywood.",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Bollywood & World",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Bollywood & World",
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Cally Ferns"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Commercial",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "Beg",
-"date": "2026-12-29",
-"start_time": "20:15",
-"end_time": "21:15",
-"duration_min": 60,
-"teacher": "Charlotte Sigrist (cover)",
-"teacher_instagram": "https://www.instagram.com/charlottesigrist/",
-"venue": "Pineapple Dance Studios – Studio 9",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A15+pm&item%5Bmbo_id%5D=746958&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Commercial+%28Beg+16%2B%29+%C2%A313+Sophie&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Choreography based class, working on building confidence and basic dance steps in a sexy, fun routine, with hip hop and Jazz foundations.",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Jazz Funk / Commercial",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz Funk / Commercial"
-],
-"level_groups": [
-"Beginner"
-],
-"teachers": [
-"Charlotte Sigrist (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Heels",
-"style_raw": "Street Dance/Commercial",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "20:30",
-"end_time": "21:30",
-"duration_min": 60,
-"teacher": "Maxy Razor",
-"teacher_instagram": "https://www.instagram.com/maxyrazor/",
-"venue": "Pineapple Dance Studios – Studio 1",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£12",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A30+pm&item%5Bmbo_id%5D=711203&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Heels+%28All%29+%C2%A312+Maxy&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Maxy’s heels class is a fun and encouraging hour of sassy heels choreography. Designed to make you feel sexy and empowered whilst learning a different routine every week. Open to All Levels",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Heels",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Heels"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Maxy Razor"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Hip Hop",
-"style_raw": "Hip Hop",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "20:30",
-"end_time": "21:45",
-"duration_min": 75,
-"teacher": "Kieran Lai",
-"teacher_instagram": "https://www.instagram.com/kieranlai.official/",
-"venue": "Pineapple Dance Studios – Studio 2",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£15",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A30+pm&item%5Bmbo_id%5D=741888&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Hip+Hop+%28All%29+%C2%A315+Kieran+Lai&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Open-level street choreography built on hip hop foundations. Popping, krump, and other street styles collide with creativity and musicality. Learn combos and street knowledge that hit in the cypher and on camera—while building real confidence, power, and presence on the dance floor. Kieran was a Red Bull Dance Style Champion in 2020, an Original Cast Member of & Juliet Musical 2019 - 2022, Britain's Got Talent 2014 Solo Semi-Finalist, BBC Young Dancer 2015 Wild Card Finalist, and has travelled with Next Gen Workshops to teach over 10,000 students in India. He has had commercial success working",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Kieran Lai"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "House",
-"style_raw": "Hip Hop",
-"level_raw": "Beg",
-"date": "2026-12-29",
-"start_time": "20:30",
-"end_time": "21:30",
-"duration_min": 60,
-"teacher": "Mia Wu",
-"teacher_instagram": "https://www.instagram.com/im_miawu/",
-"venue": "Pineapple Dance Studios – Studio 6",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£11",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A30+pm&item%5Bmbo_id%5D=747668&item%5Bmbo_location_id%5D=2&item%5Bname%5D=House+%28Beg%29+%C2%A311+Mia+Wu&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "We'll begin with the fundamentals, including groove, rhythm and footwork, building your confidence step by step before moving on to easy-to-follow choreography. Every movement is broken down clearly, and I'll guide you with patience and encouragement throughout the class. Whether you've never danced House before or simply want to strengthen your foundations, this class offers a relaxed, supportive and beginner-friendly environment. Come along, enjoy the music, have fun and discover the unique feeling of House!",
-"cancelled": false,
-"level_group": "Beginner",
-"style_group": "Hip-Hop / Street Styles",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Hip-Hop / Street Styles"
-],
-"level_groups": [
-"Absolute Beginner",
-"Beginner"
-],
-"teachers": [
-"Mia Wu"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Pro Jazz",
-"style_raw": "Jazz/Musical Theatre",
-"level_raw": "Adv/Pro",
-"date": "2026-12-29",
-"start_time": "20:30",
-"end_time": "22:00",
-"duration_min": 90,
-"teacher": "Thomas Walton (cover)",
-"teacher_instagram": "",
-"venue": "Pineapple Dance Studios – Studio 7",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A30+pm&item%5Bmbo_id%5D=745208&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Pro+Jazz+%28Pro%2FAdv%29+%C2%A313+Jack+Palmer+&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "A high-energy, technically demanding jazz class for advanced dancers ready to push their performance to the next level. Expect sharp, dynamic and musical choreography that blends strong jazz styles with stage-ready artistry and a commercial influence, built to challenge.",
-"cancelled": false,
-"level_group": "Adv/Pro",
-"style_group": "Jazz",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Jazz"
-],
-"level_groups": [
-"Adv/Pro"
-],
-"teachers": [
-"Thomas Walton (cover)"
-]
-},
-{
-"school": "Pineapple Dance Studios",
-"class_name": "Reggaeton",
-"style_raw": "World",
-"level_raw": "All",
-"date": "2026-12-29",
-"start_time": "20:30",
-"end_time": "21:30",
-"duration_min": 60,
-"teacher": "Eleni Koutis (cover)",
-"teacher_instagram": "https://www.instagram.com/elevatewitheleni/",
-"venue": "Pineapple Dance Studios – Studio 12",
-"address": "7 Langley Street, Covent Garden, London",
-"postcode": "WC2H 9JA",
-"nearest_tube": "Covent Garden (Piccadilly); Leicester Square (Northern, Piccadilly); Tottenham Court Road (Elizabeth line, Central, Northern); Charing Cross (National Rail, Bakerloo, Northern)",
-"price": "£13",
-"price_note": "",
-"drop_in_or_course": "Drop-in",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Binfo%5D=Tue.+Dec+29%2C+2026++8%3A30+pm&item%5Bmbo_id%5D=749195&item%5Bmbo_location_id%5D=2&item%5Bname%5D=+Reggaeton+%28All+16%2B%29+%C2%A313+Marina&item%5Btype%5D=Class&theme=none&widget_type=schedule",
-"source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
-"description": "Come dance, sweat and feel amazing to Reggaeton - a high-energy, spicy, free-spirited Latin style! If you’re looking for a different experience in a safe, supportive space and want to have fun whilst learning, this class is for you! This class is open to all levels - beginners are very welcome if you’re up for a challenge! No worries if you’ve never tried Reggaeton before: I’ll guide you step by step and always offer easier options, but get ready to push yourself (in the best way!). Completely new to dance? Try Reggaeton Beginners (Weds 20:30 / Thurs 19:15). Have experience and want to go the ",
-"cancelled": false,
-"level_group": "All Level",
-"style_group": "Latin & Ballroom",
-"audience": "",
-"level_review": "",
-"style_review": "",
-"style_groups": [
-"Latin & Ballroom"
-],
-"level_groups": [
-"All Level"
-],
-"teachers": [
-"Eleni Koutis (cover)"
-]
-},
 {
 "school": "Pineapple Dance Studios",
 "class_name": "Dance Warm Up, Stretch & Technique",
@@ -1462,8 +10,8 @@
 "start_time": "10:00",
 "end_time": "11:00",
 "duration_min": 60,
-"teacher": "Rowan Hicks",
-"teacher_instagram": "https://www.instagram.com/rowan.hicks/",
+"teacher": "Fay McAvan (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 2",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -1487,7 +35,7 @@
 "All Level"
 ],
 "teachers": [
-"Rowan Hicks"
+"Fay McAvan (cover)"
 ]
 },
 {
@@ -1611,7 +159,7 @@
 "start_time": "11:30",
 "end_time": "13:00",
 "duration_min": 90,
-"teacher": "Tiffany Hedman",
+"teacher": "Clare Freeman-Sergeant (cover)",
 "teacher_instagram": "",
 "venue": "Danceworks – Studio 2",
 "address": "16 Balderton Street, Mayfair, London",
@@ -1636,7 +184,7 @@
 "Adv/Pro"
 ],
 "teachers": [
-"Tiffany Hedman"
+"Clare Freeman-Sergeant (cover)"
 ]
 },
 {
@@ -2466,8 +1014,8 @@
 "start_time": "18:00",
 "end_time": "19:15",
 "duration_min": 75,
-"teacher": "Poppy Radford",
-"teacher_instagram": "https://www.instagram.com/_poppy_radford_/",
+"teacher": "Az Blackmore (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 5",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -2491,7 +1039,7 @@
 "All Level"
 ],
 "teachers": [
-"Poppy Radford"
+"Az Blackmore (cover)"
 ]
 },
 {
@@ -2579,7 +1127,7 @@
 "duration_min": 60,
 "teacher": "Manon Servage (cover)",
 "teacher_instagram": "https://www.instagram.com/manon_srvg/",
-"venue": "Danceworks – Studio 9",
+"venue": "Danceworks – Studio 1",
 "address": "16 Balderton Street, Mayfair, London",
 "postcode": "W1K 6TN",
 "nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
@@ -3143,7 +1691,7 @@
 "duration_min": 60,
 "teacher": "Luke Harris (cover)",
 "teacher_instagram": "",
-"venue": "Danceworks – Studio 8",
+"venue": "Danceworks – Studio 5",
 "address": "16 Balderton Street, Mayfair, London",
 "postcode": "W1K 6TN",
 "nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
@@ -3181,7 +1729,7 @@
 "duration_min": 60,
 "teacher": "Siyu Lu",
 "teacher_instagram": "https://www.instagram.com/siyu.lu0106/",
-"venue": "Danceworks – Studio 9",
+"venue": "Danceworks – Studio 6",
 "address": "16 Balderton Street, Mayfair, London",
 "postcode": "W1K 6TN",
 "nearest_tube": "Bond Street (Elizabeth line, Central, Jubilee); Marble Arch (Central)",
@@ -3924,8 +2472,8 @@
 "start_time": "20:30",
 "end_time": "21:30",
 "duration_min": 60,
-"teacher": "Poppy Radford",
-"teacher_instagram": "https://www.instagram.com/_poppy_radford_/",
+"teacher": "Az Blackmore (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 5",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -3949,7 +2497,7 @@
 "All Level"
 ],
 "teachers": [
-"Poppy Radford"
+"Az Blackmore (cover)"
 ]
 },
 {
@@ -5301,8 +3849,8 @@
 "start_time": "09:00",
 "end_time": "10:00",
 "duration_min": 60,
-"teacher": "Ruth Mair Howard-Jones",
-"teacher_instagram": "https://www.instagram.com/thejonesballet/",
+"teacher": "Lola Pryor (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 6",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -5327,7 +3875,7 @@
 "All Level"
 ],
 "teachers": [
-"Ruth Mair Howard-Jones"
+"Lola Pryor (cover)"
 ]
 },
 {
@@ -5415,8 +3963,8 @@
 "start_time": "10:00",
 "end_time": "11:00",
 "duration_min": 60,
-"teacher": "Ruth Mair Howard-Jones",
-"teacher_instagram": "https://www.instagram.com/thejonesballet/",
+"teacher": "Lola Pryor (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 6",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -5440,7 +3988,7 @@
 "All Level"
 ],
 "teachers": [
-"Ruth Mair Howard-Jones"
+"Lola Pryor (cover)"
 ]
 },
 {
@@ -5937,8 +4485,8 @@
 "start_time": "11:15",
 "end_time": "12:00",
 "duration_min": 45,
-"teacher": "Ruth Mair Howard-Jones",
-"teacher_instagram": "https://www.instagram.com/thejonesballet/",
+"teacher": "Lola Pryor (cover)",
+"teacher_instagram": "",
 "venue": "Pineapple Dance Studios – Studio 6",
 "address": "7 Langley Street, Covent Garden, London",
 "postcode": "WC2H 9JA",
@@ -5962,7 +4510,7 @@
 "All Level"
 ],
 "teachers": [
-"Ruth Mair Howard-Jones"
+"Lola Pryor (cover)"
 ]
 },
 {
@@ -13012,6 +11560,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Beginners K-pop",
+"style_raw": "K-pop",
+"level_raw": "Beginners",
+"date": "2027-01-04",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "Tia",
+"teacher_instagram": "https://www.instagram.com/tia_yty/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-se0e3-20270104180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Tia"
+]
+},
+{
 "school": "Studio 808",
 "class_name": "XG - 'Depends'",
 "style_raw": "Commercial",
@@ -14059,6 +12644,44 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Beginners Choreography",
+"style_raw": "Choreography",
+"level_raw": "Beginners",
+"date": "2027-01-04",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Aisyah",
+"teacher_instagram": "https://www.instagram.com/aisyahkm/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£15",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-skskg-20270104190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Aisyah"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "50 Cent, Olivia 'Candy Shop'",
 "style_raw": "Choreography",
@@ -15031,6 +13654,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-04",
+"start_time": "20:30",
+"end_time": "21:30",
+"duration_min": 60,
+"teacher": "Jocelyn",
+"teacher_instagram": "https://www.instagram.com/boomdiggidy_/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-snxjx-20270104203000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Jocelyn"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -15589,6 +14249,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "Beginners",
+"date": "2027-01-05",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "Olivia",
+"teacher_instagram": "https://www.instagram.com/_oliiviasonggg/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-smn41-20270105180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Olivia"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Foundation Techniques",
 "style_raw": "Foundations",
@@ -15997,6 +14694,43 @@
 ],
 "teachers": [
 "Shawn Aimey"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-05",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Olivia",
+"teacher_instagram": "https://www.instagram.com/_oliiviasonggg/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-saly8-20270105190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Olivia"
 ]
 },
 {
@@ -16448,8 +15182,46 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Choreography",
+"style_raw": "Choreography",
+"level_raw": "INT",
+"date": "2027-01-05",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Juri",
+"teacher_instagram": "https://www.instagram.com/juri_sawamura/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sbjnx-20270105203000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Intermediate",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Intermediate"
+],
+"teachers": [
+"Juri"
+]
+},
+{
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Britney Spears 'Get Naked (I Got A Plan)'",
 "style_raw": "Choreography",
 "level_raw": "Beginners / Intermediate",
 "date": "2027-01-05",
@@ -16856,6 +15628,43 @@
 ],
 "teachers": [
 "Kane Foley"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Beginners Hiphop",
+"style_raw": "Hiphop",
+"level_raw": "Beginner",
+"date": "2027-01-06",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "Sabina",
+"teacher_instagram": "https://www.instagram.com/sabinakim._/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-s08s1-20270106180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Hip-Hop / Street Styles",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Sabina"
 ]
 },
 {
@@ -17304,6 +16113,43 @@
 ],
 "teachers": [
 "Luci Hong"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG",
+"date": "2027-01-06",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Lia",
+"teacher_instagram": "https://www.instagram.com/lia_ooyvyoo/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-suzc8-20270106190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "new level label",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Lia"
 ]
 },
 {
@@ -17756,8 +16602,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "CLASS",
+"style_raw": "CLASS",
+"level_raw": "All Level",
+"date": "2027-01-06",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "",
+"teacher_instagram": "",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sc1mb-20270106203000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "Other",
+"audience": "",
+"level_review": "new level label",
+"style_review": "new style label",
+"style_groups": [
+"Other"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": []
+},
+{
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Britney Spears 'Get Naked (I Got A Plan)'",
 "style_raw": "Choreography",
 "level_raw": "Beginners / Intermediate",
 "date": "2027-01-06",
@@ -18128,6 +17009,42 @@
 "teachers": [
 "Gaia Frucco"
 ]
+},
+{
+"school": "XY Studio",
+"class_name": "Hiphop Choreography",
+"style_raw": "Choreography",
+"level_raw": "BEG/INT",
+"date": "2027-01-07",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "",
+"teacher_instagram": "https://www.instagram.com/boomdiggidy_/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sai3k-20270107180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": []
 },
 {
 "school": "Studio 68 London",
@@ -18655,6 +17572,44 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Andi Vega Choreography",
+"style_raw": "Choreography",
+"level_raw": "INT/ADV",
+"date": "2027-01-07",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Andi Vega",
+"teacher_instagram": "https://www.instagram.com/andivega/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sj6eu-20270107190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Int/Adv",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Int/Adv"
+],
+"teachers": [
+"Andi Vega"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "BTS - Idol",
 "style_raw": "K-Pop",
@@ -19142,6 +18097,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "Beginners",
+"date": "2027-01-07",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Bebe",
+"teacher_instagram": "https://www.instagram.com/bebe_ning1101/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-su8fm-20270107203000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Bebe"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -19402,6 +18394,43 @@
 ],
 "teachers": [
 "Tarek Khwiss"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial / Jazzfunk",
+"style_raw": "Commercial / Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-08",
+"start_time": "18:00",
+"end_time": "19:30",
+"duration_min": 90,
+"teacher": "Olivia",
+"teacher_instagram": "https://www.instagram.com/_oliiviasonggg/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sry69-20270108180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Olivia"
 ]
 },
 {
@@ -19774,6 +18803,44 @@
 ],
 "teachers": [
 "Nevin"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Aisyah Choreography",
+"style_raw": "Choreography",
+"level_raw": "BEG/INT",
+"date": "2027-01-08",
+"start_time": "19:30",
+"end_time": "21:00",
+"duration_min": 90,
+"teacher": "Aisyah",
+"teacher_instagram": "https://www.instagram.com/aisyahkm/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£15",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-s5gbi-20270108193000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Aisyah"
 ]
 },
 {
@@ -20374,6 +19441,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "K-Pop",
+"style_raw": "K-Pop",
+"level_raw": "BEG/INT",
+"date": "2027-01-09",
+"start_time": "14:00",
+"end_time": "15:30",
+"duration_min": 90,
+"teacher": "Tia",
+"teacher_instagram": "https://www.instagram.com/tia_yty/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-s29l8-20270109140000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Tia"
+]
+},
+{
 "school": "Base Dance Studios",
 "class_name": "Latin Flow",
 "style_raw": "Latin Flow",
@@ -20445,6 +19549,43 @@
 ],
 "teachers": [
 "Beyoncé Sunley"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-09",
+"start_time": "15:30",
+"end_time": "17:00",
+"duration_min": 90,
+"teacher": "Melvin",
+"teacher_instagram": "https://www.instagram.com/melvin_ght/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-suptr-20270109153000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Melvin"
 ]
 },
 {
@@ -20633,6 +19774,44 @@
 ],
 "teachers": [
 "Hyobin"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Choreography",
+"style_raw": "Choreography",
+"level_raw": "BEG/INT",
+"date": "2027-01-09",
+"start_time": "17:00",
+"end_time": "18:30",
+"duration_min": 90,
+"teacher": "Aisyah",
+"teacher_instagram": "https://www.instagram.com/aisyahkm/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£15",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sm2jn-20270109170000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Aisyah"
 ]
 },
 {
@@ -21124,6 +20303,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "Beginners",
+"date": "2027-01-10",
+"start_time": "14:00",
+"end_time": "15:30",
+"duration_min": 90,
+"teacher": "Melvin",
+"teacher_instagram": "https://www.instagram.com/melvin_ght/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sbcf4-20270110140000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Melvin"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Commercial & Jazzfunk",
 "style_raw": "Commercial/Jazz Funk",
@@ -21270,6 +20486,81 @@
 ],
 "teachers": [
 "Li Li Hodge"
+]
+},
+{
+"school": "Ventures Studio",
+"class_name": "Choreography class",
+"style_raw": "Choreography",
+"level_raw": "Intermediate / Advanced",
+"date": "2027-01-10",
+"start_time": "15:00",
+"end_time": "17:00",
+"duration_min": 120,
+"teacher": "Layla",
+"teacher_instagram": "",
+"venue": "13 Miles Street",
+"address": "13 Miles Street, London, SW8 1RZ",
+"postcode": "SW8 1RZ",
+"nearest_tube": "Nine Elms (Northern); Vauxhall (Victoria, National Rail)",
+"price": "£17",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/ventures-studio/e/ev-sjb8d-20270110150000",
+"source_url": "https://bookwhen.com/ventures-studio",
+"description": "Terms and Conditions: | Cancellation Policy - No refunds. Please only book if you're 100% sure you will be able to attend. | No Ticket Transfer or Class Reschedule. All bookings are final, we will not readjust your booking. We advice you that you plan your schedule accordingly as we will not reply to any request regarding this matter. | We don't offer any class credit. | We'd like to ask for your understanding first before you ask for ours. | To avoid any disappointment, please make sure you respect our business terms before going ahead with this booking. | We reserve the right to correct any ",
+"cancelled": false,
+"level_group": "Int/Adv",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Int/Adv"
+],
+"teachers": [
+"Layla"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-10",
+"start_time": "15:30",
+"end_time": "17:00",
+"duration_min": 90,
+"teacher": "Lia",
+"teacher_instagram": "https://www.instagram.com/lia_ooyvyoo/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-shk7w-20270110153000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Lia"
 ]
 },
 {
@@ -21456,6 +20747,43 @@
 ],
 "teachers": [
 "Yao Yao"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-10",
+"start_time": "17:00",
+"end_time": "19:00",
+"duration_min": 120,
+"teacher": "Bebe",
+"teacher_instagram": "https://www.instagram.com/bebe_ning1101/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-srehm-20270110170000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class. | Bebe Choreo Leak It | Bebe Choreo Leak it.mov | (43.1 MB)",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Bebe"
 ]
 },
 {
@@ -21984,6 +21312,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Beginners K-pop",
+"style_raw": "K-pop",
+"level_raw": "Beginners",
+"date": "2027-01-11",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "Tia",
+"teacher_instagram": "https://www.instagram.com/tia_yty/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-sluxp-20270111180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Tia"
+]
+},
+{
 "school": "Studio 808",
 "class_name": "Say Now - 'Hot & Talking'",
 "style_raw": "Commercial",
@@ -22507,6 +21872,44 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Beginners Choreography",
+"style_raw": "Choreography",
+"level_raw": "Beginners",
+"date": "2027-01-11",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Aisyah",
+"teacher_instagram": "https://www.instagram.com/aisyahkm/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£15",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-ssnf4-20270111190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Aisyah"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "TUIDE - SUN KISS",
 "style_raw": "K-Pop",
@@ -22918,6 +22321,43 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Commercial/Jazzfunk",
+"style_raw": "Commercial/Jazzfunk",
+"level_raw": "BEG/INT",
+"date": "2027-01-11",
+"start_time": "20:30",
+"end_time": "21:30",
+"duration_min": 60,
+"teacher": "Jocelyn",
+"teacher_instagram": "https://www.instagram.com/boomdiggidy_/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-spxab-20270111203000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Jocelyn"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -23063,6 +22503,41 @@
 "teachers": [
 "Marky J"
 ]
+},
+{
+"school": "XY Studio",
+"class_name": "CLASS",
+"style_raw": "CLASS",
+"level_raw": "All Level",
+"date": "2027-01-12",
+"start_time": "18:00",
+"end_time": "19:00",
+"duration_min": 60,
+"teacher": "",
+"teacher_instagram": "",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£12",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-snopq-20270112180000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "All Level",
+"style_group": "Other",
+"audience": "",
+"level_review": "new level label",
+"style_review": "new style label",
+"style_groups": [
+"Other"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": []
 },
 {
 "school": "Ventures Studio",
@@ -23285,6 +22760,44 @@
 ],
 "teachers": [
 "Shawn Aimey"
+]
+},
+{
+"school": "XY Studio",
+"class_name": "Choreography",
+"style_raw": "Choreography",
+"level_raw": "BEG/INT",
+"date": "2027-01-12",
+"start_time": "19:00",
+"end_time": "20:30",
+"duration_min": 90,
+"teacher": "Aisyah",
+"teacher_instagram": "https://www.instagram.com/aisyahkm/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£15",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-swd93-20270112190000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Aisyah"
 ]
 },
 {
@@ -23587,8 +23100,46 @@
 ]
 },
 {
+"school": "XY Studio",
+"class_name": "Joong Choreography",
+"style_raw": "Choreography",
+"level_raw": "INT/ADV",
+"date": "2027-01-12",
+"start_time": "20:30",
+"end_time": "22:00",
+"duration_min": 90,
+"teacher": "Joong",
+"teacher_instagram": "https://www.instagram.com/joonginthepark/",
+"venue": "XY STUDIO",
+"address": "XY STUDIO, Basement, Cromwell House, 14 Fulwood Place, London, WC1V 6HZ",
+"postcode": "WC1V 6HZ",
+"nearest_tube": "Chancery Lane (Central); Holborn (Central, Piccadilly); Farringdon (Thameslink, National Rail, Elizabeth line, Circle, Hammersmith & City, Metropolitan)",
+"price": "£14",
+"price_note": "class passes from £10.68/class",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/xystudio/e/ev-syk6u-20270112203000",
+"source_url": "https://bookwhen.com/xystudio",
+"description": "Instructions | The best route to get to XY STUDIO is to locate Kintan Japanese BBQ (High Holborn) first, then when you face the restaurant entrance walk down Fulwood Place on your right. Walk down till you see the '14 Fulwood Place' building on your right. We are located on Basement floor. Our staff will check you in 5min before or 15min after the start time of each XY STUDIO class.",
+"cancelled": false,
+"level_group": "Int/Adv",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Int/Adv"
+],
+"teachers": [
+"Joong"
+]
+},
+{
 "school": "Ventures Studio",
-"class_name": "Choreography class",
+"class_name": "Beyoncé 'Morning Dew (Donk)'",
 "style_raw": "Choreography",
 "level_raw": "Beginners / Intermediate",
 "date": "2027-01-12",
