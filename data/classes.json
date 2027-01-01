@@ -1,5 +1,5 @@
 {
-"generated_at": "2027-01-01T14:06:21",
+"generated_at": "2027-01-01T16:45:47",
 "classes": [
 {
 "school": "Pineapple Dance Studios",
@@ -15872,7 +15872,7 @@
 "price": "£95",
 "price_note": "",
 "drop_in_or_course": "Course / workshop",
-"booking_url": "https://cart.mindbodyonline.com/sites/94863/cart/add_booking?item%5Bclass_schedule_id%5D=17900&item%5Binfo%5D=Wed.+Jan++6%2C+2027++6%3A00+pm&item%5Bmbo_id%5D=756910&item%5Bmbo_location_id%5D=2&item%5Bname%5D=Introduction+to+Commercial+6wk+Course+%C2%A395+Christina+Andrea&item%5Btype%5D=Enrollment&theme=none&widget_type=schedule",
+"booking_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "source_url": "https://www.pineapple.uk.com/pages/studio-classes-timetable",
 "description": "Have you always wanted to dance like they do in the music videos but been too scared to step inside a commercial class? Then this course is for you.. Led by Christina Andrea. You will be taken through an introduction to all things commercial dance in a fun, supportive and nurturing atmosphere. The course will take you through a warm up, will break down movement style and will get you working on a routine that you will be able to repeat over a few weeks to help to retain and develop your practice. It will also focus on performance and staging, all the things you would expect to get you ready to",
 "cancelled": false,
@@ -16622,7 +16622,7 @@
 },
 {
 "school": "LUM3X",
-"class_name": "Grace Choreography Class",
+"class_name": "Hyunjin ‘DANG’ - Grace Choreography",
 "style_raw": "K-Pop",
 "level_raw": "All Levels",
 "date": "2027-01-06",
@@ -18459,6 +18459,45 @@
 ],
 "teachers": [
 "Beyoncé Sunley"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-06",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "ITSMIA .",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "D SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"ITSMIA ."
 ]
 },
 {
@@ -22521,6 +22560,45 @@
 },
 {
 "school": "Base Dance Studios",
+"class_name": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-07",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "Jeremy Lee",
+"teacher_instagram": "https://www.instagram.com/jkinghong/",
+"venue": "Base – Jackson Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Jeremy Lee"
+]
+},
+{
+"school": "Base Dance Studios",
 "class_name": "Locking Choreography",
 "style_raw": "Locking Choreography",
 "level_raw": "Beginner/Intermediate",
@@ -23245,6 +23323,45 @@
 ],
 "teachers": [
 "Tarek Khwiss"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"style_raw": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"level_raw": "Beg/Int",
+"date": "2027-01-08",
+"start_time": "19:00",
+"end_time": "20:25",
+"duration_min": 85,
+"teacher": "Layla Kao",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to progress beyond beginner level, this class introduces more intricate choreography, dynamic changes and musical detail, with an emphasis on movement quality, individuality and performance.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Layla Kao"
 ]
 },
 {
@@ -24087,6 +24204,45 @@
 ],
 "teachers": [
 "Unapologetic"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Olivia (@_oliiviasonggg) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | Olivia (@_oliiviasonggg) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-09",
+"start_time": "13:00",
+"end_time": "14:25",
+"duration_min": 85,
+"teacher": "Olivia Song",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Olivia Song"
 ]
 },
 {
@@ -24972,6 +25128,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "SEOUL CITY - JENNIE · 2025 MMA performance",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-10",
+"start_time": "13:00",
+"end_time": "14:30",
+"duration_min": 90,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-szkhq-20270110130000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "SEOUL CITY by JENNIE · 2025 MMA performance | All Age K-pop with Mila · The Castle Centre | Want to try the version JENNIE performed at the 2025 MMA? Join Mila for a short section of the stage routine, even if you’ve only ever danced along at home. | What you’ll practise | Learn the steps first, then try a tiny change in where you look or how long you hold a pose. See how much it changes the way the same counts come across. | Younger dancers and adults learn together. We usually cover 25–35 seconds of K-pop choreography, with time to repeat each section. First class? You’re welcome here. | Bef",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mila Pan"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Tate Mcrae 'Think Later'",
 "style_raw": "Choreography",
@@ -25163,6 +25357,45 @@
 ],
 "teachers": [
 "Elisa Bei"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "BODY TO BODY - BTS · Arirang part",
+"style_raw": "K-Pop – Lyrical",
+"level_raw": "All Level",
+"date": "2027-01-10",
+"start_time": "14:30",
+"end_time": "16:00",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s81v2-20270110143000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "BODY TO BODY by BTS · Arirang part | Lyrical with Mac · The Castle Centre | Original choreography by Mac | If the Arirang section is the part you keep replaying, try dancing it through Mac’s interpretation of the music. | What you’ll practise | Follow the melody with a reach, let your breath carry you through the change of direction and choose where to let the movement settle. | Open to all levels. We usually work on 30–50 seconds of choreography, taking time to connect each movement to the music and the feeling behind it. | Before you book | Please arrive 10–15 minutes early. If you’d like a ",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mac Daniel"
 ]
 },
 {
@@ -25433,6 +25666,45 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "SAFAERA - Bad Bunny · Reggaeton / Latin",
+"style_raw": "K-Pop – Commercial",
+"level_raw": "All Level",
+"date": "2027-01-10",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-symrl-20270110160000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "SAFAERA by Bad Bunny · Reggaeton / Latin | Commercial with Maria · The Castle Centre | Original choreography by Maria | If you love reggaeton but feel stiff when you try to dance to it, start with the rhythm of SAFAERA. | What you’ll practise | Find a grounded bounce, shift your weight from side to side and layer in hip and upper-body movement. Try keeping the groove going through a change in the beat. | Open to all levels. You’ll usually learn 30–50 seconds of choreography, then work on groove, musical accents and your own performance style. | Before you book | Please arrive 10–15 minutes ear",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "ILLIT - It's Me",
 "style_raw": "K-Pop",
@@ -25556,7 +25828,7 @@
 "start_time": "17:00",
 "end_time": "18:30",
 "duration_min": 90,
-"teacher": "Itsmia",
+"teacher": "ITSMIA .",
 "teacher_instagram": "https://www.instagram.com/itsmia_bestmiaever/",
 "venue": "13 Miles Street",
 "address": "13 Miles Street, London, SW8 1RZ",
@@ -25583,7 +25855,7 @@
 "Beg/Int"
 ],
 "teachers": [
-"Itsmia"
+"ITSMIA ."
 ]
 },
 {
@@ -26273,6 +26545,44 @@
 ],
 "teachers": [
 "Danielle Murdock"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "UP - ATEEZ · San ver.",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-11",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-suwu0-20270111183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "UP by ATEEZ · San ver. | All Level K-pop with Maria · St Marylebone School, Dance Studio 2 (lower) | This is San’s version of UP. If you enjoy ATEEZ’s sharp changes in energy, try giving the quiet counts as much attention as the big hits. | What you’ll practise | Mark the rhythm with your feet, then add the upper body. Experiment with relaxing just before an accent to make the next hit look stronger. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes earl",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -27005,6 +27315,45 @@
 ],
 "teachers": [
 "Beccy Boom"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "KISS N TELL - aespa",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2027-01-11",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sdg6x-20270111200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "KISS N TELL by aespa | Rookie K-pop with Mac · St Marylebone School, Dance Studio 2 (lower) | Do your feet forget the steps as soon as the arms come in? KISS N TELL is a chance to put the two together at a beginner’s pace. | What you’ll practise | Walk through the footwork with Mac, add one hand detail at a time and pick a cue in the music that helps you catch the next move. | New to dance? No experience needed. We break down a short section, usually 25–35 seconds, and repeat it in small chunks before dancing it to music. | Before you book | Please arrive 10–15 minutes early. If you’d like a r",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Mac Daniel"
 ]
 },
 {
@@ -28461,6 +28810,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "K-POP GIRLY STYLE TRAINING · Part 1",
+"style_raw": "K-Pop – Basic Training",
+"level_raw": "All Level",
+"date": "2027-01-12",
+"start_time": "20:15",
+"end_time": "21:45",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Course / workshop",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-swpad-20270112201500",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "K-POP GIRLY STYLE TRAINING · Part 1 | Basic Training with Mac · The Castle Centre | Improve your feminine moves and refine the details with K-pop choreo. If you feel shy trying a hip roll or aren’t sure where to put your hands, start small with Mac. | What you’ll practise | Part 1 starts with shifting your weight. Explore how that lets your hips move naturally, then add a shoulder, wrist or hand detail. Build confidence one step at a time. | We’ll repeat short drills and put them into a K-pop combination so you can use the technique in your next class. | Before you book | Please arrive 10–15 m",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mac Daniel"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Anastasia Vlasova",
 "style_raw": "Frame Up",
@@ -29688,6 +30075,45 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "LOVE OPTIONS - BESTie",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2027-01-13",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "Sylvia Young Theatre School",
+"address": "Sylvia Young Theatre School, 1 Nutford Place, London, W1H 5YZ",
+"postcode": "W1H 5YZ",
+"nearest_tube": "Marble Arch (Central); Edgware Road (Circle Line) (Circle, District, Hammersmith & City); Marylebone (Bakerloo, National Rail)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-skdxg-20270113190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "LOVE OPTIONS by BESTie | Rookie K-pop with Mila · Sylvia Young Theatre School | Fancy a throwback to BESTie? This two-hour Rookie class gives you time to get comfortable with LOVE OPTIONS, even if you’ve never learnt a routine before. | What you’ll practise | Start with the beat and the direction of each step. Once the sequence feels familiar, try adding the gestures and playful expressions that bring the song to life. | New to dance? No experience needed. We break down a short section, usually 25–35 seconds, and repeat it in small chunks before dancing it to music. | Before you book | Please ",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Mila Pan"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Tate Mcrae 'Housewife'",
 "style_raw": "Choreography",
@@ -30147,6 +30573,45 @@
 ],
 "teachers": [
 "naz choudhury"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-13",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "ITSMIA .",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "D SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"ITSMIA ."
 ]
 },
 {
@@ -31227,6 +31692,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "DRIP - ATEEZ · AAA special dance break",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-14",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-smogm-20270114190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "DRIP by ATEEZ · AAA special dance break | All Level K-pop with Maria · St Marylebone School, Dance Studio 1 (upper) | Here for the AAA special dance break? Spend two hours with Maria getting into the details of this performance version of DRIP. | What you’ll practise | Break the faster counts into short phrases. Practise the last step of one phrase with the first step of the next, then bring the energy back up to performance speed. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | ",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "BTS - Airplane pt.2",
 "style_raw": "K-Pop",
@@ -31606,6 +32109,45 @@
 ],
 "teachers": [
 "Alizé"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-14",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "Jeremy Lee",
+"teacher_instagram": "https://www.instagram.com/jkinghong/",
+"venue": "Base – Jackson Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Jeremy Lee"
 ]
 },
 {
@@ -32148,6 +32690,45 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "DO THE DANCE - ILLIT",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2027-01-15",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s8jef-20270115183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "DO THE DANCE by ILLIT | Rookie K-pop with Mac · St Marylebone School, Dance Studio 1 (upper) | Love the light feel of DO THE DANCE but find yourself rushing the steps? Join Mac to learn a short section at a comfortable pace. | What you’ll practise | Tap out the rhythm first, then practise moving from one foot to the other without losing the bounce. Add the arms once you can feel the beat. | New to dance? No experience needed. We break down a short section, usually 25–35 seconds, and repeat it in small chunks before dancing it to music. | Before you book | Please arrive 10–15 minutes early. If ",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Mac Daniel"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "BTS - Run BTS",
 "style_raw": "K-Pop",
@@ -32416,6 +32997,45 @@
 },
 {
 "school": "Base Dance Studios",
+"class_name": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"style_raw": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"level_raw": "Beg/Int",
+"date": "2027-01-15",
+"start_time": "19:00",
+"end_time": "20:25",
+"duration_min": 85,
+"teacher": "Layla Kao",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to progress beyond beginner level, this class introduces more intricate choreography, dynamic changes and musical detail, with an emphasis on movement quality, individuality and performance.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Layla Kao"
+]
+},
+{
+"school": "Base Dance Studios",
 "class_name": "Hip Hop Fusion",
 "style_raw": "Hip Hop Fusion",
 "level_raw": "Intermediate",
@@ -32499,7 +33119,7 @@
 "start_time": "19:00",
 "end_time": "20:30",
 "duration_min": 90,
-"teacher": "Itsmia",
+"teacher": "ITSMIA .",
 "teacher_instagram": "https://www.instagram.com/itsmia_bestmiaever/",
 "venue": "13 Miles Street",
 "address": "13 Miles Street, London, SW8 1RZ",
@@ -32526,7 +33146,7 @@
 "Beg/Int"
 ],
 "teachers": [
-"Itsmia"
+"ITSMIA ."
 ]
 },
 {
@@ -32566,6 +33186,45 @@
 ],
 "teachers": [
 "Aisyah"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "DEPENDS - XG · Part 2",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2027-01-15",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s1ukb-20270115200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "DEPENDS by XG · Part 2 | Rookie K-pop with Maria · St Marylebone School, Dance Studio 1 (upper) | This is Part 2 of DEPENDS. If you like XG’s groove but lose the rhythm when the details get busy, Maria will help you work through this section in small pieces. | What you’ll practise | Count the steps slowly, find the beats you can settle into and try letting your shoulders follow the rhythm. Repeat the trickiest change until it feels familiar. | New to dance? No experience needed. We break down a short section, usually 25–35 seconds, and repeat it in small chunks before dancing it to music. | Be",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -33182,6 +33841,45 @@
 ]
 },
 {
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Olivia (@_oliiviasonggg) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | Olivia (@_oliiviasonggg) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-16",
+"start_time": "13:00",
+"end_time": "14:25",
+"duration_min": 85,
+"teacher": "Olivia Song",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Olivia Song"
+]
+},
+{
 "school": "MVMT (The Manor LDN)",
 "class_name": "Commercial RnB Vibes",
 "style_raw": "RnB",
@@ -33256,6 +33954,44 @@
 ],
 "teachers": [
 "Tia"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "REDRED - CORTIS · Intro + Chorus",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-16",
+"start_time": "14:00",
+"end_time": "15:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s6i1b-20270116140000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "REDRED by CORTIS · Intro + Chorus | All Age K-pop with Maria · The Castle Centre | Go from the opening of REDRED to the chorus with Maria. It’s a good pick if you’d love to dance along to more than the hook. | What you’ll practise | Give the intro and the chorus their own musical cues. Practise how you start each one so you can come in confidently as soon as you hear it. | Younger dancers and adults learn together. We usually cover 25–35 seconds of K-pop choreography, with time to repeat each section. First class? You’re welcome here. | Before you book | Please arrive 10–15 minutes early. If y",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -33484,6 +34220,45 @@
 ],
 "teachers": [
 "Varvara Perri"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "CULO - Pitbull feat. Lil Jon · Reggaeton / Latin",
+"style_raw": "K-Pop – Commercial · 16+",
+"level_raw": "All Level",
+"date": "2027-01-16",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "Gymbox Elephant & Castle",
+"address": "Gymbox Elephant & Castle, 38 New Kent Road, London, SE1 6TJ",
+"postcode": "SE1 6TJ",
+"nearest_tube": "Elephant & Castle (Thameslink, National Rail, Bakerloo, Northern); Borough (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s61do-20270116160000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "CULO by Pitbull feat. Lil Jon · Reggaeton / Latin | Commercial with Maria · Gymbox Elephant & Castle (16+ only) | Original choreography by Maria | Can you keep a reggaeton groove going when the footwork changes? Maria’s Latin commercial routine gives you a chance to find out. | What you’ll practise | Keep a steady pulse through your knees, let the hips follow your weight and play with sharper accents on top of that rhythm. | Open to all levels. You’ll usually learn 30–50 seconds of choreography, then work on groove, musical accents and your own performance style. | Before you book | Please arr",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -33946,6 +34721,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "ABCD - NAYEON",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-17",
+"start_time": "13:00",
+"end_time": "14:30",
+"duration_min": 90,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s4gho-20270117130000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "ABCD by NAYEON | All Age K-pop with Mila · The Castle Centre | You know the hook. Now try the little details that give NAYEON’s ABCD its character, with Mila breaking it down for dancers of all ages. | What you’ll practise | Get the rhythm into your feet, then add the hand shapes. Try the same sequence with a change of gaze and see which version feels most like you. | Younger dancers and adults learn together. We usually cover 25–35 seconds of K-pop choreography, with time to repeat each section. First class? You’re welcome here. | Before you book | Please arrive 10–15 minutes early. If you’d ",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mila Pan"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -34134,6 +34947,45 @@
 ],
 "teachers": [
 "Elisa Bei"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "NICOLE KIDMAN - ADÉLA · New Part",
+"style_raw": "K-Pop – Heels",
+"level_raw": "All Level",
+"date": "2027-01-17",
+"start_time": "14:30",
+"end_time": "16:00",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s7mqg-20270117143000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "NICOLE KIDMAN by ADÉLA · New Part | Heels with Maria · The Castle Centre | Original choreography by Maria | Already danced to NICOLE KIDMAN? Maria is teaching a new section of her heels choreography to ADÉLA’s track. | What you’ll practise | Explore how a deliberate step, a shift through the hips and a pause can change your stage presence. Give each pose a clear finish before moving on. | Open to all levels. We usually learn 30–50 seconds of choreography, paying close attention to balance, weight shifts and how you finish each line. | Before you book | Please arrive 10–15 minutes early. If you",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Heels"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -34401,6 +35253,45 @@
 ],
 "teachers": [
 "Martina"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "SHINUNOGA E-WA - Fujii Kaze",
+"style_raw": "K-Pop – Lyrical",
+"level_raw": "All Level",
+"date": "2027-01-17",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s5ch5-20270117160000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "SHINUNOGA E-WA by Fujii Kaze | Lyrical with Mac · The Castle Centre | Original choreography by Mac | If you’re drawn to the way Fujii Kaze stretches a vocal line, try following it with your whole body in Mac’s lyrical routine. | What you’ll practise | Explore how long you can sustain a movement, where to soften it and when to let the next phrase begin. Use the vocal as your cue. | Open to all levels. We usually work on 30–50 seconds of choreography, taking time to connect each movement to the music and the feeling behind it. | Before you book | Please arrive 10–15 minutes early. If you’d like ",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mac Daniel"
 ]
 },
 {
@@ -35325,6 +36216,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "SKIN - SEONGHWA · AAA special stage",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-18",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sbv8l-20270118183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "SKIN by SEONGHWA (ATEEZ) · AAA special stage | All Level K-pop with Maria · St Marylebone School, Dance Studio 2 (lower) | Try SEONGHWA’s AAA special stage version of SKIN with Maria. A good choice if you want to explore the quieter details of a solo performance. | What you’ll practise | Pay attention to where a movement begins and where your eyes go. Play with a slow build into a sharp accent, then see how stillness changes the next count. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before yo",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Choreography",
 "style_raw": "Commercial/Hip Hop",
@@ -36016,6 +36945,45 @@
 ],
 "teachers": [
 "Beccy Boom"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "JELLYOUS - ILLIT · Part 2",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2027-01-18",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s6q46-20270118200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "JELLYOUS by ILLIT · Part 2 | Rookie K-pop with Mac · St Marylebone School, Dance Studio 2 (lower) | Ready for another part of JELLYOUS? Join Mac for Part 2 and give yourself time to catch the smaller details in ILLIT’s choreography. | What you’ll practise | Find a word in the song that tells you when to move. Repeat a few counts at a time, then add the hands without rushing the footwork. | New to dance? No experience needed. We break down a short section, usually 25–35 seconds, and repeat it in small chunks before dancing it to music. | Before you book | Please arrive 10–15 minutes early. If y",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Mac Daniel"
 ]
 },
 {
@@ -37474,6 +38442,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "K-POP GIRLY STYLE TRAINING · Part 2",
+"style_raw": "K-Pop – Basic Training",
+"level_raw": "All Level",
+"date": "2027-01-19",
+"start_time": "20:15",
+"end_time": "21:45",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Course / workshop",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sny7x-20270119201500",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "K-POP GIRLY STYLE TRAINING · Part 2 | Basic Training with Mac · The Castle Centre | Do you hold back when a routine calls for softer, more feminine movement? Part 2 with Mac gives you room to explore how a move feels before worrying about how it looks. | What you’ll practise | Improve your feminine moves and refine the details with K-pop choreo. Connect your hips, shoulders and hands in one continuous phrase, then try a change of speed or a sharper finish. | We’ll repeat short drills and put them into a K-pop combination so you can use the technique in your next class. | Before you book | Plea",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mac Daniel"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Anastasia Vlasova",
 "style_raw": "Frame Up",
@@ -38856,6 +39862,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "WHIPLASH - aespa",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-20",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "Sylvia Young Theatre School",
+"address": "Sylvia Young Theatre School, 1 Nutford Place, London, W1H 5YZ",
+"postcode": "W1H 5YZ",
+"nearest_tube": "Marble Arch (Central); Edgware Road (Circle Line) (Circle, District, Hammersmith & City); Marylebone (Bakerloo, National Rail)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sqnvv-20270120190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "WHIPLASH by aespa | All Level K-pop with Mila · Sylvia Young Theatre School | The challenge in WHIPLASH is making a small movement read clearly. Spend two hours with Mila exploring the precision behind aespa’s performance. | What you’ll practise | Choose an angle for each shape and check exactly when it lands. Try holding the still counts a fraction longer so the next accent stands out. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes early. If you’d li",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mila Pan"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -39314,6 +40358,45 @@
 ],
 "teachers": [
 "naz choudhury"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-20",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "ITSMIA .",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "D SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"ITSMIA ."
 ]
 },
 {
@@ -40431,6 +41514,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "GOOD BOY - &TEAM",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-21",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-szyh2-20270121190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "GOOD BOY by &TEAM | All Level K-pop with Maria · St Marylebone School, Dance Studio 1 (upper) | If you love how &TEAM move together, try dancing GOOD BOY with the same attention to timing and spacing. | What you’ll practise | Join Maria to map out the changes of direction. Practise travelling into the next shape and arriving on the same beat as the dancers around you. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes early. If you’d like a recording of t",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "BTS - Idol",
 "style_raw": "K-Pop",
@@ -40772,6 +41893,45 @@
 ],
 "teachers": [
 "Alizé"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-21",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "Jeremy Lee",
+"teacher_instagram": "https://www.instagram.com/jkinghong/",
+"venue": "Base – Jackson Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Jeremy Lee"
 ]
 },
 {
@@ -41237,6 +42397,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "UP - KARINA",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-22",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sifh3-20270122183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "UP by KARINA (aespa) | All Level K-pop with Mac · St Marylebone School, Dance Studio 1 (upper) | This is KARINA’s solo track UP. Join Mac if you can follow the steps but want to feel more at home performing on your own. | What you’ll practise | Find a steady groove, pick the accents you want to show and try directing your gaze past the mirror. Notice how that changes your upper body. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes early. If you’d like ",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mac Daniel"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "BTS - Run BTS",
 "style_raw": "K-Pop",
@@ -41467,6 +42665,45 @@
 },
 {
 "school": "Base Dance Studios",
+"class_name": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"style_raw": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"level_raw": "Beg/Int",
+"date": "2027-01-22",
+"start_time": "19:00",
+"end_time": "20:25",
+"duration_min": 85,
+"teacher": "Layla Kao",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to progress beyond beginner level, this class introduces more intricate choreography, dynamic changes and musical detail, with an emphasis on movement quality, individuality and performance.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Layla Kao"
+]
+},
+{
+"school": "Base Dance Studios",
 "class_name": "Hip Hop Fusion",
 "style_raw": "Hip Hop Fusion",
 "level_raw": "Intermediate",
@@ -41578,6 +42815,44 @@
 ],
 "teachers": [
 "Aisyah"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "SAUCIN’ - NEXZ",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-22",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s3mub-20270122200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "SAUCIN’ by NEXZ | All Level K-pop with Maria · St Marylebone School, Dance Studio 1 (upper) | Ever learnt the counts and still felt a little too stiff? Explore the relaxed feel of SAUCIN’ with Maria. | What you’ll practise | Mark the pulse under the steps, then experiment with how your shoulders and chest follow it. Keep that bounce when the rhythm changes. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes early. If you’d like a recording of the class, a",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -42233,6 +43508,45 @@
 ]
 },
 {
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Olivia (@_oliiviasonggg) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | Olivia (@_oliiviasonggg) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-23",
+"start_time": "13:00",
+"end_time": "14:25",
+"duration_min": 85,
+"teacher": "Olivia Song",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Olivia Song"
+]
+},
+{
 "school": "MVMT (The Manor LDN)",
 "class_name": "Commercial RnB Vibes",
 "style_raw": "RnB",
@@ -42307,6 +43621,44 @@
 ],
 "teachers": [
 "Tia"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "PYTHON - GOT7",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-23",
+"start_time": "14:00",
+"end_time": "15:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sfib8-20270123140000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "PYTHON by GOT7 | All Age K-pop with Maria · The Castle Centre | Try the smooth side of GOT7 with Maria. PYTHON suits dancers who want to make the space between two poses feel as deliberate as the poses themselves. | What you’ll practise | Learn a short sequence in sections. Try moving slowly through a change of direction, then bring it back to the beat without cutting the movement short. | Younger dancers and adults learn together. We usually cover 25–35 seconds of K-pop choreography, with time to repeat each section. First class? You’re welcome here. | Before you book | Please arrive 10–15 mi",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -42502,6 +43854,45 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "GOLDEN HOUR - JVKE · Part 2",
+"style_raw": "K-Pop – Lyrical · 16+",
+"level_raw": "All Level",
+"date": "2027-01-23",
+"start_time": "16:00",
+"end_time": "17:30",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "Gymbox Elephant & Castle",
+"address": "Gymbox Elephant & Castle, 38 New Kent Road, London, SE1 6TJ",
+"postcode": "SE1 6TJ",
+"nearest_tube": "Elephant & Castle (Thameslink, National Rail, Bakerloo, Northern); Borough (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-srszc-20270123160000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "GOLDEN HOUR by JVKE · Part 2 | Lyrical with Mac · Gymbox Elephant & Castle (16+ only) | Original choreography by Mac | Join Mac for Part 2 of the original lyrical routine to GOLDEN HOUR. A good choice if you want to make your movement grow with a melody. | What you’ll practise | Trace the rise and fall of the music through your arms and torso. Experiment with letting one reach finish before your weight carries you into the next phrase. | Open to all levels. We usually work on 30–50 seconds of choreography, taking time to connect each movement to the music and the feeling behind it. | Before yo",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mac Daniel"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -42689,6 +44080,45 @@
 ],
 "teachers": [
 "Caroline Rambor"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "SUIT UP. - Sondaeblu",
+"style_raw": "K-Pop – Commercial · 16+",
+"level_raw": "All Level",
+"date": "2027-01-23",
+"start_time": "17:30",
+"end_time": "19:30",
+"duration_min": 120,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "Gymbox Elephant & Castle",
+"address": "Gymbox Elephant & Castle, 38 New Kent Road, London, SE1 6TJ",
+"postcode": "SE1 6TJ",
+"nearest_tube": "Elephant & Castle (Thameslink, National Rail, Bakerloo, Northern); Borough (Northern)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sfyl6-20270123173000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "SUIT UP. by Sondaeblu | Commercial with Min · Gymbox Elephant & Castle (16+ only) | Original choreography by Jimin | Min will teach Jimin’s choreography to SUIT UP. If you love the way Jimin switches between fluid movement and crisp accents, give yourself two hours to explore that contrast. | What you’ll practise | Break down how one phrase flows into the next. Notice which movements follow the rhythm and which land squarely on a beat, then put the two qualities together. | Open to all levels. You’ll usually learn 30–50 seconds of choreography, then work on groove, musical accents and your own",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Jazz Funk / Commercial"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
 ]
 },
 {
@@ -43000,6 +44430,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "CHERISH - ILLIT",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-24",
+"start_time": "13:00",
+"end_time": "14:30",
+"duration_min": 90,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s4eof-20270124130000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "CHERISH (MY LOVE) by ILLIT | All Age K-pop with Mila · The Castle Centre | Join Mila for a short section of CHERISH (MY LOVE). A lovely first class if you already find yourself doing the hand gestures whenever the song comes on. | What you’ll practise | Match a gesture to a lyric, then practise the steps underneath it. Try keeping your hands clear and relaxed as you put both together. | Younger dancers and adults learn together. We usually cover 25–35 seconds of K-pop choreography, with time to repeat each section. First class? You’re welcome here. | Before you book | Please arrive 10–15 minut",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Mila Pan"
+]
+},
+{
 "school": "Ventures Studio",
 "class_name": "Choreography class",
 "style_raw": "Choreography",
@@ -43188,6 +44656,45 @@
 ],
 "teachers": [
 "Elisa Bei"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "HOUSEWIFE - Tate McRae · Commercial Heels",
+"style_raw": "K-Pop – Heels",
+"level_raw": "All Level",
+"date": "2027-01-24",
+"start_time": "14:30",
+"end_time": "16:00",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-shydl-20270124143000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "HOUSEWIFE by Tate McRae · Commercial Heels | Heels with Maria · The Castle Centre | Original choreography by Maria | Want to feel steady between poses as well as in them? Explore the walk, weight changes and attitude of Maria’s commercial heels routine to HOUSEWIFE. | What you’ll practise | Place each step with care, follow the change of weight through your hips and decide where your gaze lands. Try carrying that confidence through the transitions. | Open to all levels. We usually learn 30–50 seconds of choreography, paying close attention to balance, weight shifts and how you finish each line",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"K-Pop",
+"Heels"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
@@ -43458,6 +44965,45 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "HOUSE OF CARDS - BTS · Lyrical Contemporary",
+"style_raw": "K-Pop – Lyrical",
+"level_raw": "All Level",
+"date": "2027-01-24",
+"start_time": "16:00",
+"end_time": "18:00",
+"duration_min": 120,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s2xcc-20270124160000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "HOUSE OF CARDS by BTS · Lyrical Contemporary | Lyrical with Min · The Castle Centre | Original choreography by Min | Explore the tension in HOUSE OF CARDS through Min’s lyrical contemporary choreography. This session suits dancers who want to feel how a change of weight can tell a story. | What you’ll practise | Try letting your body lean into a phrase, then drawing it back. Play with suspension and release, and notice how the movement changes when you let the breath lead. | Open to all levels. We usually work on 30–50 seconds of choreography, taking time to connect each movement to the music ",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop",
+"Contemporary"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "ILLIT - You're Under Arrest",
 "style_raw": "K-Pop",
@@ -43581,7 +45127,7 @@
 "start_time": "17:00",
 "end_time": "18:30",
 "duration_min": 90,
-"teacher": "Itsmia",
+"teacher": "ITSMIA .",
 "teacher_instagram": "https://www.instagram.com/itsmia_bestmiaever/",
 "venue": "13 Miles Street",
 "address": "13 Miles Street, London, SW8 1RZ",
@@ -43608,7 +45154,7 @@
 "Beg/Int"
 ],
 "teachers": [
-"Itsmia"
+"ITSMIA ."
 ]
 },
 {
@@ -44340,6 +45886,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "LOVE LANGUAGE - TXT",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-25",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s7r24-20270125183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "LOVE LANGUAGE by TXT | All Level K-pop with Maria · St Marylebone School, Dance Studio 2 (lower) | If the steps feel right but your dancing looks heavier than you’d like, try the light, playful feel of LOVE LANGUAGE with Maria. | What you’ll practise | Listen for the pulse under the melody. Keep the footwork light, try a softer landing and let the upper body follow without making the shoulders tense. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes earl",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Choreography",
 "style_raw": "Commercial/Hip Hop",
@@ -44957,6 +46541,45 @@
 ],
 "teachers": [
 "Beccy Boom"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "YOU ARE UNDER ARREST - ILLIT · Part 2",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2027-01-25",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Mila Pan",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-srojn-20270125200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "YOU ARE UNDER ARREST by ILLIT · Part 2 | Rookie K-pop with Mila · St Marylebone School, Dance Studio 2 (lower) | This Rookie class covers Part 2 of YOU ARE UNDER ARREST. Join Mila if a quick change of direction usually leaves you a count behind. | What you’ll practise | Work out which foot you need free for the next step. Repeat the change slowly, then use a familiar lyric to help you find your place in the music. | New to dance? No experience needed. We break down a short section, usually 25–35 seconds, and repeat it in small chunks before dancing it to music. | Before you book | Please arriv",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Mila Pan"
 ]
 },
 {
@@ -46256,6 +47879,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "K-POP FOOTWORK · 30 Essential Steps",
+"style_raw": "K-Pop – Basic Training",
+"level_raw": "All Level",
+"date": "2027-01-26",
+"start_time": "20:15",
+"end_time": "21:45",
+"duration_min": 90,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "The Castle Centre",
+"address": "The Castle Centre, 2 Saint Gabriel Walk, London, SE1 6FG",
+"postcode": "SE1 6FG",
+"nearest_tube": "Elephant & Castle (Bakerloo, Northern, Thameslink, National Rail); Kennington (Northern)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Course / workshop",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-spesp-20270126201500",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "K-POP FOOTWORK · 30 Essential Steps | Basic Training with Min · The Castle Centre | When you know the arms but your feet get stuck, the missing detail is often where your weight lands. Join Min to work on 30 essential K-pop steps. | What you’ll practise | Start by feeling which foot is carrying your weight and which one is free. Practise switching sides on the beat, then try the steps without looking down. | We’ll repeat short drills and put them into a K-pop combination so you can use the technique in your next class. | Before you book | Please arrive 10–15 minutes early. If you’d like a reco",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Anastasia Vlasova",
 "style_raw": "Frame Up",
@@ -47137,6 +48798,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "2.0 - BTS",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-27",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "Sylvia Young Theatre School",
+"address": "Sylvia Young Theatre School, 1 Nutford Place, London, W1H 5YZ",
+"postcode": "W1H 5YZ",
+"nearest_tube": "Marble Arch (Central); Edgware Road (Circle Line) (Circle, District, Hammersmith & City); Marylebone (Bakerloo, National Rail)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s3fkx-20270127183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "2.0 by BTS | All Level K-pop with Min · Sylvia Young Theatre School | If you enjoy picking out the different beats in a BTS track, join Min for 2.0 and see how much rhythm you can show in a single phrase. | What you’ll practise | Mark the main pulse first, then listen for the smaller sounds between counts. Decide which accents to hit firmly and where to stay loose. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes early. If you’d like a recording of the ",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Contemporary Fusion",
 "style_raw": "Contemporary Fusion",
@@ -47676,6 +49375,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "RUN BTS - BTS",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-27",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "Sylvia Young Theatre School",
+"address": "Sylvia Young Theatre School, 1 Nutford Place, London, W1H 5YZ",
+"postcode": "W1H 5YZ",
+"nearest_tube": "Marble Arch (Central); Edgware Road (Circle Line) (Circle, District, Hammersmith & City); Marylebone (Bakerloo, National Rail)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sa5ub-20270127200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "RUN BTS by BTS | All Level K-pop with Min · Sylvia Young Theatre School | Love the power of RUN BTS but find yourself running out of energy halfway through? Learn a section with Min and work out where you can catch your breath. | What you’ll practise | Practise changing direction without losing the pulse. Choose the hits you want to make bigger and let the lighter counts carry you into them. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you book | Please arrive 10–15 minutes early. If you",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
+]
+},
+{
 "school": "The Manor LDN",
 "class_name": "Heels with Eleni",
 "style_raw": "Heels",
@@ -47825,6 +49562,45 @@
 ],
 "teachers": [
 "naz choudhury"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | ITSMIA (@itsmia_bestmiaever) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-27",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "ITSMIA .",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "D SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"ITSMIA ."
 ]
 },
 {
@@ -48903,6 +50679,44 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "BLOODY PARADISE - ENHYPEN · Off and Fly ver.",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-28",
+"start_time": "19:00",
+"end_time": "21:00",
+"duration_min": 120,
+"teacher": "Minho Jung",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£18",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-sppqf-20270128190000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "BLOODY PARADISE by ENHYPEN · Off and Fly ver. | All Level K-pop with Min · St Marylebone School, Dance Studio 1 (upper) | Looking for the Off and Fly version of BLOODY PARADISE? Join Min for two hours on this specific version of ENHYPEN’s choreography. | What you’ll practise | Pick out a musical cue for each change of direction, then try contrasting a smooth transition with a sharply timed stop. Give the in-between counts as much care as the poses. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | B",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Minho Jung"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "BTS - Idol",
 "style_raw": "K-Pop",
@@ -49206,6 +51020,45 @@
 ],
 "teachers": [
 "Alizé"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"style_raw": "D SPACE | Jeremy (@jkinghong) – Commercial Choreography (Beg)",
+"level_raw": "Beg",
+"date": "2027-01-28",
+"start_time": "20:30",
+"end_time": "21:55",
+"duration_min": 85,
+"teacher": "Jeremy Lee",
+"teacher_instagram": "https://www.instagram.com/jkinghong/",
+"venue": "Base – Jackson Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to build confidence in picking up choreography, this class focuses on musicality, coordination and performance through accessible commercial routines. Expect a supportive environment with plenty of room to explore your own individuality.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beginner"
+],
+"teachers": [
+"Jeremy Lee"
 ]
 },
 {
@@ -49518,6 +51371,45 @@
 ]
 },
 {
+"school": "K-pop in London",
+"class_name": "ADDICTED - JISOO",
+"style_raw": "K-Pop",
+"level_raw": "Rookie",
+"date": "2027-01-29",
+"start_time": "18:30",
+"end_time": "20:00",
+"duration_min": 90,
+"teacher": "Mac Daniel",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-srukk-20270129183000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "ADDICTED by JISOO | Rookie K-pop with Mac · St Marylebone School, Dance Studio 1 (upper) | If you love JISOO’s style but feel a bit self-conscious dancing in front of a mirror, try a small section of ADDICTED with Mac. | What you’ll practise | Get comfortable with the steps and arm positions first. On the next run, pick one moment to lift your gaze or change your expression. | New to dance? No experience needed. We break down a short section, usually 25–35 seconds, and repeat it in small chunks before dancing it to music. | Before you book | Please arrive 10–15 minutes early. If you’d like a r",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beginner",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"Absolute Beginner",
+"Beginner"
+],
+"teachers": [
+"Mac Daniel"
+]
+},
+{
 "school": "DGC Dance",
 "class_name": "EXO - Love Shot",
 "style_raw": "K-Pop",
@@ -49553,6 +51445,45 @@
 ],
 "teachers": [
 "HaYeon"
+]
+},
+{
+"school": "Base Dance Studios",
+"class_name": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"style_raw": "D SPACE | Layla (@kaohsuantzu) – Commercial Choreography (Beg/Int)",
+"level_raw": "Beg/Int",
+"date": "2027-01-29",
+"start_time": "19:00",
+"end_time": "20:25",
+"duration_min": 85,
+"teacher": "Layla Kao",
+"teacher_instagram": "",
+"venue": "Base – Timberlake Studio",
+"address": "4 Tinworth Street, Vauxhall, London",
+"postcode": "SE11 5EJ",
+"nearest_tube": "Vauxhall (National Rail, Victoria); Pimlico (Victoria)",
+"price": "£12–15 (1 Base credit)",
+"price_note": "1 Base credit = £12–15 depending on pack (per Lucy, Sep 2026); sold via the Base app",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://www.basedancestudios.com/book-your-class",
+"source_url": "https://www.basedancestudios.com/weekly-timetable-2",
+"description": "Price: £15.00\r\n\r\nD SPACE brings together a collective of London-based choreographers with distinct movement styles and creative influences.\r\n\r\nDesigned for dancers looking to progress beyond beginner level, this class introduces more intricate choreography, dynamic changes and musical detail, with an emphasis on movement quality, individuality and performance.",
+"cancelled": false,
+"pinned": false,
+"level_group": "Beg/Int",
+"style_group": "Jazz Funk / Commercial",
+"audience": "",
+"level_review": "",
+"style_review": "new style label",
+"style_groups": [
+"Jazz Funk / Commercial",
+"Hip-Hop / Street Styles"
+],
+"level_groups": [
+"Beg/Int"
+],
+"teachers": [
+"Layla Kao"
 ]
 },
 {
@@ -49669,6 +51600,44 @@
 ],
 "teachers": [
 "Aisyah"
+]
+},
+{
+"school": "K-pop in London",
+"class_name": "BAD - WOOYOUNG · Artist of the Month",
+"style_raw": "K-Pop",
+"level_raw": "All Level",
+"date": "2027-01-29",
+"start_time": "20:00",
+"end_time": "21:30",
+"duration_min": 90,
+"teacher": "Maria Acosta",
+"teacher_instagram": "",
+"venue": "St Marylebone School",
+"address": "St Marylebone School, 64 Marylebone High Street, London, W1U 5BA",
+"postcode": "W1U 5BA",
+"nearest_tube": "Baker Street (Bakerloo, Circle, Hammersmith & City, Jubilee, Metropolitan); Regent's Park (Bakerloo); Great Portland Street (Circle, Hammersmith & City, Metropolitan)",
+"price": "£16",
+"price_note": "",
+"drop_in_or_course": "Drop-in",
+"booking_url": "https://bookwhen.com/kpopinlondonmin/e/ev-s1m6m-20270129200000",
+"source_url": "https://bookwhen.com/kpopinlondonmin",
+"description": "BAD by WOOYOUNG (ATEEZ) · Artist of the Month | All Level K-pop with Maria · St Marylebone School, Dance Studio 1 (upper) | Take on WOOYOUNG’s Artist of the Month performance of BAD with Maria. A good pick if you want to work on character as well as accuracy. | What you’ll practise | Try the same phrase twice. First, focus on landing the accents. Then play with the timing of your head, eyes and shoulders to see how the character changes. | Open to beginners through to experienced dancers. We usually learn 40–50 seconds of choreography. The pace and difficulty vary with the song. | Before you b",
+"cancelled": false,
+"pinned": false,
+"level_group": "All Level",
+"style_group": "K-Pop",
+"audience": "",
+"level_review": "",
+"style_review": "",
+"style_groups": [
+"K-Pop"
+],
+"level_groups": [
+"All Level"
+],
+"teachers": [
+"Maria Acosta"
 ]
 },
 {
