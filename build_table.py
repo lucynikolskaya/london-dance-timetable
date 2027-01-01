@@ -11,6 +11,38 @@ import build_seo
 # classes.json compresses to about 77KB on the wire, not the 900KB on disk.
 DAYS = int(os.environ.get("DAYS", 28))
 
+WORKSHOPS = os.path.join("data", "workshops.csv")
+
+
+def add_workshops(rows):
+    """One-off workshops entered by hand in data/workshops.csv.
+
+    They are announced further ahead than the timetable reaches, so they skip
+    the horizon. A school may list the same workshop itself, usually with no
+    teacher and a link to its whole timetable; the entry here knows more, so it
+    replaces the school's row rather than sitting beside it.
+    """
+    if not os.path.exists(WORKSHOPS):
+        return rows
+    today = datetime.date.today().isoformat()
+    for w in csv.DictReader(open(WORKSHOPS, encoding="utf-8")):
+        if w["date"] < today:
+            continue
+        same = lambda r: (r.school == w["school"] and r.date == w["date"] and r.start_time == w["start_time"]
+                          and w["teacher"].lower() in f"{r.class_name} {r.teacher}".lower())
+        rows = [r for r in rows if not same(r)]
+        mins = lambda t: int(t[:2]) * 60 + int(t[3:])
+        rows.append(common.ClassRow(
+            school=w["school"], class_name=w["class_name"], style_raw=w["style_raw"], level_raw=w["level_raw"],
+            date=w["date"], start_time=w["start_time"], end_time=w["end_time"],
+            duration_min=mins(w["end_time"]) - mins(w["start_time"]),
+            teacher=w["teacher"], teacher_instagram="", venue=w["venue"], address=w["address"],
+            postcode=w["postcode"], nearest_tube="", price=w["price"], price_note=w["price_note"],
+            drop_in_or_course=w["type"], booking_url=w["booking_url"], source_url=w["booking_url"],
+            description=w["description"], extra={"pinned": True}))
+    return rows
+
+
 def run():
     all_rows, report = [], []
     jobs = [
@@ -45,6 +77,7 @@ def run():
             all_rows += kept; report.append(f"{name}: FAILED ({e}); kept {len(kept)} rows from previous run"); traceback.print_exc()
     today = datetime.date.today().isoformat(); horizon = (datetime.date.today() + datetime.timedelta(DAYS)).isoformat()
     all_rows = [r for r in all_rows if today <= r.date <= horizon]
+    all_rows = add_workshops(all_rows)
     # manual teacher overrides (e.g. read from a school's Instagram schedule image)
     ov_path = "data/teacher_overrides.csv"
     if os.path.exists(ov_path):
@@ -111,6 +144,7 @@ def run():
     dicts = [r.as_dict() for r in all_rows]
     for d, r in zip(dicts, all_rows):
         d["cancelled"] = bool(r.extra.get("cancelled"))
+        d["pinned"] = bool(r.extra.get("pinned"))
         for k in ("level_group", "style_group", "audience", "level_review", "style_review"): d[k] = r.extra.get(k, "")
         d["style_groups"] = r.extra.get("style_groups") or ([d["style_group"]] if d["style_group"] else [])
         d["level_groups"] = r.extra.get("level_groups") or ([d["level_group"]] if d["level_group"] else [])
@@ -221,6 +255,8 @@ def write_site_data(dicts):
     keep = ["school","class_name","style_group","style_groups","style_raw","level_group","level_groups","level_raw","audience","date","start_time","end_time","duration_min",
             "teacher","teachers","teacher_instagram","venue","address","postcode","price","price_note","drop_in_or_course","booking_url","description","cancelled"]
     rows = [{k: r.get(k, "") for k in keep} for r in dicts if r.get("style_group") != "Not dance"]   # singing etc. stays out of the dance timetable
+    for row, r in zip(rows, [r for r in dicts if r.get("style_group") != "Not dance"]):
+        if r.get("pinned"): row["pinned"] = True
     venues = {_re.sub(r"\s+","",k).upper(): {"lat": x.get("lat"), "lon": x.get("lon"), "stations": x.get("list", [])} for k, x in v.items()}
     os.makedirs("site", exist_ok=True)
     json.dump({"generated_at": datetime.datetime.now().isoformat(timespec="seconds"), "classes": rows, "venues": venues},

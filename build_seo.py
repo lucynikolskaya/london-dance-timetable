@@ -13,7 +13,7 @@ sees, which is the line that separates progressive enhancement from cloaking.
 
 It also writes robots.txt and sitemap.xml, which the site did not have.
 """
-import collections, datetime, html, json, pathlib, re, statistics
+import collections, csv, datetime, html, json, pathlib, re, statistics
 
 import build_facets
 
@@ -308,6 +308,39 @@ def links_block(urls):
     return "\n".join(out)
 
 
+def promo_block():
+    """The banner for the next workshop in data/workshops.csv that has one.
+
+    Written into the HTML rather than drawn by the script, so the page does not
+    jump when it arrives. It goes by itself: the build drops it once the
+    workshop is over, and the page hides it in between builds.
+    """
+    path = pathlib.Path("data/workshops.csv")
+    if not path.exists():
+        return ""
+    now = datetime.datetime.now().strftime("%Y-%m-%dT%H:%M")
+    due = [w for w in csv.DictReader(path.open(encoding="utf-8"))
+           if w.get("banner_image") and f'{w["date"]}T{w["end_time"]}' > now]
+    if not due:
+        return ""
+    w = min(due, key=lambda w: (w["date"], w["start_time"]))
+    day = datetime.date.fromisoformat(w["date"]).strftime("%a %-d %b")
+    # The artwork carries the words, so the alt text has to say all of them.
+    alt = (f'{w["banner_title"]}. {day}, {w["start_time"]}\u2013{w["end_time"]}. '
+           f'{w["banner_place"]}. Book your spot, {w["price"]}.')
+    return f"""
+<section class="promo" id="promo" aria-label="Workshop" data-date="{_e(w["date"])}" data-start="{_e(w["start_time"])}" data-end="{_e(w["end_time"])}" data-teacher="{_e(w["teacher"])}">
+  <a class="pbook" href="{_e(w["booking_url"])}" target="_blank" rel="noopener">
+    <picture>
+      <source media="(max-width:860px)" srcset="{_e(w["banner_image_phone"])}" width="1170" height="360">
+      <img src="{_e(w["banner_image"])}" alt="{_e(alt)}" width="2880" height="520" fetchpriority="high">
+    </picture>
+  </a>
+  <div class="wrap"><a class="psee" id="promoSee" href="/?d={_e(w["date"])}">See it in the timetable</a></div>
+</section>
+"""
+
+
 def robots():
     return f"""# Everything here is public and meant to be found, by search
 # engines and by the crawlers behind AI answers alike.
@@ -371,6 +404,7 @@ def run(dicts, n_schools, venues=None):
     s = idx.read_text(encoding="utf-8")
     s = _between(s, "SSR", "\n" + ssr_list(ssr_rows[:SSR_MAX], len(ssr_rows)) + "\n")
     s = _between(s, "FAQ", "\n" + answers_block(qa) + "\n")
+    s = _between(s, "PROMO", promo_block())
     s = _between(s, "LD", "\n" + ld_block(ld_rows, len(dicts), n_schools, qa) + "\n")
     idx.write_text(s, encoding="utf-8")
     (site / "llms.txt").write_text(llms_txt(qa, len(dicts), n_schools), encoding="utf-8")

@@ -7,7 +7,7 @@ name: Update timetable
 on:
   schedule:
     # Measured over a week of history: the run just after midnight is the one
-    # that matters, because a new day enters the two-week window and about 80
+    # that matters, because a new day enters the window and about 80
     # classes appear. Schools edit their timetables during the day, 8 to 20
     # changes a run. Between 01:00 and 07:00 nothing happens at all - three
     # runs a night, averaging one change between them - so those are dropped.
@@ -34,7 +34,7 @@ jobs:
       - name: Scrape all schools and rebuild data
         env:
           TZ: Europe/London
-          DAYS: "14"
+          DAYS: "28"
         run: python build_table.py
 
       - name: Sanity check before publishing
@@ -57,7 +57,9 @@ jobs:
           git config user.email "timetable-bot@users.noreply.github.com"
           # build_seo.py also rewrites the served HTML, robots and the sitemap,
           # so those have to travel with the data or the page goes stale.
-          git add data site/classes.json site/index.html site/robots.txt site/sitemap.xml
+          # The landing pages are rebuilt once a day; the stamp says which day.
+          git add -A data site/classes.json site/index.html site/robots.txt site/sitemap.xml \
+            site/llms.txt site/.facets-built site/style site/level site/school site/near
           git diff --cached --quiet && exit 0
           git commit -m "Refresh timetable $(TZ=Europe/London date +'%Y-%m-%d %H:%M %Z')"
           # A person pushing while this run was scraping would otherwise have the

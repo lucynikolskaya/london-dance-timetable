@@ -180,6 +180,7 @@ def _page(template, *, path, title, desc, facet, value, ssr, ld, heading):
               + json.dumps({"facet": facet, "value": value}, ensure_ascii=False)
               + ";</script>\n")
     s = _between(s, "PRESET", preset)
+    s = _between(s, "PROMO", "")          # the workshop banner is the front page's alone
     s = _between(s, "SSR", "\n" + ssr + "\n")
     s = _between(s, "LD", "\n" + ld + "\n")
     p = pathlib.Path("site") / path
