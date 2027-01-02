@@ -1,6 +1,6 @@
 # London Dance Timetable
 
-> 1437 drop-in dance classes from 13 London dance schools in one timetable, read from each school's own booking page and refreshed every two hours. Non-commercial: nothing is sold, booking goes to the school at the school's price.
+> 1388 drop-in dance classes from 13 London dance schools in one timetable, read from each school's own booking page and refreshed every two hours. Non-commercial: nothing is sold, booking goes to the school at the school's price.
 
 Site: https://dancetimetable.com/
 ## Answers
@@ -15,13 +15,13 @@ Pick a day at the top of the page and every class from all 14 schools runs down 
 The typical class is £13. Most sit between £12 and £14; courses, workshops and guest-artist classes cost more. Every price shown is the school's own, and nothing is sold here, so booking goes straight to the school at that price with no commission.
 
 ### Which London dance classes are suitable for a complete beginner?
-There are 55 classes marked Absolute Beginner across 7 schools right now, filtered under that level. The distinction matters: in a London studio “Beginner” often means you have danced before but not much, while Absolute Beginner means no experience is assumed.
+There are 53 classes marked Absolute Beginner across 7 schools right now, filtered under that level. The distinction matters: in a London studio “Beginner” often means you have danced before but not much, while Absolute Beginner means no experience is assumed.
 
 ### What dance styles can you learn in London?
-The timetable covers 16 style groups, the busiest being Jazz Funk / Commercial, Hip-Hop / Street Styles, Heels, K-Pop, Contemporary and Ballet. Each school's own wording is kept next to the group, so a class called Heel'ography still says that.
+The timetable covers 16 style groups, the busiest being Jazz Funk / Commercial, Hip-Hop / Street Styles, Heels, K-Pop, Contemporary and Jazz. Each school's own wording is kept next to the group, so a class called Heel'ography still says that.
 
 ### Do you need to book a London dance class in advance?
-Most do not require it: 1405 of the 1437 classes listed are drop-in, so you can book on the day, and schools usually open bookings about a week ahead. Booking happens on the school's own site, not here.
+Most do not require it: 1357 of the 1388 classes listed are drop-in, so you can book on the day, and schools usually open bookings about a week ahead. Booking happens on the school's own site, not here.
 
 ## Pages
 - https://dancetimetable.com/ the full timetable
